@@ -1,3 +1,4 @@
+# Envoie index.html sur l’hébergement OVH à chaque mise à jour.
 name: Mise en ligne sur mbtitoimeme.com
 
 on:
