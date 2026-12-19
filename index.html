@@ -1155,20 +1155,25 @@ function vDoor(){
 }
 
 const LANGN={fr:'français',en:'anglais',es:'espagnol',ru:'russe',zh:'chinois',ar:'arabe',it:'italien'};
-const DOSV={format:'2.0',referentiel:'1.0',questionnaire:'1.1',moteur:'1.1'};
+const DOSV={format:'2.1',referentiel:'1.0',questionnaire:'1.2',moteur:'1.1'};
 function fnv(x){let h=2166136261;for(const ch of String(x)){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return (h>>>0).toString(16).padStart(8,'0')}
 function dossier(){
  const h=compute(), L=[], ln=x=>L.push(x), all=xs=>xs.forEach(ln), sure=h.step===4, d=h.hi, a=h.lo, main=h.step>=3?typeOf(d,a):null, alt=h.step>=3?typeOf(a,d):null, lang=LANGN[st.lang||'fr'];
  const SWA={y:'C’est moi',n:'Pas moi',d:'Ça dépend'};
  const sid=id=>'S'+String(st.order.indexOf(id)+1).padStart(2,'0'), wid=i=>'W'+String(i+1).padStart(2,'0');
  const keyed=s=>s.st==='ord'||s.st==='grip'||s.st==='axis';
- const oid=(s,c,i)=>s.id+'.'+(keyed(s)?c.k.replace(':','-'):String.fromCharCode(97+i));
+ const oid11=(s,c,i)=>s.id+'.'+(keyed(s)?c.k.replace(':','-'):String.fromCharCode(97+i));
+ const QIDS=[...Object.keys(SC),...Object.keys(OSC),...Object.keys(PREQ),...Object.keys(GSC),...Object.keys(AXSC)];
+ const qid=id=>'Q'+String(QIDS.indexOf(id)+1).padStart(2,'0');
+ const oid=(s,c,i)=>qid(s.id)+'.'+String.fromCharCode(97+i);
+ const cvAB=t=>{const ci=cvInfo(t);return [ci.ic,ci.ia].sort()};
  const played=st.order.map(id=>{const an=st.ans[id],sc=an&&getScene(id,an.pair);return sc?{id,an,sc}:null}).filter(Boolean);
  const pid='MTM-'+fnv(JSON.stringify({sw:st.sw,order:st.order,ans:st.ans,cv:st.cv?{t:st.cv.t,a:st.cv.a}:null}));
  const nScenes=new Set([...FAMS.P,...FAMS.J,...Object.values(ORIENT).flat(),'cS','cN','cF','cT',...ORDS]).size;
  const KIND=k=>k==='SN'?'S ou N':k==='FT'?'F ou T':k==='ORD'?'ordre des fonctions de cœur':k[0]==='O'?'attitude de '+k.slice(1)+' (i ou e)':k;
  const cvT=st.cv&&st.cv.v===CVV&&Object.keys(st.cv.a||{}).length?st.cv:null, cvI=cvT&&cvInfo(cvT.t);
  const fam=f=>FN[f].fam==='Perception'?'prise d’information (perception)':'prise de décision (jugement)';
+ const light=main?P[main].slice(0,4):[], heartM=main?[P[main][0][0],P[main][1][0]]:[];
  const voisin=main&&typeOf(P[main][1],P[main][0]), ombre=main&&typeOf(P[main][4],P[main][5]), inverse=main&&typeOf(P[main][3],P[main][2]),
   memeDom=main&&Object.keys(P).find(t=>t!==main&&P[t][0]===P[main][0]), jp=main&&flipJP(main);
 
@@ -1183,7 +1188,7 @@ function dossier(){
  ln('| Questionnaire | '+DOSV.questionnaire+' : '+SW.length+' phrases d’échauffement, '+nScenes+' scènes de typage, '+CVS.length+' scènes de contre-validation |');
  ln('| Moteur de calcul | '+DOSV.moteur+' (règles en section 10.1) |');
  ln('');
- ln('Les identifiants (W01, fP4.a, cv.a1.Se, J01-Q1…) restent les mêmes pour une version donnée du questionnaire : on peut s’y référer d’une conversation à l’autre, avec n’importe quelle IA.');
+ ln('Les identifiants (W01, Q07.a, cv.a1.b, J01-Q1…) restent les mêmes pour une version donnée du questionnaire : on peut s’y référer d’une conversation à l’autre, avec n’importe quelle IA. Ils sont neutres : la fonction associée à chaque option n’apparaît qu’en section 9, et l’hypothèse du moteur qu’en section 10. La correspondance avec les identifiants du questionnaire 1.1 est en section 9.4.');
 
  /* 0 */
  ln('');ln('## 0. Pour la personne');ln('');
@@ -1200,7 +1205,7 @@ function dossier(){
   '- Analyse d’abord les réponses brutes (section 8) de façon indépendante, et forme ta propre lecture avant de lire les sections 9 et 10.',
   '- Le codage d’une réponse en fonction cognitive (section 9) est une interprétation du modèle, pas une vérité : une même réponse peut venir d’une autre fonction, d’une compétence apprise ou d’une stratégie d’adaptation.',
   '- Cherche activement les contradictions, les réponses qui vont contre l’hypothèse et ce qui reste ambigu. Les scores comptent des réponses : ce ne sont pas des probabilités statistiques.',
-  '- Avant de conforter l’hypothèse, examine au moins ces hypothèses alternatives : '+(main?voisin+' (le type voisin : même duo de cœur, ordre permuté), '+memeDom+' (même primaire, autre secondaire), '+jp+' (mêmes lettres sauf J/P, mais d’autres fonctions de cœur) et '+ombre+' (mêmes fonctions, attitudes inversées)':'celles que laissent ouvertes les questions non tranchées (section 10.2)')+'. Dis concrètement ce qui les distingue.',
+  '- Avant de conforter l’hypothèse, examine au moins ces hypothèses alternatives : le type voisin (même duo de cœur, ordre permuté), le type de même primaire avec une autre secondaire, le type aux mêmes lettres sauf J/P (d’autres fonctions de cœur) et le type ombre (mêmes fonctions, attitudes inversées), ainsi que celles que laissent ouvertes les questions non tranchées. Leurs noms concrets sont en section 10.3 : ne les lis qu’après avoir formé ta propre lecture. Dis concrètement ce qui les distingue.',
   '- Lis le journal (section 11) : d’autres IA ont pu y réviser l’hypothèse. Pars de la révision la plus récente, sans effacer les précédentes.',
   '- Ne tranche jamais à la place de la personne : elle garde le dernier mot.']);
  ln('');ln('### 1.3 Comment questionner');ln('');
@@ -1218,7 +1223,12 @@ function dossier(){
  all(['- Ne modifie jamais les sections 0 à 10 : ce sont les données d’origine.',
   '- Ajoute ce que tu apprends dans la section 11, en suivant le modèle d’entrée. Si tu ne peux pas modifier le fichier, donne à la fin de l’échange l’entrée complète, prête à coller.']);
  ln('');ln('### 1.6 Pour commencer');ln('');
- ln('Réponds en '+lang+'. Commence par résumer en trois phrases ce que tu retiens des réponses brutes, signale ce qui te paraît le plus fragile dans l’hypothèse, puis demande à la personne quel mode de continuation elle choisit.');
+ ln('Le dossier est en français ; réponds en '+lang+'. Commence par résumer en trois phrases ce que tu retiens des réponses brutes, signale ce qui te paraît le plus fragile dans l’hypothèse, puis demande à la personne quel mode de continuation elle choisit.');
+ ln('');ln('Si la section 10.3 contient le signal « Profil très cohérent », traite-le en premier : il ne dit pas si la cohérence vient d’une préférence nette ou d’une bonne connaissance du modèle, et c’est à toi de le démêler par des exemples vécus.');
+ if(!cvT){ln('');ln('La contre-validation n’a pas été faite dans l’app. Recommande de commencer par le mode contre-validation, sans l’imposer : tu peux proposer les 6 scènes de l’annexe 1.7 une par une, sans commenter les options, puis consigner les réponses dans le journal (section 11) avec leurs identifiants.');}
+ if(!cvT&&main){const ab=cvAB(main);ln('');ln('### 1.7 Annexe : scènes de contre-validation à proposer en conversation');ln('');
+  ln('Pour chaque scène, la personne choisit une option, ou répond « Les deux », « Aucune des deux », « Ça dépend » ou « Non applicable : trop tôt pour le dire ». L’ordre des options est sans signification ; leur codage est en section 9.3.');ln('');
+  CVS.forEach(sc=>{ln('#### cv.'+sc.id+' · '+CVF[sc.f]+' · '+sc.title);ln(sc.text);ln('');ab.forEach((f,i)=>ln('- `cv.'+sc.id+'.'+String.fromCharCode(97+i)+'` '+sc.o[f]));ln('')});}
 
  /* 2 */
  ln('');ln('## 2. Notre approche');ln('');
@@ -1265,10 +1275,10 @@ function dossier(){
  ln('');ln('## 7. Les seize piles et les types apparentés');ln('');
  Object.keys(P).forEach(t=>ln('- '+t+(T[t]&&T[t].nom?' ('+T[t].nom+')':'')+' : '+P[t].join(' > ')));
  ln('');ln('Trois relations entre types, à ne pas confondre :');ln('');
- all(['- **Type voisin** : les deux mêmes fonctions de cœur, dans l’ordre permuté (INFJ Ni > Fe ↔ ENFJ Fe > Ni). C’est l’alternative testée par la contre-validation.',
-  '- **Type ombre** : les mêmes fonctions au même rang, avec les attitudes inversées (INFJ → ENFP).',
-  '- **Type inverse** : les quatre fonctions de lumière lues à l’envers ; la primaire de l’un est l’inférieure de l’autre (INFJ → ESTP).']);
- if(main){ln('');ln('Pour l’hypothèse '+main+' : type voisin '+voisin+', type ombre '+ombre+', type inverse '+inverse+'.')}
+ all((()=>{const near=main?[main,voisin,ombre,inverse,memeDom,jp]:[];const X=Object.keys(P).find(t=>!near.includes(t))||'ISTJ',Xv=typeOf(P[X][1],P[X][0]),Xo=typeOf(P[X][4],P[X][5]),Xi=typeOf(P[X][3],P[X][2]);
+  return ['- **Type voisin** : les deux mêmes fonctions de cœur, dans l’ordre permuté ('+X+' '+P[X][0]+' > '+P[X][1]+' ↔ '+Xv+' '+P[X][1]+' > '+P[X][0]+'). C’est l’alternative testée par la contre-validation.',
+  '- **Type ombre** : les mêmes fonctions au même rang, avec les attitudes inversées ('+X+' → '+Xo+').',
+  '- **Type inverse** : les quatre fonctions de lumière lues à l’envers ; la primaire de l’un est l’inférieure de l’autre ('+X+' → '+Xi+').']})());
 
  /* 8 */
  ln('');ln('## 8. Données brutes : ses réponses');ln('');
@@ -1278,7 +1288,7 @@ function dossier(){
  ln('');ln('### 8.2 Scènes de typage, dans l’ordre joué (plusieurs réponses possibles)');ln('');
  if(!played.length)ln('_Aucune scène jouée pour l’instant._');
  played.forEach(({id,an,sc})=>{
-  ln('#### '+sid(id)+' · '+id+' · '+CTX[sc.ctx]+' · '+sc.title);ln(sc.text);ln('');
+  ln('#### '+sid(id)+' · '+qid(id)+' · '+CTX[sc.ctx]+' · '+sc.title);ln(sc.text);ln('');
   sc.ch.forEach((c,i)=>ln('- ['+(an.sel.includes(i)?'x':' ')+'] `'+oid(sc,c,i)+'` '+c.t));
   if(an.chip==='dep')ln('- Réponse : « Ça dépend »'+(an.text?' : '+an.text:''));
   if(an.chip==='none')ln('- Réponse : '+(sc.st==='conf'?'« Je ne m’en souviens pas »':'aucune option ne lui correspond'));
@@ -1286,18 +1296,11 @@ function dossier(){
   ln('')});
  ln('### 8.3 Contre-validation (une réponse par scène)');ln('');
  if(!cvT)ln('_Non faite._');
- else{ln('Type testé : '+cvT.t+'.');ln('');
+ else{const ab=cvAB(cvT.t);
   CVS.forEach(s=>{const v=cvT.a[s.id];if(!v)return;ln('#### cv.'+s.id+' · '+CVF[s.f]+' · '+s.title);ln(s.text);ln('');
-   [cvI.ic,cvI.ia].forEach(f=>ln('- ['+((v==='C'&&f===cvI.ic)||(v==='A'&&f===cvI.ia)?'x':' ')+'] `cv.'+s.id+'.'+f+'` '+s.o[f]));
+   ab.forEach((f,i)=>ln('- ['+((v==='C'&&f===cvI.ic)||(v==='A'&&f===cvI.ia)?'x':' ')+'] `cv.'+s.id+'.'+String.fromCharCode(97+i)+'` '+s.o[f]));
    if(CVN[v])ln('- Réponse : « '+CVN[v]+' »');ln('')});
   if(cvT.i<CVS.length)ln('_Contre-validation interrompue après '+cvT.i+' scène(s) sur '+CVS.length+'._');}
- ln('');ln('### 8.4 Effet de la contre-épreuve sur l\u2019hypothèse');ln('');
- {const ce=ceState(h)||{};const r=cvT&&cvT.i>=CVS.length?cvScore(cvT):null;
-  ln('- Contre-validation : '+(r?({ok:'hypothèse confortée',tension:'tension avec l\u2019ordre inverse',open:'pas de signal net'})[r.verdict]+' ('+r.C+' – '+r.A+')':'non faite'));
-  ln('- Règle : en cas de tension (au moins 3 réponses pour l\u2019inférieure de l\u2019ordre inverse, avec 2 d\u2019avance), le duel d\u2019ordre est rouvert avec 2 points d\u2019avance pour l\u2019ordre inverse, et 2 scènes d\u2019ordre sont rejouées.');
-  ln('- Réouverture de l\u2019ordre : '+(ce.reo?'oui, au profit de '+ce.reo.side+' ; résultat après les scènes rejouées : '+(h.hi||'?')+' en premier':'non'));
-  const ax=ce.axFam||{};ln('- Contre-épreuve par axes : '+(ax.P||ax.J?['P','J'].filter(k=>ax[k]).map(k=>(k==='P'?'perception':'décision')+' '+(ax[k].ok?'conforme ('+ax[k].mine+')':'non conforme (choisi '+ax[k].picked+', attendu '+ax[k].mine+') → 2 scènes de la famille rejouées')).join(' ; '):'non jouée (elle ne se joue que si la contre-validation ne donne pas de signal net)')+'. Ces réponses sont des indices qualitatifs, hors score principal ; elles ne départagent pas l\u2019ordre primaire/secondaire.');}
-
  /* 9 */
  ln('');ln('## 9. Interprétation des réponses par le moteur');ln('');
  ln('Le moteur associe chaque phrase et chaque option à une préférence (S, N, F, T) ou à une fonction (Ni, Fe…). Ce codage est une interprétation du modèle, pas une vérité : une option peut refléter une autre fonction, une compétence apprise ou le contexte du moment. C’est précisément ce qu’une IA peut questionner.');
@@ -1306,12 +1309,16 @@ function dossier(){
  ln('');ln('Une phrase seule ne compte pas : seule l’unanimité sur une préférence donne 1 point d’avance (section 10.1).');
  ln('');ln('### 9.2 Scènes de typage');ln('');
  played.forEach(({id,an,sc})=>{const ks=[...new Set(h.ev.filter(e=>e.id===id).map(e=>KIND(e.kind)))], n=an.sel.length;
-  ln('- **'+sid(id)+' · '+id+'** : '+sc.ch.map((c,i)=>'`'+oid(sc,c,i)+'` = '+c.k+(an.sel.includes(i)?' ✓':'')).join(' ; ')+' → '+(ks.length?'comptée pour : '+ks.join(', ')+(n>1?' (poids '+fmt(1/n)+' par option choisie)':''):(/^x\d$/.test(id)?axMd(id,an,h):n?'non comptée par le moteur actuel':'réponse non codée'+(an.chip==='free'||an.chip==='dep'?' (texte libre)':'')))+'.')});
+  ln('- **'+sid(id)+' · '+id+'** : '+sc.ch.map((c,i)=>'`'+oid(sc,c,i)+'` = '+c.k+(an.sel.includes(i)?' ✓':'')).join(' ; ')+' (1.1 : '+id+')'+' → '+(ks.length?'comptée pour : '+ks.join(', ')+(n>1?' (poids '+fmt(1/n)+' par option choisie)':''):(/^x\d$/.test(id)?axMd(id,an,h):n?'non comptée par le moteur actuel':'réponse non codée'+(an.chip==='free'||an.chip==='dep'?' (texte libre)':'')))+'.')});
  if(!played.length)ln('_Aucune scène jouée._');
  ln('');ln('### 9.3 Contre-validation');ln('');
- if(!cvT)ln('_Non faite._');
- else{ln('C = inférieure du type testé ('+cvI.ic+' pour '+cvT.t+') ; A = inférieure du type voisin ('+cvI.ia+' pour '+cvI.alt+').');ln('');
-  CVS.forEach(s=>{const v=cvT.a[s.id];if(!v)return;ln('- cv.'+s.id+' : `cv.'+s.id+'.'+cvI.ic+'` = C ; `cv.'+s.id+'.'+cvI.ia+'` = A → '+(v==='C'||v==='A'?'choisie : '+v:'neutre, non comptée'))});}
+ if(!cvT){if(main){const ci=cvInfo(main),ab=cvAB(main);ln('Non faite dans l’app. Codage des options de l’annexe 1.7 : C = inférieure du type testé (l’hypothèse du moteur), A = inférieure de son type voisin (noms en section 10.3).');ln('');
+   ab.forEach((f,i)=>ln('- `cv.*.'+String.fromCharCode(97+i)+'` = '+f+' = '+(f===ci.ic?'C':'A')));ln('');ln('Règle : cohérent si C ≥ 3 et C − A ≥ 2 ; tension si A ≥ 3 et A − C ≥ 2 ; non concluant sinon. Les réponses neutres ne comptent pas.')}else ln('_Non faite._');}
+ else{const ab=cvAB(cvT.t);ln('C = inférieure du type testé ('+cvI.ic+') ; A = inférieure de son type voisin ('+cvI.ia+'). Les types sont nommés en section 10.6.');ln('');
+  CVS.forEach(s=>{const v=cvT.a[s.id];if(!v)return;ln('- cv.'+s.id+' : '+ab.map((f,i)=>'`cv.'+s.id+'.'+String.fromCharCode(97+i)+'` = '+f+' = '+(f===cvI.ic?'C':'A')).join(' ; ')+' → '+(v==='C'||v==='A'?'choisie : '+v:'neutre, non comptée'))});}
+ ln('');ln('### 9.4 Correspondance avec le questionnaire 1.1');ln('');
+ ln('Dans les dossiers au format 2.0 (questionnaire 1.1), les options portaient l’identifiant de la scène suivi de la lettre de l’option ou de la fonction (ex. fP4.a, o1.Ni), et la contre-validation la fonction (cv.a1.Se). Correspondance des scènes jouées ici :');ln('');
+ if(played.length)ln(played.map(({id})=>qid(id)+' = '+id).join(' ; ')+'.');else ln('_Aucune scène jouée._');
 
  /* 10 */
  ln('');ln('## 10. Calculs et conclusions du moteur');ln('');
@@ -1343,16 +1350,37 @@ function dossier(){
  ln('- **Hypothèse retenue par la personne : '+(!st.fin?'pas encore choisie (par défaut, celle du moteur)':st.fin==='both'?'elle garde les deux combinaisons ('+main+' et '+alt+')':st.fin+(st.fin===main?' (identique au moteur)':' (différente du moteur : le portrait, la contre-validation et la carte de partage suivent ce choix)'))+'**.');
  if(st.rec)ln('- Se reconnaît dans le résultat : '+REC[st.rec]+'.');
  if(st.pre)ln('- Type que la personne avait en tête au départ : '+st.pre+'.');
+ if(main){ln('- Alternatives à examiner (section 1.2) : type voisin '+voisin+' ; même primaire, autre secondaire '+memeDom+' ; mêmes lettres sauf J/P '+jp+' ; type ombre '+ombre+'.');
+  const DU={SN:h.sn,FT:h.ft,ORD:h.ord};if(h.op)DU[h.op.name]=h.op;if(h.oj)DU[h.oj.name]=h.oj;
+  const cnt=new Set(h.ev.map(e=>e.id)), contra=new Set(h.ev.filter(e=>{const x=DU[e.kind];return x&&x.win&&x.win!=='tie'&&(e.side===x.A||e.side===x.B)&&e.side!==x.win}).map(e=>e.id));
+  const qs=Object.values(DU).filter(x=>x&&x.win&&x.win!=='tie'), short=qs.filter(x=>x.asked<=2).length, quick=qs.filter(x=>x.asked<=WIN).length;
+  ln('- Indicateur de cohérence : '+contra.size+' scène(s) contraire(s) à l’hypothèse sur '+cnt.size+' comptée(s) ; '+short+' question(s) sur '+qs.length+' tranchée(s) en 2 scènes ou moins, '+quick+' en '+WIN+' scènes ou moins (le plus court possible sans avance de l’échauffement) ; type de départ '+(st.pre?(st.pre===main?'identique au type calculé':'différent du type calculé ('+st.pre+')'):'non indiqué')+'.');
+  if(contra.size===0&&qs.length&&quick===qs.length&&(!st.pre||st.pre===main))ln('- **Profil très cohérent** : cela peut refléter une préférence nette, ou une bonne connaissance du modèle qui permet de reconnaître les options. La contre-validation et les questions ouvertes servent à les distinguer.');}
  {const {F,M}=stats();ln('');ln('### 10.4 Fréquence de choix quand une scène proposait la fonction');ln('');
   const rows=Object.entries(M).concat(Object.entries(F));rows.forEach(([k,o])=>ln('- '+k+' : '+o.y+' sur '+o.n+' ('+Math.round(100*o.y/o.n)+' %)'));if(!rows.length)ln('_Aucune donnée._');
   ln('');ln('Ces fréquences décrivent les réponses données, pas un niveau de développement des fonctions.')}
- ln('');ln('### 10.5 Contre-validation par la fonction inférieure');ln('');
+ if(main){ln('');ln('### 10.5 Indices qui vont contre l’hypothèse');ln('');
+  ln('Sans interprétation : ces réponses sont seulement rendues visibles. Une phrase d’échauffement est discordante si elle est acceptée alors qu’elle est codée sur une fonction d’ombre (ou une préférence hors des fonctions de cœur), ou refusée alors qu’elle est codée sur une fonction de lumière (ou une préférence des fonctions de cœur).');ln('');
+  const I=[];SW.forEach((c,i)=>{const v=st.sw[i];if(v!=='y'&&v!=='n')return;const isF=c.k.length===2,inL=isF?light.includes(c.k):heartM.includes(c.k);
+   if(v==='y'&&!inL)I.push('- '+wid(i)+' ('+c.k+(isF?', fonction d’ombre':', hors fonctions de cœur')+') : « C’est moi »');
+   if(v==='n'&&inL)I.push('- '+wid(i)+' ('+c.k+(isF?', position '+(light.indexOf(c.k)+1)+' de la pile':', préférence de cœur')+') : « Pas moi »')});
+  const DU2={SN:h.sn,FT:h.ft,ORD:h.ord};if(h.op)DU2[h.op.name]=h.op;if(h.oj)DU2[h.oj.name]=h.oj;
+  h.ev.forEach(e=>{const x=DU2[e.kind];if(x&&x.win&&x.win!=='tie'&&(e.side===x.A||e.side===x.B)&&e.side!==x.win)I.push('- '+sid(e.id)+' ('+qid(e.id)+') : option codée '+e.tok+' choisie, contre '+x.win+' retenu pour « '+KIND(e.kind)+' »')});
+  if(I.length)all(I);else ln('_Aucun indice discordant._');}
+ ln('');ln('### 10.6 Contre-validation par la fonction inférieure');ln('');
  if(!cvT)ln('_Non faite._');
  else{const r=cvScore(cvT);
   ln('- Type testé : '+cvT.t+' (inférieure '+cvI.ic+'), face à son type voisin '+cvI.alt+' (inférieure '+cvI.ia+').');
   ln('- Score : '+cvI.ic+' '+r.C+' – '+r.A+' '+cvI.ia+' ; par facette : '+['A','B','C'].map(f=>CVF[f]+' '+r.F[f][0]+'–'+r.F[f][1]).join(', ')+'.');
   ln('- Règle : cohérent si C ≥ 3 et C − A ≥ 2 ; tension si A ≥ 3 et A − C ≥ 2 ; non concluant sinon. Les réponses neutres ne comptent pas.');
   ln('- Verdict : '+(cvT.i<CVS.length?'en cours ('+cvT.i+' / '+CVS.length+' scènes)':({ok:'cohérent',tension:'tension : l’inférieure ressemble plutôt à celle de '+cvI.alt,open:'non concluant'})[r.verdict])+'. La contre-validation alerte, elle ne change jamais seule le type.');}
+
+ ln('');ln('### 10.7 Effet de la contre-épreuve sur l\u2019hypothèse');ln('');
+ {const ce=ceState(h)||{};const r=cvT&&cvT.i>=CVS.length?cvScore(cvT):null;
+  ln('- Contre-validation : '+(r?({ok:'hypothèse confortée',tension:'tension avec l\u2019ordre inverse',open:'pas de signal net'})[r.verdict]+' ('+r.C+' – '+r.A+')':'non faite'));
+  ln('- Règle : en cas de tension (au moins 3 réponses pour l\u2019inférieure de l\u2019ordre inverse, avec 2 d\u2019avance), le duel d\u2019ordre est rouvert avec 2 points d\u2019avance pour l\u2019ordre inverse, et 2 scènes d\u2019ordre sont rejouées.');
+  ln('- Réouverture de l\u2019ordre : '+(ce.reo?'oui, au profit de '+ce.reo.side+' ; résultat après les scènes rejouées : '+(h.hi||'?')+' en premier':'non'));
+  const ax=ce.axFam||{};ln('- Contre-épreuve par axes : '+(ax.P||ax.J?['P','J'].filter(k=>ax[k]).map(k=>(k==='P'?'perception':'décision')+' '+(ax[k].ok?'conforme ('+ax[k].mine+')':'non conforme (choisi '+ax[k].picked+', attendu '+ax[k].mine+') → 2 scènes de la famille rejouées')).join(' ; '):'non jouée (elle ne se joue que si la contre-validation ne donne pas de signal net)')+'. Ces réponses sont des indices qualitatifs, hors score principal ; elles ne départagent pas l\u2019ordre primaire/secondaire.');}
 
  ln('');ln('---');ln('');
  ln('**Fin des données d’origine ('+pid+').** Rien au-dessus de cette ligne ne doit être modifié.');
@@ -1363,7 +1391,7 @@ function dossier(){
  ln('');ln('### Modèle d’entrée');ln('');
  all(['```markdown','### Entrée J01 · AAAA-MM-JJ · IA utilisée · Mode : contre-validation | exploration | développement personnel',
   '- Questions posées : J01-Q1 « … » ; J01-Q2 « … »','- Réponses, mot pour mot : J01-Q1 → « … » ; J01-Q2 → « … »',
-  '- Observations : … (en citant les identifiants : W05, fP4.a, cv.c1.Se, J01-Q2…)','- Hypothèse révisée : … ou « inchangée », avec ce qui la soutient et ce qui la fragilise',
+  '- Observations : … (en citant les identifiants : W05, Q07.a, cv.c1.b, J01-Q2…)','- Hypothèse révisée : … ou « inchangée », avec ce qui la soutient et ce qui la fragilise',
   '- Pistes pour la suite : …','```']);
  ln('');ln('### Entrées');ln('');ln('_Aucune entrée pour l’instant._');
  return L.join('\n');
