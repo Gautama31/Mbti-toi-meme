@@ -4,7 +4,7 @@ name: Mise en ligne sur mbtitoimeme.com
 on:
   push:
     branches: [main]
-    paths: ['index.html', '.github/workflows/deploy.yml']
+    paths: ['index.html', 'sw.js', 'manifest.webmanifest', 'icons/**', '.github/workflows/deploy.yml']
   workflow_dispatch:
 
 jobs:
