@@ -855,7 +855,7 @@ function vConcl(h){
   (more?'<button class="cta" data-a="more">Jouer une autre scène</button>':'<p class="small">Toutes les scènes de cette étape ont été jouées. Revois une réponse où tu as hésité, ou garde cette lecture ouverte.</p>')+
   '<button class="sec" data-a="carnet">Revoir mes réponses</button></div>';
  }
- const sure=h.step===4, fin=st.fin; let d=sure?h.dom:h.hi, a=sure?h.aux:h.lo, main=typeOf(d,a), alt=typeOf(a,d), pile=P[main];
+ const sure=h.step===4, fin=st.fin; let d=sure?h.dom:h.hi, a=sure?h.aux:h.lo, main=typeOf(d,a), alt=typeOf(a,d), pile=P[main]; if(sure&&/^[EI][NS][FT][JP]$/.test(main))gc('resultat-'+main,1);
  if(st.rev!==main) return vReveal(sure,d,a,main,alt);
  const calc=main; if(fin&&fin===alt){[d,a]=[a,d];[main,alt]=[alt,main];pile=P[main]}
  const evd=h.ev.filter(e=>e.kind==='ORD'&&e.tok===d).sort((x,y)=>y.w-x.w)[0], eva=h.ev.filter(e=>e.kind==='ORD'&&e.tok===a).sort((x,y)=>y.w-x.w)[0];
@@ -1156,6 +1156,7 @@ if(SITE){
  window.addEventListener('appinstalled',()=>{DEFER=null;instOpen=false;try{render()}catch(x){}});
  if('serviceWorker' in navigator) window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})});
 }
+const GCS={};function gc(n,once){if(!SITE)return;if(once){if(GCS[n])return;GCS[n]=1}try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:n,title:n,event:true})}catch(e){}}
 const PDBN={ISTJ:1,ESTJ:2,ISFJ:3,ESFJ:4,ESFP:5,ISFP:6,ESTP:7,ISTP:8,INFJ:9,ENFJ:10,INFP:11,ENFP:12,INTP:13,ENTP:14,INTJ:15,ENTJ:16};
 function p16(t){const x=t.toLowerCase(),b='https://www.16personalities.com/';return ({fr:b+'fr/la-personnalite-'+x,es:b+'es/personalidad-'+x,it:b+'it/personalita-'+x,ru:b+'ru/lichnost-'+x,zh:b+'ch/'+x+'-%E4%BA%BA%E6%A0%BC',ar:b+'ar/%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-'+x})[st.lang||'fr']||b+x+'-personality'}
 function whoCard(t){ if(!PDBN[t]) return ''; return '<div class="card" style="gap:10px;align-items:stretch"><div class="row" style="align-items:center;gap:10px"><span style="font-size:28px" aria-hidden="true">\ud83c\udfad</span><b style="font-size:17px;line-height:1.3">Acteurs, artistes, sportifs, héros de films ou de séries… qui fonctionne comme toi ?</b></div><p style="font-size:14px">Sur Personality Database, des milliers de célébrités et de personnages sont typés, votés et commentés par les internautes : de quoi te reconnaître dans des figures que tu connais. Sur 16Personalities, tu retrouves le portrait du type et ses représentants célèbres.</p><a class="cta" href="https://www.personality-database.com/profile?personality='+PDBN[t]+'" target="_blank" rel="noopener">Voir sur Personality Database \u2197</a><a class="sec" style="text-align:center;color:var(--ink);text-decoration:none" href="'+p16(t)+'" target="_blank" rel="noopener">Voir sur 16Personalities \u2197</a><p class="small">Ces typages sont faits par les internautes ou par des tests en ligne : à prendre avec curiosité et recul.</p></div>' }
@@ -1622,7 +1623,7 @@ function postTxt(){const h=compute(),c=ceState(h)||{},main=h.step>=3?typeOf(h.hi
  return L.join('\n')}
 let postOpen=false;
 function postDlg(){const t=postTxt(),href='mailto:'+AUTHOR+'?subject='+encodeURIComponent('MBTI Toi-même · carte postale '+voyId())+'&body='+encodeURIComponent(t);
- return '<div class="sheet" data-a="postx"><div role="dialog" aria-label="Carte postale" style="gap:12px"><div class="row" style="align-items:center"><b class="grow">Ta carte postale</b><button class="chip" data-a="postx">Fermer</button></div><b style="font-size:15px">Dans quelle mesure te reconnais-tu dans le résultat proposé ?</b><span class="small">Facultatif</span><div class="chips">'+Object.keys(REC).map(k=>'<button class="chip" aria-pressed="'+(st.rec===k)+'" data-a="rec" data-v="'+k+'">'+REC[k]+'</button>').join('')+'</div><p class="small">Voici exactement ce qui part : ton type, quelques chiffres et un identifiant de voyageur tiré au hasard. Aucune de tes réponses au questionnaire. Si tu l\u2019envoies par mail, l\u2019auteur verra en revanche ton adresse d\u2019expéditeur.</p><textarea readonly data-nt style="min-height:170px;font-size:12px;font-family:ui-monospace,monospace">'+esc(t)+'</textarea><a class="cta" href="'+href+'" target="_blank" rel="noopener">Envoyer par mail</a><div class="row"><button class="sec" data-a="postcp">Copier le texte</button></div><p class="small">Si ton application mail ne s\u2019ouvre pas, copie le texte et envoie-le à <b data-nt>'+AUTHOR+'</b>.</p>'+(st.pcp?'<p class="small" style="color:var(--ac);font-weight:700">Copié.</p>':'')+'</div></div>'}
+ return '<div class="sheet" data-a="postx"><div role="dialog" aria-label="Carte postale" style="gap:12px"><div class="row" style="align-items:center"><b class="grow">Ta carte postale</b><button class="chip" data-a="postx">Fermer</button></div><b style="font-size:15px">Dans quelle mesure te reconnais-tu dans le résultat proposé ?</b><span class="small">Facultatif</span><div class="chips">'+Object.keys(REC).map(k=>'<button class="chip" aria-pressed="'+(st.rec===k)+'" data-a="rec" data-v="'+k+'">'+REC[k]+'</button>').join('')+'</div><p class="small">Voici exactement ce qui part : ton type, quelques chiffres et un identifiant de voyageur tiré au hasard. Aucune de tes réponses au questionnaire. Si tu l\u2019envoies par mail, l\u2019auteur verra en revanche ton adresse d\u2019expéditeur.</p><textarea readonly data-nt style="min-height:170px;font-size:12px;font-family:ui-monospace,monospace">'+esc(t)+'</textarea><a class="cta" data-gc="carte-postale" href="'+href+'" target="_blank" rel="noopener">Envoyer par mail</a><div class="row"><button class="sec" data-a="postcp">Copier le texte</button></div><p class="small">Si ton application mail ne s\u2019ouvre pas, copie le texte et envoie-le à <b data-nt>'+AUTHOR+'</b>.</p>'+(st.pcp?'<p class="small" style="color:var(--ac);font-weight:700">Copié.</p>':'')+'</div></div>'}
 function postBtn(){if(!POST_ON)return '';return '<div class="card" style="gap:8px;background:var(--acs);border:none"><b style="font-size:17px">\u2709 Envoie une carte postale à l\u2019auteur</b><p style="font-size:14px">Pas de cookie, pas de traqueur, juste une carte postale de ton voyage : ton type et deux ou trois chiffres, sans tes réponses. Chaque carte aide à redessiner le labyrinthe pour les prochains voyageurs. (Et l\u2019auteur adore recevoir du courrier.)</p><button class="cta" data-a="post">Écrire ma carte postale</button></div>'}
 let lastKey='';
 const LANGS=[['fr','Français'],['en','English'],['es','Español'],['ru','Русский'],['zh','中文'],['ar','العربية'],['it','Italiano']];
@@ -1931,6 +1932,7 @@ function resetDlg(){
 function newDraft(){const d={sel:[],chip:null,text:''};if(!SC[st.cur]){const h=compute();if(GSC[st.cur])d.pair=gripKs(h);else if(PREQ[st.cur]&&prePairs(h)[st.cur])d.pair=prePairs(h)[st.cur].slice();else if(h.pair)d.pair=h.pair.slice()}return d}
 function act(a,el){
  const v=el.dataset.v, i=+el.dataset.i;
+ try{if(a==='tale'||((a==='door'||a==='go')&&v==='ct'))gc('conte-debut',1);else if(a==='go'&&v==='sw')gc('test-debut',1);else if(a==='sw')gc('echauffement-'+((st.si||0)+1),1);else if(a==='valid'&&st.cur&&!(st.order||[]).includes(st.cur))gc('scene-'+((st.order||[]).length+1),1);else if(a==='cvgo')gc('contre-validation',1);else if(a==='dlsave'&&v!=='card')gc('dossier-telecharge',1);}catch(e){}
  switch(a){
   case 'go': st.v=v; window.scrollTo(0,0); break;
   case 'door': st.door=1; st.v=v; st.cp=0; window.scrollTo(0,0); break;
@@ -2012,7 +2014,8 @@ function act(a,el){
 }
 app.addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!el||el.tagName==='TEXTAREA')return;
  if((el.dataset.a==='close'||el.dataset.a==='cardx'||el.dataset.a==='dosx'||el.dataset.a==='postx'||el.dataset.a==='instx')&&!el.matches('button')&&e.target!==el)return; act(el.dataset.a,el)});
-app.addEventListener('change',e=>{if(e.target.id==='lsel'){st.lang=e.target.value;render();return}if(e.target.id==='qsel'&&st.qz){st.qz.sel[qzOrder(st.qz.seed)[st.qz.i]]=e.target.value;render()}});
+app.addEventListener('click',e=>{const g=e.target.closest&&e.target.closest('[data-gc]');if(g)gc(g.dataset.gc,1)},true);
+app.addEventListener('change',e=>{if(e.target.id==='lsel'){st.lang=e.target.value;gc('langue-'+String(e.target.value).replace(/[^a-z]/g,''));render();return}if(e.target.id==='qsel'&&st.qz){st.qz.sel[qzOrder(st.qz.seed)[st.qz.i]]=e.target.value;render()}});
 app.addEventListener('input',e=>{if(e.target.id==='txt'&&st.draft){st.draft.text=e.target.value;save();const b=app.querySelector('[data-a=valid]');if(b)b.disabled=!(st.draft.sel.length||st.draft.chip==='none'||st.draft.chip==='dep'||st.draft.text.trim())}});
 addEventListener('keydown',e=>{if(st.v==='ct'){if(e.key==='ArrowRight'&&st.cp<PAGES.length-1){st.cp++;render();return}if(e.key==='ArrowLeft'&&st.cp>0){st.cp--;render();return}}if(st.v==='sw'&&st.si<SW.length&&!e.target.closest('textarea')){if(e.key==='ArrowRight'){st.sw[st.si++]='y';render()}else if(e.key==='ArrowLeft'){st.sw[st.si++]='n';render()}}if(e.key==='Escape'&&st.sheet){st.sheet=false;render()}});
 
@@ -2048,5 +2051,6 @@ window.claude?.hot?.snapshot?.(()=>st);
 window.claude?.hot?.ready ? window.claude.hot.ready(start) : start(window.claude?.hot?.data??{});
 }
 </script>
+<script data-goatcounter="https://gautama31.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
