@@ -2,9 +2,7 @@
 name: Mise en ligne sur mbtitoimeme.com
 
 on:
-  push:
-    branches: [main]
-    paths: ['index.html', 'sw.js', 'manifest.webmanifest', 'icons/**', '.github/workflows/deploy.yml']
+  # Site désormais servi par GitHub Pages : envoi FTP vers OVH désactivé (lancement manuel seulement)
   workflow_dispatch:
 
 jobs:
