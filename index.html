@@ -1194,7 +1194,7 @@ function vDoor(){
 }
 
 const LANGN={fr:'français',en:'anglais',es:'espagnol',ru:'russe',zh:'chinois',ar:'arabe',it:'italien'};
-const DOSV={format:'2.1',referentiel:'1.0',questionnaire:'1.2',moteur:'1.1'};
+const DOSV={format:'2.2',referentiel:'1.0',questionnaire:'1.2',moteur:'1.1'};
 function fnv(x){let h=2166136261;for(const ch of String(x)){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return (h>>>0).toString(16).padStart(8,'0')}
 function dossier(){
  const h=compute(), L=[], ln=x=>L.push(x), all=xs=>xs.forEach(ln), sure=h.step===4, d=h.hi, a=h.lo, main=h.step>=3?typeOf(d,a):null, alt=h.step>=3?typeOf(a,d):null, lang=LANGN[st.lang||'fr'];
@@ -1227,18 +1227,21 @@ function dossier(){
  ln('| Questionnaire | '+DOSV.questionnaire+' : '+SW.length+' phrases d’échauffement, '+nScenes+' scènes de typage, '+CVS.length+' scènes de contre-validation |');
  ln('| Moteur de calcul | '+DOSV.moteur+' (règles en section 10.1) |');
  ln('');
- ln('Les identifiants (W01, Q07.a, cv.a1.b, J01-Q1…) restent les mêmes pour une version donnée du questionnaire : on peut s’y référer d’une conversation à l’autre, avec n’importe quelle IA. Ils sont neutres : la fonction associée à chaque option n’apparaît qu’en section 9, et l’hypothèse du moteur qu’en section 10. La correspondance avec les identifiants du questionnaire 1.1 est en section 9.4.');
+ ln('Ce dossier a deux lecteurs : toi, qui as fait le parcours (section 0), et l’IA à qui tu le confies (sections 1 à 11).');
 
  /* 0 */
- ln('');ln('## 0. Pour la personne');ln('');
+ ln('');ln('## 0. Pour toi, qui as fait le parcours');ln('');
+ ln('_(À l’IA : cette section ne t’est pas adressée ; ta consigne commence en section 1.)_');ln('');
  all(['- Ce fichier est ton dossier d’exploration. Garde-le : il contient tout ton parcours, et tu peux le donner à n’importe quelle IA (Claude, ChatGPT, Gemini, Mistral…) pour continuer, sans refaire le questionnaire.',
-  '- Les sections 0 à 10 sont les données d’origine : elles ne changent pas. La section 11 est un journal : à la fin de chaque échange, demande à l’IA l’entrée à y ajouter, puis colle-la à la suite des précédentes.',
+  '- Les sections 0 à 10 ne changent pas : la consigne et le référentiel (0 à 7), tes réponses (8), leur lecture par le moteur (9 et 10). La section 11 est un journal : à la fin de chaque échange, demande à l’IA l’entrée à y ajouter, puis colle-la à la suite des précédentes.',
   '- Ce n’est pas une évaluation psychologique : c’est un outil d’introspection. Le type proposé est une hypothèse de travail, et tu gardes le dernier mot.']);
 
  /* 1 */
  ln('');ln('## 1. Consigne pour l’IA');ln('');
+ ln('À partir d’ici, « tu » désigne l’IA ; la personne qui a fait le parcours est appelée « la personne ».');ln('');
  ln('### 1.1 Ce que contient ce dossier');ln('');
- ln('Tu reçois le dossier d’une personne qui explore sa façon de fonctionner à partir des fonctions cognitives de Jung. Il contient : notre approche (section 2), le référentiel théorique et ses sources (sections 3 à 7), ses réponses brutes (section 8), l’interprétation de ces réponses par le moteur de l’app (section 9), les calculs et l’hypothèse du moteur (section 10), et un journal d’exploration que les IA complètent au fil des conversations (section 11).');
+ ln('Tu reçois le dossier d’une personne qui explore sa façon de fonctionner à partir des fonctions cognitives de Jung. Il contient : notre approche (section 2), le référentiel théorique et ses sources (sections 3 à 7), ses réponses brutes (section 8), l’interprétation de ces réponses par le moteur de l’app (section 9), les calculs et l’hypothèse du moteur (section 10), et un journal d’exploration que les IA complètent au fil des conversations (section 11).');ln('');
+ ln('Les identifiants (W01, Q07.a, cv.a1.b, J01-Q1…) restent les mêmes pour une version donnée du questionnaire : la personne et les IA peuvent s’y référer d’une conversation à l’autre. Ils sont neutres : la fonction associée à chaque option n’apparaît qu’en section 9, et l’hypothèse du moteur qu’en section 10. La correspondance avec les identifiants du questionnaire 1.1 est en section 9.4.');
  ln('');ln('### 1.2 Ta posture : une hypothèse de travail, pas une conclusion');ln('');
  all(['- Le type proposé par l’app (section 10) est une hypothèse de travail, jamais une conclusion. Ne le présente pas comme acquis.',
   '- Analyse d’abord les réponses brutes (section 8) de façon indépendante, et forme ta propre lecture avant de lire les sections 9 et 10.',
@@ -1259,7 +1262,7 @@ function dossier(){
   '2. **Exploration** : comprendre comment les fonctions cognitives s’expriment chez elle. Pour chaque position de la pile retenue, cherche des exemples vécus : quand la fonction l’aide, quand elle lui coûte, comment elle a évolué avec l’âge.',
   '3. **Développement personnel** : explorer ses automatismes, ses déséquilibres (une fonction trop sollicitée, une boucle entre la primaire et la tertiaire, l’inférieure sous stress) et ses axes de développement concrets. Reste prudent : tu n’es pas thérapeute, et suggère un professionnel si la personne évoque une souffrance importante.']);
  ln('');ln('### 1.5 Ce que tu peux écrire dans ce dossier');ln('');
- all(['- Ne modifie jamais les sections 0 à 10 : ce sont les données d’origine.',
+ all(['- Ne modifie jamais les sections 0 à 10 : ce sont les données d’origine du parcours (consigne, référentiel, réponses, calculs).',
   '- Ajoute ce que tu apprends dans la section 11, en suivant le modèle d’entrée. Si tu ne peux pas modifier le fichier, donne à la fin de l’échange l’entrée complète, prête à coller.']);
  ln('');ln('### 1.6 Pour commencer');ln('');
  ln('Le dossier est en français ; réponds en '+lang+'. Commence par résumer en trois phrases ce que tu retiens des réponses brutes, signale ce qui te paraît le plus fragile dans l’hypothèse, puis demande à la personne quel mode de continuation elle choisit.');
@@ -1270,7 +1273,7 @@ function dossier(){
   CVS.forEach(sc=>{ln('#### cv.'+sc.id+' · '+CVF[sc.f]+' · '+sc.title);ln(sc.text);ln('');ab.forEach((f,i)=>ln('- `cv.'+sc.id+'.'+String.fromCharCode(97+i)+'` '+sc.o[f]));ln('')});}
 
  /* 2 */
- ln('');ln('## 2. Notre approche');ln('');
+ ln('');ln('## 2. Notre approche (celle des concepteurs de MBTI Toi-même)');ln('');
  all(['- MBTI Toi-même est un outil d’introspection, pas une évaluation psychologique scientifiquement validée. Ni le modèle des fonctions cognitives ni ce questionnaire n’ont la valeur d’un test psychométrique : ils offrent un langage pour s’observer.',
   '- Chacun se sert des huit fonctions. Le type décrit l’ordre de préférence, la pile, pas ce dont on est capable.',
   '- Deux familles : la prise d’information (perception : Sensation S, iNtuition N) et la prise de décision (jugement : Feeling F, Thinking T). Chaque fonction a une attitude : extravertie (e, tournée vers le monde extérieur) ou introvertie (i, tournée vers le monde intérieur).',
