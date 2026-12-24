@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le téléphone perdu</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="Jeu d'enquête en français, à jouer en famille : un téléphone trouvé sur un banc, à déverrouiller puis à fouiller. Messages, photos, notes, météo et dépenses cachent des indices à recouper pour répondre à quatre questions. Faux écran de téléphone illustré, ambiance soir d'hiver. Escape game, jeu du téléphone trouvé.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--d:#1d1a3a;--a:#e4502e;--soft:#efe9f3;--mut:#625a78}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}html{background:#6d3426}
+body{margin:0;color:var(--d);font:17px/1.45 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.12;margin:0;outline:0;text-wrap:balance}p{margin:0 0 10px}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0;touch-action:manipulation}
+:focus-visible{outline:3px solid #2f7fe0;outline-offset:2px}h1:focus-visible,h2:focus-visible{outline:0}
+[hidden]{display:none!important}
+.btn{min-height:48px;padding:10px 20px;border-radius:24px;background:var(--a);color:#fff;font-weight:700}
+.btn.q{background:var(--soft);color:var(--d)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="play">
+<style>
+#play{height:100%;display:grid;place-items:center;background:repeating-linear-gradient(180deg,#8f4a35 0 118px,#4a2018 118px 128px,#7d3e2c 128px 236px,#4a2018 236px 246px)}
+#ph{position:relative;width:100%;height:100%;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+@media(min-width:560px) and (min-height:560px){#ph{width:404px;height:min(96%,840px);border:11px solid #15131f;border-radius:46px;box-shadow:0 0 0 2px #56506a,16px 22px 0 #2d110c80}}
+#wall{position:absolute;inset:0;width:100%;height:100%}
+#st{position:relative;z-index:2;display:flex;justify-content:space-between;padding:10px 22px 4px;font-size:14px;font-weight:700}
+.dark #st{color:#fff}
+#v{position:relative;z-index:1;flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column}
+#bar{position:relative;z-index:2;display:flex;justify-content:center;height:34px;flex:none}.dark #bar i{background:#fff}
+#bar button{width:180px}#bar i{display:block;width:120px;height:5px;border-radius:3px;background:var(--d);margin:auto}
+#toast{position:absolute;z-index:5;top:38px;left:10px;right:10px;background:#fff;border-radius:18px;padding:12px 16px;text-align:left;box-shadow:0 4px 0 #0003;animation:dn .4s}
+@keyframes dn{from{transform:translateY(-120px)}}
+.lock{color:#fff;padding:14px 18px;text-align:center;flex:1;display:flex;flex-direction:column}
+.clock{font-size:76px;font-weight:800;line-height:1;margin:6px 0 2px;font-variant-numeric:tabular-nums}
+.nt{background:#fffffff0;color:var(--d);border-radius:18px;padding:11px 15px;text-align:left;margin-top:9px;font-size:16px;line-height:1.35}.nt b{display:block;font-size:14px;color:var(--mut)}
+.dots{display:flex;gap:16px;justify-content:center;margin:16px 0 12px}.dots i{width:14px;height:14px;border-radius:50%;border:2px solid #fff}.dots i.f{background:#fff}
+.no{animation:no .4s}@keyframes no{25%,75%{transform:translateX(-9px)}50%{transform:translateX(9px)}}
+.pad{display:grid;grid-template-columns:repeat(3,72px);gap:9px 20px;justify-content:center}
+.pad button{height:58px;border-radius:29px;background:#ffffff2e;font-size:25px;font-weight:700}.pad .t{background:none;font-size:15px}
+#lh{min-height:2.8em;font-size:15px;margin:8px 0 0;line-height:1.35}
+.home{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 10px;padding:38px 22px;color:#fff;text-align:center;font-weight:700;font-size:15px;align-content:start;flex:1}
+.home .ic{position:relative;width:68px;height:68px;border-radius:19px;display:grid;place-items:center;margin:0 auto 6px}.ic svg{width:42px;height:42px}
+.ic em{position:absolute;top:-6px;right:-6px;background:var(--a);border-radius:12px;min-width:24px;height:24px;font-style:normal;font-size:14px;line-height:24px}
+.hd{position:sticky;top:0;z-index:3;background:#fff;display:flex;align-items:center;gap:6px;padding:4px 14px 10px 6px;border-bottom:2px solid var(--soft)}
+.hd button{width:46px;height:46px;font-size:26px;font-weight:700}.hd h2{font-size:23px;font-weight:800}
+.in{padding:16px 18px 22px}
+.li{display:flex;width:100%;gap:12px;align-items:center;text-align:left;padding:13px 18px;border-bottom:2px solid var(--soft)}.li span{flex:1}.li b{display:block}.li small{font-size:15px;color:var(--mut);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.av{flex:none!important;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:20px}
+.chat{padding:14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.chat p{margin:0;max-width:82%;padding:9px 14px;border-radius:18px;background:var(--soft);align-self:flex-start;overflow-wrap:anywhere}.chat .me{align-self:flex-end;background:#33539e;color:#fff}.chat .j{align-self:center;background:none;color:var(--mut);font-size:14px;padding:4px}
+.ty::after{content:"…";font-weight:800;animation:bl .6s infinite alternate}@keyframes bl{to{opacity:.2}}
+.say{position:sticky;bottom:0;background:#fff;display:flex;gap:8px;padding:10px 12px;border-top:2px solid var(--soft)}
+.say input{flex:1;height:48px;border-radius:24px;border:2px solid #b9b0cc;padding:0 16px;background:#fff}
+.gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px}.gr svg{display:block;width:100%}
+.big svg{display:block;width:100%}
+.tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--d);padding:3px;aspect-ratio:1}.tl button{overflow:hidden;line-height:0}.tl svg{width:100%;height:100%;display:block}.tl .s{outline:5px solid #ffcf3f;outline-offset:-5px}
+.tl.ok{gap:0;padding:0}
+.ex{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:2px solid var(--soft)}.ex b{white-space:nowrap}.ex small{display:block;color:var(--mut);font-size:15px}
+.su{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0 22px}.su button{min-height:48px;border-radius:10px;background:var(--soft);font-weight:700}.su .x{text-decoration:line-through 3px var(--a);color:var(--mut);background:#fff;box-shadow:inset 0 0 0 2px var(--soft)}
+.hp{border-bottom:2px solid var(--soft);padding:8px 0}.hp button{min-height:46px;font-weight:700;width:100%;text-align:left;color:#b2371a}.hp p{margin:4px 0}
+.jm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:12px 0}.jm span{background:var(--soft);border-radius:8px;text-align:center;padding:6px 2px;font-size:15px;line-height:1.25}.jm b{display:block;font-size:27px}
+#intro{position:absolute;inset:0;z-index:9;background:#1d1a3af2;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:28px;gap:6px;font-size:18px}
+#intro h1{font:800 clamp(31px,8vw,38px)/1.08 Unbounded,Figtree,sans-serif;margin-bottom:12px}
+</style>
+<div id="ph">
+<svg id="wall" viewBox="0 0 400 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1d1a4e"/><stop offset="1" stop-color="#a3476e"/></linearGradient></defs><path d="M-200 -300H600V800H-200Z" fill="url(#w)"/><circle cx="306" cy="250" r="34" fill="#ffeccb"/><path d="M-200 560Q0 420 110 520Q220 390 300 500Q400 440 600 580V800H-200Z" fill="#6b3a70"/><path d="M-200 640Q60 540 190 610Q320 540 600 660V800H-200Z" fill="#452a5e"/><path d="M-200 720Q120 650 260 700Q400 670 600 730V800H-200Z" fill="#2e1d47"/><g fill="#fff"><circle cx="120" cy="330" r="1.5"/><circle cx="369" cy="425" r="2"/><circle cx="79" cy="112" r="1.5"/><circle cx="10" cy="431" r="3"/><circle cx="148" cy="80" r="1.5"/><circle cx="266" cy="569" r="2"/><circle cx="141" cy="196" r="1.5"/><circle cx="134" cy="239" r="1.5"/><circle cx="328" cy="286" r="2"/><circle cx="99" cy="188" r="2"/><circle cx="148" cy="662" r="3"/><circle cx="190" cy="108" r="3"/><circle cx="172" cy="417" r="3"/><circle cx="127" cy="202" r="1.5"/><circle cx="242" cy="306" r="1.5"/><circle cx="280" cy="327" r="1.5"/><circle cx="149" cy="606" r="3"/><circle cx="159" cy="540" r="1.5"/><circle cx="211" cy="453" r="3"/><circle cx="147" cy="461" r="2"/><circle cx="82" cy="258" r="2"/><circle cx="132" cy="64" r="1.5"/><circle cx="23" cy="493" r="3"/><circle cx="143" cy="551" r="3"/><circle cx="331" cy="502" r="3"/><circle cx="175" cy="168" r="3"/><circle cx="100" cy="88" r="2"/><circle cx="103" cy="670" r="3"/><circle cx="225" cy="302" r="1.5"/><circle cx="182" cy="466" r="3"/><circle cx="301" cy="348" r="3"/><circle cx="285" cy="223" r="2"/><circle cx="51" cy="83" r="3"/><circle cx="117" cy="304" r="3"/><circle cx="315" cy="263" r="1.5"/><circle cx="169" cy="201" r="2"/><circle cx="235" cy="46" r="1.5"/><circle cx="182" cy="104" r="2"/></g></svg>
+<div id="st"><span id="clk"></span><span id="bat">12 %</span></div>
+<div id="v"></div>
+<div id="bar"><button id="hm" aria-label="Accueil du téléphone"><i></i></button></div>
+<button id="toast" hidden></button>
+<div id="intro"><h1>Le téléphone perdu</h1><p>Vous venez de trouver ce téléphone sur un banc. Il est verrouillé, et presque déchargé.</p><p>Fouillez-le pour savoir où se trouve son propriétaire. Attention : ce téléphone a beaucoup voyagé, et toutes ses pistes ne sont pas bonnes.</p><button class="btn" id="go" style="margin-top:14px">Ramasser le téléphone</button></div>
+</div></div>
+<section id="end" hidden>
+<style>
+#end{background:#ffd9d2;color:#14204f;min-height:100vh}
+#scene{width:100%;height:min(66vh,620px);display:block}
+.fin{max-width:1000px;margin:auto;padding:28px max(5vw,16px) 48px}
+.fin h1{font-size:clamp(34px,9vw,68px)}.fin dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 34px;margin:20px 0 30px}
+.fin dt{font-weight:700;font-size:18px}.fin dd{margin:2px 0}.fin h2{font-size:24px;margin-top:34px}.fin button{background:#14204f;color:#fff}
+#conf i{position:fixed;top:-30px;width:14px;height:18px;animation:fall linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(112vh) rotate(700deg)}}
+</style>
+<svg id="scene" viewBox="0 0 900 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Une porte de palais à Séoul devant les montagnes, avec la tour sur la colline">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f47ba6"/><stop offset="1" stop-color="#ffd9a0"/></linearGradient></defs>
+<path fill="url(#g)" d="M0 0H900V520H0Z"/><circle cx="330" cy="170" r="54" fill="#fff3d6"/>
+<path fill="#c989b5" d="M0 330Q90 220 170 250Q250 130 330 190Q400 100 470 170Q560 200 620 240Q760 180 900 300V520H0Z"/>
+<path fill="#7d6bab" d="M0 390Q120 290 260 330Q420 270 520 310Q600 230 690 250Q800 290 900 350V520H0Z"/>
+<g fill="#4a4a96"><path d="M645 246V150H653V90H657V150H665V246Z"/><path d="M632 160H678L670 182H640Z"/><path d="M637 150H673V158H637Z" fill="#fff3d6"/></g>
+<path fill="#4a4a96" d="M0 430Q180 360 340 390Q600 340 900 410V520H0Z"/>
+<path fill="#e9c9a6" d="M0 478H900V520H0Z"/>
+<g><path fill="#cdbfc4" d="M262 372H638L652 482H248Z"/><path fill="#a99aa8" d="M600 372H638L652 482H606Z"/>
+<path stroke="#a99aa8" stroke-width="2" d="M260 398H641M257 426H645M253 454H648"/>
+<path fill="#2b2350" d="M416 482V426Q450 386 484 426V482ZM318 482V436Q343 408 368 436V482ZM532 482V436Q557 408 582 436V482Z"/>
+<path fill="#c13a2b" d="M290 326H610V372H290Z"/><path fill="#2f8f83" d="M290 326H610V338H290Z"/>
+<path stroke="#7d1f1a" stroke-width="7" d="M306 338V372M354 338V372M402 338V372M450 338V372M498 338V372M546 338V372M594 338V372"/>
+<path fill="#2c3563" d="M212 322Q280 316 316 272H584Q620 316 688 322Q676 336 640 332Q450 322 260 332Q224 336 212 322Z"/>
+<path stroke="#53609b" stroke-width="3" fill="none" d="M340 276Q326 306 304 324M380 276L362 324M420 276L410 322M450 276V322M480 276L490 322M520 276L538 324M560 276Q574 306 596 324"/>
+<path fill="#c13a2b" d="M336 240H564V274H336Z"/><path fill="#2f8f83" d="M336 240H564V250H336Z"/><path fill="#14204f" d="M420 243H480V270H420Z"/>
+<text x="450" y="265" text-anchor="middle" fill="#fff" font-size="23" font-weight="700">서울</text>
+<path fill="#2c3563" d="M262 238Q330 230 364 186H536Q570 230 638 238Q626 252 590 248Q450 238 310 248Q274 252 262 238Z"/>
+<path stroke="#53609b" stroke-width="3" fill="none" d="M386 190L360 238M420 190L410 236M450 190V236M480 190L490 236M514 190L540 238"/><path fill="#fff3d6" d="M356 180H544V188H356Z"/></g>
+<g id="ppl"></g></svg>
+<div class="fin"><h1 id="et" tabindex="-1">Faites vos valises !</h1>
+<p style="font-size:20px">Vous partez en Corée du Sud l’année prochaine.<br><b>Maman et Papa</b></p><button id="bb" style="margin-top:8px;font-size:19px;min-height:56px;padding:12px 24px;border-radius:28px;background:#d8402c">Ouvrir le cadeau bonus</button>
+<div id="bonus" hidden><style>
+#bonus{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 24px;margin:22px 0 8px;scroll-margin-top:12px}
+#bonus svg{display:block;width:100%;border-radius:12px}#bonus h2{margin:14px 0 4px;font-size:22px}#bonus p{margin:0}
+.sw{cursor:pointer;outline:0}.sw:focus-visible .hz{stroke:#fff;stroke-width:3}
+</style>
+<div><svg id="oc" viewBox="0 0 360 300" role="group" aria-label="Une jeune femme se bagarre avec une pieuvre jaune qui éteint chaque interrupteur">
+<path fill="#7cc6d8" d="M0 0H360V300H0Z"/><path fill="#5da9bd" d="M0 0H360V24H0Z"/><path fill="#8a4a34" d="M0 250H360V300H0Z"/><path fill="#a9603f" d="M0 250H360V262H0Z"/>
+<g id="og"><path fill="#4a2320" d="M34 100Q26 58 60 54Q94 54 92 96L90 118H36Z"/><circle cx="66" cy="50" r="15" fill="#4a2320"/><path fill="#e8567f" d="M22 262Q18 160 44 148H84Q108 158 106 262Z"/><path fill="#c23d65" d="M22 262Q18 160 44 148H52Q36 190 42 262Z"/><path fill="#e2a981" d="M54 130H74V150Q64 160 54 150Z"/><ellipse cx="65" cy="104" rx="25" ry="30" fill="#f2c29b"/><path fill="#4a2320" d="M39 100Q40 68 66 70Q92 72 91 98Q80 92 74 80Q62 96 39 100Z"/>
+<path id="ob" stroke="#4a2320" stroke-width="3.500" fill="none" stroke-linecap="round"/><circle cx="62" cy="106" r="3" fill="#2b1a1a"/><circle cx="80" cy="106" r="3" fill="#2b1a1a"/><path id="om" fill="#a13a35"/></g>
+<path fill="#17171f" d="M146 176Q140 62 228 58Q316 62 310 176Z"/><path fill="#33333f" d="M156 176Q152 72 228 68Q304 72 300 176Z"/>
+<ellipse cx="228" cy="190" rx="112" ry="34" fill="#2f2f3c"/><ellipse cx="228" cy="190" rx="88" ry="22" fill="#0c0c12"/>
+<g id="ok2"><circle cx="228" cy="146" r="50" fill="#f8b92c"/><path fill="#e09a14" d="M256 105A50 50 0 0 1 250 191Q282 150 256 105Z"/><path stroke="#fbd272" stroke-width="7" stroke-linecap="round" fill="none" d="M194 126Q200 112 212 107"/><circle cx="208" cy="148" r="8" fill="#fff"/><circle cx="248" cy="148" r="8" fill="#fff"/><circle id="e1" cx="208" cy="150" r="4.500" fill="#2b1a1a"/><circle id="e2" cx="248" cy="150" r="4.500" fill="#2b1a1a"/><path id="obr" stroke="#2b1a1a" stroke-width="5.500" stroke-linecap="round" fill="none"/><path stroke="#2b1a1a" stroke-width="4" stroke-linecap="round" fill="none" d="M217 172Q228 162 239 172"/></g>
+<path fill="#1d1d27" fill-rule="evenodd" d="M116 190A112 34 0 0 0 340 190V194L328 266A100 26 0 0 1 128 266L116 194Z"/>
+<path fill="#f8b92c" d="M176 214Q170 184 190 184Q208 184 206 217ZM214 217Q212 184 230 184Q248 184 244 217ZM252 217Q250 184 268 184Q286 184 282 213Z"/><path fill="#2f2f3c" d="M116 190A112 34 0 0 0 340 190H316A88 22 0 0 1 140 190Z"/>
+<g transform="rotate(-2 228 254)"><rect x="176" y="236" width="104" height="32" rx="4" fill="#f8cb46"/><text x="228" y="258" text-anchor="middle" font-size="15" font-weight="800" fill="#17171f">Pas touche !</text></g>
+<g id="sws"></g><path id="ten" stroke="#c98610" stroke-width="21" stroke-linecap="round" fill="none"/><path id="te2" stroke="#f8b92c" stroke-width="16" stroke-linecap="round" fill="none"/>
+<path id="arm" stroke="#e8567f" stroke-width="18" stroke-linecap="round" fill="none" pointer-events="none"/><circle id="hand" r="10" fill="#f2c29b" pointer-events="none"/>
+<path id="paf" fill="#fff" stroke="#d8402c" stroke-width="3" d="M0-26L6-10L22-16L13-2L28 6L11 8L12 25L0 13L-13 24L-11 8L-27 5L-13-3L-21-17L-6-10Z" opacity="0"/></svg>
+<h2>Pour notre fille</h2><p>Une pieuvre très à cheval sur ses boutons. Allez-y, touchez-en un pour voir.</p></div>
+<div><svg id="tu" viewBox="0 0 360 300" role="img" aria-label="Un jeune homme tremble en soulevant un minuscule cube de métal"><path fill="#f8cb46" d="M0 0H360V300H0Z"/><path fill="#c98a3a" d="M0 250H360V300H0Z"/><path fill="#dba352" d="M0 250H360V259H0Z"/><g id="tg"></g></svg>
+<h2>Pour notre fils</h2><p>Un cube de tungstène de 4 cm. Tout petit, et pourtant il pèse 1 kilo.</p></div>
+<p style="grid-column:1/-1;font-size:20px;font-weight:700;background:#14204f;color:#fff;border-radius:12px;padding:16px 18px">Désolés pour le retard du facteur : vos cadeaux arrivent bientôt !</p></div>
+
+<h2>Ce que le téléphone vous disait</h2><dl id="recap"></dl>
+<button id="again">Rejouer</button></div><div id="conf" aria-hidden="true"></div>
+</section>
+<script>{
+const $=i=>document.getElementById(i),K='tel-perdu-5',fresh=()=>({in:0,un:0,note:0,q:0,log:[],tiles:[4,7,2,0,8,5,6,1,3],x:[],hp:{},seen:[],end:0});
+let s=fresh();try{s=Object.assign(s,JSON.parse(localStorage[K]||'{}'))}catch(e){}
+const save=()=>{try{localStorage[K]=JSON.stringify(s)}catch(e){}},esc=t=>t.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+let ac;const tone=(f,d,type='sine',at=0)=>{try{ac=ac||new(window.AudioContext||webkitAudioContext)();ac.resume();const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+at;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.15,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d)}catch(e){}};
+const V=$('v'),there=()=>new Date(Date.now()+9*36e5).toISOString().slice(11,16);
+const tick=()=>{$('clk').textContent=there();const c=document.querySelector('.clock');if(c)c.textContent=there()};
+const set=(h,dark)=>{V.innerHTML=h;V.scrollTop=0;$('ph').classList.toggle('dark',!!dark);$('wall').style.display=dark?'':'none';tick()};
+const head=(t,b)=>`<div class="hd"><button data-go="${b}" aria-label="Retour">‹</button><h2>${t}</h2></div>`;
+
+/* Indices, du plus léger à la solution */
+const H={
+0:['Relisez Mina : que se passe-t-il à l’heure du rendez-vous ?','Une photo montre le palais illuminé, avec une horloge.','Les aiguilles indiquent 6 heures du soir : 18 h.'],
+1:['Une photo s’est mal téléchargée.','Touchez deux morceaux de la photo pour les échanger.','C’est la sortie 10.'],
+2:['Mina parle d’un néon. Regardez les dernières photos arrivées.','La note « Déchiffrer les néons » donne le son de chaque signe.','Premier bloc : g, a, ng. Second bloc : n, a, m. Gangnam.'],
+3:['Léo a posé les bonnes questions. Relisez toute la conversation.','Ni le Japon, ni la Chine, ni le Vietnam : barrez-les. Puis ouvrez la note « Jour 3 ».','La frontière fermée est au nord, donc on est au sud : la Corée du Sud.']};
+
+/* Écran verrouillé */
+let pin='',lh=0;
+function lock(){pin='';
+ set(`<div class="lock"><div class="clock"></div><p style="margin:0">Jour 4</p>
+ <div class="nt" style="margin-top:18px"><b>Indice</b>Le code, c’est un peu de vous deux.</div>
+ <p style="margin:auto 0 0;font-weight:700">Entrez le code</p><div class="dots">${'<i></i>'.repeat(4)}</div><div class="pad">${[1,2,3,4,5,6,7,8,9].map(n=>`<button data-n="${n}">${n}</button>`).join('')}<span></span><button data-n="0">0</button><button class="t" id="er">Effacer</button></div><p id="lh" role="status"></p></div>`,1);
+ const d=()=>document.querySelectorAll('.dots i').forEach((e,i)=>e.classList.toggle('f',i<pin.length));
+ document.querySelectorAll('.pad [data-n]').forEach(b=>b.onclick=()=>{if(pin.length>3)return;pin+=b.dataset.n;tone(700,.07);d();if(pin.length===4)setTimeout(()=>{if(pin==='0610'){s.un=1;save();tone(660,.2);tone(990,.3,'sine',.1);home();setTimeout(papa,1200)}else{$('lh').textContent='Code incorrect.';const o=document.querySelector('.dots');o.classList.remove('no');o.getBoundingClientRect();o.classList.add('no');tone(160,.3,'square');pin='';d()}},220)});
+ $('er').onclick=()=>{pin=pin.slice(0,-1);d()};
+ 
+}
+let tt;function toast(a,b,to){const t=$('toast');t.innerHTML=`<b>${a}</b><br>${b}`;t.hidden=false;tone(880,.2);tone(1175,.3,'sine',.12);t.onclick=()=>{t.hidden=true;go(to)};clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,9000)}
+const papa=()=>toast('Maman et Papa','Allô ? Ici Maman et Papa. Qui a trouvé ce téléphone ?','c:papa');
+const NEW=[0,['Léo','Bon, je donne ma langue au chat…','c:leo'],['Léo','Alors la Chine, avec la muraille ?…','c:leo'],['Notes','Une note récupérée : « Jour 3 : l’excursion »','n:b']];
+
+/* Accueil */
+const A=[['msg','Messages','#3f9d6d','<path d="M4 8Q4 4 8 4H34Q38 4 38 8V26Q38 30 34 30H18L9 38V30H8Q4 30 4 26Z" fill="#fff"/>'],['pho','Photos','#e8567f','<path d="M3 7H39V35H3Z" fill="#fff"/><path d="M6 31L16 17L23 26L28 20L36 31Z" fill="#e8567f"/><circle cx="29" cy="14" r="3.500" fill="#ffcf3f"/>'],['not','Notes','#f0a92e','<path d="M8 3H34V39H8Z" fill="#fff"/><path d="M13 12H29M13 19H29M13 26H23" stroke="#c07f12" stroke-width="3"/>'],['met','Météo','#3b83c9','<circle cx="28" cy="14" r="9" fill="#ffcf3f"/><path d="M10 33Q2 31 5 24Q8 19 13 21Q17 13 25 17Q29 20 29 24Q37 24 36 30Q35 33 31 33Z" fill="#fff"/>'],['dep','Dépenses','#7a4fa8','<path d="M4 11H36V35H4Z" fill="#fff"/><path d="M4 11L28 4V11Z" fill="#d9c7ee"/><path d="M26 19H39V27H26Z" fill="#ffcf3f"/>'],['enq','Enquête','#d8402c','<circle cx="17" cy="17" r="12" fill="none" stroke="#fff" stroke-width="5"/><path d="M26 26L38 38" stroke="#fff" stroke-width="6" stroke-linecap="round"/>']];
+function home(){set(`<div class="home">${A.map(a=>`<button data-go="${a[0]}"><span class="ic" style="background:${a[2]}"><svg viewBox="0 0 42 42" aria-hidden="true">${a[3]}</svg>${a[0]==='msg'&&s.q<4?`<em>${ks().filter(k=>k!=='papa'&&!s.seen.includes(k)).length+1}</em>`:''}</span>${a[1]}</button>`).join('')}</div>`,1)}
+
+/* Messages */
+const C={
+papa:['Maman et Papa','#d8402c'],
+mina:['Mina','#7a4fa8',['j:Jour 4','Ce soir, c’est moi qui t’emmène !','On se retrouve à la station du néon, celui que tu as pris en photo.','m:Quelle sortie ? Il y en a au moins dix…','Je t’ai envoyé la photo du panneau.','m:Elle s’est mal téléchargée, les morceaux sont mélangés :(','Tu as l’œil, tu la remettras dans l’ordre.','m:Et à quelle heure ?','À l’heure où le palais s’illumine. C’est le plus beau moment.','Tu l’as pris en photo hier soir, juste à cet instant.']],
+leo:['Léo','#3b83c9',['j:Jour 2','J’ai vu ta photo du volcan. Alors, c’est comment le Japon ??','m:Ha ha. Devine !','Ou alors la Chine ? Tu m’avais dit que tu rêvais d’y retourner.','m:Je te laisse chercher…'],['Bon, je donne ma langue au chat. Le Japon, oui ou non ?','m:Non ! Le volcan ? C’était il y a trois ans. Je n’ai jamais fait le tri dans ce téléphone.','Rhooo. Et tu manges quoi, là-bas ?','m:Du chou qui pique. Matin, midi et soir. Je crois que je suis accro.'],['Alors la Chine, avec la muraille ? Ou le Vietnam, avec le bateau ?','m:Encore raté ! La muraille et le bateau, c’étaient d’autres voyages.','m:Hier, j’ai dormi dans un sauna. Tout le monde en pyjama assorti, par terre, avec des œufs durs.','???','m:Allez, il ne reste plus grand monde sur ta liste…']],
+han:['Mme Han, chambre d’hôtes','#3f9d6d',['j:Jour 1','Bienvenue ! Laissez vos chaussures à l’entrée, s’il vous plaît.','Le matelas est dans l’armoire. Ne cherchez pas le radiateur : c’est le sol qui chauffe.','m:Merci ! C’est incroyable, je ne veux plus me lever.','Mes ancêtres faisaient passer la fumée de la cuisine sous le plancher. Aujourd’hui, c’est de l’eau chaude.','Le petit déjeuner est à 8 h. Il y aura de la soupe.']]};
+const Q=['Première question : à quelle heure est le rendez-vous de ce soir ?','Deuxième question : à quelle sortie de la station ?','Troisième question : quel est le nom de cette station ?','Dernière question, la seule qui compte : dans quel pays est ce téléphone ?'],
+OK=['Exact. Vous avez l’œil.','C’est ça. Tiens, de nouvelles photos viennent d’arriver dans l’appareil.','Oui ! Vous savez donc déjà lire l’alphabet de là-bas.'];
+const conv=k=>k==='leo'?C.leo.slice(2,3+Math.min(s.q,2)).flat():C[k][2],ks=()=>Object.keys(C).filter(k=>k!=='han'||s.q>0);
+const n=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const T=[t=>{const d=t.replace(/\D/g,'');return/^0?(18|6)(00?)?$/.test(d)||/(six|dix-huit) ?heures/.test(n(t))?1:'Non. Quelqu’un attendrait longtemps dans le froid. Relisez Mina.'},
+t=>/^\D*10\D*$/.test(t)||/\bdix\b/.test(n(t))?1:'Non. Vous sortiriez du mauvais côté de l’avenue.',
+t=>/[gk]an[gn]*[\s-]*nam/.test(n(t))?1:'On ne connaît pas cette station. Le néon, lui, ne ment pas.',
+t=>{const v=n(t);return/nord/.test(v)?'De ce côté-là, on n’envoie pas ses photos aussi tranquillement.':/coree/.test(v)&&/sud/.test(v)||/south ?korea/.test(v)?1:/coree|korea/.test(v)?'Il y en a deux. Laquelle ?':/japon/.test(v)?'C’est ce que tout le monde croit. Relisez Léo.':/chine|viet/.test(v)?'Non, c’était un autre voyage. Relisez Léo.':'Non. Ouvrez l’appli Enquête et barrez les suspects un par un.'}];
+let busy=false;
+function msgs(){set(head('Messages','home')+ks().map(k=>{const c=C[k],l=k==='papa'?(s.log.length?s.log[s.log.length-1].slice(2):'Allô ? Ici Maman et Papa…'):conv(k).slice(-1)[0].replace(/^m:/,'');return`<button class="li" data-go="c:${k}"><span class="av" style="background:${c[1]}">${c[0][0]}</span><span><b>${c[0]}</b><small>${esc(l)}</small></span></button>`}).join(''))}
+const bub=t=>t[1]===':'?`<p class="${t[0]==='p'?'':t[0]==='m'?'me':'j'}">${esc(t.slice(2))}</p>`:`<p>${esc(t)}</p>`;
+function chat(k){if(!s.seen.includes(k)){s.seen.push(k);save()}
+ if(k!=='papa')return set(head(C[k][0],'msg')+`<div class="chat">${conv(k).map(bub).join('')}</div>`);
+ if(!s.log.length){s.log=['p:Allô ? Ici Maman et Papa. Qui a trouvé ce téléphone ?','m:Nous ! Il était sur un banc.','p:Ah, vous deux ! Alors on a quatre questions pour vous. Fouillez bien, toutes les réponses sont dans l’appareil.','p:'+Q[0]];save()}
+ set(head('Maman et Papa','msg')+`<div class="chat" id="ch">${s.log.map(bub).join('')}</div>`+(s.q<4?`<form class="say" id="sf"><input id="sa" placeholder="Votre réponse" aria-label="Votre réponse" autocomplete="off"><button class="btn">Envoyer</button></form>`:'<div class="in" id="fb"></div>'));
+ V.scrollTop=1e6;if(s.q>3)return finale();
+ $('sf').onsubmit=e=>{e.preventDefault();const t=$('sa').value.trim().slice(0,120);if(!t||busy)return;$('sa').value='';const r=T[s.q](t);s.log.push('m:'+t);
+  let out=[];if(r===1){out=s.q<3?[OK[s.q],Q[s.q+1]]:[];s.q++;if(s.q<3)s.seen=s.seen.filter(k=>k!=='leo')}else out=[r];
+  out.forEach(o=>s.log.push('p:'+o));save();
+  $('ch').insertAdjacentHTML('beforeend',bub('m:'+t));
+  if(s.q>3){$('sf').outerHTML='<div class="in" id="fb"></div>';finale();return}
+  busy=true;const nw=r===1&&NEW[s.q];say(out,()=>{busy=false;if(nw)toast(...nw)})}}
+function say(a,cb){const ch=$('ch');if(!ch||!a.length){cb();return}const p=document.createElement('p');p.className='ty';ch.append(p);V.scrollTop=1e6;setTimeout(()=>{p.className='';p.textContent=a[0];tone(880,.12);if(ch.isConnected)V.scrollTop=1e6;a.length>1?setTimeout(()=>say(a.slice(1),cb),500):cb()},900)}
+const FIN=['La Corée du Sud ! Bravo à vous deux.','Il ne reste plus qu’un mystère : c’était quoi, ce téléphone ?','Une manière de vous piéger !','Il n’y avait pas de date dedans. Seulement « Jour 1 », « Jour 2 », « Jour 3 »…','C’est normal : ce voyage n’a pas encore eu lieu.','Et ce téléphone, c’est votre cadeau.'];
+let fr=0;function finale(){if(fr)return;fr=1;say(FIN,()=>{fr=0;const b=$('fb');if(!b)return;b.innerHTML='<button class="btn" style="width:100%">Ouvrir le dernier message</button>';b.firstChild.onclick=()=>{s.end=1;save();fin(1)};V.scrollTop=1e6})}
+
+/* Photos : dessins 300 x 300 */
+const P=[
+['Jour 1. Vue de ma chambre. Même latitude que Séville, et pourtant il neige.',`<path d="M0 0H300V300H0Z" fill="#8fb7dc"/><path d="M0 170Q70 80 130 140Q200 60 300 150V300H0Z" fill="#6f7fb0"/><path d="M0 210Q90 150 180 190Q250 160 300 190V300H0Z" fill="#fff"/><g><path d="M70 220H230V276H70Z" fill="#fff3dc"/><path d="M200 220H230V276H200Z" fill="#dcc3a0"/><path d="M72 220V276M112 220V276M150 220V276M190 220V276M228 220V276" stroke="#7a3b22" stroke-width="6"/><path d="M118 234H146V274H118ZM156 234H184V274H156Z" fill="#fbd25a" stroke="#7a3b22" stroke-width="2"/><path d="M34 214Q76 206 100 170H200Q224 206 266 214Q254 232 230 226Q150 214 70 226Q46 232 34 214Z" fill="#2c3563"/><path d="M66 208Q88 194 100 170H200Q212 194 234 208Q150 186 66 208Z" fill="#fff"/></g><path d="M0 274H300V300H0Z" fill="#e4ecf6"/>`],
+['Jour 2. Un seul plat commandé, sept bols offerts. Ici, les baguettes sont en métal, et plates.',`<path d="M0 0H300V300H0Z" fill="#a0522d"/><path d="M0 70H300M0 150H300M0 230H300" stroke="#87421f" stroke-width="3"/><ellipse cx="146" cy="172" rx="70" ry="66" fill="#6b371c"/><circle cx="142" cy="164" r="66" fill="#26222e"/><circle cx="142" cy="164" r="54" fill="#d9431f"/><path d="M108 150Q124 136 140 152M140 184Q160 170 176 188M112 180Q120 170 130 180" stroke="#ffb39a" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="156" cy="146" r="17" fill="#fff"/><circle cx="156" cy="146" r="8" fill="#f8b62c"/>${[[40,50,'#d9431f'],[104,42,'#6fae49'],[168,42,'#f8d46b'],[232,50,'#fff6dc'],[38,254,'#4a7a3a'],[104,266,'#e88a3a'],[172,264,'#efe0c0']].map(([x,y,c])=>`<circle cx="${x+3}" cy="${y+5}" r="29" fill="#6b371c"/><circle cx="${x}" cy="${y}" r="28" fill="#f7f4ef"/><circle cx="${x}" cy="${y}" r="20" fill="${c}"/>`).join('')}<path d="M238 100H245V258H238ZM252 100H259V258H252Z" fill="#dfe5ec"/><path d="M243 100H245V258H243ZM257 100H259V258H257Z" fill="#96a2b2"/><path d="M276 150H283V258H276Z" fill="#c6ced8"/><ellipse cx="279" cy="126" rx="14" ry="27" fill="#dfe5ec"/>`],
+['Jour 2. Le néon de la station. Dix minutes pour le déchiffrer, et une immense fierté.',`<path d="M0 0H300V300H0Z" fill="#15132b"/><path d="M0 60H50V300H0ZM250 40H300V300H250Z" fill="#2a2550"/>${[0,1,2,3,4].map(i=>`<path d="M10 ${80+i*42}H38V${98+i*42}H10ZM262 ${64+i*44}H290V${82+i*44}H262Z" fill="${i%2?'#ffcf3f':'#5a4f94'}"/>`).join('')}<rect x="58" y="76" width="184" height="116" rx="14" fill="#241d47" stroke="#ff5b8d" stroke-width="6"/><text x="150" y="162" text-anchor="middle" font-size="82" font-weight="700" fill="#ffd9e6" lang="ko">강남</text><path d="M0 250H300V300H0Z" fill="#0d0b1c"/><path d="M84 262H216L230 290H70Z" fill="#6b2c55"/>`],
+['Jour 3. Le plus gros billet : 50 000. Le portrait est celui d’une artiste peintre.',`<path d="M0 0H300V300H0Z" fill="#2f5d62"/><g transform="rotate(-7 150 150)"><path d="M26 92H282V218H26Z" fill="#1f4246"/><path d="M20 84H276V210H20Z" fill="#f3cf72"/><path d="M28 92H268V202H28Z" fill="none" stroke="#c4902a" stroke-width="3"/><circle cx="92" cy="146" r="38" fill="none" stroke="#dba83f" stroke-width="9"/><path d="M70 160Q90 120 116 134M84 166Q92 144 106 150" stroke="#8a6a1c" stroke-width="3" fill="none"/><circle cx="70" cy="158" r="7" fill="#6f4a8c"/><circle cx="82" cy="166" r="7" fill="#6f4a8c"/><path d="M180 200Q184 170 206 168H224Q248 172 252 200Z" fill="#c98b3a"/><path d="M204 168L215 184L226 168Z" fill="#fff6dc"/><ellipse cx="215" cy="142" rx="20" ry="25" fill="#ffe7c2"/><path d="M193 146Q190 112 215 112Q240 112 237 146Q232 124 215 123Q198 124 193 146Z" fill="#3a2a20"/><path d="M206 141H211M219 141H224M210 153H220" stroke="#3a2a20" stroke-width="2"/><text x="40" y="120" font-size="21" font-weight="800" fill="#6b4a10">50 000</text></g>`],
+['Jour 3. Au musée. Sur les vieilles peintures d’ici, le tigre et la pie sont toujours ensemble.',`<path d="M0 0H300V300H0Z" fill="#8c3b34"/><path d="M42 24H258V276H42Z" fill="#4d1f1b"/><path d="M52 34H248V266H52Z" fill="#f1dfb8"/><path d="M236 40Q180 70 190 130Q196 190 222 262" stroke="#5a3a28" stroke-width="12" fill="none"/><path d="M196 92Q150 84 110 98" stroke="#5a3a28" stroke-width="6" fill="none"/><g fill="#3f7a5a"><ellipse cx="206" cy="56" rx="34" ry="14"/><ellipse cx="120" cy="106" rx="24" ry="9"/></g><path d="M130 88Q112 92 98 80Q116 82 124 74Q134 62 146 68L156 72L147 75Q146 90 130 88Z" fill="#1b1d30"/><path d="M130 80Q138 74 143 78Q140 88 130 88Z" fill="#fff"/><path d="M80 250Q66 190 104 176H168Q200 190 188 250Z" fill="#ee8a33"/><path d="M84 186L82 146L104 158H146L168 146L166 186Q160 214 125 214Q90 214 84 186Z" fill="#ee8a33"/><path d="M118 158L125 174L132 158M88 184L102 188M162 184L148 188M82 226L104 230M186 226L164 230M84 242L102 244M184 242L166 244" stroke="#2b1a1a" stroke-width="5" fill="none"/><circle cx="108" cy="180" r="9" fill="#fff"/><circle cx="142" cy="180" r="9" fill="#fff"/><circle cx="111" cy="176" r="4" fill="#2b1a1a"/><circle cx="145" cy="176" r="4" fill="#2b1a1a"/><path d="M110 200Q125 190 140 200Q136 212 125 211Q114 212 110 200Z" fill="#fff"/><path d="M119 196H131L125 202Z" fill="#2b1a1a"/>`],
+['Le volcan, au petit matin. Je pourrais y retourner cent fois.',`<path d="M0 0H300V300H0Z" fill="#f7b7b0"/><circle cx="226" cy="66" r="26" fill="#fff1d6"/><path d="M0 220Q90 190 124 96Q150 84 178 96Q212 190 300 220V300H0Z" fill="#5b6fa8"/><path d="M108 138L124 96Q150 84 178 96L194 138L178 126L164 146L150 128L136 146L122 126Z" fill="#fff"/><path d="M0 214H300V300H0Z" fill="#86a7c9"/><path d="M84 176Q150 192 216 176V188Q150 202 84 188ZM94 204H206V213H94ZM106 188H117V276H106ZM183 188H194V276H183Z" fill="#d8402c"/><path d="M0 26Q50 40 90 24" stroke="#5a3a3a" stroke-width="6" fill="none"/><g fill="#ff8fae"><circle cx="20" cy="26" r="13"/><circle cx="46" cy="40" r="12"/><circle cx="72" cy="24" r="13"/><circle cx="92" cy="34" r="9"/></g>`],
+['Trois heures de marche sur ce mur, et on n’en voit toujours pas le bout.',`<path d="M0 0H300V300H0Z" fill="#cfe0d2"/><path d="M0 140Q70 60 140 120Q220 40 300 110V300H0Z" fill="#8fb39a"/><path d="M0 210Q80 110 160 180Q230 130 300 170V300H0Z" fill="#5f8c6c"/><path d="M-10 282Q60 250 96 196Q130 150 186 176Q232 190 300 118" stroke="#8a7660" stroke-width="30" fill="none"/><path d="M-10 276Q60 244 96 190Q130 144 186 170Q232 184 300 112" stroke="#d9c4a0" stroke-width="20" fill="none"/><path d="M-10 262Q56 232 86 182Q124 128 186 156Q230 170 296 100" stroke="#8a7660" stroke-width="8" stroke-dasharray="9 7" fill="none"/><path d="M76 134H124V208H76Z" fill="#c4ab84"/><path d="M110 134H124V208H110Z" fill="#8a7660"/><path d="M70 134V118H82V126H94V118H106V126H118V118H130V134ZM90 158H106V182H90Z" fill="#6b5a48"/>`],
+['Nuit sur le bateau. Au réveil, des rochers partout autour de nous.',`<path d="M0 0H300V300H0Z" fill="#bfe3dc"/><path d="M0 190Q6 90 40 84Q74 92 78 190ZM206 190Q210 70 250 60Q292 70 300 190Z" fill="#6fa593"/><path d="M84 190Q92 116 122 112Q152 120 156 190Z" fill="#93c0b2"/><path d="M0 188H300V300H0Z" fill="#3d9a94"/><path d="M20 214H90M200 222H280M40 270H130M190 276H260" stroke="#7cc4bb" stroke-width="4"/><path d="M94 236H214L198 262H112Z" fill="#6b371c"/><path d="M112 226H176V238H112Z" fill="#a8652f"/><path d="M150 232V120" stroke="#4a2614" stroke-width="5"/><path d="M146 126Q96 150 100 222H146ZM156 134Q206 160 200 222H156Z" fill="#d9632c"/><path d="M106 176H146M101 200H146M156 168H190M156 196H200" stroke="#8c3b14" stroke-width="4"/>`],
+['Jour 3. Le palais vient de s’illuminer. Magique.',`<path d="M0 0H300V300H0Z" fill="#1b1a4a"/><path d="M0 120Q70 50 140 100Q220 40 300 110V300H0Z" fill="#2d2a66"/><path d="M12 190H226V252H0Z" fill="#d9a066"/><path d="M12 190H226V200H12Z" fill="#ffe2a0"/><path d="M92 252V222Q113 200 134 222V252Z" fill="#5a2a2a"/><path d="M30 156H208V190H30Z" fill="#ff8a4a"/><path d="M42 156V190M76 156V190M110 156V190M144 156V190M178 156V190M200 156V190" stroke="#a32f1f" stroke-width="6"/><path d="M-14 156Q28 146 46 120H192Q210 146 252 156Q242 168 214 164Q119 156 24 164Q-4 168 -14 156Z" fill="#3a5a8c"/><path d="M58 98H180V121H58Z" fill="#ff8a4a"/><path d="M16 98Q56 88 74 62H164Q182 88 222 98Q212 109 188 105Q119 99 50 105Q26 109 16 98Z" fill="#3a5a8c"/><path d="M24 160Q119 152 214 160M50 102Q119 95 188 102" stroke="#ffe2a0" stroke-width="3" fill="none"/><path d="M0 252H300V300H0Z" fill="#3d3568"/><path d="M250 146H260V282H250ZM238 278H272V288H238Z" fill="#12102c"/><circle cx="255" cy="112" r="40" fill="#12102c"/><circle cx="255" cy="112" r="34" fill="#fff6dc"/>${[...Array(12)].map((_,i)=>`<path d="M255 ${i%3?83:81}V${i%3?87:90}" stroke="#12102c" stroke-width="${i%3?2:4}" transform="rotate(${i*30} 255 112)"/>`).join('')}<path d="M255 112V88" stroke="#12102c" stroke-width="4" stroke-linecap="round"/><path d="M255 112V130" stroke="#d8402c" stroke-width="6" stroke-linecap="round"/><circle cx="255" cy="112" r="4" fill="#12102c"/>`]];
+/* ordre dans la galerie : [photo, question à partir de laquelle elle apparaît] */
+const ORD=[[5,0],[6,0],[0,0],[8,0],[7,0],[1,1],[4,1],[2,2],[3,2]];
+const EX=`<path d="M0 0H300V300H0Z" fill="#7d8aa0"/><path d="M0 0H300V34H0Z" fill="#59657c"/><path d="M34 0V34M100 0V34M200 0V34M266 0V34" stroke="#a9b4c6" stroke-width="4"/><rect x="44" y="46" width="212" height="122" rx="10" fill="#4a3a08"/><rect x="40" y="40" width="212" height="122" rx="10" fill="#ffd12e"/><text x="122" y="136" text-anchor="middle" font-size="100" font-weight="800" fill="#1d1a3a" font-family="Figtree,Arial,sans-serif">10</text><path d="M216 144V88M194 108L216 84L238 108" stroke="#1d1a3a" stroke-width="12" fill="none"/><path d="M60 186H240L300 300H0Z" fill="#c9d1de"/>${[0,1,2,3,4].map(i=>`<path d="M${52-i*12} ${200+i*22}H${248+i*12}V${208+i*22}H${52-i*12}Z" fill="#77849c"/>`).join('')}<path d="M60 176L0 280M240 176L300 280" stroke="#e4502e" stroke-width="8"/>`;
+const sv=(g,b='0 0 300 300')=>`<svg viewBox="${b}" aria-hidden="true">${g}</svg>`,solved=()=>s.tiles.every((t,i)=>t===i);
+const tile=t=>sv(EX,`${t%3*100} ${(t/3|0)*100} 100 100`);
+function photos(){set(head('Photos','home')+`<div class="gr">${ORD.filter(o=>o[1]<=s.q).reverse().map(([i])=>`<button data-go="p:${i}" aria-label="Photo ${i+1}">${sv(P[i][1])}</button>`).join('')}<button data-go="p:x" aria-label="Photo de Mina, mal téléchargée"><span class="tl ${solved()?'ok':''}" style="pointer-events:none">${s.tiles.map(tile).join('')}</span></button></div>${s.q<2?'<div class="in"><p>Réseau faible. D’autres photos arriveront plus tard.</p></div>':''}`)}
+let sel=-1;
+function photo(i){if(i!=='x')return set(head('Photos','pho')+`<div class="big">${sv(P[i][1])}</div><div class="in"><p>${P[i][0]}</p></div>`);
+ const d=solved();set(head('Photos','pho')+`<div class="tl ${d?'ok':''}">${s.tiles.map((t,k)=>`<button data-k="${k}" class="${k===sel?'s':''}" aria-label="Morceau ${k+1}">${tile(t)}</button>`).join('')}</div><div class="in" role="status"><p>${d?'Reçue de Mina, jour 4. « Attends-moi en haut de cet escalier ! »':'Reçue de Mina, jour 4. Image endommagée : touchez deux morceaux pour les échanger.'}</p></div>`);
+ if(!d)document.querySelectorAll('.tl button').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;if(sel<0)sel=k;else{[s.tiles[sel],s.tiles[k]]=[s.tiles[k],s.tiles[sel]];sel=-1;save();tone(500,.08);if(solved()){tone(660,.2);tone(990,.3,'sine',.12)}}photo('x')})}
+
+/* Notes */
+const NO={o:['Mots à retenir','<p>Merci : <b>arigatô</b></p><p>Merci : <b>xièxie</b></p><p>Merci : <b>cảm ơn</b></p><p>Merci : <b>gamsahamnida</b> (celui-là, je n’arrive jamais à le dire d’une traite)</p>'],a:['Les bonnes manières d’ici','<p>Se déchausser. Toujours.</p><p>Tendre et recevoir les objets à deux mains, surtout avec quelqu’un de plus âgé.</p><p>Ne jamais écrire le nom de quelqu’un en rouge : ça porte malheur.</p><p>Ne pas laisser de pourboire. On m’a couru après dans la rue pour me rendre ma monnaie.</p><p>Au premier rendez-vous, on me demande mon âge. Ce n’est pas impoli : c’est pour savoir comment me parler.</p>'],
+b:['Jour 3 : l’excursion','<p>Départ ce matin de la capitale, plein nord. Au bout d’une heure à peine, la route s’arrête.</p><p>Des barbelés, des jumelles sur une terrasse, et un grand silence. En face, d’autres collines, un autre drapeau.</p><p>Le guide m’a dit : « De l’autre côté, ils parlent la même langue que nous. Mon grand-père y avait un frère. »</p><p>Personne n’a parlé dans le bus du retour.</p>'],
+c:['Déchiffrer les néons','<p>Ici, un carré = une syllabe. Chaque signe a un son :</p><div class="jm" style="grid-template-columns:repeat(3,minmax(0,1fr))">'+[['ㄱ','g'],['ㄴ','n'],['ㅁ','m'],['ㅅ','s'],['ㅏ','a'],['ㅇ','ng']].map(j=>`<span><b lang="ko">${j[0]}</b>${j[1]}</span>`).join('')+'</div><p>On lit à gauche, puis à droite, puis en dessous.</p><p>Exemple : <b style="font-size:26px" lang="ko">산</b> = s + a + n = san, la montagne.</p><p>Un roi a fait créer cet alphabet pour que tout son peuple sache lire. Merci à lui !</p>']};
+function notes(){set(head('Notes','home')+Object.keys(NO).filter(k=>k!=='b'||s.q>2).map(k=>`<button class="li" data-go="n:${k}"><span><b>${NO[k][0]}</b><small>${NO[k][1].replace(/<[^>]+>/g,' ').trim()}</small></span></button>`).join(''))}
+function note(k){set(head('Notes','not')+`<div class="in"><h3 style="font-size:24px;margin-bottom:12px">${NO[k][0]}</h3>${NO[k][1]}</div>`)}
+
+function meteo(){set(head('Météo','home')+`<div style="background:#3b83c9;color:#fff;padding:22px 18px"><b>Position actuelle</b><div style="font-size:78px;font-weight:800;line-height:1.1">−8°</div>Grand soleil, air très sec. Vent glacé de Sibérie.</div><div class="in"><div class="ex"><span>Jour 5</span><b>−6°, soleil</b></div><div class="ex"><span>Jour 6</span><b>−3°, neige</b></div><div class="ex"><span>Jour 7</span><b>1°, nuages</b></div><h3 style="margin:20px 0 8px">Le reste de l’année</h3><p>Au printemps : cerisiers en fleurs, et poussière jaune venue des déserts de l’ouest.</p><p>En juillet : un mois de pluies, chaud et moite.</p><p>À l’automne : ciel immense et érables rouges.</p></div>`)}
+function dep(){set(head('Dépenses','home')+`<div style="background:#7a4fa8;color:#fff;padding:20px 18px"><b>Le plus gros billet d’ici</b><div style="font-size:32px;font-weight:800">50 000</div>J’en ai vingt en poche : me voilà millionnaire !</div><div class="in">${[['Ticket de métro','Jour 1','1 700'],['Café glacé','Par −8°, ils en boivent tous','5 100'],['Déjeuner','Grillades au milieu de la table','15 300'],['Nuit au sauna','Pyjama compris','13 600'],['Masques pour le visage','Un sac entier','20 400'],['Karaoké','Une cabine rien que pour nous','10 200']].map(e=>`<div class="ex"><span>${e[0]}<small>${e[1]}</small></span><b>${e[2]}</b></div>`).join('')}<h3 style="margin:24px 0 4px">Non classé</h3>${[['Bol de nouilles, debout au comptoir','900 yens'],['Train rapide','553 yuans'],['Café glacé au lait concentré','30 000 dongs']].map(e=>`<div class="ex"><span>${e[0]}</span><b>${e[1]}</b></div>`).join('')}</div>`)}
+const SU=['Japon','Chine','Vietnam','Corée du Nord','Corée du Sud'],HN=[['0','L’heure du rendez-vous'],['1','La sortie'],['2','Le nom de la station'],['3','Le pays']];
+let sure=0;
+function enq(){set(head('Enquête','home')+`<div class="in"><h3>Les suspects</h3><p>Touchez un pays pour le barrer.</p><div class="su">${SU.map((p,i)=>`<button data-s="${i}" class="${s.x.includes(i)?'x':''}" aria-pressed="${s.x.includes(i)}">${p}</button>`).join('')}</div><h3>Coups de pouce</h3><p>Trois par énigme. Le troisième donne la solution.</p>${HN.map(([k,t])=>{const c=s.hp[k]||0;return`<div class="hp"><button data-h="${k}">${t} (${c} sur 3)</button>${H[k].slice(0,c).map(x=>`<p>${x}</p>`).join('')}</div>`}).join('')}<button class="btn q" id="rz" style="margin-top:24px;width:100%">Recommencer l’enquête à zéro</button></div>`);
+ const re=f=>{const y=V.scrollTop;f();save();enq();V.scrollTop=y};
+ document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>re(()=>{const i=+b.dataset.s;s.x=s.x.includes(i)?s.x.filter(a=>a!==i):[...s.x,i]}));
+ document.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>re(()=>{s.hp[b.dataset.h]=Math.min(3,(s.hp[b.dataset.h]||0)+1)}));
+ sure=0;$('rz').onclick=()=>{if(!sure){sure=1;$('rz').textContent='Tout effacer ? Touchez encore pour confirmer';return}reset()}}
+function reset(){s=fresh();lh=0;save();bon=0;$('bonus').hidden=true;$('bb').hidden=false;$('conf').innerHTML='';$('end').hidden=true;$('play').hidden=false;$('intro').hidden=false;$('toast').hidden=true;scrollTo(0,0);lock()}
+function go(v){sel=-1;const[a,b]=v.split(':');({home,msg:msgs,pho:photos,not:notes,met:meteo,dep,enq,c:()=>chat(b),p:()=>photo(b),n:()=>note(b)})[a]()}
+V.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
+$('hm').onclick=()=>s.un&&home();
+$('go').onclick=()=>{s.in=1;save();$('intro').hidden=true};
+$('ppl').innerHTML=[[180,'#f47ba6','#fff'],[222,'#22398a','#f8cb46'],[700,'#f8cb46','#e8492f'],[742,'#4fc0ae','#fff']].map(([x,a,b])=>`<path d="M${x-8} 462Q${x-24} 500 ${x-21} 508H${x+21}Q${x+24} 500 ${x+8} 462Z" fill="${a}"/><path d="M${x-10} 448H${x+10}L${x+15} 470H${x-15}Z" fill="${b}"/><circle cx="${x}" cy="439" r="9" fill="#f2c5a0"/><path d="M${x-10} 440Q${x-9} 427 ${x} 427Q${x+9} 427 ${x+10} 440Q${x} 431 ${x-10} 440Z" fill="#2b2350"/>`).join('');
+$('recap').innerHTML=[['L’heure du téléphone','C’était l’heure exacte de Séoul.'],['Le chou qui pique','Le kimchi, servi à presque tous les repas.'],['Le sol chauffant','L’ondol, une invention très ancienne des maisons traditionnelles.'],['Le sauna en pyjama','Un jjimjilbang, où l’on peut passer la nuit.'],['L’artiste du billet','Shin Saimdang, peintre et poétesse du XVIe siècle.'],['L’alphabet du roi','Le hangeul, créé sous le roi Sejong au XVe siècle.']].map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join('');
+/* Cadeau bonus */
+const SX=[146,184,228,272,310],SY=SX.map(x=>190+28*Math.sqrt(1-((x-228)/100)**2)),on=[0,0,0,0,0],lerp=(a,b,t)=>a+(b-a)*t,ez=t=>{t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)};
+$('sws').innerHTML=SX.map((x,i)=>`<g class="sw" data-i="${i}" role="button" tabindex="0" aria-label="Interrupteur ${i+1}"><circle class="hz" cx="${x}" cy="${SY[i]-8}" r="19" fill="#fff" fill-opacity="0"/><ellipse cx="${x}" cy="${SY[i]}" rx="9" ry="5" fill="#9aa3b2"/><path class="lv" stroke="#e6ebf2" stroke-width="5.500" stroke-linecap="round"/><circle class="lt" cx="${x}" cy="${SY[i]+12}" r="3.500"/></g>`).join('');
+let bon=0,oq=[],oi=1,ot=0,on1=0,orest=0,hx=100,hy=215,snd=0,last=0,tt0=0,thud=0;
+document.querySelectorAll('.sw').forEach(g=>{const f=()=>{const i=+g.dataset.i;if(!on[i]){on[i]=1;oq.push(i);tone(700,.08,'square')}};g.onclick=f;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}}});
+const SEQ=[1,3,0,2,4,1,2,3,0];let solo=0,fromX=100,fromY=215;
+function octo(dt,now){
+ const spd=solo?1.5:1+on1*.17;ot+=dt*spd;const tx=SX[oi],ty=SY[oi]-14;let te=0,hit=0;
+ if(orest>0){orest-=dt;const k=ez(1-orest/1.6);hx=lerp(fromX,96,Math.min(1,k*4));hy=lerp(fromY,214,Math.min(1,k*4));if(orest<=0){on1=0;ot=0;fromX=hx;fromY=hy;oi=SEQ[0]}}
+ else{
+  if(!solo){const k=ez(ot/.42);hx=lerp(fromX,tx-6,k);hy=lerp(fromY,ty-2,k)-Math.sin(k*Math.PI)*22;if(ot>.42&&!hitOn){hitOn=1;on[oi]=1;if(snd)tone(700,.07,'square')}if(ot>.62){hx-=ez((ot-.62)/.2)*20;hy-=ez((ot-.62)/.2)*6}}
+  te=ot<.5?0:ot<.8?ez((ot-.5)/.3):1-ez((ot-.92)/.28);
+  if(ot>.8&&!hitOff){hitOff=1;on[oi]=0;if(snd||solo)tone(180,.12,'triangle')}
+  if(ot>1.2){ot=0;hitOn=hitOff=0;fromX=hx;fromY=hy;if(solo)solo=0;else on1++;
+   if(oq.length){oi=oq.shift();solo=1;ot=.42}
+   else if(on1>=SEQ.length){orest=1.6;snd=0;on.fill(0);tone0()}else oi=SEQ[on1]}
+ }
+ const pf=orest>1;hit=pf?1:0;
+ const sx=tx<228?178:278,ex=pf?hx:lerp(sx,tx+3,te),ey=pf?hy:lerp(196,ty,te),vis=te>.02||pf,d=`M${sx} 196Q${(sx+ex)/2+(tx<228?-6:6)} ${lerp(190,108,te||hit)} ${ex} ${ey}`;
+ for(const i of['ten','te2']){$(i).setAttribute('d',d);$(i).style.display=vis?'':'none'}
+ $('arm').setAttribute('d',`M88 168Q${lerp(88,hx,.45)} ${Math.max(hy,190)+34} ${hx} ${hy}`);$('hand').setAttribute('cx',hx);$('hand').setAttribute('cy',hy);
+ $('paf').setAttribute('transform',`translate(${hx+4} ${hy-18}) scale(${pf?1.3:0})`);$('paf').setAttribute('opacity',pf?1:0);
+ const an=Math.min(1,on1/6)*7;$('obr').setAttribute('d',`M195 ${133-an/2}L219 ${135+an}M261 ${133-an/2}L237 ${135+an}`);
+ const lx=Math.max(-3,Math.min(3,(hx-228)/20));$('e1').setAttribute('cx',208+lx);$('e2').setAttribute('cx',248+lx);
+ $('ok2').setAttribute('transform',`rotate(${Math.sin(now/70)*(te>.3?3:.6)} 228 190)`);
+ $('ob').setAttribute('d',orest>0?'M54 92L66 89M75 89L87 92':'M54 93L67 97M75 97L88 93');$('om').setAttribute('d',orest>0?'M64 120A7 8 0 1 0 78 120A7 8 0 1 0 64 120Z':'M62 121H82Q80 130 72 130Q64 130 62 121Z');
+ $('og').setAttribute('transform',`rotate(${orest>0?-4:Math.sin(now/110)*1.6} 64 262)`);
+ document.querySelectorAll('.sw').forEach((g,i)=>{g.children[2].setAttribute('d',`M${SX[i]} ${SY[i]-1}L${SX[i]+(on[i]?8:-8)} ${SY[i]-19}`);g.children[3].setAttribute('fill',on[i]?'#7dff8a':'#5a2020')})}
+let hitOn=0,hitOff=0;const tone0=()=>tone(120,.25,'square');
+function cube(now){
+ const c=((now-tt0)/1000)%6.4;let L=c<1?0:c<2.6?ez((c-1)/1.6)*.55:c<4.4?.55+ez((c-2.600)/1.4)*.45:c<4.62?1-((c-4.4)/.22)**2:0;
+ const eff=c>.4&&c<4.4?1:0,fell=c>=4.62&&c<5.2,free=c>4.45,up=c<4.4?Math.max(L,.0):ez((c-4.7)/.7);
+ if(c<1)thud=0;if(fell&&!thud){thud=1;if(now-tt0<6400)tone(70,.5,'triangle')}
+ const j=eff*(1+L*2),r=()=>(Math.random()-.5)*j,q=fell?Math.sin(c*70)*5*(5.2-c):0;
+ const hip=lerp(214,190,up)+r()*.3,sh=lerp(170,122,up)+r()*.4,X=180+r()*.6,cy=242-L*64,hY=sh-38,k=lerp(26,9,up);
+ const h1=free?[132+c%1*3,lerp(200,186,up)]:[X-9,cy],h2=free?[lerp(210,206,up),lerp(200,hY-6,ez((c-5)/.5))]:[X+9,cy];
+ const red=eff?L:0,skin=`rgb(${Math.round(lerp(214,232,red))},${Math.round(lerp(158,96,red))},${Math.round(lerp(118,80,red))})`;
+ $('tg').setAttribute('transform',`translate(0 ${q})`);
+ $('tg').innerHTML=(free&&c>4.6?`<path d="M180 252L166 264L172 272L158 284M184 252L196 266L190 274L206 288M180 252L182 268" stroke="#6b4312" stroke-width="3" fill="none"/>`:'')+
+ `<path d="M${X-13} ${hip}Q${152-k} ${lerp(214,220,up)} 150 246M${X+13} ${hip}Q${208+k} ${lerp(214,220,up)} 210 246" stroke="#2c3563" stroke-width="21" stroke-linecap="round" fill="none"/><path d="M134 252Q134 240 148 240H161V252ZM226 252Q226 240 212 240H199V252Z" fill="#fff"/>
+ <path d="M${X-29} ${sh+4}Q${X} ${sh-10} ${X+29} ${sh+4}L${X+22} ${hip+6}H${X-22}Z" fill="#2f8f83"/><path d="M${X+12} ${sh-3}Q${X+24} ${sh-1} ${X+29} ${sh+4}L${X+22} ${hip+6}H${X+8}Z" fill="#226b62"/>
+ <path d="M${X-8} ${hY+16}H${X+8}V${sh+2}H${X-8}Z" fill="${skin}"/><ellipse cx="${X}" cy="${hY}" rx="23" ry="26" fill="${skin}"/><path d="M${X-25} ${hY}Q${X-28} ${hY-32} ${X} ${hY-32}Q${X+28} ${hY-32} ${X+25} ${hY}Q${X+18} ${hY-14} ${X+4} ${hY-13}Q${X-16} ${hY-12} ${X-25} ${hY}Z" fill="#3a2418"/>`+
+ (eff?`<path d="M${X-14} ${hY-3}L${X-6} ${hY+1}L${X-14} ${hY+4}M${X+14} ${hY-3}L${X+6} ${hY+1}L${X+14} ${hY+4}" stroke="#2b1a1a" stroke-width="3" fill="none"/><path d="M${X-10} ${hY+11}H${X+10}V${hY+18}H${X-10}Z" fill="#fff" stroke="#2b1a1a" stroke-width="2"/><path d="M${X-3} ${hY+11}V${hY+18}M${X+4} ${hY+11}V${hY+18}" stroke="#2b1a1a" stroke-width="1.500"/>`:`<circle cx="${X-9}" cy="${hY+1}" r="3" fill="#2b1a1a"/><circle cx="${X+9}" cy="${hY+1}" r="3" fill="#2b1a1a"/>${free?`<ellipse cx="${X}" cy="${hY+14}" rx="5" ry="6" fill="#7d2a25"/>`:`<path d="M${X-7} ${hY+12}Q${X} ${hY+18} ${X+7} ${hY+12}" stroke="#2b1a1a" stroke-width="3" fill="none"/>`}`)+
+ (eff?[0,1,2,3].map(i=>{const p=(c*1.3+i*.27)%1,s=i%2?1:-1;return`<path transform="translate(${X+s*(28+p*30)} ${hY-14-Math.sin(p*3)*16+p*24})" d="M0-7Q6 2 0 5Q-6 2 0-7Z" fill="#3b83c9" opacity="${1-p}"/>`}).join(''):'')+
+ `<path d="M${X-26} ${sh+9}Q${free?120:X-38} ${(sh+h1[1])/2+4} ${h1[0]} ${h1[1]}M${X+26} ${sh+9}Q${free?242:X+38} ${(sh+h2[1])/2+4} ${h2[0]} ${h2[1]}" stroke="#2f8f83" stroke-width="15" stroke-linecap="round" fill="none"/>
+ <g transform="translate(${X} ${cy})"><path d="M-9-5L0-10L9-5V6L0 11L-9 6Z" fill="#59606e"/><path d="M-9-5L0-10L9-5L0 0Z" fill="#dfe5ee"/><path d="M0 0L9-5V6L0 11Z" fill="#353a46"/></g>
+ <circle cx="${h1[0]-(free?0:3)}" cy="${h1[1]+(free?0:4)}" r="8" fill="${skin}"/><circle cx="${h2[0]+(free?0:3)}" cy="${h2[1]+(free?0:4)}" r="8" fill="${skin}"/>`+
+ (fell?`<text x="250" y="222" font-size="34" font-weight="800" fill="#d8402c" transform="rotate(-10 250 222)">BOUM</text>`:'')}
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function loop(now){if(!bon)return;const dt=Math.min(.05,(now-last)/1000);last=now;octo(dt,now);cube(now);if(!calm)requestAnimationFrame(loop)}
+$('bb').onclick=()=>{$('bb').hidden=true;$('bonus').hidden=false;bon=1;snd=1;[523,784,1047].forEach((f,i)=>tone(f,.4,'triangle',i*.12));requestAnimationFrame(t=>{last=t;tt0=calm?t-3500:t;ot=0;on1=0;orest=0;oi=SEQ[0];hitOn=hitOff=0;loop(t)});$('bonus').scrollIntoView({behavior:calm?'auto':'smooth'})};
+
+function fin(fx){$('play').hidden=true;$('end').hidden=false;scrollTo(0,0);$('et').focus({preventScroll:true});
+ if(fx){const c=['#f8cb46','#e8492f','#4fc0ae','#fff','#22398a'];$('conf').innerHTML=Array.from({length:45},(_,i)=>`<i style="left:${Math.random()*98}%;background:${c[i%5]};animation-duration:${3+Math.random()*3}s;animation-delay:${Math.random()*1.5}s"></i>`).join('');[523,659,784,1047].forEach((f,i)=>tone(f,.7,'triangle',i*.17))}}
+$('again').onclick=reset;
+$('intro').hidden=!!s.in;setInterval(tick,5000);
+s.un?home():lock();if(s.end)fin();
+}</script></body></html>
