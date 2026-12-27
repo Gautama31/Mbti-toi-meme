@@ -298,7 +298,7 @@ function chat(){S._inf=0;const c=S.c,n=S.reveal?c.msgs.length:S.i,others=[...new
  const done=n>=c.msgs.length;
  if(!done){const nx=c.msgs[n];if(nx[0]!=='—')h+='<div class="typing'+(nx[0]===c.name&&S.mode!=='who'?'':' o')+'"><i></i><i></i><i></i></div>'}
  h+='</div>'+(!done?'<div class="tap">Touche pour accélérer</div>':'')+'</div>';
- if(done&&!S.reveal)h+=S.mode==='admin'?'<button class="btn" data-a="reveal">Voir les fonctions</button>':guess();
+ if(done&&!S.reveal)h+=guess();
  if(S.reveal)h+=result();
  return h}
 function guessWho(){const c=S.c,found=S.tries.includes(c.name);return '<h2>Qui est l’'+c.type+' ?</h2>'+(S.fb||'')+'<div class="grid">'+S.names.map(n=>'<button class="t'+(S.tries.includes(n)?(n===c.name?' yes':' no'):'')+'" data-a="guesswho" data-v="'+esc(n)+'"'+(S.tries.includes(n)||found?' disabled':'')+'>'+esc(n)+'</button>').join('')+'</div>'+(S.tries.length&&!found?'<button class="btn sec" data-a="reveal">Voir la réponse</button>':'')+(found?'<button class="btn" data-a="reveal">Voir les fonctions dans la conversation</button>':'')}
@@ -322,8 +322,8 @@ app.addEventListener('click',e=>{const el=e.target.closest('[data-a]');
  if(a==='entry')pick(ENTRIES[+el.dataset.i]);
  else if(a==='home'){S={v:'home'};go();scrollTo(0,0)}
  else if(a==='again'){pick(S.entry);scrollTo(0,0)}
- else if(a==='guess'){const g=el.dataset.v;if(!S.tries.length){LS.n++;if(g===S.c.type)LS.ok++;if(!LS.seen.includes(S.c.id))LS.seen.push(S.c.id);save()}S.tries.push(g);const [cls,t,x]=feedback(g,S.c.type,S.c.name);S.fb='<div class="card '+cls+'"><b>'+t+'</b>'+(x?'<p class="small" style="margin:4px 0 0">'+x+'</p>':'')+'</div>';go()}
- else if(a==='who'){const ty=el.dataset.v,pool=CONVS.filter(c=>c.type===ty);const c=pool[Math.floor(Math.random()*pool.length)];const names=[...new Set(c.msgs.map(m=>m[0]).filter(w=>w!=='—'))].sort(()=>Math.random()-.5);S={v:'chat',mode:'admin',entry:{b:'Admin · '+ty,f:t=>t===ty},c,i:0,tries:[],names,reveal:false};go();scrollTo(0,0)}
+ else if(a==='guess'){const g=el.dataset.v;if(!S.tries.length&&S.mode!=='admin'){LS.n++;if(g===S.c.type)LS.ok++;if(!LS.seen.includes(S.c.id))LS.seen.push(S.c.id);save()}S.tries.push(g);const [cls,t,x]=feedback(g,S.c.type,S.c.name);S.fb='<div class="card '+cls+'"><b>'+t+'</b>'+(x?'<p class="small" style="margin:4px 0 0">'+x+'</p>':'')+'</div>';go()}
+ else if(a==='who'){const ty=el.dataset.v,pool=CONVS.filter(c=>c.type===ty);const c=pool[Math.floor(Math.random()*pool.length)];const names=[...new Set(c.msgs.map(m=>m[0]).filter(w=>w!=='—'))].sort(()=>Math.random()-.5);S={v:'chat',mode:'admin',entry:{b:'Admin · '+ty,f:t=>true},c,i:0,tries:[],names,reveal:false};go();scrollTo(0,0)}
  else if(a==='guesswho'){const g=el.dataset.v,c=S.c;S.tries.push(g);const ok=g===c.name;const st=stack(c.type);S.fb='<div class="card '+(ok?'good':'')+'"><b>'+(ok?'Bravo, c’est bien '+esc(g)+' !':'Ce n’est pas '+esc(g)+'.')+'</b>'+(ok?'':'<p class="small" style="margin:4px 0 0">Indice : chez l’'+c.type+', c’est '+st[0]+' ('+FNAME[st[0]].toLowerCase()+') qui parle en premier. Qui l’exprime le plus ?</p>')+'</div>';go()}
  else if(a==='reveal'){S.reveal=true;go();scrollTo(0,0)}
 });
