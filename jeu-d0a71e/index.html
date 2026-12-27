@@ -286,19 +286,20 @@ const app=document.getElementById('app');const esc=s=>String(s).replace(/[&<>"]/
 let timer=null;
 function pick(entry){const pool=CONVS.filter(c=>entry.f(c.type));let fresh=pool.filter(c=>!LS.seen.includes(c.id));if(!fresh.length){LS.seen=LS.seen.filter(id=>!pool.some(c=>c.id===id));fresh=pool}
  const c=fresh[Math.floor(Math.random()*fresh.length)];S={v:'chat',entry,c,i:0,tries:[],reveal:false};go()}
-function home(){return '<h1>Devine le type</h1><p>Une conversation SMS défile. Un seul personnage est typé, et il est volontairement <b>archétypal</b>. À toi de deviner son type.</p><p class="small mu">Version de test · français seulement · '+(LS.n?'<span class="score">'+LS.ok+' trouvé'+(LS.ok>1?'s':'')+' du premier coup sur '+LS.n+'</span>':'aucune partie jouée')+'</p><h2>Par quelle porte entrer ?</h2><div class="grid">'+ENTRIES.map((e,i)=>'<button class="door'+(e.big?' big':'')+'" data-a="entry" data-i="'+i+'"><b>'+e.b+'</b><span>'+e.s+'</span></button>').join('')+'</div>'}
-function bubble(m,c,rev){if(m[0]==='—')return '<div class="sep">'+esc(m[1])+'</div>';const me=m[0]===c.name;let h='<div class="m '+(me?'me':'o')+'">'+(me?'':'<span class="who">'+esc(m[0])+'</span>')+esc(m[1]);
+function home(){return '<h1>Devine le type</h1><p>Une conversation SMS défile. Un seul personnage est typé, et il est volontairement <b>archétypal</b>. À toi de deviner son type.</p><p class="small mu">Version de test · français seulement · '+(LS.n?'<span class="score">'+LS.ok+' trouvé'+(LS.ok>1?'s':'')+' du premier coup sur '+LS.n+'</span>':'aucune partie jouée')+'</p><h2>Par quelle porte entrer ?</h2><div class="grid">'+ENTRIES.map((e,i)=>'<button class="door'+(e.big?' big':'')+'" data-a="entry" data-i="'+i+'"><b>'+e.b+'</b><span>'+e.s+'</span></button>').join('')+'</div><h2>Ou choisis un type</h2><p class="small mu">Tu choisis un type, et c’est à toi de trouver qui l’incarne dans la conversation.</p><div class="types">'+TYPES.map(x=>'<button class="t" data-a="who" data-v="'+x+'">'+x+'</button>').join('')+'</div>'}
+function bubble(m,c,rev){if(m[0]==='—')return '<div class="sep">'+esc(m[1])+'</div>';const me=m[0]===c.name, right=me&&(S.mode!=='who'||rev);let h='<div class="m '+(right?'me':'o')+'">'+(right?'':'<span class="who">'+esc(m[0])+'</span>')+esc(m[1]);
  if(rev&&me&&m[2]){const st=stack(c.type),p=st.indexOf(m[2]);h+='<br><span class="badge '+(per(m[2])?'bp':'bd')+'">'+m[2]+' · '+(p>=0?POS[p]:'?')+'</span>'+(p>=0&&VIS[m[2]]?'<span class="why">'+esc(VIS[m[2]][p])+'</span>':'')}
  return h+'</div>'}
 function chat(){const c=S.c,n=S.reveal?c.msgs.length:S.i,others=[...new Set(c.msgs.map(m=>m[0]).filter(w=>w!==c.name&&w!=='—'))];
  let h='<div class="top"><button class="link" data-a="home">← Accueil</button><span>'+S.entry.b+'</span></div>';
- h+='<div class="phone"><div class="ph"><div class="av">'+esc(c.name[0])+'</div><div><b>'+esc(c.title)+'</b><span>'+esc([c.name,...others].join(', '))+'</span></div></div><div class="msgs" id="msgs">'+c.msgs.slice(0,n).map(m=>bubble(m,c,S.reveal)).join('');
+ h+='<div class="phone"><div class="ph"><div class="av">'+(S.mode==='who'?'?':esc(c.name[0]))+'</div><div><b>'+esc(c.title)+'</b><span>'+esc((S.mode==='who'?S.names:[c.name,...others]).join(', '))+'</span></div></div><div class="msgs" id="msgs">'+c.msgs.slice(0,n).map(m=>bubble(m,c,S.reveal)).join('');
  const done=n>=c.msgs.length;
- if(!done){const nx=c.msgs[n];if(nx[0]!=='—')h+='<div class="typing'+(nx[0]===c.name?'':' o')+'"><i></i><i></i><i></i></div>'}
+ if(!done){const nx=c.msgs[n];if(nx[0]!=='—')h+='<div class="typing'+(nx[0]===c.name&&S.mode!=='who'?'':' o')+'"><i></i><i></i><i></i></div>'}
  h+='</div>'+(!done?'<div class="tap">Touche pour accélérer</div>':'')+'</div>';
- if(done&&!S.reveal)h+=guess();
+ if(done&&!S.reveal)h+=S.mode==='who'?guessWho():guess();
  if(S.reveal)h+=result();
  return h}
+function guessWho(){const c=S.c,found=S.tries.includes(c.name);return '<h2>Qui est l’'+c.type+' ?</h2>'+(S.fb||'')+'<div class="grid">'+S.names.map(n=>'<button class="t'+(S.tries.includes(n)?(n===c.name?' yes':' no'):'')+'" data-a="guesswho" data-v="'+esc(n)+'"'+(S.tries.includes(n)||found?' disabled':'')+'>'+esc(n)+'</button>').join('')+'</div>'+(S.tries.length&&!found?'<button class="btn sec" data-a="reveal">Voir la réponse</button>':'')+(found?'<button class="btn" data-a="reveal">Voir les fonctions dans la conversation</button>':'')}
 function cands(){return TYPES.filter(S.entry.f)}
 function guess(){const found=S.tries.includes(S.c.type);return '<h2>Quel est le type de '+esc(S.c.name)+' ?</h2>'+(S.fb?S.fb:'')+'<div class="types">'+cands().map(t=>'<button class="t'+(S.tries.includes(t)?(t===S.c.type?' yes':' no'):'')+'" data-a="guess" data-v="'+t+'"'+(S.tries.includes(t)||found?' disabled':'')+'>'+t+'</button>').join('')+'</div>'+(S.tries.length&&!found?'<button class="btn sec" data-a="reveal">Voir la réponse</button>':'')+(found?'<button class="btn" data-a="reveal">Voir les fonctions dans la conversation</button>':'')}
 function stk(t){return '<div class="stack">'+stack(t).map((f,i)=>'<span class="'+(per(f)?'bp':'bd')+'">'+(i+1)+' '+f+' · '+POS[i]+'</span>').join('')+'</div>'}
@@ -309,7 +310,7 @@ function feedback(g,t,name){const a=stack(g),b=stack(t);const same=a.filter(f=>b
  if(a[0]===b[0])return['warm','Bon moteur !',a[0]+' est bien au volant. Mais son copilote n’est pas '+a[1]+'. Regarde quelle autre fonction revient souvent.'];
  if(same.length>=2)return['warm','Tu chauffes.','Vous avez '+same.length+' fonctions en commun ('+same.join(', ')+'), mais l’ordre change tout. Quelle fonction revient le plus dans ses messages ?'];
  return['','Pas cette fois.','Relis ses messages : ceux qui reviennent le plus trahissent sa fonction dominante.']}
-function result(){const c=S.c;return '<div class="card good"><b>'+esc(c.name)+' est '+c.type+'</b>'+stk(c.type)+'<p class="small">Dans la conversation, chaque message de '+esc(c.name)+' porte maintenant sa fonction et sa place.</p></div><button class="btn" data-a="again">Une autre conversation ('+S.entry.b+')</button><button class="btn sec" data-a="home">Changer de porte</button>'}
+function result(){const c=S.c;return '<div class="card good"><b>'+esc(c.name)+' est '+c.type+'</b>'+stk(c.type)+'<p class="small">Dans la conversation, chaque message de '+esc(c.name)+' porte maintenant sa fonction et sa place.</p></div>'+(S.mode==='who'?'':'<button class="btn" data-a="again">Une autre conversation ('+S.entry.b+')</button>')+'<button class="btn sec" data-a="home">Changer de porte</button>'}
 function go(){clearTimeout(timer);app.innerHTML=S.v==='home'?home():chat();if(S.v==='chat'&&!S.reveal&&S.i<S.c.msgs.length){const nx=S.c.msgs[S.i];timer=setTimeout(step,nx[0]==='—'?700:Math.min(2600,700+nx[1].length*22))}
  const ms=document.getElementById('msgs');if(ms&&S.v==='chat'&&!S.reveal&&S.i<=S.c.msgs.length&&S.i>0){const last=ms.lastElementChild;if(last)last.scrollIntoView({block:'end',behavior:'smooth'})}}
 function step(){if(S.v!=='chat'||S.reveal)return;S.i=Math.min(S.c.msgs.length,S.i+1);go();if(S.i>=S.c.msgs.length)setTimeout(()=>{const g=document.querySelector('h2');if(g)g.scrollIntoView({behavior:'smooth',block:'start'})},300)}
@@ -320,6 +321,8 @@ app.addEventListener('click',e=>{const el=e.target.closest('[data-a]');
  else if(a==='home'){S={v:'home'};go();scrollTo(0,0)}
  else if(a==='again'){pick(S.entry);scrollTo(0,0)}
  else if(a==='guess'){const g=el.dataset.v;if(!S.tries.length){LS.n++;if(g===S.c.type)LS.ok++;if(!LS.seen.includes(S.c.id))LS.seen.push(S.c.id);save()}S.tries.push(g);const [cls,t,x]=feedback(g,S.c.type,S.c.name);S.fb='<div class="card '+cls+'"><b>'+t+'</b>'+(x?'<p class="small" style="margin:4px 0 0">'+x+'</p>':'')+'</div>';go()}
+ else if(a==='who'){const ty=el.dataset.v,pool=CONVS.filter(c=>c.type===ty);const c=pool[Math.floor(Math.random()*pool.length)];const names=[...new Set(c.msgs.map(m=>m[0]).filter(w=>w!=='—'))].sort(()=>Math.random()-.5);S={v:'chat',mode:'who',entry:{b:'Qui est l’'+ty+' ?',f:t=>t===ty},c,i:0,tries:[],names,reveal:false};go();scrollTo(0,0)}
+ else if(a==='guesswho'){const g=el.dataset.v,c=S.c;S.tries.push(g);const ok=g===c.name;const st=stack(c.type);S.fb='<div class="card '+(ok?'good':'')+'"><b>'+(ok?'Bravo, c’est bien '+esc(g)+' !':'Ce n’est pas '+esc(g)+'.')+'</b>'+(ok?'':'<p class="small" style="margin:4px 0 0">Indice : chez l’'+c.type+', c’est '+st[0]+' ('+FNAME[st[0]].toLowerCase()+') qui parle en premier. Qui l’exprime le plus ?</p>')+'</div>';go()}
  else if(a==='reveal'){S.reveal=true;go();scrollTo(0,0)}
 });
 go();
