@@ -459,7 +459,7 @@ const swPrior=(A,B)=>swAll(A,'y')&&swAll(B,'n')?[1,0]:swAll(B,'y')&&swAll(A,'n')
 function compute(){ const h=compute0(null); const b=axisDoubt(h); return b?Object.assign(compute0(b),{doubt:b}):h }
 const OPPF=f=>({S:'N',N:'S',F:'T',T:'F'})[f[0]]+(f[1]==='i'?'e':'i');
 const oIdx=id=>st.order.indexOf(id);
-function gripOrd(f1,f2){const c=st.cv;if(!c||c.v!==CVV||!T[c.t]||c.i<CVS.length)return {a:0,b:0,last:-1,ok:false};const d1=P[c.t][0],d2=P[c.t][1];if(!((d1===f1&&d2===f2)||(d1===f2&&d2===f1)))return {a:0,b:0,last:-1,ok:false};const r=cvScore(c);const sup=r.C,opp=r.A;const a=d1===f1?sup:opp,b=d1===f1?opp:sup;return {a,b,last:(c.at||0)-1,ok:true,ten:r.A>=3&&r.A-r.C>=2,dom:d1}}
+function gripOrd(f1,f2){const c=st.cv;if(!c||c.v!==CVV||!T[c.t]||c.i<CVS.length)return {a:0,b:0,last:-1,ok:false};const d1=P[c.t][0],d2=P[c.t][1];if(!((d1===f1&&d2===f2)||(d1===f2&&d2===f1)))return {a:0,b:0,last:-1,ok:false};const r=cvScore(c);const sup=r.C,opp=r.A;const a=d1===f1?sup:opp,b=d1===f1?opp:sup;/* fav : la fonction que la contre-validation place en tête, indépendante du sens dans lequel elle est enregistrée (cvInit peut l'inverser) */const fav=r.verdict==='tension'?d2:r.verdict==='ok'?d1:null;return {a,b,last:(c.at||0)-1,ok:true,fav}}
 function axisDoubt(h){
  if(!(h.step>=3&&h.f1&&h.f2))return null;const out={};
  [['P','x1','x3',h.f1,h.pm],['J','x2','x4',h.f2,h.jm]].forEach(([fam,x,y,f,m])=>{
@@ -493,8 +493,8 @@ function compute0(block){
    const mg=f=>{const fp=famOf(f[0])==='P'; return Math.abs((fp?sn:ft).va-(fp?sn:ft).vb)+Math.abs((fp?op:oj).va-(fp?op:oj).vb)};
    const g1=mg(f1), g2=mg(f2);
    ord=duel('ORD',ORDS,f1,f2,k=>k,pair,g1>g2+.5?PRIOR:0,g2>g1+.5?PRIOR:0);
-   { const gv=gripOrd(f1,f2), alt=gv.ok&&gv.ten, sA=alt&&gv.dom!==f1, sB=alt&&gv.dom!==f2;
-     if(ord.win&&ord.win!=='tie'&&((ord.win===f1&&sB)||(ord.win===f2&&sA))){ const side=sB?f2:f1;
+   { const gv=gripOrd(f1,f2), fav=gv.ok?gv.fav:null;
+     if(ord.win&&ord.win!=='tie'&&fav&&ord.win!==fav){ const side=fav;
        ord=duel('ORD',ORDS,f1,f2,k=>k,pair,(g1>g2+.5?PRIOR:0)+(side===f1?CVW:0),(g2>g1+.5?PRIOR:0)+(side===f2?CVW:0));
        const after=ORDS.filter(id=>st.ans[id]&&pairHas(st.ans[id],pair)&&oIdx(id)>gv.last).length;
        ord.reo={side,after}; if(after<2&&ord.left.length) ord.win=null; } }
