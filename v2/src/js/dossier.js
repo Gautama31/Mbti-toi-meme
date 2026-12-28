@@ -195,7 +195,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  ln('#### Niveau débutant'+DO(D1&&D1.le));ln('');
  if(!D1||!Object.keys(D1.rep||{}).length&&!(D1.parties||[]).length)ln('_Pas joué._');
  else{if((D1.parties||[]).length)ln('Parties terminées : '+D1.parties.map(x=>x.ok+' sur '+x.sur+' du premier coup ('+x.le+')').join(' ; ')+'.');
-  const o=[];R.debutant.forEach(m=>m.items.forEach((x,k)=>{const v=(D1.rep||{})[m.id+k];if(v!=null)o.push('- '+quest(m,x,k,false)+' → '+dit(false,x,v)+(v===x.a?' (juste)':' (attendu : '+dit(false,x,x.a)+')'))}));if(o.length){ln('');ln('Dernière partie, '+o.length+' réponse(s) :');ln('');all(o)}}
+  const o=[];R.debutant.forEach(m=>m.items.forEach((x,k)=>{const v=(D1.rep||{})[m.id+k];if(v!=null)o.push('- '+quest(m,x,k,false)+' → '+dit(false,x,v)+(v===x.a?' (juste)':' (attendu : '+dit(false,x,x.a)+')')+((D1.conte||{})[m.id+k]?', réponse reprise du conte':''))}));if(o.length){ln('');ln('Dernière partie, '+o.length+' réponse(s) :');ln('');all(o)}}
  ln('');ln('#### Niveau intermédiaire : reconnaître la fonction'+DO(D2&&D2.le));ln('');
  if(!D2||!Object.keys(D2.essais||{}).length&&!(D2.parties||[]).length)ln('_Pas joué._');
  else{if((D2.parties||[]).length)ln('Parties terminées : '+D2.parties.map(x=>x.ok+' sur '+x.sur+' du premier coup ('+x.le+')').join(' ; ')+'.');

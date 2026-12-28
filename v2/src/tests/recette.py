@@ -8,6 +8,7 @@ class H(http.server.SimpleHTTPRequestHandler):
     def log_message(s,*a): pass
 srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(H,directory=str(RACINE))); threading.Thread(target=srv.serve_forever,daemon=True).start()
 U=f'http://127.0.0.1:{srv.server_port}'; L='/v2/comprendre/laboratoire/'; ko=[]; n=0
+norm=lambda s:s.replace('\u00a0',' ')
 def ok(nom,c):
     global n; n+=1
     if not c: ko.append(nom); print('ÉCHEC',nom)
@@ -132,6 +133,23 @@ with sync_playwright() as p:
     g.goto(U+CT+'huit-fonctions/'); m=g.locator('.mini').first; ok('nom caché avant',not m.locator('.revf').first.is_visible()); m.locator('[data-v=Se]').click(); ok('révélation Se et Si',m.locator('.revf').count()==2 and all(z.is_visible() for z in m.locator('.revf').all()) and 'Sensation extravertie' in m.locator('.juste').inner_text() and 'correspond à la Sensation extravertie (Se)' in m.inner_text())
     if CAP: m.screenshot(path=str(CAP/'rev.png'))
     g.evaluate('localStorage.clear()')
+    # Conte et jeu débutant partagent 16 questions : une réponse donnée d'un côté se voit de l'autre
+    D='/v2/jouer/debutant/'; g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=c]'); g.click('.mini >> nth=0 >> [data-v=r]'); g.click('.mini >> nth=1 >> [data-v=c]'); ok('pas de mention à tort',not g.is_visible('.deja >> nth=0'))
+    g.goto(U+D); ok('conte annoncé','Tu as déjà répondu à 2 de ces questions' in g.inner_text('#partie') and 'il t’en reste 28' in g.inner_text('#partie') and '2 sur 6 déjà faites' in g.inner_text('#partie'))
+    if CAP: g.screenshot(path=str(CAP/'l0.png'),full_page=True)
+    g.click('[data-a=suivre]'); vu9=0
+    for k in range(28):
+        t9=norm(g.inner_text('blockquote')) if g.locator('blockquote').count() else ''; ok('question du conte non reposée','lumière est douce' not in t9 and 'cette table' not in t9)
+        if k==0:
+            ok('compte du conte','Tes 2 réponses du conte sont déjà comptées' in g.inner_text('.avance'))
+            if CAP: g.screenshot(path=str(CAP/'l1.png'))
+        i9=next(x for x in it if (x.get('t') or x['q']) in (t9 or norm(g.inner_text('#q')))); g.click(f".choixr[data-v={i9['a']}]"); g.click('#suite')
+    ok('score avec le conte','29 sur 30' in g.inner_text('#partie') and 'Avec tes 2 réponses du conte' in g.inner_text('#partie'))
+    g.goto(U+CT+'familles/'); ok('jeu visible dans le conte',[d.is_visible() for d in g.locator('.deja').all()]==[False,False,True,True] and g.locator('.mini .juste').count()==4)
+    if CAP: g.screenshot(path=str(CAP/'l2.png'),full_page=True)
+    g.click('#rz'); ok('effacer dans le conte',g.locator('.mini .juste').count()==0 and not g.locator('.deja >> nth=2').is_visible())
+    g.goto(U+D); g.click('[data-a=neuf]'); ok('tout refaire','1 / 30' in g.inner_text('.avance')); g.evaluate('localStorage.clear()')
+    g.goto(U+D); g.click('[data-a=neuf]'); g.click('.choixr[data-v=r]'); g.click('#suite'); g.goto(U+CT+'familles/'); ok('partie en cours visible',g.locator('.deja').first.is_visible()); g.evaluate('localStorage.clear()')
     # Intermédiaire : 32 scènes, indices, pauses
     Z=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']; sol={x['t']:x['f'] for x in Z['intermediaire']}; norm=lambda s:s.replace('\u00a0',' ')
     g.goto(U+'/v2/jouer/intermediaire/'); g.click('[data-a=neuf]'); opp={'S':'F','N':'T','F':'S','T':'N'}
@@ -191,7 +209,7 @@ with sync_playwright() as p:
     g.click('[data-a=jouer]'); g.click('[data-a=chip][data-v=dep]'); g.fill('#txt','Selon la fatigue | et le <lieu>'); g.click('[data-a=valid]'); g.click('[data-a=chip][data-v=none]'); g.click('[data-a=valid]'); g.click('[data-a=chip][data-v=free]'); g.fill('#txt','Mes mots à moi'); g.click('[data-a=valid]')
     ok('INFJ dossier',jouer('INFJ')); g.goto(U+DE+'contre-validation/')
     for k in range(6): g.click('.choixr[data-v=C]' if k%3 else '.chip[data-v=dep]')
-    g.goto(U+CT); g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=c]'); g.goto(U+'/v2/jouer/debutant/'); g.click('[data-a=neuf]'); g.click('.choixr[data-v=c]'); g.click('#suite'); g.click('.choixr[data-v=c]')
+    g.goto(U+CT); g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=c]'); g.goto(U+'/v2/jouer/debutant/'); g.click('[data-a=neuf]'); ok('rappel du conte','déjà vu cette question dans le conte' in g.inner_text('.avance')); g.click('.choixr[data-v=c]'); g.click('#suite'); g.click('.choixr[data-v=c]')
     g.goto(U+'/v2/jouer/intermediaire/'); g.click('[data-a=neuf]'); fi=sol[norm(g.inner_text('blockquote'))]; g.click(f"[data-a=rep][data-v={fi[0]+('i' if fi[1]=='e' else 'e')}]"); g.click(f'[data-a=rep][data-v={fi}]')
     g.goto(U+'/v2/jouer/confirme/'); g.click('[data-a=porte][data-v="1"]'); g.click('[data-a=tout]'); co=CO[norm(g.inner_text('.telh b'))]; g.click(f"[data-a=type][data-v={[t for t in('INFJ','INFP') if t!=co['type']][0]}]"); g.click(f"[data-a=type][data-v={co['type']}]")
     g.goto(U+L+'?type=ESTP'); g.click('[data-a=mode][data-v=type]'); g.click('.grille [data-v=ISFP]'); g.goto(U+DE+'portrait/'); g.click('[data-c=ouvrir]'); g.click('[data-c=prendre][data-v=INFP]')

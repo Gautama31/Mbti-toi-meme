@@ -157,7 +157,7 @@ def mini(man, i, x):
     e, n = [next(k for k in FN if k[0]==x['outil'] and k[1]==a) for a in 'ei'] if huit else ('','')
     exp = f'{FN[e]["nom"]} ({e}) : regarde ce qui se présente dehors. {FN[n]["nom"]} ({n}) : s’appuie sur des repères intérieurs.' if huit else x['x']
     b = ''.join(f'<button class="choixr {fam2(k)}" data-v="{k}" aria-pressed="false">'+(f'{titref(k)}<span>{typo(FN[k]["definition"])}</span>' if huit else f'<b>{CH[k][0]}</b><span>{typo(CH[k][1])}</span>')+'</button>' for k in x['o'])
-    return f'<div class="mini card" data-q="{man}{i}" data-r="{x["a"]}" data-x="{E(signer(exp))}"><p class="dit">'+(signer(typo(CO['questions_huit'][i])) if huit else '«\u00a0'+typo(x['t'])+'\u00a0»')+f'</p><div class="{"rep" if huit else "rep duo"}">{b}</div><p class="fb" role="status" hidden></p></div>'
+    return f'<div class="mini card" data-q="{man}{i}" data-r="{x["a"]}" data-x="{E(signer(exp))}"><p class="deja" hidden>Tu y as déjà répondu dans le jeu débutant</p><p class="dit">'+(signer(typo(CO['questions_huit'][i])) if huit else '«\u00a0'+typo(x['t'])+'\u00a0»')+f'</p><div class="{"rep" if huit else "rep duo"}">{b}</div><p class="fb" role="status" hidden></p></div>'
 minis = lambda *ms: ''.join(mini(m,i,x) for m in ms for i,x in MAN[m])
 rz = '<button class="link" id="rz">Effacer mes réponses de ce chapitre</button>'
 st = lambda t: f'<p class="story">{t}</p>'

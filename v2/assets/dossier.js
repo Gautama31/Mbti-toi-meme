@@ -1,7 +1,7 @@
 // Dossier pour une IA : repris de la V1 (sections 0 à 11), complété avec tout le parcours V2 (8.4 à 8.6, 10.8).
-import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=efd22583dc';
-import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=efd22583dc';
-import {NOMS} from './noms.js?v=efd22583dc';
+import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=36c0a0db8a';
+import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=36c0a0db8a';
+import {NOMS} from './noms.js?v=36c0a0db8a';
 const PILES=Object.fromEntries(TYPES.map(t=>[t,pile(t)]));
 const DOSV={format:'3.1',referentiel:'1.2',questionnaire:'1.3',moteur:'1.1'};
 const ORIG={choisi:'choisi par la personne',test:'proposé par le test',v1:'repris de son résultat sur la V1 du site'};
@@ -195,7 +195,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  ln('#### Niveau débutant'+DO(D1&&D1.le));ln('');
  if(!D1||!Object.keys(D1.rep||{}).length&&!(D1.parties||[]).length)ln('_Pas joué._');
  else{if((D1.parties||[]).length)ln('Parties terminées : '+D1.parties.map(x=>x.ok+' sur '+x.sur+' du premier coup ('+x.le+')').join(' ; ')+'.');
-  const o=[];R.debutant.forEach(m=>m.items.forEach((x,k)=>{const v=(D1.rep||{})[m.id+k];if(v!=null)o.push('- '+quest(m,x,k,false)+' → '+dit(false,x,v)+(v===x.a?' (juste)':' (attendu : '+dit(false,x,x.a)+')'))}));if(o.length){ln('');ln('Dernière partie, '+o.length+' réponse(s) :');ln('');all(o)}}
+  const o=[];R.debutant.forEach(m=>m.items.forEach((x,k)=>{const v=(D1.rep||{})[m.id+k];if(v!=null)o.push('- '+quest(m,x,k,false)+' → '+dit(false,x,v)+(v===x.a?' (juste)':' (attendu : '+dit(false,x,x.a)+')')+((D1.conte||{})[m.id+k]?', réponse reprise du conte':''))}));if(o.length){ln('');ln('Dernière partie, '+o.length+' réponse(s) :');ln('');all(o)}}
  ln('');ln('#### Niveau intermédiaire : reconnaître la fonction'+DO(D2&&D2.le));ln('');
  if(!D2||!Object.keys(D2.essais||{}).length&&!(D2.parties||[]).length)ln('_Pas joué._');
  else{if((D2.parties||[]).length)ln('Parties terminées : '+D2.parties.map(x=>x.ok+' sur '+x.sur+' du premier coup ('+x.le+')').join(' ; ')+'.');
