@@ -47,9 +47,24 @@ with sync_playwright() as p:
     g.goto(U+'/v2/'); ok('reprise',g.is_visible('#reprise') and 'INTJ' in g.inner_text('#reprise'))
     g.goto(U+'/v2/mon-voyage/'); ok('voyage',('INTJ' in g.inner_text('#mon-voyage')) and '16 / 16' in g.inner_text('#mon-voyage'))
     g.click('[data-a=effacer]');g.click('[data-a=effacer]'); ok('effacé',g.evaluate("localStorage.getItem('mtm-v2-voyage')") is None)
+    # Jeu débutant : 16 questions, une erreur volontaire, reprise, révision
+    J=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']['debutant']; it=[x for m in J['manches'] for x in m['items']]; D='/v2/jouer/debutant/'
+    g.goto(U+'/v2/jouer/'); ok('4 niveaux',g.locator('.niveaux li').count()==4 and g.locator('.niveaux a').count()==1); g.click('.niveaux a'); g.click('[data-a=neuf]')
+    for k,x in enumerate(it):
+        ok(f'question {k+1}',g.locator('.contexte').count()==1 and g.locator('.choixr').count()==2 and f'{k+1} / 16' in g.inner_text('.avance'))
+        if CAP and k in(0,6,8,12): g.screenshot(path=str(CAP/f'q{k}.png'))
+        v=x['a'] if k!=5 else [o for o in x['o'] if o!=x['a']][0]
+        g.click(f'.choixr[data-v={v}]'); ok(f'retour {k+1}',('Oui' if k!=5 else 'Pas tout') in g.inner_text('.retour') and g.locator('.choixr.juste').get_attribute('data-v')==x['a'])
+        if CAP and k in(5,12): g.screenshot(path=str(CAP/f'r{k}.png'))
+        if k==8: g.reload(); ok('reprise du jeu','9 / 16' in g.inner_text('.avance') and g.is_visible('.retour'))
+        ok(f'largeur {k+1}',g.evaluate('document.documentElement.scrollWidth<=innerWidth')); g.click('#suite')
+    ok('score','15 sur 16' in g.inner_text('#partie'))
+    if CAP: g.screenshot(path=str(CAP/'fin.png'),full_page=True)
+    g.click('[data-a=erreurs]'); ok('révision','1 / 1' in g.inner_text('.avance')); g.click(f".choixr[data-v={it[5]['a']}]"); g.click('#suite'); ok('fin révision','1 sur 1' in g.inner_text('#partie'))
+    g.goto(U+'/v2/mon-voyage/'); ok('score au voyage','15 / 16' in g.inner_text('#mon-voyage'))
     # Isolation : la clé V1 est lue sur demande et reste identique
     g.evaluate("v=>localStorage.setItem('mbti-toi-meme-v1',v)",V1); g.goto(U+L); ok('V1 proposée, pas imposée',T()=='ENFP'); g.click('[data-a=v1]'); g.goto(U+L); ok('résultat V1 repris',T()=='INFJ')
-    ok('clé V1 intacte',g.evaluate("localStorage.getItem('mbti-toi-meme-v1')")==V1); ok('clés',set(g.evaluate('Object.keys(localStorage)'))=={'mbti-toi-meme-v1','mtm-v2-voyage'})
+    ok('clé V1 intacte',g.evaluate("localStorage.getItem('mbti-toi-meme-v1')")==V1); ok('clés',set(g.evaluate('Object.keys(localStorage)'))<={'mbti-toi-meme-v1','mtm-v2-voyage','mtm-v2-jeux'})
     ok('pas de service worker',g.evaluate("async()=>(await navigator.serviceWorker.getRegistrations()).length")==0)
     g.click('[data-a=etat][data-v=ombre]'); ok('apprivoiser','La première à rencontrer ici, c’est Ne. Elle est au premier plan chez ENFP et ENTP' in ' '.join(g.inner_text('#reactions').split()))
     g.evaluate("document.querySelector('.clin').scrollIntoView({block:'center'})"); g.wait_for_timeout(200); y=g.locator('.colle').bounding_box()['y']; ok('boutons toujours visibles',-1<=y<=2)

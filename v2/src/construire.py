@@ -75,6 +75,7 @@ i_fct = ('Les 8 fonctions','Leur définition, une par une.',FCT)
 i_types = ('Les 16 types','Choisis un type et ouvre-le au laboratoire.',LABO+'?par=type')
 i_test = ('Trouver mon type','Le labyrinthe : des scènes de la vie, une par écran.',None)
 i_sms = ('Devine le type','Des conversations SMS drôles et caricaturales.',None)
+i_deb = ('Jeu débutant : les outils du voyageur','16 questions pour poser les bases.','jouer/debutant/')
 i_scenes = ('Reconnais la fonction','32 petites scènes de tous les jours.',None)
 
 page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tete('road',
@@ -86,19 +87,29 @@ page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tet
 page('voyage/','Le voyage · MBTI Toi-même V2','Un parcours conseillé en cinq étapes.', tete('inn',
  '<h1>Le voyage en cinq étapes</h1><p class="lead">Un chemin conseillé, jamais obligatoire. Tu peux sauter une étape, revenir en arrière ou t’arrêter où tu veux.</p>')+'<ol class="etapes">'+
  ''.join(f'<li><h2><span>{i}.</span> {t}</h2><p>{d}</p>{liste(l)}</li>' for i,(t,d,l) in enumerate([
-  ('Les fondations','Recueillir et décider, puis se tourner vers la route ou vers la maison.',[i_conte]),
+  ('Les fondations','Recueillir et décider, puis se tourner vers la route ou vers la maison.',[i_deb,i_conte]),
   ('Les huit outils','Reconnaître chaque fonction dans la vie de tous les jours.',[i_fct,i_scenes]),
   ('La dynamique','Voir ce que la place change : héros, parent, enfant, inférieure.',[i_labo]),
   ('Les seize types','Construire les piles, puis comparer les types voisins.',[i_types,i_sms]),
   ('L’évolution','L’équilibre, l’excès, le stress et l’ombre.',[('Voir un type réagir','Au naturel, en excès, sous stress, et dans son ombre.',LABO)])],1))+'</ol>')
+NIV = [('Débutant','Les outils du voyageur','Les jeux du conte à la suite. Deux choix à chaque question, toujours expliqués.','jouer/debutant/'),
+ ('Intermédiaire','Reconnais la fonction','32 petites scènes de tous les jours. À toi de trouver laquelle des 8 fonctions est à l’œuvre.',None),
+ ('Confirmé','Devine le type','Des conversations SMS drôles et caricaturales. À toi de démasquer le type du personnage.',None),
+ ('Expert','Les échanges nuancés','Des personnages plus mûrs, des indices ambigus, et parfois plusieurs réponses défendables.',None)]
+def niveaux():
+    o = ''
+    for i,(n,t,d,l) in enumerate(NIV,1):
+        dedans = f'<span class="niv">Niveau {i} · {n}</span><b>{t}</b><span class="d">{d}</span>'
+        o += f'<li class="ouvert"><a href="{B}{l}">{dedans}<span class="cta">Commencer ici</span></a></li>' if l else f'<li><div>{dedans}<em>En préparation</em></div></li>'
+    return '<ol class="niveaux">'+o+'</ol>'
 def univers(k, img, intro, items):
     n = dict((u[0],u[1]) for u in UNIVERS)[k]
     page(k+'/', f'{n} · MBTI Toi-même V2', intro, tete(img,f'<h1>{n}</h1><p class="lead">{intro}</p>')+liste(items), k)
-univers('jouer','inn','Le meilleur moyen de sentir les fonctions, c’est de les voir vivre.',[i_sms,i_scenes,('Les mini-jeux du conte','Recueillir ou décider, route ou maison.',None)])
+page('jouer/','Jouer · MBTI Toi-même V2','Quatre niveaux, du débutant à l’expert.',tete('inn','<h1>Jouer</h1><p class="lead">Quatre niveaux, chacun s’appuie sur le précédent. Si tu débutes, commence par le premier.</p>')+niveaux(),'jouer')
 univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_labo,i_fct,i_types,i_conte,('Les fondamentaux','Perception, jugement, et ce que ces mots veulent dire.',None),('Les 8 positions','Du héros au démon.',None),('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.',None)])
 univers('se-decouvrir','eight','Une hypothèse à explorer, pas une case. C’est toi qui tranches.',[i_test,('Mon portrait','Ton hypothèse en détail, section par section.',None),('La contre-validation','Mettre ton type à l’épreuve.',None),('J’ai déjà un type en tête','Indique-le au laboratoire, il s’ouvrira dessus.',LABO+'?par=type')])
 univers('se-developper','dawn','Des pistes de réflexion, jamais des consignes.',[('Quand la lumière en fait trop, le stress, l’ombre','Observe-les type par type au laboratoire.',LABO),('Mes ressources naturelles','Ce qui te vient sans effort.',None),('Apprivoiser les fonctions qui coûtent','Des pistes pour avancer à ton rythme.',None)])
-page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}"></div>','mon-voyage')
+page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jouer/debutant/"></div>','mon-voyage')
 fam = lambda f: 'p' if f[0] in 'SN' else 'j'
 def fiche(f):
     x = R['fonctions'][f]
@@ -108,6 +119,10 @@ page(FCT,'Les 8 fonctions · MBTI Toi-même V2','Quatre modes, deux attitudes : 
 js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',',':')).replace('</','<\\/')
 page(LABO,'Le laboratoire · MBTI Toi-même V2','Construis un type et observe comment il réagit.','<h1>Le laboratoire</h1><p class="lead">Assemble deux fonctions ou choisis un type : le reste de la pile en découle.</p><div id="labo"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
  f'<script type="application/json" id="referentiel">{js({k:R[k] for k in ("fonctions","positions","types","apprivoiser")})}</script><script type="application/json" id="signes">{js(SIG)}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
+
+jeu = dict(R['jeux']['debutant'], definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jouer/'})
+page('jouer/debutant/','Jeu débutant · MBTI Toi-même V2','Les bases des fonctions cognitives en 16 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'
+ f'<script type="application/json" id="jeu">{js(jeu)}</script>','jouer',[('Jouer','jouer/')],['debutant.js'])
 
 A = V2/'assets'; A.mkdir(exist_ok=True)
 (A/'style.css').write_text((SRC/'css/style.css').read_text('utf-8'),'utf-8')

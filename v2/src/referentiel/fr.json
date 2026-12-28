@@ -658,5 +658,234 @@
   "regarde": "Observe les moments où leur manière de faire tombe juste.",
   "apres": "Une fois travaillée, elle devient une vraie fonction",
   "clin": "Et si tu es là, en train de lire tout ça, tu as déjà commencé : tu prends du recul sur tes forces, tes faiblesses et les défauts de tes qualités 😉"
+ },
+ "jeux": {
+  "debutant": {
+   "choix": {
+    "r": [
+     "Il recueille",
+     "Perception : une information arrive, rien n’est décidé"
+    ],
+    "c": [
+     "Il choisit",
+     "Jugement : il s’appuie sur quelque chose pour trancher"
+    ],
+    "S": [
+     "S · Sensation",
+     "Ce qui est là : les faits, les détails, ce qu’on touche"
+    ],
+    "N": [
+     "N · iNtuition",
+     "Ce qu’on ne voit pas encore : les liens, le sens, ce qui pourrait être"
+    ],
+    "F": [
+     "F · Feeling",
+     "Ce qui compte : les valeurs, ce que ça fait aux gens"
+    ],
+    "T": [
+     "T · Thinking",
+     "Des critères : la cohérence, les causes et les effets"
+    ],
+    "e": [
+     "Vers la route",
+     "Extravertie (e) : ce qui se présente, ce qui se vérifie dehors"
+    ],
+    "i": [
+     "Vers la maison",
+     "Introvertie (i) : ses repères, ses impressions, ses critères"
+    ]
+   },
+   "manches": [
+    {
+     "id": "gestes",
+     "nom": "Recueillir ou choisir",
+     "contexte": "Un voyageur entre dans une auberge. Sans y penser, il fait deux gestes : il recueille ce qui se présente, puis il choisit.",
+     "question": "Que fait-il ici ?",
+     "items": [
+      {
+       "t": "La lumière est douce près de la fenêtre.",
+       "o": [
+        "r",
+        "c"
+       ],
+       "a": "r",
+       "x": "Une information arrive, rien n’est encore décidé. C’est de la perception."
+      },
+      {
+       "t": "Je prends cette table : on y sera tranquilles.",
+       "o": [
+        "c",
+        "r"
+       ],
+       "a": "c",
+       "x": "Il s’appuie sur quelque chose pour trancher. C’est du jugement."
+      },
+      {
+       "t": "Je commande la soupe, c’est plus raisonnable ce soir.",
+       "o": [
+        "r",
+        "c"
+       ],
+       "a": "c",
+       "x": "Il pèse, puis il tranche. C’est du jugement."
+      },
+      {
+       "t": "Cette salle me rappelle l’auberge de mon village.",
+       "o": [
+        "r",
+        "c"
+       ],
+       "a": "r",
+       "x": "Un souvenir lui revient, il ne décide de rien. C’est de la perception."
+      }
+     ]
+    },
+    {
+     "id": "lanternes",
+     "nom": "Les deux lanternes",
+     "contexte": "On est dans la perception : le voyageur recueille. Pour ça, il a deux lanternes, qui n’éclairent pas la même chose.",
+     "question": "Quelle lanterne utilise-t-il ?",
+     "items": [
+      {
+       "t": "Le plancher grince près du comptoir, et la nappe a une tache de vin.",
+       "o": [
+        "N",
+        "S"
+       ],
+       "a": "S",
+       "x": "C’est un fait concret, perçu par les sens : Sensation."
+      },
+      {
+       "t": "Cette auberge a dû être un relais de poste, autrefois.",
+       "o": [
+        "S",
+        "N"
+       ],
+       "a": "N",
+       "x": "C’est un lien, une hypothèse sur ce qu’on ne voit pas : iNtuition."
+      }
+     ]
+    },
+    {
+     "id": "balances",
+     "nom": "Les deux balances",
+     "contexte": "On est dans le jugement : le voyageur choisit. Pour ça, il a deux balances, qui ne pèsent pas la même chose.",
+     "note": "Le Feeling, ce n’est pas « avoir des émotions ». Le Thinking, ce n’est pas « ne pas en avoir ».",
+     "question": "Quelle balance utilise-t-il ?",
+     "items": [
+      {
+       "t": "Je laisse la place près du feu à l’aubergiste épuisé : c’est juste.",
+       "o": [
+        "F",
+        "T"
+       ],
+       "a": "F",
+       "x": "Il pèse ce qui compte pour les gens : Feeling."
+      },
+      {
+       "t": "Je prends la chambre à la semaine : c’est moins cher au total.",
+       "o": [
+        "T",
+        "F"
+       ],
+       "a": "T",
+       "x": "Il applique un critère logique : Thinking."
+      }
+     ]
+    },
+    {
+     "id": "attitudes",
+     "nom": "La route ou la maison",
+     "contexte": "Chaque outil peut se tourner vers la route, au dehors, ou vers la maison intérieure.",
+     "note": "Rien à voir avec le fait d’être timide ou sociable.",
+     "question": "Vers où cet outil se tourne-t-il ?",
+     "items": [
+      {
+       "t": "Ce feu lui rappelle les veillées chez sa grand-mère.",
+       "outil": "S",
+       "o": [
+        "e",
+        "i"
+       ],
+       "a": "i",
+       "x": "La Sensation puise ici dans ses repères intérieurs. On l’appelle Si."
+      },
+      {
+       "t": "Il savoure la chaleur du feu qui crépite, là, maintenant.",
+       "outil": "S",
+       "o": [
+        "e",
+        "i"
+       ],
+       "a": "e",
+       "x": "La Sensation se tourne ici vers ce qui se présente. On l’appelle Se."
+      },
+      {
+       "t": "Il propose un jeu à la tablée pour détendre l’atmosphère.",
+       "outil": "F",
+       "o": [
+        "e",
+        "i"
+       ],
+       "a": "e",
+       "x": "Le Feeling se tourne ici vers le groupe. On l’appelle Fe."
+      },
+      {
+       "t": "Il sait ce qui est juste pour lui, sans avoir besoin de le dire.",
+       "outil": "F",
+       "o": [
+        "e",
+        "i"
+       ],
+       "a": "i",
+       "x": "Le Feeling se règle ici sur ses valeurs intérieures. On l’appelle Fi."
+      }
+     ]
+    },
+    {
+     "id": "huit",
+     "nom": "Quatre outils, huit fonctions",
+     "contexte": "Quatre outils, chacun tourné vers la route ou vers la maison : ça fait huit fonctions. En voici deux, décrites côte à côte.",
+     "items": [
+      {
+       "outil": "S",
+       "q": "Laquelle est Se, tournée vers la route ?",
+       "o": [
+        "Si",
+        "Se"
+       ],
+       "a": "Se"
+      },
+      {
+       "outil": "N",
+       "q": "Laquelle est Ni, tournée vers la maison ?",
+       "o": [
+        "Ne",
+        "Ni"
+       ],
+       "a": "Ni"
+      },
+      {
+       "outil": "F",
+       "q": "Laquelle est Fe, tournée vers la route ?",
+       "o": [
+        "Fe",
+        "Fi"
+       ],
+       "a": "Fe"
+      },
+      {
+       "outil": "T",
+       "q": "Laquelle est Ti, tournée vers la maison ?",
+       "o": [
+        "Ti",
+        "Te"
+       ],
+       "a": "Ti"
+      }
+     ]
+    }
+   ]
+  }
  }
 }

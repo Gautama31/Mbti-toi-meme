@@ -8,7 +8,11 @@ export function lire(){
   return vide();
 }
 export function ecrire(maj){const o=Object.assign(lire(),maj);try{localStorage.setItem(CLE,JSON.stringify(o))}catch(e){}return o}
-export function effacer(){try{localStorage.removeItem(CLE)}catch(e){}}
+const JEUX='mtm-v2-jeux';
+const jeux=()=>{try{const o=JSON.parse(localStorage.getItem(JEUX)||'{}');return o&&typeof o==='object'?o:{}}catch(e){return {}}};
+export const lireJeu=n=>{const j=jeux()[n];return j&&typeof j==='object'?j:null};
+export function ecrireJeu(n,v){try{localStorage.setItem(JEUX,JSON.stringify(Object.assign(jeux(),{[n]:v})))}catch(e){}}
+export function effacer(){try{localStorage.removeItem(CLE);localStorage.removeItem(JEUX)}catch(e){}}
 /** Type trouvé sur la version actuelle du site, en lecture seule. Copié seulement si la personne le demande. */
 export function typeV1(){
   try{const o=JSON.parse(localStorage.getItem('mbti-toi-meme-v1')||'null');

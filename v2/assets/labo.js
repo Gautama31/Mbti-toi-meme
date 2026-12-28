@@ -1,6 +1,6 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=6ba37b09bc';
-import {lire,ecrire,typeV1} from './voyage.js?v=6ba37b09bc';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=daada94e57';
+import {lire,ecrire,typeV1} from './voyage.js?v=daada94e57';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
 const SIG=JSON.parse(document.getElementById('signes').textContent);
 const el=document.getElementById('labo');
