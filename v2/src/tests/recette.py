@@ -12,7 +12,7 @@ norm=lambda s:s.replace('\u00a0',' ')
 def ok(nom,c):
     global n; n+=1
     if not c: ko.append(nom); print('ÉCHEC',nom)
-PAGES=['/'+str(p.parent.relative_to(RACINE))+'/' for p in V2.rglob('index.html')]
+PAGES=['/'+str(p.parent.relative_to(RACINE))+'/' for p in V2.rglob('index.html') if 'http-equiv="refresh"' not in p.read_text('utf-8')]
 V1='{"v":"cc","rev":"INFJ","fin":null,"lang":"fr"}'
 with sync_playwright() as p:
     b=p.chromium.launch(); c=b.new_context(viewport={'width':390,'height':844}); g=c.new_page(); err=[]
@@ -31,6 +31,8 @@ with sync_playwright() as p:
             if CAP and w in(390,1280): g.screenshot(path=str(CAP/(u.strip('/').replace('/','_')+f'_{w}.png')),full_page=True)
         g.set_viewport_size({'width':390,'height':844})
     for l in liens: ok('lien '+l,l.startswith('/v2/') and (RACINE/l.strip('/')/'index.html').exists())
+    for z in('','debutant/','intermediaire/','confirme/'): g.goto(U+'/v2/jouer/'+z); g.wait_for_url(U+'/v2/jeu/'+z); ok('redirection '+z,g.locator('h1').count()==1)
+    ok('plus aucun lien vers jouer',not any('/jouer/' in l for l in liens))
     ok('Se développer désactivé',not any('se-developper' in l for l in liens) and not (V2/'se-developper').exists()); g.goto(U+'/v2/'); ok('quatre portes, quatre onglets',g.locator('.univers a').count()==4 and g.locator('.nav a').count()==4)
     T=lambda:g.inner_text('.eq strong')
     g.goto(U+L); ok('exemple par défaut',T()=='ENFP')
@@ -102,8 +104,8 @@ with sync_playwright() as p:
     g.evaluate('localStorage.clear()'); g.goto(U+DE+'test/'); g.click('[data-a=jouer]'); ok('type direct',jouer('ISTP') and ty()=='ISTP'); g.click('[data-a=raz]'); g.click('[data-a=raz]'); ok('recommencer garde le type',ty()=='ISTP' and g.locator('.niveaux').count()==1)
     g.evaluate('localStorage.clear()')
     # Jeu débutant : 30 questions, une erreur volontaire, reprise, révision
-    J=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']['debutant']; it=[x for m in J['manches'] for x in m['items']]; D='/v2/jouer/debutant/'
-    g.goto(U+'/v2/jouer/'); ok('4 niveaux',g.locator('.niveaux li').count()==4 and g.locator('.niveaux a').count()==3); g.click('.niveaux a >> nth=0'); g.click('[data-a=neuf]')
+    J=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']['debutant']; it=[x for m in J['manches'] for x in m['items']]; D='/v2/jeu/debutant/'
+    g.goto(U+'/v2/jeu/'); ok('4 niveaux',g.locator('.niveaux li').count()==4 and g.locator('.niveaux a').count()==3); g.click('.niveaux a >> nth=0'); g.click('[data-a=neuf]')
     for k,x in enumerate(it):
         ok(f'question {k+1}',g.locator('.contexte').count()==1 and g.locator('.choixr').count()==2 and f'{k+1} / 30' in g.inner_text('.avance'))
         if CAP and k in(0,6,8,29): g.screenshot(path=str(CAP/f'q{k}.png'))
@@ -135,15 +137,15 @@ with sync_playwright() as p:
     if CAP: m.screenshot(path=str(CAP/'rev.png'))
     g.evaluate('localStorage.clear()')
     # Avancement affiché sur les niveaux
-    AV=lambda:(g.goto(U+'/v2/jouer/'),[x.inner_text() for x in g.locator('.avc').all()],[x.inner_text() for x in g.locator('.bt').all()])[1:]
+    AV=lambda:(g.goto(U+'/v2/jeu/'),[x.inner_text() for x in g.locator('.avc').all()],[x.inner_text() for x in g.locator('.bt').all()])[1:]
     ok('avancement vide',AV()==(['0 / 30','0 / 32','0 / 16'],['Commencer ici','Jouer','Jouer']))
     g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=r]'); g.click('.mini >> nth=2 >> [data-v=c]'); ok('avancement avec le conte',AV()[0][0]=='2 / 30')
-    g.goto(U+'/v2/jouer/debutant/'); g.click('[data-a=suivre]'); g.click('.choixr >> nth=0'); ok('avancement en cours',AV()==(['3 / 30','0 / 32','0 / 16'],['Continuer','Jouer','Jouer']))
-    g.goto(U+'/v2/jouer/intermediaire/'); g.click('[data-a=neuf]'); g.click('[data-a=rep] >> nth=0'); g.goto(U+'/v2/jouer/confirme/'); g.click('[data-a=porte] >> nth=0'); g.click('[data-a=tout]'); g.click('[data-a=type] >> nth=0'); ok('avancement des trois',AV()==(['3 / 30','1 / 32','1 / 16'],['Continuer','Continuer','Continuer']))
+    g.goto(U+'/v2/jeu/debutant/'); g.click('[data-a=suivre]'); g.click('.choixr >> nth=0'); ok('avancement en cours',AV()==(['3 / 30','0 / 32','0 / 16'],['Continuer','Jouer','Jouer']))
+    g.goto(U+'/v2/jeu/intermediaire/'); g.click('[data-a=neuf]'); g.click('[data-a=rep] >> nth=0'); g.goto(U+'/v2/jeu/confirme/'); g.click('[data-a=porte] >> nth=0'); g.click('[data-a=tout]'); g.click('[data-a=type] >> nth=0'); ok('avancement des trois',AV()==(['3 / 30','1 / 32','1 / 16'],['Continuer','Continuer','Continuer']))
     if CAP: g.screenshot(path=str(CAP/'av.png'),full_page=True)
     g.evaluate('localStorage.clear()')
     # Conte et jeu débutant partagent 16 questions : une réponse donnée d'un côté se voit de l'autre
-    D='/v2/jouer/debutant/'; g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=c]'); g.click('.mini >> nth=0 >> [data-v=r]'); g.click('.mini >> nth=1 >> [data-v=c]'); ok('pas de mention à tort',not g.is_visible('.deja >> nth=0'))
+    D='/v2/jeu/debutant/'; g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=c]'); g.click('.mini >> nth=0 >> [data-v=r]'); g.click('.mini >> nth=1 >> [data-v=c]'); ok('pas de mention à tort',not g.is_visible('.deja >> nth=0'))
     g.goto(U+D); ok('conte annoncé','Tu as déjà répondu à 2 de ces questions' in g.inner_text('#partie') and 'il t’en reste 28' in g.inner_text('#partie') and '2 sur 6 déjà faites' in g.inner_text('#partie'))
     if CAP: g.screenshot(path=str(CAP/'l0.png'),full_page=True)
     g.click('[data-a=suivre]'); vu9=0
@@ -161,7 +163,7 @@ with sync_playwright() as p:
     g.goto(U+D); g.click('[data-a=neuf]'); g.click('.choixr[data-v=r]'); g.click('#suite'); g.goto(U+CT+'familles/'); ok('partie en cours visible',g.locator('.deja').first.is_visible()); g.evaluate('localStorage.clear()')
     # Intermédiaire : 32 scènes, indices, pauses
     Z=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']; sol={x['t']:x['f'] for x in Z['intermediaire']}; norm=lambda s:s.replace('\u00a0',' ')
-    g.goto(U+'/v2/jouer/intermediaire/'); g.click('[data-a=neuf]'); opp={'S':'F','N':'T','F':'S','T':'N'}
+    g.goto(U+'/v2/jeu/intermediaire/'); g.click('[data-a=neuf]'); opp={'S':'F','N':'T','F':'S','T':'N'}
     for k in range(32):
         f=sol[norm(g.inner_text('blockquote'))]; ok(f'largeur inter {k}',g.evaluate('document.documentElement.scrollWidth<=innerWidth'))
         if k in(0,3):
@@ -177,7 +179,7 @@ with sync_playwright() as p:
         if k in(7,15,23): ok('pause','terminée' in g.inner_text('#partie')); g.click('[data-a=reprendre]')
     ok('score inter','29 sur 32' in g.inner_text('#partie'))
     # Confirmé : toutes les conversations, indices, élisions, score, vitesse
-    g.goto(U+'/v2/jouer/confirme/'); CO={norm(c['title']):c for c in Z['confirme']['conversations']}; vus=set()
+    g.goto(U+'/v2/jeu/confirme/'); CO={norm(c['title']):c for c in Z['confirme']['conversations']}; vus=set()
     if CAP: g.screenshot(path=str(CAP/'s0.png'),full_page=True)
     g.click('[data-a=porte][data-v="0"]')
     for k in range(16):
@@ -218,9 +220,9 @@ with sync_playwright() as p:
     g.click('[data-a=jouer]'); g.click('[data-a=chip][data-v=dep]'); g.fill('#txt','Selon la fatigue | et le <lieu>'); g.click('[data-a=valid]'); g.click('[data-a=chip][data-v=none]'); g.click('[data-a=valid]'); g.click('[data-a=chip][data-v=free]'); g.fill('#txt','Mes mots à moi'); g.click('[data-a=valid]')
     ok('INFJ dossier',jouer('INFJ')); g.goto(U+DE+'contre-validation/')
     for k in range(6): g.click('.choixr[data-v=C]' if k%3 else '.chip[data-v=dep]')
-    g.goto(U+CT); g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=c]'); g.goto(U+'/v2/jouer/debutant/'); g.click('[data-a=neuf]'); ok('rappel du conte','déjà vu cette question dans le conte' in g.inner_text('.avance')); g.click('.choixr[data-v=c]'); g.click('#suite'); g.click('.choixr[data-v=c]')
-    g.goto(U+'/v2/jouer/intermediaire/'); g.click('[data-a=neuf]'); fi=sol[norm(g.inner_text('blockquote'))]; g.click(f"[data-a=rep][data-v={fi[0]+('i' if fi[1]=='e' else 'e')}]"); g.click(f'[data-a=rep][data-v={fi}]')
-    g.goto(U+'/v2/jouer/confirme/'); g.click('[data-a=porte][data-v="1"]'); g.click('[data-a=tout]'); co=CO[norm(g.inner_text('.telh b'))]; g.click(f"[data-a=type][data-v={[t for t in('INFJ','INFP') if t!=co['type']][0]}]"); g.click(f"[data-a=type][data-v={co['type']}]")
+    g.goto(U+CT); g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=c]'); g.goto(U+'/v2/jeu/debutant/'); g.click('[data-a=neuf]'); ok('rappel du conte','déjà vu cette question dans le conte' in g.inner_text('.avance')); g.click('.choixr[data-v=c]'); g.click('#suite'); g.click('.choixr[data-v=c]')
+    g.goto(U+'/v2/jeu/intermediaire/'); g.click('[data-a=neuf]'); fi=sol[norm(g.inner_text('blockquote'))]; g.click(f"[data-a=rep][data-v={fi[0]+('i' if fi[1]=='e' else 'e')}]"); g.click(f'[data-a=rep][data-v={fi}]')
+    g.goto(U+'/v2/jeu/confirme/'); g.click('[data-a=porte][data-v="1"]'); g.click('[data-a=tout]'); co=CO[norm(g.inner_text('.telh b'))]; g.click(f"[data-a=type][data-v={[t for t in('INFJ','INFP') if t!=co['type']][0]}]"); g.click(f"[data-a=type][data-v={co['type']}]")
     g.goto(U+L+'?type=ESTP'); g.click('[data-a=mode][data-v=type]'); g.click('.grille [data-v=ISFP]'); g.goto(U+DE+'portrait/'); g.click('[data-c=ouvrir]'); g.click('[data-c=prendre][data-v=INFP]')
     avant=g.evaluate('JSON.stringify(localStorage)'); f=telecharger('dossier_complet.md'); ok('le dossier ne modifie rien',g.evaluate('JSON.stringify(localStorage)')==avant); T9=ls('mtm-v2-test'); V9=ls('mtm-v2-voyage')
     sc=g.evaluate("""async()=>{const m=await import('/v2/assets/moteur.js');const s=JSON.parse(localStorage.getItem('mtm-v2-test'));return {sw:m.SW.map(c=>c.t),sc:s.order.map(id=>{const a=s.ans[id],x=m.getScene(id,a.pair);return {t:x.title,q:x.text,o:x.ch.map((c,i)=>[a.sel.includes(i),c.t]),chip:a.chip,txt:a.text}}),cv:m.CVS.map(c=>c.title)}}""")

@@ -12,7 +12,7 @@ SIG = json.loads((SRC/'images/signes.json').read_text('utf-8'))
 E = html.escape
 LANGUES = [('fr','FR','Le français'),('en','EN','L’anglais'),('es','ES','L’espagnol'),('it','IT','L’italien'),('pt','PT','Le portugais'),('ru','RU','Le russe'),('zh','中文','Le chinois'),('ko','한국어','Le coréen'),('ar','عربي','L’arabe')]
 ICO = {
- 'jouer':'<path d="M4 9.5C4 7 6 5.500 8.500 5.500h7C18 5.500 20 7 20 9.500l1 6c.3 2.500-2.700 3.700-4.200 1.800L15.500 15.500h-7L7.200 17.300C5.700 19.200 2.700 18 3 15.500z"/><path d="M8.500 8.800v3.400M6.800 10.500h3.400M15.500 9.300v.01M17 11.700v.01"/>',
+ 'jeu':'<path d="M4 9.5C4 7 6 5.500 8.500 5.500h7C18 5.500 20 7 20 9.500l1 6c.3 2.500-2.700 3.700-4.200 1.800L15.500 15.500h-7L7.200 17.300C5.700 19.200 2.700 18 3 15.500z"/><path d="M8.500 8.800v3.400M6.800 10.500h3.400M15.500 9.300v.01M17 11.700v.01"/>',
  'comprendre':'<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>',
  'se-decouvrir':'<path d="M12 2.500v2.200M8 7.500l1.500-2.800h5L16 7.500zM8 7.500h8v9.500H8zM8 17l1.500 3.500h5L16 17"/><path d="M12 10c1.600 1.500 1.600 3.700 0 4.500-1.600-.8-1.600-3 0-4.500z"/>',
  'se-developper':'<path d="M12 21v-9M12 14c0-4 2.500-6.500 8-6.500 0 4.500-3 6.500-8 6.500zM12 11.500C12 8 9.500 5 4 5c0 4.500 3 6.500 8 6.500zM7.500 21h9"/>',
@@ -20,7 +20,7 @@ ICO = {
 ico = lambda k: f'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">{ICO[k]}</svg>'
 # Mettre True pour rallumer l’univers « Se développer » (menu, accueil et page). Désactivé tant qu’il n’a pas de contenu propre.
 SE_DEVELOPPER = False
-UNIVERS = [('jouer','Jouer','Observer et deviner','j'),('comprendre','Comprendre','Explorer le modèle','p'),('se-decouvrir','Se découvrir','Chercher son type','p'),('se-developper','Se développer','Trouver son équilibre','j')]
+UNIVERS = [('jeu','Jouer','Observer et deviner','j'),('comprendre','Comprendre','Explorer le modèle','p'),('se-decouvrir','Se découvrir','Chercher son type','p'),('se-developper','Se développer','Trouver son équilibre','j')]
 if not SE_DEVELOPPER: UNIVERS = [u for u in UNIVERS if u[0] != 'se-developper']
 PORTES = UNIVERS if SE_DEVELOPPER else UNIVERS+[('mon-voyage','Mon voyage','Mon type et mon dossier','j')]
 version = hashlib.sha1(b''.join(p.read_bytes() for p in sorted(SRC.rglob('*')) if p.is_file() and '__pycache__' not in str(p))).hexdigest()[:10]
@@ -80,9 +80,9 @@ i_labo = ('Le laboratoire','Construis un type, observe comment il est fait et co
 i_fct = ('Les 8 fonctions','Leur définition, une par une.',FCT)
 i_types = ('Les 16 types','Choisis un type et ouvre-le au laboratoire.',LABO+'?par=type')
 i_test = ('Trouver mon type','Un échauffement, puis des scènes de la vie, une par écran.','se-decouvrir/test/')
-i_sms = ('Devine le type','Des conversations SMS drôles et caricaturales.','jouer/confirme/')
-i_deb = ('Jeu débutant : les outils du voyageur','30 questions pour poser les bases.','jouer/debutant/')
-i_scenes = ('Reconnais la fonction','32 petites scènes de tous les jours.','jouer/intermediaire/')
+i_sms = ('Devine le type','Des conversations SMS drôles et caricaturales.','jeu/confirme/')
+i_deb = ('Jeu débutant : les outils du voyageur','30 questions pour poser les bases.','jeu/debutant/')
+i_scenes = ('Reconnais la fonction','32 petites scènes de tous les jours.','jeu/intermediaire/')
 
 page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tete('road',
  '<h1>Bienvenue, voyageur</h1><p class="slogan">Joue, comprends, découvre-toi, évolue.</p>'
@@ -98,9 +98,9 @@ page('voyage/','Le voyage · MBTI Toi-même V2','Un parcours conseillé en cinq 
   ('La dynamique','Voir ce que la place change : héros, parent, enfant, inférieure.',[i_labo]),
   ('Les seize types','Construire les piles, puis comparer les types voisins.',[i_types,i_sms]),
   ('L’évolution','L’équilibre, l’excès, le stress et l’ombre.',[('Mon portrait','Ton type en excès, sous stress, dans son ombre, et comment l’apprivoiser.','se-decouvrir/portrait/')])],1))+'</ol>')
-NIV = [('Débutant','Les outils du voyageur','30 questions pour poser les bases : prise d’information ou de décision, puis les fonctions une à une.','jouer/debutant/'),
- ('Intermédiaire','Reconnais la fonction','32 petites scènes de tous les jours. À toi de trouver laquelle des 8 fonctions est à l’œuvre.','jouer/intermediaire/'),
- ('Confirmé','Devine le type','Des conversations SMS drôles et caricaturales. À toi de démasquer le type du personnage.','jouer/confirme/'),
+NIV = [('Débutant','Les outils du voyageur','30 questions pour poser les bases : prise d’information ou de décision, puis les fonctions une à une.','jeu/debutant/'),
+ ('Intermédiaire','Reconnais la fonction','32 petites scènes de tous les jours. À toi de trouver laquelle des 8 fonctions est à l’œuvre.','jeu/intermediaire/'),
+ ('Confirmé','Devine le type','Des conversations SMS drôles et caricaturales. À toi de démasquer le type du personnage.','jeu/confirme/'),
  ('Expert','Les échanges nuancés','Des personnages plus mûrs, des indices ambigus, et parfois plusieurs réponses défendables.',None)]
 def niveaux():
     o = ''
@@ -112,7 +112,7 @@ def niveaux():
 def univers(k, img, intro, items):
     n = dict((u[0],u[1]) for u in UNIVERS)[k]
     page(k+'/', f'{n} · MBTI Toi-même V2', intro, tete(img,f'<h1>{n}</h1><p class="lead">{intro}</p>')+liste(items), k)
-page('jouer/','Jouer · MBTI Toi-même V2','Quatre niveaux, du débutant à l’expert.',tete('inn','<h1>Jouer</h1><p class="lead">Quatre niveaux, chacun s’appuie sur le précédent. Si tu débutes, commence par le premier.</p>')+niveaux(),'jouer')
+page('jeu/','Jouer · MBTI Toi-même V2','Quatre niveaux, du débutant à l’expert.',tete('inn','<h1>Jouer</h1><p class="lead">Quatre niveaux, chacun s’appuie sur le précédent. Si tu débutes, commence par le premier.</p>')+niveaux(),'jeu')
 univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_conte,i_fct,i_labo,i_types,('Les fondamentaux','Perception, jugement, et ce que ces mots veulent dire.',None),('Les 8 positions','Du héros au démon.',None),('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.',None),('Nos inspirations','Jung, Myers et Briggs, Beebe, Keirsey : qui a apporté quoi.',INSP)])
 def carte(titre, texte, lien, etat):
     return f'<li><a href="{B}{lien}"><span class="tx"><b>{titre}</b><span>{texte}</span><strong data-etat="{etat}"></strong></span><span class="fl" aria-hidden="true">→</span></a></li>'
@@ -121,7 +121,7 @@ page(DEC,'Se découvrir · MBTI Toi-même V2','Choisis ton type ou trouve-le ave
  '<div id="mon-type"></div><ul class="liste">'+carte('Trouver mon type','Un échauffement, puis le labyrinthe.',DEC+'test/','test')+carte('Mon portrait','Ton type en détail, section par section.',DEC+'portrait/','portrait')+carte('La contre-validation','Six questions pour mettre ton type à l’épreuve.',DEC+'contre-validation/','contre')+'</ul>','se-decouvrir')
 if SE_DEVELOPPER: univers('se-developper','dawn','Des pistes de réflexion, jamais des consignes.',[('Quand la lumière en fait trop, le stress, l’ombre','Observe-les type par type au laboratoire.',LABO),('Mes ressources naturelles','Ce qui te vient sans effort.',None),('Apprivoiser les fonctions qui coûtent','Des pistes pour avancer à ton rythme.',None)])
 DOSSIER = '''<section class="card" id="dossier"><h2>Mon dossier pour une IA</h2><p>Un seul fichier avec tout ton parcours : tes réponses au test, ton type, ta contre-validation, tes jeux, et la méthode du site. Donne-le à Claude, ChatGPT ou une autre IA pour en discuter vraiment.</p><p class="small" id="dos-etat"></p><div class="actions"><button class="cta" id="dos-dl" disabled>Télécharger mon dossier</button><button class="sec" id="dos-cp" disabled>Copier le texte</button></div><p class="small" id="dos-msg" role="status"></p><details class="indices"><summary>Lire ce qu’il contient</summary><textarea id="dos-txt" readonly aria-label="Contenu du dossier"></textarea></details><p class="small">Le fichier est créé sur ton appareil. Rien n’est envoyé : c’est toi qui choisis à qui le donner. Il contient aussi ce que tu as écrit avec tes mots.</p></section>'''
-page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jouer/" data-conte="{B}{CONTE}"></div>'+DOSSIER,'mon-voyage',(),['dossier-page.js'])
+page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jeu/" data-conte="{B}{CONTE}"></div>'+DOSSIER,'mon-voyage',(),['dossier-page.js'])
 fam = lambda f: 'p' if f[0] in 'SN' else 'j'
 def fiche(f):
     x = R['fonctions'][f]
@@ -132,14 +132,14 @@ js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',',':')).replace('
 page(LABO,'Le laboratoire · MBTI Toi-même V2','Construis un type et observe comment il réagit.','<h1>Le laboratoire</h1><p class="lead">Assemble deux fonctions ou choisis un type : le reste de la pile en découle.</p><div id="labo"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
  f'<script type="application/json" id="referentiel">{js(dict({k:R[k] for k in ("fonctions","positions","apprivoiser")}, types={t:{k:v for k,v in x.items() if k!="toi"} for t,x in R["types"].items()}))}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
 
-jeu = dict(R['jeux']['debutant'], noms={k:v['nom'] for k,v in R['fonctions'].items()}, definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jouer/','conte':B+CONTE,'suite':B+'jouer/intermediaire/'})
-page('jouer/debutant/','Jeu débutant · MBTI Toi-même V2','Les bases des fonctions cognitives en 30 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'
- f'<script type="application/json" id="jeu">{js(jeu)}</script>','jouer',[('Jouer','jouer/')],['debutant.js'])
+jeu = dict(R['jeux']['debutant'], noms={k:v['nom'] for k,v in R['fonctions'].items()}, definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jeu/','conte':B+CONTE,'suite':B+'jeu/intermediaire/'})
+page('jeu/debutant/','Jeu débutant · MBTI Toi-même V2','Les bases des fonctions cognitives en 30 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'
+ f'<script type="application/json" id="jeu">{js(jeu)}</script>','jeu',[('Jouer','jeu/')],['debutant.js'])
 
-lj = {'fonctions':B+FCT,'jouer':B+'jouer/','labo':B+LABO}
+lj = {'fonctions':B+FCT,'jouer':B+'jeu/','labo':B+LABO}
 def jeu_page(ch, niv, titre, desc, donnees, script):
-    page('jouer/'+ch,f'{titre} · MBTI Toi-même V2',desc,f'<p class="niv">{niv}</p><h1>{titre}</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div><script type="application/json" id="jeu">{js(donnees)}</script>','jouer',[('Jouer','jouer/')],[script])
-jeu_page('intermediaire/','Niveau 2 · Intermédiaire','Reconnais la fonction','32 scènes de tous les jours.',{'scenes':R['jeux']['intermediaire'],'noms':{k:v['nom'] for k,v in R['fonctions'].items()},'definitions':{k:v['definition'] for k,v in R['fonctions'].items()},'liens':dict(lj,debutant=B+'jouer/debutant/',suite=B+'jouer/confirme/')},'intermediaire.js')
+    page('jeu/'+ch,f'{titre} · MBTI Toi-même V2',desc,f'<p class="niv">{niv}</p><h1>{titre}</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div><script type="application/json" id="jeu">{js(donnees)}</script>','jeu',[('Jouer','jeu/')],[script])
+jeu_page('intermediaire/','Niveau 2 · Intermédiaire','Reconnais la fonction','32 scènes de tous les jours.',{'scenes':R['jeux']['intermediaire'],'noms':{k:v['nom'] for k,v in R['fonctions'].items()},'definitions':{k:v['definition'] for k,v in R['fonctions'].items()},'liens':dict(lj,debutant=B+'jeu/debutant/',suite=B+'jeu/confirme/')},'intermediaire.js')
 jeu_page('confirme/','Niveau 3 · Confirmé','Devine le type','Des conversations SMS à décoder.',dict(R['jeux']['confirme'],positions=[p['nom'] for p in R['positions'][:4]],liens=lj),'confirme.js')
 fd = [('Se découvrir',DEC)]
 page(DEC+'test/','Trouver mon type · MBTI Toi-même V2','Un échauffement, puis le labyrinthe.',f'<div id="test" class="pilev etroit" data-base="{B}{DEC}"><noscript>Le test a besoin de JavaScript.</noscript></div>','se-decouvrir',fd,['test.js'])
@@ -190,7 +190,7 @@ CHAP = [
 url = lambda k: CONTE if k=='prologue' else CONTE+k+'/'
 for i,(k,court,titre,img,sur,corps) in enumerate(CHAP):
     nav = '<nav class="cps" aria-label="Chapitres du conte">'+''.join(f'<a href="{B}{url(c[0])}" data-c="{c[0]}"{" aria-current=page" if c[0]==k else ""}><i></i>{c[1]}</a>' for c in CHAP)+'</nav>'
-    fin = f'<a class="cta" href="{B}{url(CHAP[i+1][0])}">Tourner la page</a>' if i<5 else f'<a class="cta" href="{B}{DEC}test/">Trouver mon type</a><a class="sec" href="{B}jouer/debutant/">Jouer avec ce que j’ai appris</a><a class="sec" href="{B}{LABO}">Voir comment un type se construit</a>'
+    fin = f'<a class="cta" href="{B}{url(CHAP[i+1][0])}">Tourner la page</a>' if i<5 else f'<a class="cta" href="{B}{DEC}test/">Trouver mon type</a><a class="sec" href="{B}jeu/debutant/">Jouer avec ce que j’ai appris</a><a class="sec" href="{B}{LABO}">Voir comment un type se construit</a>'
     if i: fin += f'<a class="link" href="{B}{url(CHAP[i-1][0])}">← Page précédente</a>'
     page(url(k),f'{titre} · Le conte · MBTI Toi-même V2','Le voyageur aux huit outils.',f'<article class="pilev etroit conte" data-chapitre="{k}">{nav}<p class="niv">{sur}</p><h1>{titre}</h1>{image(img)}{corps}<div class="pilev">{fin}</div></article>','comprendre',[('Comprendre','comprendre/')]+([('Le conte',CONTE)] if i else []),['conte.js'])
 
@@ -216,4 +216,8 @@ dj = R['jeux']
 (A/'noms.js').write_text('export const NOMS='+json.dumps(R['noms_types'],ensure_ascii=False)+';\n','utf-8')
 if not SE_DEVELOPPER and (V2/'se-developper').is_dir():
     import shutil; shutil.rmtree(V2/'se-developper')
+# Anciennes adresses de test (/v2/jouer/…) : renvoi vers /v2/jeu/…, l’adresse déjà partagée.
+for ch in ('','debutant/','intermediaire/','confirme/'):
+    d = V2/'jouer'/ch; d.mkdir(parents=True, exist_ok=True); u = f'{B}jeu/{ch}'
+    (d/'index.html').write_text(f'<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta http-equiv="refresh" content="0;url={u}"><title>Redirection</title><script>location.replace("{u}")</script></head><body><a href="{u}">Aller aux jeux</a></body></html>\n','utf-8')
 print(len(PAGES),'pages, version',version)
