@@ -181,6 +181,7 @@ with sync_playwright() as p:
     for z in ('fondamentaux','positions','quatre-lettres'):
         g.goto(U+f'/v2/comprendre/{z}/'); x=g.inner_text('main'); ok(z+' sans tiret long ni trou','—' not in x and 'None' not in x and 'undefined' not in x)
         for w in (320,367): g.set_viewport_size({'width':w,'height':844}); ok(f'{z} largeur {w}',g.evaluate('document.documentElement.scrollWidth<=innerWidth'))
+        if z=='positions': ok('apparition et évolution',g.locator('.pos details').count()==8 and g.locator('.ages li').count()==4 and g.locator('.mani').count()==4); g.evaluate("document.querySelectorAll('.pos details').forEach((d,i)=>d.open=i%3===0)"); ok('positions dépliées',g.evaluate('document.documentElement.scrollWidth<=innerWidth'))
         if CAP: g.screenshot(path=str(CAP/f'n-{z}.png'),full_page=True)
     PIL=g.evaluate("async()=>{const m=await import(document.querySelector('script[src*=\"exemple.js\"]').src.replace('exemple.js','regles.js'));return Object.fromEntries(m.TYPES.map(t=>[t,m.pile(t)]))}")
     for t9,p9 in PIL.items():

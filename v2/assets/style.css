@@ -167,3 +167,5 @@ button.cta{border:none}.cta:disabled{opacity:.4;cursor:default}.cta.auto{positio
 .barre-ex{position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0}.pos h3{margin:0;font-size:21px}.exf{display:grid;gap:4px}.pos.omb{border-style:dashed}
 .pilette{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:6px}.decodeur{margin:0;padding-left:22px;display:grid;gap:10px}.faux{border-top:1px solid var(--ln);padding-top:12px;display:grid;gap:3px}
 .fond .actions{flex-wrap:wrap}
+.pos .pli{border:0;border-top:1px solid var(--ln);border-radius:0;background:none;padding:6px 0 0}.pos .pli summary::after{margin-right:6px}.pos .pli summary{color:var(--ac);padding:8px 0;min-height:44px;display:flex;align-items:center}.pos dl{margin:0;display:grid;gap:2px}.pos dt{font-weight:700}.pos dd{margin:0 0 10px}.mani{font-size:16px}
+.ages{list-style:none;margin:0;padding:0 0 0 18px;border-left:3px solid var(--acs);display:grid;gap:14px}.ages li{display:grid;gap:2px}.ages b{color:var(--ac)}.fond .card h3{margin:4px 0 -6px}

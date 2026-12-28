@@ -3,6 +3,7 @@ import {pile,famille} from './regles.js';
 import {F,titreF} from './signes-ui.js';
 import {lire} from './voyage.js';
 const N=JSON.parse(document.getElementById('noms').textContent),sel=document.getElementById('ex-type'),lab=document.getElementById('ex-labo'),dec=document.getElementById('decode');
+const pl=document.getElementById('places'),M=pl&&JSON.parse(pl.textContent);
 const moi=lire().type;if(moi)sel.value=moi;
 const rang=t=>'<div class="pilette">'+pile(t).slice(0,4).map(f=>F(f)).join('<span aria-hidden="true">›</span>')+'</div>';
 function decoder(t){
@@ -14,7 +15,7 @@ function decoder(t){
   '<li>Les deux suivantes sont leurs miroirs :'+rang(t)+'</li></ol>';
 }
 function rendre(){const t=sel.value,p=pile(t);
-  document.querySelectorAll('[data-pos]').forEach(e=>{const f=p[+e.dataset.pos];e.innerHTML='<span class="small">Chez '+t+(t===moi?', ton type':'')+'</span>'+titreF(f,N[f])});
+  document.querySelectorAll('[data-pos]').forEach(e=>{const f=p[+e.dataset.pos];e.innerHTML='<span class="small">Chez '+t+(t===moi?', ton type':'')+'</span>'+titreF(f,N[f])+(M&&M[f][+e.dataset.pos]?'<span class="mani">'+M[f][+e.dataset.pos].replace(/ ([?!:;»])/g,'\u00a0$1')+'</span>':'')});
   if(dec)dec.innerHTML=decoder(t);
   lab.href=lab.href.split('?')[0]+'?type='+t}
 document.querySelectorAll('[data-pile]').forEach(e=>e.innerHTML='<b>'+e.dataset.pile+'</b>'+rang(e.dataset.pile));

@@ -196,7 +196,7 @@ TEMP = [('Les idéalistes (NF)',['INFJ','INFP','ENFJ','ENFP']),('Les rationnels 
 import comprendre_pages as CP
 TY = list(R['noms_types']); NOMS = f'<script type="application/json" id="noms">{js({k:v["nom"] for k,v in R["fonctions"].items()})}</script>'; FILC = [('Comprendre','comprendre/')]
 page('comprendre/fondamentaux/','Les fondamentaux · MBTI Toi-même V2','La perception et le jugement, avec les mots de Jung.',CP.fondamentaux(B),'comprendre',FILC)
-page('comprendre/positions/','Les 8 positions · MBTI Toi-même V2','Du héros au démon : ce que la place change.',CP.positions(B,R['positions'],TY)+NOMS,'comprendre',FILC,['exemple.js'])
+page('comprendre/positions/','Les 8 positions · MBTI Toi-même V2','Du héros au démon : ce que la place change.',CP.positions(B,R['positions'],TY,R['apprivoiser'])+NOMS+f'<script type="application/json" id="places">{js({k:[p["manifestation"] for p in v["places"]] for k,v in R["fonctions"].items()})}</script>','comprendre',FILC,['exemple.js'])
 page('comprendre/quatre-lettres/','Les quatre lettres · MBTI Toi-même V2','Ce qu’elles disent, et ce qu’elles ne disent pas.',CP.lettres(B,TY)+NOMS,'comprendre',FILC,['exemple.js'])
 page(INSP,'Nos inspirations · MBTI Toi-même V2','Qui a apporté quoi au modèle.','<article class="pilev etroit"><h1>Nos inspirations</h1><p class="lead">Le modèle utilisé ici s’est construit en plusieurs couches. Voici qui a apporté quoi.</p>'
  '<div class="card"><h2>Carl Gustav Jung</h2><p>Les fonctions : percevoir par la sensation ou l’intuition, juger par la pensée ou le sentiment, chacune tournée vers le dehors ou vers le dedans.</p></div>'

@@ -1,10 +1,10 @@
 // Page « Trouver mon type » : échauffement, labyrinthe, résultat, réponses modifiables.
-import * as M from './moteur.js?v=f3f82a0b50';
-import * as L from './labyrinthe.js?v=f3f82a0b50';
-import {pile,famille,estType} from './regles.js?v=f3f82a0b50';
-import {sig} from './signes-ui.js?v=f3f82a0b50';
-import {nom} from './types-ui.js?v=f3f82a0b50';
-import {moment,consigner,lire,retenir} from './voyage.js?v=f3f82a0b50';
+import * as M from './moteur.js?v=a36e26de06';
+import * as L from './labyrinthe.js?v=a36e26de06';
+import {pile,famille,estType} from './regles.js?v=a36e26de06';
+import {sig} from './signes-ui.js?v=a36e26de06';
+import {nom} from './types-ui.js?v=a36e26de06';
+import {moment,consigner,lire,retenir} from './voyage.js?v=a36e26de06';
 const el=document.getElementById('test'),B=el.dataset.base;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const ins=x=>esc(x).replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
