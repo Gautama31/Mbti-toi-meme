@@ -181,7 +181,7 @@ with sync_playwright() as p:
     for z in ('fondamentaux','positions','quatre-lettres'):
         g.goto(U+f'/v2/comprendre/{z}/'); x=g.inner_text('main'); ok(z+' sans tiret long ni trou','—' not in x and 'None' not in x and 'undefined' not in x)
         for w in (320,367): g.set_viewport_size({'width':w,'height':844}); ok(f'{z} largeur {w}',g.evaluate('document.documentElement.scrollWidth<=innerWidth'))
-        if z=='positions': ok('apparition et évolution',g.locator('.pos details').count()==8 and g.locator('.ages li').count()==4 and g.locator('.mani').count()==4); g.evaluate("document.querySelectorAll('.pos details').forEach((d,i)=>d.open=i%3===0)"); ok('positions dépliées',g.evaluate('document.documentElement.scrollWidth<=innerWidth'))
+        if z=='positions': ok('apparition et évolution',g.locator('.pos details').count()==8 and g.locator('.ages li').count()==6 and g.locator('.mani').count()==4); g.evaluate("document.querySelectorAll('.pos details').forEach((d,i)=>d.open=i%3===0)"); ok('positions dépliées',g.evaluate('document.documentElement.scrollWidth<=innerWidth'))
         if CAP: g.screenshot(path=str(CAP/f'n-{z}.png'),full_page=True)
     PIL=g.evaluate("async()=>{const m=await import(document.querySelector('script[src*=\"exemple.js\"]').src.replace('exemple.js','regles.js'));return Object.fromEntries(m.TYPES.map(t=>[t,m.pile(t)]))}")
     for t9,p9 in PIL.items():
@@ -189,6 +189,18 @@ with sync_playwright() as p:
         ok('décodage '+t9,p9[0] in x[2].split(', et ')[0] and p9[1] in x[2].split(', et ')[1] and re.findall('[NSFT][ei]',x[3])==p9[:4] and re.findall(r'\(([NSFT][ei])\)',x[1])==([p9[0],p9[1]] if t9[0]=='E' else [p9[1],p9[0]]))
         g.goto(U+'/v2/comprendre/positions/'); g.select_option('#ex-type',t9); ok('positions '+t9,g.locator('.exf .revf b').all_inner_texts()==p9 and g.get_attribute('#ex-labo','href').endswith('type='+t9))
     ok('exemple sans effet sur le type',g.evaluate("JSON.parse(localStorage.getItem('mtm-v2-voyage')||'{}').type||null") is None)
+    # Installation de l'application, sources
+    M=json.loads((V2/'manifest.webmanifest').read_text()); ok('fiche de l’application',M['scope']=='/v2/'==M['start_url']==M['id'] and all((RACINE/i['src'].strip('/')).exists() for i in M['icons']))
+    g.set_viewport_size({'width':367,'height':844}); g.goto(U+'/v2/comprendre/'); ok('bouton télécharger partout','Télécharger l’application' in g.inner_text('#installer') and 'V2 en test' not in g.inner_text('header') and g.get_attribute('link[rel=manifest]','href')=='/v2/manifest.webmanifest')
+    for w in (320,350,360,367,390,420,1280): g.set_viewport_size({'width':w,'height':844}); ok(f'en-tête sur une ligne {w}',g.evaluate("(()=>{const a=document.querySelector('.marque a').getBoundingClientRect(),b=document.querySelector('#installer'),r=b.getBoundingClientRect(),m=document.querySelector('.marque').getBoundingClientRect();return a.height<=46&&document.querySelector('.marque a').scrollHeight<=46&&a.right<=r.left-4&&r.right<=m.right+1&&b.scrollWidth<=b.clientWidth&&r.height<=40})()"))
+    g.set_viewport_size({'width':367,'height':844})
+    g.click('#installer'); ok('aide sans invite','internet' in g.inner_text('#aide-installer'))
+    if CAP: g.screenshot(path=str(CAP/'inst.png'))
+    g.click('#installer'); ok('aide refermée',not g.is_visible('#aide-installer'))
+    g.evaluate("()=>{const e=new Event('beforeinstallprompt',{cancelable:true});e.prompt=()=>{window.vu=1};e.userChoice=Promise.resolve({});dispatchEvent(e)}"); g.click('#installer'); ok('invite du navigateur',g.evaluate('window.vu===1') and not g.is_visible('#aide-installer'))
+    g.evaluate("dispatchEvent(new Event('appinstalled'))"); ok('bouton retiré une fois installée',not g.is_visible('#installer')); ok('aucun service worker ajouté',not any('serviceWorker' in q.read_text() for q in (V2/'assets').glob('*.js')))
+    g.goto(U+'/v2/comprendre/inspirations/'); x=g.inner_text('main'); ok('toutes les sources citées',all(n in x for n in ('Jung','Myers','Harold Grant','John Beebe','Naomi Quenk','David Keirsey')))
+    if CAP: g.screenshot(path=str(CAP/'insp.png'),full_page=True)
     # Parties commencées quand le jeu avait 30 questions
     ok('4 questions par famille',all(len(m['items'])==4 for m in J['manches']) and len(it)==20)
     ids30=[m['id']+str(k) for m in J['manches'] for k in range(6)]; bon={m['id']+str(k):x['a'] for m in J['manches'] for k,x in enumerate(m['items'])}; bon.update(lanternes2='S',lanternes3='S',lanternes4='N')

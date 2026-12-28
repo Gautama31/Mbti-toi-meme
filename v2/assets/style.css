@@ -169,3 +169,9 @@ button.cta{border:none}.cta:disabled{opacity:.4;cursor:default}.cta.auto{positio
 .fond .actions{flex-wrap:wrap}
 .pos .pli{border:0;border-top:1px solid var(--ln);border-radius:0;background:none;padding:6px 0 0}.pos .pli summary::after{margin-right:6px}.pos .pli summary{color:var(--ac);padding:8px 0;min-height:44px;display:flex;align-items:center}.pos dl{margin:0;display:grid;gap:2px}.pos dt{font-weight:700}.pos dd{margin:0 0 10px}.mani{font-size:16px}
 .ages{list-style:none;margin:0;padding:0 0 0 18px;border-left:3px solid var(--acs);display:grid;gap:14px}.ages li{display:grid;gap:2px}.ages b{color:var(--ac)}.fond .card h3{margin:4px 0 -6px}
+/* Télécharger l'application */
+#installer{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:6px 13px;border-radius:999px;border:1.5px solid var(--ac);background:none;color:var(--ac);font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}#installer[hidden]{display:none}#installer span{color:inherit;font-size:inherit}
+#aide-installer{margin:6px 0 10px;background:var(--acs);border-radius:14px;padding:11px 14px;font-size:15px}
+@media (max-width:349px){#installer .lg{display:none}}
+.marque a,#installer{white-space:nowrap;flex-shrink:0}.marque{gap:8px}
+@media (min-width:350px) and (max-width:419px){#installer{font-size:12.5px;padding:6px 9px}#installer svg{display:none}}

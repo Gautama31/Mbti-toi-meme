@@ -43,7 +43,7 @@ def page(chemin, titre, desc, corps, univers=None, fil=(), scripts=()):
     nav = ''.join(f'<li><a href="{B}{k}/"{" aria-current=page" if chemin==k+"/" else " aria-current=true" if univers==k else ""}>{ico(k)}{n}</a></li>' for k,n,*_ in UNIVERS+[('mon-voyage','Mon voyage')])
     lang = ''.join(f'<button class="lch" data-l="{k}" data-n="{n}" lang="{k}" aria-label="{n}"{" aria-current=true" if k=="fr" else ""}>{l}</button>' for k,l,n in LANGUES)
     f = '<nav class="fil" aria-label="Fil d’Ariane">'+' <span aria-hidden="true">›</span> '.join([f'<a href="{B}">Accueil</a>']+[f'<a href="{B}{l}">{n}</a>' for n,l in fil])+'</nav>' if chemin else ''
-    js = ''.join(f'<script type="module" src="{B}assets/{s}?v={version}"></script>' for s in ('commun.js',)+tuple(scripts))
+    js = ''.join(f'<script type="module" src="{B}assets/{s}?v={version}"></script>' for s in ('commun.js','installer.js')+tuple(scripts))
     doc = f'''<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -53,14 +53,15 @@ def page(chemin, titre, desc, corps, univers=None, fil=(), scripts=()):
 <title>{titre}</title>
 <meta name="description" content="{desc}">
 <meta name="theme-color" content="#F5EFE4">
-<link rel="icon" href="/icons/icon-32.png">
+<link rel="icon" href="/icons/icon-32.png"><link rel="apple-touch-icon" href="/icons/icon-180.png"><link rel="manifest" href="{B}manifest.webmanifest">
+<script>addEventListener('beforeinstallprompt',function(e){{e.preventDefault();window.invite=e}})</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
 <link rel="stylesheet" href="{B}assets/style.css?v={version}">
 </head>
 <body>
 <a class="saut" href="#contenu">Aller au contenu</a>
-<header class="haut"><div class="marque"><a href="{B}">MBTI Toi-même</a><span>V2 en test</span></div>
+<header class="haut"><div class="marque"><a href="{B}">MBTI Toi-même</a><button id="installer" aria-expanded="false" aria-controls="aide-installer"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span>Télécharger <span class="lg">l’application</span></span></button></div><p id="aide-installer" role="status" hidden></p>
 <div class="lchips" role="group" aria-label="Langue">{lang}</div><p id="note-langue" role="status" hidden></p></header>
 <nav class="nav" aria-label="Navigation principale"><ul>{nav}</ul></nav>
 <main id="contenu">{f}{corps}</main>
@@ -109,7 +110,7 @@ def univers(k, img, intro, items):
     n = dict((u[0],u[1]) for u in UNIVERS)[k]
     page(k+'/', f'{n} · MBTI Toi-même V2', intro, tete(img,f'<h1>{n}</h1><p class="lead">{intro}</p>')+liste(items), k)
 page('jeu/','Jouer · MBTI Toi-même V2','Quatre niveaux, du débutant à l’expert.',tete('inn','<h1>Jouer</h1><p class="lead">Quatre niveaux, chacun s’appuie sur le précédent. Si tu débutes, commence par le premier.</p>')+niveaux(),'jeu')
-univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_conte,('Les fondamentaux','Perception et jugement, avec les mots de Jung.','comprendre/fondamentaux/'),i_fct,('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.','comprendre/quatre-lettres/'),('Les 8 positions','Du héros au démon.','comprendre/positions/'),i_labo,i_types,('Nos inspirations','Jung, Myers et Briggs, Beebe, Keirsey : qui a apporté quoi.',INSP)])
+univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_conte,('Les fondamentaux','Perception et jugement, avec les mots de Jung.','comprendre/fondamentaux/'),i_fct,('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.','comprendre/quatre-lettres/'),('Les 8 positions','Du héros au démon.','comprendre/positions/'),i_labo,i_types,('Nos inspirations','De Jung à Beebe : qui a apporté quoi.',INSP)])
 def carte(titre, texte, lien, etat):
     return f'<li><a href="{B}{lien}"><span class="tx"><b>{titre}</b><span>{texte}</span><strong data-etat="{etat}"></strong></span><span class="fl" aria-hidden="true">→</span></a></li>'
 DEC = 'se-decouvrir/'
@@ -199,14 +200,18 @@ page('comprendre/fondamentaux/','Les fondamentaux · MBTI Toi-même V2','La perc
 page('comprendre/positions/','Les 8 positions · MBTI Toi-même V2','Du héros au démon : ce que la place change.',CP.positions(B,R['positions'],TY,R['apprivoiser'])+NOMS+f'<script type="application/json" id="places">{js({k:[p["manifestation"] for p in v["places"]] for k,v in R["fonctions"].items()})}</script>','comprendre',FILC,['exemple.js'])
 page('comprendre/quatre-lettres/','Les quatre lettres · MBTI Toi-même V2','Ce qu’elles disent, et ce qu’elles ne disent pas.',CP.lettres(B,TY)+NOMS,'comprendre',FILC,['exemple.js'])
 page(INSP,'Nos inspirations · MBTI Toi-même V2','Qui a apporté quoi au modèle.','<article class="pilev etroit"><h1>Nos inspirations</h1><p class="lead">Le modèle utilisé ici s’est construit en plusieurs couches. Voici qui a apporté quoi.</p>'
- '<div class="card"><h2>Carl Gustav Jung</h2><p>Les fonctions : percevoir par la sensation ou l’intuition, juger par la pensée ou le sentiment, chacune tournée vers le dehors ou vers le dedans.</p></div>'
- '<div class="card"><h2>Isabel Briggs Myers et Katharine Briggs</h2><p>Les seize types et leurs quatre lettres, à partir des idées de Jung.</p></div>'
- '<div class="card"><h2>John Beebe</h2><p>Les places. Cet analyste jungien a donné un rôle à chacune des huit fonctions : le héros, le parent, l’enfant, et jusqu’au démon dans l’ombre. Nos noms de places viennent de lui, avec quelques adaptations.</p></div>'
+ '<div class="card"><h2>Carl Gustav Jung</h2><p>Les fonctions : percevoir par la sensation ou l’intuition, juger par la pensée ou le sentiment, chacune tournée vers le dehors ou vers le dedans. Il distingue aussi la fonction qui mène, celle qui l’aide, et l’inférieure.</p><p class="small">« Types psychologiques », 1921.</p><a class="lien" href="'+B+'comprendre/fondamentaux/">Ses mots, dans les fondamentaux</a></div>'
+ '<div class="card"><h2>Isabel Briggs Myers et Katharine Briggs</h2><p>Les seize types et leurs quatre lettres, à partir des idées de Jung. On leur doit la dernière, J ou P. La fondation qui prolonge leur travail décrit aussi un développement des fonctions tout au long de la vie.</p><a class="lien" href="'+B+'comprendre/quatre-lettres/">Les quatre lettres</a></div>'
+ '<div class="card"><h2>Harold Grant</h2><p>Les âges. Il a proposé un calendrier : la première fonction s’affirme dans l’enfance, puis les autres arrivent chacune à leur tour. On s’en sert comme repère, pas comme une règle.</p></div>'
+ '<div class="card"><h2>John Beebe</h2><p>Les places. Cet analyste jungien a donné un rôle à chacune des huit fonctions : le héros, le parent, l’enfant, et jusqu’au démon dans l’ombre. Nos noms de places viennent de lui, avec quelques adaptations.</p><p class="small">« Evolving the eight-function model », 2006.</p><a class="lien" href="'+B+'comprendre/positions/">Les 8 positions</a></div>'
+ '<div class="card"><h2>Naomi Quenk</h2><p>Le stress. Cette psychologue a décrit ce qui se passe quand la fatigue nous fait basculer dans notre fonction inférieure, et comment on en revient.</p><p class="small">« Was That Really Me? », 2002.</p></div>'
  '<div class="card" id="keirsey"><h2>David Keirsey</h2><p>Les noms des types. Ce psychologue américain a donné un nom à chacun des seize types, comme l’Architecte pour INTP. On a choisi les siens parce qu’on les trouve plus proches de la façon dont chaque type fonctionne.</p><p>Lui raisonnait en quatre tempéraments. Le lien avec les fonctions, c’est notre lecture.</p>'+
  ''.join(f'<h3>{n}</h3><table><tbody>'+''.join(f'<tr><th scope="row"><a href="{B}{LABO}?type={t}">{t}</a></th><td>{NT[t]}</td><td class="small" lang="en">{NE[t]}</td></tr>' for t in l)+'</tbody></table>' for n,l in TEMP)+'<p class="small">Noms traduits par nos soins depuis l’anglais. D’autres sites emploient d’autres noms : 16Personalities, par exemple, appelle « Architecte » l’INTJ.</p></div>'
- '<div class="card"><h2>Et l’auteur de ce site</h2><p>Le conte, les jeux, la lecture en élan et en vigilance, et la façon d’apprivoiser son ombre.</p></div><p class="small">Ces couches sont des grilles de lecture. Elles aident à réfléchir sur soi, elles ne forment pas une théorie validée d’un seul bloc.</p></article>','comprendre',[('Comprendre','comprendre/')])
+ '<div class="card"><h2>Et l’auteur de ce site</h2><p>Le conte, les jeux, le test, les conditions d’apparition des huit positions, la lecture en élan et en prudence, et la façon d’apprivoiser son ombre.</p></div><p class="small">Ces couches sont des grilles de lecture. Elles aident à réfléchir sur soi, elles ne forment pas une théorie validée d’un seul bloc.</p></article>','comprendre',[('Comprendre','comprendre/')])
 
 A = V2/'assets'; A.mkdir(exist_ok=True)
+# Application installable, distincte de la V1 (identité et portée limitées à la V2). Pas de service worker : pas de mode hors connexion.
+(V2/'manifest.webmanifest').write_text(json.dumps({'id':B,'name':'MBTI Toi-même V2','short_name':'MBTI V2','description':'Joue, comprends, découvre-toi et les autres.','start_url':B,'scope':B,'display':'standalone','background_color':'#F5EFE4','theme_color':'#F5EFE4','lang':'fr','icons':[{'src':f'/icons/icon-{n}.png','sizes':f'{n}x{n}','type':'image/png','purpose':u} for n,u in ((192,'any'),(512,'any'),(512,'maskable'))]},ensure_ascii=False,indent=1),'utf-8')
 (A/'style.css').write_text((SRC/'css/style.css').read_text('utf-8'),'utf-8')
 for p in (SRC/'js').glob('*.js'):
     (A/p.name).write_text(re.sub(r"from '(\./[\w-]+\.js)'", rf"from '\1?v={version}'", p.read_text('utf-8')),'utf-8')
