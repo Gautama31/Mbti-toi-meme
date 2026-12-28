@@ -444,7 +444,7 @@ const SORT = [
 function perm(n,seed){let h=2166136261;for(const ch of String(seed)){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}const r=()=>{h=Math.imul(h^(h>>>15),2246822507);h=Math.imul(h^(h>>>13),3266489909);h^=h>>>16;return (h>>>0)/4294967296};const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
 const KEY = 'mbti-toi-meme-v1';
-const BUILD='20261227221709';
+const BUILD='20261228145019';
 let DEV=false,devMsg='',devT=[],DEVRESET=false;
 (function(){try{DEV=localStorage.getItem('mtm-dev')==='1';if(DEV&&localStorage.getItem('mtm-build')!==BUILD){let o={};try{o=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}localStorage.removeItem(KEY);if(o&&o.lang)localStorage.setItem(KEY,JSON.stringify({v:'ct',lang:o.lang}));DEVRESET=true;devMsg='Nouvelle version : parcours remis à zéro (mode concepteur).'}localStorage.setItem('mtm-build',BUILD)}catch(e){}})();
 const fresh = () => ({v:'ct',cp:0,tf:null,dir:'e',ex:{},pm:{},sort:{},mt:null,sw:{},si:0,ans:{},order:[],cur:null,edit:false,sheet:false,fin:null,draft:null,why:'',fx:null,rp:null});
@@ -2077,6 +2077,7 @@ function start(d){
  const src=(d&&d.v&&!DEVRESET)?d:saved;
  if(src&&src.v) st=Object.assign(fresh(),src,{sheet:false,rp:null,rz:0});
  if(/^i\d$/.test(st.v)){st.v='ct';st.cp=0}
+ try{const q=new URLSearchParams(location.search).get('lang');if(q&&LCH.some(x=>x[0]===q))st.lang=q}catch(e){}
  st.order=st.order.filter(id=>SC[id]||OSC[id]); if(st.cur&&!SC[st.cur]&&!OSC[st.cur])st.cur=null;
  render();
 }
