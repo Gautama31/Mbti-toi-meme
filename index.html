@@ -11,15 +11,14 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="MBTI Toi-même">
-<link rel="canonical" href="https://mbtitoimeme.com/">
 <meta name="keywords" content="MBTI, test MBTI, test MBTI gratuit, test de personnalité, 16 types de personnalité, fonctions cognitives, fonctions cognitives de Jung, Carl Jung, types psychologiques, Myers-Briggs, INFJ, INTJ, INFP, INTP, ENFJ, ENTJ, ENFP, ENTP, ISFJ, ISTJ, ISFP, ISTP, ESFJ, ESTJ, ESFP, ESTP, Ni, Ne, Si, Se, Ti, Te, Fi, Fe, connaissance de soi, développement personnel">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"MBTI Toi-même","alternateName":["MBTI Yourself","MBTI Tú mismo","MBTI Te stesso","MBTI Você mesmo","MBTI 나 자신"],"url":"https://mbtitoimeme.com/","image":"https://mbtitoimeme.com/og.png","description":"Test MBTI gratuit fondé sur les huit fonctions cognitives de Carl Jung : un conte illustré pour comprendre le modèle, un parcours de scènes pour trouver ta fonction primaire et ta fonction secondaire, puis un portrait détaillé de ton type parmi les 16 types de personnalité.","applicationCategory":"EducationalApplication","operatingSystem":"Web, Android, iOS","inLanguage":["fr","en","es","it","pt","ru","zh","ko","ar"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
-<meta name="description" content="Découvre ton type MBTI par les fonctions cognitives de Jung : un conte illustré, un labyrinthe de scènes et un portrait détaillé, en 7 langues.">
+<meta name="description" content="Découvre ton type par les 8 fonctions cognitives de Jung : un conte illustré, des scènes et ton portrait détaillé, en 9 langues.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mbtitoimeme.com/">
 <meta property="og:title" content="MBTI Toi-même">
-<meta property="og:description" content="Découvre ton type par les 8 fonctions cognitives de Jung : un conte illustré, des scènes et ton portrait détaillé, en 7 langues.">
+<meta property="og:description" content="Découvre ton type par les 8 fonctions cognitives de Jung : un conte illustré, des scènes et ton portrait détaillé, en 9 langues.">
 <meta property="og:image" content="https://mbtitoimeme.com/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -83,6 +82,18 @@ a.door,a.door *{text-decoration:none}.dtx>span.recb.newb,.recb.newb{background:v
 .snav button{border:none;background:none;color:var(--mu);font-size:13px;font-weight:700;padding:6px 2px;min-height:36px}
 .snav button:disabled{visibility:hidden}
 </style>
+<meta name="twitter:image" content="https://mbtitoimeme.com/og.png">
+<link rel="canonical" href="https://mbtitoimeme.com/">
+<link rel="alternate" hreflang="fr" href="https://mbtitoimeme.com/">
+<link rel="alternate" hreflang="en" href="https://mbtitoimeme.com/en/">
+<link rel="alternate" hreflang="es" href="https://mbtitoimeme.com/es/">
+<link rel="alternate" hreflang="it" href="https://mbtitoimeme.com/it/">
+<link rel="alternate" hreflang="pt" href="https://mbtitoimeme.com/pt/">
+<link rel="alternate" hreflang="ru" href="https://mbtitoimeme.com/ru/">
+<link rel="alternate" hreflang="zh" href="https://mbtitoimeme.com/zh/">
+<link rel="alternate" hreflang="ko" href="https://mbtitoimeme.com/ko/">
+<link rel="alternate" hreflang="ar" href="https://mbtitoimeme.com/ar/">
+<link rel="alternate" hreflang="x-default" href="https://mbtitoimeme.com/">
 </head>
 <body>
 <style>
@@ -444,7 +455,7 @@ const SORT = [
 function perm(n,seed){let h=2166136261;for(const ch of String(seed)){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}const r=()=>{h=Math.imul(h^(h>>>15),2246822507);h=Math.imul(h^(h>>>13),3266489909);h^=h>>>16;return (h>>>0)/4294967296};const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 
 const KEY = 'mbti-toi-meme-v1';
-const BUILD='20261228145019';
+const BUILD='20261228195410';
 let DEV=false,devMsg='',devT=[],DEVRESET=false;
 (function(){try{DEV=localStorage.getItem('mtm-dev')==='1';if(DEV&&localStorage.getItem('mtm-build')!==BUILD){let o={};try{o=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}localStorage.removeItem(KEY);if(o&&o.lang)localStorage.setItem(KEY,JSON.stringify({v:'ct',lang:o.lang}));DEVRESET=true;devMsg='Nouvelle version : parcours remis à zéro (mode concepteur).'}localStorage.setItem('mtm-build',BUILD)}catch(e){}})();
 const fresh = () => ({v:'ct',cp:0,tf:null,dir:'e',ex:{},pm:{},sort:{},mt:null,sw:{},si:0,ans:{},order:[],cur:null,edit:false,sheet:false,fin:null,draft:null,why:'',fx:null,rp:null});
@@ -1196,7 +1207,7 @@ async function shareCard(t){
 }
 function cardDlg(){return '<div class="sheet" data-a="cardx"><div role="dialog" aria-label="Ma carte" style="gap:12px"><div class="row" style="align-items:center"><b class="grow">Ma carte</b><button class="chip" data-a="cardx">Fermer</button></div><img src="'+cardURL+'" alt="" style="width:100%;border-radius:14px"><p class="small">Pour la garder, fais une capture d\u2019écran ou un appui long sur l\u2019image.</p></div></div>'}
 const GAMEURL='https://mbtitoimeme.com/jeu/';
-const gameHref=()=>'href="'+GAMEURL+((st.lang||'fr')!=='fr'?'?lang='+st.lang:'')+'"'+(SITE?'':' target="_blank" rel="noopener"');
+const gameHref=()=>'href="'+GAMEURL+((st.lang||'fr')!=='fr'?(SITE?st.lang+'/':'?lang='+st.lang):'')+'"'+(SITE?'':' target="_blank" rel="noopener"');
 function vDoor(){
  return '<div class="pad"><div class="dban" aria-hidden="true">'+PANO()+'</div><h1 style="font-size:32px" data-a="devtap">Bienvenue, voyageur</h1>'+(devMsg?'<p class="small" data-nt style="background:var(--acs);border-radius:10px;padding:8px 12px">🛠 '+devMsg+'</p>':'')+'<p class="lead">Ici, on découvre son type MBTI par les fonctions cognitives de Jung. Par quelle porte veux-tu entrer ?</p>'+
  [['ct','Ne','Découvrir d\u2019abord','Un conte illustré en six pages, avec de petits jeux, pour comprendre ce qui se joue avant de répondre. Le test vient après, et tes réponses n\u2019en seront que plus justes.','environ 10 minutes, puis le test'],
@@ -1930,7 +1941,7 @@ ui:["لا هذا ولا ذاك","الاثنان","لا ينطبق: من المب
 let _pano=null;const PANO=()=>_pano||(_pano=ART.road.replace(/id="q0/g,'id="pn').replace(/url\(#q0/g,'url(#pn').replace('viewBox="0 0 320 170" width="100%" height="170"','viewBox="0 22 320 92" width="100%" height="100%"').replace('xMidYMid slice','xMidYMin slice').replace('border-radius:18px;',''));
 const LCH=[['fr','FR'],['en','EN'],['es','ES'],['it','IT'],['pt','PT'],['ru','RU'],['zh','中文'],['ko','한국어'],['ar','عربي']];
 function langBar(){const L=st.lang||'fr',NM=Object.fromEntries(LANGS);return '<div class="lbar" data-nt><div class="lchips" role="group" aria-label="Langue · Language">'+LCH.map(([c,n])=>'<button class="lch'+(c===L?' on':'')+'" data-a="lng" data-v="'+c+'" lang="'+c+'" title="'+esc(NM[c]||n)+'" aria-label="'+esc(NM[c]||n)+'" aria-pressed="'+(c===L)+'">'+n+'</button>').join('')+'</div></div>'}
-function i18n(){const L=st.lang||'fr',de=document.documentElement;de.lang=L;de.dir=L==='ar'?'rtl':'ltr';document.title=TITLES[L]||TITLES.fr;
+function i18n(){const L=st.lang||'fr',de=document.documentElement;if(SITE){try{const pp=location.pathname,m=/^\/(?:([a-z]{2})\/?)?(?:index\.html)?$/.exec(pp);if(m){const w=L==='fr'?'/':'/'+L+'/';if(pp!==w||/[?&]lang=/.test(location.search))history.replaceState(null,'',w+location.hash)}}catch(e){}}de.lang=L;de.dir=L==='ar'?'rtl':'ltr';document.title=TITLES[L]||TITLES.fr;
  const sk=app.querySelector('a[href*="sakinorva"]');if(sk)sk.href='https://sakinorva.net/test/function_bunya'+(L==='fr'?'?lang=fr':'');
  if(L==='fr'||!I18N||!I18N[L])return;const D=I18N[L];
  const tw=document.createTreeWalker(app,4);const ns=[];let n;while(n=tw.nextNode())ns.push(n);
@@ -2077,7 +2088,7 @@ function start(d){
  const src=(d&&d.v&&!DEVRESET)?d:saved;
  if(src&&src.v) st=Object.assign(fresh(),src,{sheet:false,rp:null,rz:0});
  if(/^i\d$/.test(st.v)){st.v='ct';st.cp=0}
- try{const q=new URLSearchParams(location.search).get('lang');if(q&&LCH.some(x=>x[0]===q))st.lang=q}catch(e){}
+ try{const q=new URLSearchParams(location.search).get('lang')||window.__LANG;if(q&&LCH.some(x=>x[0]===q))st.lang=q}catch(e){}
  st.order=st.order.filter(id=>SC[id]||OSC[id]); if(st.cur&&!SC[st.cur]&&!OSC[st.cur])st.cur=null;
  render();
 }
