@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+"""Recette V2 : règles, liens, laboratoire, isolation. Usage : python3 v2/src/tests/recette.py [dossier_captures]"""
+import sys, json, threading, functools, http.server
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+V2=Path(__file__).resolve().parents[2]; RACINE=V2.parent; CAP=Path(sys.argv[1]) if len(sys.argv)>1 else None
+class H(http.server.SimpleHTTPRequestHandler):
+    def log_message(s,*a): pass
+srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(H,directory=str(RACINE))); threading.Thread(target=srv.serve_forever,daemon=True).start()
+U=f'http://127.0.0.1:{srv.server_port}'; L='/v2/comprendre/laboratoire/'; ko=[]; n=0
+def ok(nom,c):
+    global n; n+=1
+    if not c: ko.append(nom); print('ÉCHEC',nom)
+PAGES=['/'+str(p.parent.relative_to(RACINE))+'/' for p in V2.rglob('index.html')]
+V1='{"v":"cc","rev":"INFJ","fin":null,"lang":"fr"}'
+with sync_playwright() as p:
+    b=p.chromium.launch(); c=b.new_context(viewport={'width':390,'height':844}); g=c.new_page(); err=[]
+    g.route('**/*',lambda r:r.continue_() if r.request.url.startswith(U) else r.abort())
+    g.on('pageerror',lambda e:err.append(str(e))); g.on('response',lambda r:err.append(f'{r.status} {r.url}') if r.status>=400 else None)
+    g.goto(U+'/v2/')
+    piles=json.loads((V2/'src/referentiel/piles_v1.json').read_text())
+    r=g.evaluate("async()=>{const m=await import('/v2/assets/regles.js');return Object.fromEntries(m.TYPES.map(t=>[t,m.pile(t)]))}")
+    ok('16 piles identiques à la V1',r==piles)
+    liens=set()
+    for u in PAGES:
+        g.goto(U+u); ok('noindex '+u,'noindex' in (g.get_attribute('meta[name=robots]','content') or '')); ok('9 langues '+u,g.locator('.lch').count()==9); ok('un h1 '+u,g.locator('h1').count()==1)
+        liens|=set(g.evaluate("[...document.querySelectorAll('main a,nav a,header a')].map(a=>a.pathname)"))
+        for w in (320,390,768,1280):
+            g.set_viewport_size({'width':w,'height':844}); ok(f'débordement {w} {u}',g.evaluate('document.documentElement.scrollWidth<=innerWidth')); ok(f'texte coupé {w} {u}',g.evaluate("[...document.querySelectorAll('main *:not(svg *),.nav *:not(svg *)')].filter(e=>e.offsetParent&&!e.closest('svg')).every(e=>{const r=e.getBoundingClientRect(),q=e.parentElement.getBoundingClientRect();return r.right<=q.right+1.5||r.width===0})"))
+            if CAP and w in(390,1280): g.screenshot(path=str(CAP/(u.strip('/').replace('/','_')+f'_{w}.png')),full_page=True)
+        g.set_viewport_size({'width':390,'height':844})
+    for l in liens: ok('lien '+l,l.startswith('/v2/') and (RACINE/l.strip('/')/'index.html').exists())
+    T=lambda:g.inner_text('.eq strong')
+    g.goto(U+L); ok('exemple par défaut',T()=='ENFP')
+    g.click('[data-a=mode][data-v=type]')
+    for t,pl in piles.items():
+        g.click(f'.grille [data-a=type][data-v={t}]'); ok('type '+t,T()==t and g.evaluate("[...document.querySelectorAll('.noeud .f')].map(e=>e.textContent)")==pl)
+        for e in('exces','stress','ombre','naturel'):
+            g.click(f'[data-a=etat][data-v={e}]'); x=g.inner_text('.obs'); ok(f'texte {t} {e}',len(x)>300 and 'undefined' not in x)
+        for q in range(8): g.click(f'.noeud[data-v="{q}"]'); ok(f'place {t} {q}',pl[q] in g.inner_text('.detail h3'))
+    g.click('[data-a=mode][data-v=fonctions]')
+    for t,pl in piles.items():
+        g.click(f'[data-a=f1][data-v={pl[0]}]'); ok('2 parents',g.locator('[data-a=f2]').count()==2); g.click(f'[data-a=f2][data-v={pl[1]}]'); ok('par fonctions '+t,T()==t)
+    g.goto(U+L+'?type=INTJ'); ok('lien partagé',T()=='INTJ'); g.click('[data-a=mien]')
+    g.goto(U+L+'?type=ESFP'); ok('lien prioritaire',T()=='ESFP'); g.goto(U+L); ok('mon type par défaut',T()=='INTJ')
+    g.goto(U+L+'?type=<b>x'); ok('type invalide ignoré',T()=='INTJ')
+    g.goto(U+'/v2/'); ok('reprise',g.is_visible('#reprise') and 'INTJ' in g.inner_text('#reprise'))
+    g.goto(U+'/v2/mon-voyage/'); ok('voyage',('INTJ' in g.inner_text('#mon-voyage')) and '16 / 16' in g.inner_text('#mon-voyage'))
+    g.click('[data-a=effacer]');g.click('[data-a=effacer]'); ok('effacé',g.evaluate("localStorage.getItem('mtm-v2-voyage')") is None)
+    # Isolation : la clé V1 est lue sur demande et reste identique
+    g.evaluate("v=>localStorage.setItem('mbti-toi-meme-v1',v)",V1); g.goto(U+L); ok('V1 proposée, pas imposée',T()=='ENFP'); g.click('[data-a=v1]'); g.goto(U+L); ok('résultat V1 repris',T()=='INFJ')
+    ok('clé V1 intacte',g.evaluate("localStorage.getItem('mbti-toi-meme-v1')")==V1); ok('clés',set(g.evaluate('Object.keys(localStorage)'))=={'mbti-toi-meme-v1','mtm-v2-voyage'})
+    ok('pas de service worker',g.evaluate("async()=>(await navigator.serviceWorker.getRegistrations()).length")==0)
+    g.goto(U+'/v2/'); g.click('.lch[data-l=en]'); ok('message langue',g.is_visible('#note-langue'))
+    g.goto(U+L); g.focus('.noeud[data-v="2"]'); g.keyboard.press('Enter'); ok('clavier','Ti' in g.inner_text('.detail h3') and g.evaluate("document.activeElement.dataset.v")=='2')
+    ok('sans erreur '+str(err[:3]),not err); b.close()
+print(f'{n-len(ko)}/{n} contrôles réussis'); sys.exit(bool(ko))

@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Fabrique la V2. N'écrit QUE dans v2/ (jamais dans la racine, réservée à la V1).
+Usage : python3 v2/src/construire.py"""
+import json, re, hashlib, html
+from pathlib import Path
+SRC = Path(__file__).resolve().parent
+V2 = SRC.parent
+assert V2.name == 'v2', 'Ce script ne doit écrire que dans v2/'
+B = '/v2/'
+R = json.loads((SRC/'referentiel/fr.json').read_text('utf-8'))
+SIG = json.loads((SRC/'images/signes.json').read_text('utf-8'))
+E = html.escape
+LANGUES = [('fr','FR','Le français'),('en','EN','L’anglais'),('es','ES','L’espagnol'),('it','IT','L’italien'),('pt','PT','Le portugais'),('ru','RU','Le russe'),('zh','中文','Le chinois'),('ko','한국어','Le coréen'),('ar','عربي','L’arabe')]
+ICO = {
+ 'jouer':'<path d="M4 9.5C4 7 6 5.500 8.500 5.500h7C18 5.500 20 7 20 9.500l1 6c.3 2.500-2.700 3.700-4.200 1.800L15.500 15.500h-7L7.200 17.300C5.700 19.200 2.700 18 3 15.500z"/><path d="M8.500 8.800v3.400M6.800 10.500h3.400M15.500 9.300v.01M17 11.700v.01"/>',
+ 'comprendre':'<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>',
+ 'se-decouvrir':'<path d="M12 2.500v2.200M8 7.500l1.500-2.800h5L16 7.500zM8 7.500h8v9.500H8zM8 17l1.500 3.500h5L16 17"/><path d="M12 10c1.600 1.500 1.600 3.700 0 4.500-1.600-.8-1.600-3 0-4.500z"/>',
+ 'se-developper':'<path d="M12 21v-9M12 14c0-4 2.500-6.500 8-6.500 0 4.500-3 6.500-8 6.500zM12 11.500C12 8 9.500 5 4 5c0 4.500 3 6.500 8 6.500zM7.500 21h9"/>',
+ 'mon-voyage':'<path d="M9 4L3 6.500v13.500l6-2.500 6 2.500 6-2.500V4l-6 2.500zM9 4v13.500M15 6.500V20"/>'}
+ico = lambda k: f'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">{ICO[k]}</svg>'
+UNIVERS = [('jouer','Jouer','Observer et deviner','j'),('comprendre','Comprendre','Explorer le modèle','p'),('se-decouvrir','Se découvrir','Chercher son type','p'),('se-developper','Se développer','Trouver son équilibre','j')]
+version = hashlib.sha1(b''.join(p.read_bytes() for p in sorted(SRC.rglob('*')) if p.is_file() and '__pycache__' not in str(p))).hexdigest()[:10]
+
+def image(nom, alt=''):
+    s = (SRC/f'images/{nom}.svg').read_text('utf-8')
+    return f'<div class="image">{s}</div>'
+
+def tete(img, h):
+    return f'<div class="tete">{image(img)}<div>{h}</div></div>'
+
+def liste(items):
+    o = []
+    for titre, texte, lien in items:
+        t = f'<span class="tx"><b>{titre}</b><span>{texte}</span></span>'
+        o.append(f'<li><a href="{B}{lien}">{t}<span class="fl" aria-hidden="true">→</span></a></li>' if lien else f'<li><div>{t}<em>En préparation</em></div></li>')
+    return '<ul class="liste">'+''.join(o)+'</ul>'
+
+def page(chemin, titre, desc, corps, univers=None, fil=(), scripts=()):
+    nav = ''.join(f'<li><a href="{B}{k}/"{" aria-current=page" if chemin==k+"/" else " aria-current=true" if univers==k else ""}>{ico(k)}{n}</a></li>' for k,n,*_ in UNIVERS+[('mon-voyage','Mon voyage')])
+    lang = ''.join(f'<button class="lch" data-l="{k}" data-n="{n}" lang="{k}" aria-label="{n}"{" aria-current=true" if k=="fr" else ""}>{l}</button>' for k,l,n in LANGUES)
+    f = '<nav class="fil" aria-label="Fil d’Ariane">'+' <span aria-hidden="true">›</span> '.join([f'<a href="{B}">Accueil</a>']+[f'<a href="{B}{l}">{n}</a>' for n,l in fil])+'</nav>' if chemin else ''
+    js = ''.join(f'<script type="module" src="{B}assets/{s}?v={version}"></script>' for s in ('commun.js',)+tuple(scripts))
+    doc = f'''<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>{titre}</title>
+<meta name="description" content="{desc}">
+<meta name="theme-color" content="#F5EFE4">
+<link rel="icon" href="/icons/icon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="{B}assets/style.css?v={version}">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="haut"><div class="marque"><a href="{B}">MBTI Toi-même</a><span>V2 en test</span></div>
+<div class="lchips" role="group" aria-label="Langue">{lang}</div><p id="note-langue" role="status" hidden></p></header>
+<nav class="nav" aria-label="Navigation principale"><ul>{nav}</ul></nav>
+<main id="contenu">{f}{corps}</main>
+{js}
+</body>
+</html>
+'''
+    d = V2/chemin; d.mkdir(parents=True, exist_ok=True)
+    (d/'index.html').write_text(doc, 'utf-8'); PAGES.append(chemin)
+PAGES = []
+LABO = 'comprendre/laboratoire/'
+FCT = 'comprendre/fonctions/'
+i_conte = ('Le conte','Le voyageur aux huit outils, en six chapitres illustrés.',None)
+i_labo = ('Le laboratoire','Construis un type, observe comment il est fait et comment il réagit.',LABO)
+i_fct = ('Les 8 fonctions','Leur définition, une par une.',FCT)
+i_types = ('Les 16 types','Choisis un type et ouvre-le au laboratoire.',LABO+'?par=type')
+i_test = ('Trouver mon type','Le labyrinthe : des scènes de la vie, une par écran.',None)
+i_sms = ('Devine le type','Des conversations SMS drôles et caricaturales.',None)
+i_scenes = ('Reconnais la fonction','32 petites scènes de tous les jours.',None)
+
+page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tete('road',
+ '<h1>Bienvenue, voyageur</h1><p class="slogan">Joue, comprends, découvre-toi, évolue.</p>'
+ '<p class="lead">Explore les fonctions cognitives de Jung, pour mieux comprendre ton fonctionnement et celui des autres.</p>'
+ f'<div class="actions"><a class="cta" href="{B}voyage/">Commencer le voyage</a><a class="sec" id="reprise" href="{B}{LABO}" hidden></a></div>')+
+ '<h2>Ou choisis ta porte</h2><div class="univers">'+''.join(f'<a class="{c}" href="{B}{k}/">{ico(k)}<b>{n}</b><span>{t}</span></a>' for k,n,t,c in UNIVERS)+'</div>'
+ '<h2>Accès directs</h2>'+liste([i_fct,i_types,i_test,i_sms]))
+page('voyage/','Le voyage · MBTI Toi-même V2','Un parcours conseillé en cinq étapes.', tete('inn',
+ '<h1>Le voyage en cinq étapes</h1><p class="lead">Un chemin conseillé, jamais obligatoire. Tu peux sauter une étape, revenir en arrière ou t’arrêter où tu veux.</p>')+'<ol class="etapes">'+
+ ''.join(f'<li><h2><span>{i}.</span> {t}</h2><p>{d}</p>{liste(l)}</li>' for i,(t,d,l) in enumerate([
+  ('Les fondations','Recueillir et décider, puis se tourner vers la route ou vers la maison.',[i_conte]),
+  ('Les huit outils','Reconnaître chaque fonction dans la vie de tous les jours.',[i_fct,i_scenes]),
+  ('La dynamique','Voir ce que la place change : héros, parent, enfant, inférieure.',[i_labo]),
+  ('Les seize types','Construire les piles, puis comparer les types voisins.',[i_types,i_sms]),
+  ('L’évolution','L’équilibre, l’excès, le stress et l’ombre.',[('Voir un type réagir','Au naturel, en excès, sous stress, et dans son ombre.',LABO)])],1))+'</ol>')
+def univers(k, img, intro, items):
+    n = dict((u[0],u[1]) for u in UNIVERS)[k]
+    page(k+'/', f'{n} · MBTI Toi-même V2', intro, tete(img,f'<h1>{n}</h1><p class="lead">{intro}</p>')+liste(items), k)
+univers('jouer','inn','Le meilleur moyen de sentir les fonctions, c’est de les voir vivre.',[i_sms,i_scenes,('Les mini-jeux du conte','Recueillir ou décider, route ou maison.',None)])
+univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_labo,i_fct,i_types,i_conte,('Les fondamentaux','Perception, jugement, et ce que ces mots veulent dire.',None),('Les 8 positions','Du héros au démon.',None),('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.',None)])
+univers('se-decouvrir','eight','Une hypothèse à explorer, pas une case. C’est toi qui tranches.',[i_test,('Mon portrait','Ton hypothèse en détail, section par section.',None),('La contre-validation','Mettre ton type à l’épreuve.',None),('J’ai déjà un type en tête','Indique-le au laboratoire, il s’ouvrira dessus.',LABO+'?par=type')])
+univers('se-developper','dawn','Des pistes de réflexion, jamais des consignes.',[('Quand la lumière en fait trop, le stress, l’ombre','Observe-les type par type au laboratoire.',LABO),('Mes ressources naturelles','Ce qui te vient sans effort.',None),('Apprivoiser les fonctions qui coûtent','Des pistes pour avancer à ton rythme.',None)])
+page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}"></div>','mon-voyage')
+fam = lambda f: 'p' if f[0] in 'SN' else 'j'
+def fiche(f):
+    x = R['fonctions'][f]
+    return f'<details id="{f}"><summary><span class="s {fam(f)}"><svg class="sg" viewBox="0 0 48 48" width="24" height="24" aria-hidden="true">{SIG[f]}</svg>{f}</span><span><b>{x["nom"]}</b><span>{E(x["essence"])}</span></span><i class="v"></i></summary><div class="c"><p>{E(x["definition"])}</p><a class="sec" href="{B}{LABO}?f={f}">Voir {f} en héros au laboratoire</a></div></details>'
+page(FCT,'Les 8 fonctions · MBTI Toi-même V2','Quatre modes, deux attitudes : huit fonctions.','<h1>Les 8 fonctions</h1><p class="lead">Quatre modes, chacun tourné vers l’intérieur (i) ou l’extérieur (e). Touche une fonction pour lire sa définition.</p>'
+ '<h2>Prise d’information (perception)</h2><div class="fonctions">'+''.join(map(fiche,['Ne','Ni','Se','Si']))+'</div><h2>Prise de décision (jugement)</h2><div class="fonctions">'+''.join(map(fiche,['Fe','Fi','Te','Ti']))+'</div>','comprendre',[('Comprendre','comprendre/')])
+js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',',':')).replace('</','<\\/')
+page(LABO,'Le laboratoire · MBTI Toi-même V2','Construis un type et observe comment il réagit.','<h1>Le laboratoire</h1><p class="lead">Assemble deux fonctions ou choisis un type : le reste de la pile en découle.</p><div id="labo"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
+ f'<script type="application/json" id="referentiel">{js({k:R[k] for k in ("fonctions","positions","types")})}</script><script type="application/json" id="signes">{js(SIG)}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
+
+A = V2/'assets'; A.mkdir(exist_ok=True)
+(A/'style.css').write_text((SRC/'css/style.css').read_text('utf-8'),'utf-8')
+for p in (SRC/'js').glob('*.js'):
+    (A/p.name).write_text(re.sub(r"from '(\./[\w]+\.js)'", rf"from '\1?v={version}'", p.read_text('utf-8')),'utf-8')
+print(len(PAGES),'pages, version',version)
