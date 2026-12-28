@@ -28,5 +28,5 @@ let st={{}};
 export const neuf=()=>({{sw:{{}},si:0,ans:{{}},order:[],cur:null,edit:false,fin:null,draft:null,pre:null,auto:true,cv:null,v:'intro'}});
 export const poser=x=>{{st=x}};
 {txt}
-export {{SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,perm,compute,next,label,missing,getScene,prePairs,pairHas,gripKs,typeOf,stats,cvInit,cvInfo,cvScore,ceState,FAMS,ORIENT,ORDS,WIN,MAXQ,axMd,flipJP,fmt}};
+export {{SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,perm,compute,next,label,missing,getScene,prePairs,pairHas,gripKs,typeOf,stats,cvInit,cvInfo,cvScore,ceState,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,axMd,flipJP,fmt}};
 ''', 'utf-8')

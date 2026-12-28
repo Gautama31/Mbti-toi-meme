@@ -51,6 +51,10 @@ with sync_playwright() as p:
     e=json.loads((V2/'src/tests/etalon_v1.json').read_text()); g.goto(U+'/v2/')
     r=g.evaluate("""async L=>{const m=await import('/v2/assets/moteur.js');let k=0;for(const {st,att} of L){m.poser(Object.assign(m.neuf(),st));const h=m.compute(),n=m.next(h);if(JSON.stringify({step:h.step,hi:h.hi,lo:h.lo,c:h.cands.map(x=>x.t),n:n?n[0]:null,why:n?n[1]:null,s:m.stats()})===JSON.stringify(att))k++}return k}""",e)
     ok(f'moteur identique à la V1 ({r}/200)',r==200)
+    # Un calcul indépendant, à partir du seul texte des dossiers, doit retrouver les 200 conclusions
+    sys.path.insert(0,str(V2/'src/tests')); from reconstruire import reconstruire
+    ds=g.evaluate("""async L=>{const m=await import('/v2/assets/moteur.js'),d=await import('/v2/assets/dossier.js'),R=await (await fetch('/v2/assets/dossier-donnees.json')).json();const V={type:null,origine:null,test:null,vus:[],labo:null,histoire:[]};return L.map(x=>d.dossier(Object.assign(m.neuf(),x.st),V,{},{lus:[],rep:{}},R))}""",e)
+    ok('calcul refait depuis les dossiers',all(reconstruire(t)==((a:=x['att'])['step'],a['hi'] if a['step']>2 else None,a['lo'] if a['step']>2 else None) for x,t in zip(e,ds))); ok('dossiers sans trou',not any(m in t for t in ds for m in('undefined','NaN','[object')))
     # Se découvrir : choisir, tester, garder, changer
     DE='/v2/se-decouvrir/'; ty=lambda:g.evaluate("(JSON.parse(localStorage.getItem('mtm-v2-voyage'))||{}).type")
     g.evaluate('localStorage.clear()'); g.goto(U+DE); ok('aucun type',g.locator('#mon-type .types button').count()==16)
@@ -181,7 +185,7 @@ with sync_playwright() as p:
         return f
     vide=telecharger('dossier_vide.md'); ok('dossier vide honnête','_Aucune scène jouée pour l’instant._' in vide and 'Type retenu aujourd’hui : aucun' in vide and vide.count('_Pas joué._')==3)
     g.goto(U+DE); g.click('[data-c=prendre][data-v=INTP]')
-    typ=telecharger('dossier_type.md'); ok('dossier type seul','**INTP** (Architecte), choisi par la personne' in typ and 'Alternatives à examiner pour INTP' in typ and '### 1.7 Annexe' in typ)
+    typ=telecharger('dossier_type.md'); ok('dossier type seul','**INTP** (Architecte), choisi par la personne' in typ and 'Alternatives à examiner pour INTP' in typ and '### 1.9 Annexe' in typ and '### 1.10 Annexe' in typ)
     g.goto(U+DE+'test/'); g.click('[data-a=sw]')
     for k in range(16): g.click(f"[data-a=rsw][data-v={'ynd'[k%3]}]")
     g.click('[data-a=jouer]'); g.click('[data-a=chip][data-v=dep]'); g.fill('#txt','Selon la fatigue | et le <lieu>'); g.click('[data-a=valid]'); g.click('[data-a=chip][data-v=none]'); g.click('[data-a=valid]'); g.click('[data-a=chip][data-v=free]'); g.fill('#txt','Mes mots à moi'); g.click('[data-a=valid]')
@@ -204,13 +208,21 @@ with sync_playwright() as p:
     ok('intermédiaire dossier',f'fonction attendue : {fi} (trouvée ensuite)' in f); ok('sms dossier',co['title'] in f and f"type du personnage : {co['type']}" in f)
     ok('laboratoire dossier','ISFP' in f.split('### 8.6')[1].split('## 9.')[0]); h9=f.split('### 10.8')[1].split('## 11.')[0]; ok('historique du type',all(x in h9 for x in('INTP, choisi par la personne','INFJ, proposé par le test','INFP, choisi par la personne')) and h9.index('INTP')<h9.rindex('INFP, choisi'))
     ok('hypothèses distinctes','calculée par le moteur : INFJ' in f and 'retenue par la personne : INFP, choisi par la personne ; différente du moteur' in f)
+    ch=f.split('### 8.7')[1].split('## 9.')[0]; ev=_re.findall(r'- (E\d{3}) · (\d{4}-\d\d-\d\d \d\d:\d\d) · (.*)',ch); q9=[z[2] for z in ev]
+    ok('chronologie numérotée',[int(z[0][1:]) for z in ev]==list(range(1,len(ev)+1)) and [z[1] for z in ev]==sorted(z[1] for z in ev))
+    att=['Type retenu modifié','Échauffement : première phrase','Échauffement terminé','Labyrinthe : première scène','Labyrinthe : fin des scènes','Contre-validation : première scène','Contre-validation terminée','Conte : « Le voyageur','Jeu débutant : partie commencée','Jeu intermédiaire : partie commencée','Jeu confirmé','Laboratoire : ISFP','Type retenu modifié']; k9=0
+    for z in q9:
+        if k9<len(att) and z.startswith(att[k9]): k9+=1
+    ok(f'chronologie dans l’ordre ({k9})',k9==len(att)); ok('rien appris avant le test','aucune activité de découverte du modèle enregistrée' in ch)
+    ok('consignes nouvelles',all(t in f for t in('### 1.4 Rouvrir','### 1.5 Lire une réponse','**La confrontation**','### 1.10 Annexe','### 9.4 Contre-épreuve par axes','**R15')))
     ok('type caché avant la section 10',not _re.search(r'INFP\*\*|retenu.{0,40}(INFP|INFJ|INTP)',f.split('\n## 9.')[0])); ok('jamais proposées','Jamais proposées dans ses scènes : ' in f)
+    g.goto(U+'/v2/comprendre/fonctions/'); g.click('#Ni summary'); g.wait_for_timeout(200); g.goto(U+'/v2/mon-voyage/'); ok('fiche notée','Fiche de fonction lue : Ni' in g.evaluate("localStorage.getItem('mtm-v2-journal')")); g.wait_for_selector('#dos-dl:not([disabled])')
     g.click('#dossier summary'); g.wait_for_timeout(200); ok('lecture à l’écran',len(g.input_value('#dos-txt'))>20000)
     if CAP: g.screenshot(path=str(CAP/'mv.png'),full_page=True)
     g.evaluate('localStorage.clear()')
     # Isolation : la clé V1 est lue sur demande et reste identique
     g.evaluate("v=>localStorage.setItem('mbti-toi-meme-v1',v)",V1); g.goto(U+L); ok('V1 proposée, pas imposée',T()=='ENFP'); g.click('[data-a=v1]'); g.goto(U+L); ok('résultat V1 repris',T()=='INFJ')
-    ok('clé V1 intacte',g.evaluate("localStorage.getItem('mbti-toi-meme-v1')")==V1); ok('clés',set(g.evaluate('Object.keys(localStorage)'))<={'mbti-toi-meme-v1','mtm-v2-voyage','mtm-v2-jeux','mtm-v2-test','mtm-v2-conte'})
+    ok('clé V1 intacte',g.evaluate("localStorage.getItem('mbti-toi-meme-v1')")==V1); ok('clés',set(g.evaluate('Object.keys(localStorage)'))<={'mbti-toi-meme-v1','mtm-v2-voyage','mtm-v2-jeux','mtm-v2-test','mtm-v2-conte','mtm-v2-journal'})
     ok('pas de service worker',g.evaluate("async()=>(await navigator.serviceWorker.getRegistrations()).length")==0)
     g.click('[data-a=etat][data-v=ombre]'); ok('apprivoiser','La première à rencontrer ici, c’est Ne. Elle est au premier plan chez ENFP et ENTP' in ' '.join(g.inner_text('#reactions').split()))
     g.evaluate("document.querySelector('.clin').scrollIntoView({block:'center'})"); g.wait_for_timeout(200); y=g.locator('.colle').bounding_box()['y']; ok('boutons toujours visibles',-1<=y<=2)

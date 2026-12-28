@@ -1,10 +1,10 @@
 // État du test et enchaînement des scènes, autour du moteur de la V1 (moteur.js, inchangé).
-import * as M from './moteur.js?v=d15a659b75';
-import {jour,lire,ecrire,retenir,lireTest,ecrireTest} from './voyage.js?v=d15a659b75';
+import * as M from './moteur.js?v=efd22583dc';
+import {moment,consigner,lire,ecrire,retenir,lireTest,ecrireTest} from './voyage.js?v=efd22583dc';
 export let st;
 export function charger(){st=Object.assign(M.neuf(),lireTest()||{});M.poser(st);return st}
 export function garder(){ecrireTest(st)}
-export function vider(){const auto=st.auto;st=Object.assign(M.neuf(),{auto});M.poser(st);ecrire({test:null});garder()}
+export function vider(){const auto=st.auto;st=Object.assign(M.neuf(),{auto});M.poser(st);ecrire({test:null});consigner('Test : réponses effacées par la personne');garder()}
 /** Le moteur V1 retourne la contre-validation en la lisant : on la remet en place, pour qu'un même calcul donne toujours la même réponse. */
 export function suivant(h){const cv=st.cv?JSON.stringify(st.cv):null,n=M.next(h);if(cv)st.cv=JSON.parse(cv);return n}
 export const resultat=h=>h.step>=3&&h.hi&&h.lo?M.typeOf(h.hi,h.lo):null;
@@ -15,7 +15,7 @@ function conclure(h){
 }
 export function avancer(){
   const h=M.compute(),n=suivant(h);st.edit=false;st.draft=null;
-  if(n){st.cur=n[0];st.why=n[1];st.v='sc'}else{st.cur=null;st.v='fin';conclure(h)}
+  if(n){st.cur=n[0];st.why=n[1];st.v='sc'}else{st.cur=null;st.v='fin';consigner('Labyrinthe : fin des scènes, résultat affiché');conclure(h)}
 }
 export function brouillon(){
   const d={sel:[],chip:null,text:''},c=st.cur;if(M.SC[c])return d;
@@ -25,7 +25,7 @@ export function brouillon(){
 }
 export function scene(){const d=st.draft||brouillon();return M.getScene(st.cur,d.pair)}
 export function valider(){
-  const id=st.cur,k=st.order.indexOf(id);st.ans[id]=JSON.parse(JSON.stringify(st.draft));st.ans[id].le=jour();
+  const id=st.cur,k=st.order.indexOf(id);st.ans[id]=JSON.parse(JSON.stringify(st.draft));st.ans[id].le=moment();
   if(k<0)st.order.push(id);else if(!st.edit){st.order.splice(k,1);st.order.push(id)}
-  if(st.edit){st.edit=false;st.draft=null;st.cur=null;st.v='cn';const h=M.compute();if(!suivant(h))conclure(h)}else avancer();
+  if(st.edit){consigner('Labyrinthe : une réponse modifiée');st.edit=false;st.draft=null;st.cur=null;st.v='cn';const h=M.compute();if(!suivant(h))conclure(h)}else avancer();
 }

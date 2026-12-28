@@ -1,10 +1,10 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=d15a659b75';
-import {etiquette,nom} from './types-ui.js?v=d15a659b75';
-import {F,sig,signer,titreF} from './signes-ui.js?v=d15a659b75';
-import {lire,ecrire,retenir,typeV1} from './voyage.js?v=d15a659b75';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=efd22583dc';
+import {etiquette,nom} from './types-ui.js?v=efd22583dc';
+import {F,sig,signer,titreF} from './signes-ui.js?v=efd22583dc';
+import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=efd22583dc';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
-import {SIGNES as SIG} from './signes.js?v=d15a659b75';
+import {SIGNES as SIG} from './signes.js?v=efd22583dc';
 const el=document.getElementById('labo');
 const q=new URLSearchParams(location.search),s0=lire();
 const demande=(q.get('type')||'').toUpperCase();
@@ -75,7 +75,7 @@ function rendre(foc){
    '<p class="small">Des tendances dans le cadre du modèle, pas des certitudes sur une personne.</p></div>';
   if(foc){const n=el.querySelector('[data-a="'+foc[0]+'"][data-v="'+foc[1]+'"]');if(n)n.focus({preventScroll:true})}
 }
-function choisir(t){if(!estType(t))return;T=t;autre=null;const s=lire();ecrire({labo:t,vus:s.vus.includes(t)?s.vus:s.vus.concat(t)});history.replaceState(null,'','?type='+t)}
+function choisir(t){if(!estType(t))return;T=t;autre=null;consigner('Laboratoire : '+t+' observé');const s=lire();ecrire({labo:t,vus:s.vus.includes(t)?s.vus:s.vus.concat(t)});history.replaceState(null,'','?type='+t)}
 function agir(a,v,n){
   const y=n.closest('.obs')&&a==='type';
   if(a==='type')choisir(v);

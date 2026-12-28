@@ -2,7 +2,7 @@
 import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js';
 import {etiquette,nom} from './types-ui.js';
 import {F,sig,signer,titreF} from './signes-ui.js';
-import {lire,ecrire,retenir,typeV1} from './voyage.js';
+import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
 import {SIGNES as SIG} from './signes.js';
 const el=document.getElementById('labo');
@@ -75,7 +75,7 @@ function rendre(foc){
    '<p class="small">Des tendances dans le cadre du modèle, pas des certitudes sur une personne.</p></div>';
   if(foc){const n=el.querySelector('[data-a="'+foc[0]+'"][data-v="'+foc[1]+'"]');if(n)n.focus({preventScroll:true})}
 }
-function choisir(t){if(!estType(t))return;T=t;autre=null;const s=lire();ecrire({labo:t,vus:s.vus.includes(t)?s.vus:s.vus.concat(t)});history.replaceState(null,'','?type='+t)}
+function choisir(t){if(!estType(t))return;T=t;autre=null;consigner('Laboratoire : '+t+' observé');const s=lire();ecrire({labo:t,vus:s.vus.includes(t)?s.vus:s.vus.concat(t)});history.replaceState(null,'','?type='+t)}
 function agir(a,v,n){
   const y=n.closest('.obs')&&a==='type';
   if(a==='type')choisir(v);

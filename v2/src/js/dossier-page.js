@@ -1,12 +1,12 @@
 // Mon voyage : créer le dossier sur l’appareil, le télécharger ou le copier.
 import {neuf} from './moteur.js';
 import {dossier} from './dossier.js';
-import {lire,lireTest,lireJeu,lireConte,jour} from './voyage.js';
+import {lire,lireTest,lireJeu,lireConte,lireJournal,jour} from './voyage.js';
 const $=i=>document.getElementById(i),dl=$('dos-dl'),cp=$('dos-cp'),msg=$('dos-msg'),txt=$('dos-txt');
 const u=new URL('./dossier-donnees.json',import.meta.url);u.search=new URL(import.meta.url).search;
 try{
   const R=await (await fetch(u)).json();
-  const creer=()=>dossier(Object.assign(neuf(),lireTest()||{}),lire(),{debutant:lireJeu('debutant'),intermediaire:lireJeu('intermediaire'),confirme:lireJeu('confirme')},lireConte(),R);
+  const creer=()=>dossier(Object.assign(neuf(),lireTest()||{}),lire(),{debutant:lireJeu('debutant'),intermediaire:lireJeu('intermediaire'),confirme:lireJeu('confirme')},lireConte(),R,lireJournal());
   const t=lireTest(),s=lire(),n=t?t.order.length:0;
   $('dos-etat').textContent=n?'Il contient '+n+(n>1?' scènes':' scène')+' du test'+(s.type?' et ton type, '+s.type:'')+'.':'Tu n’as pas encore fait le test : le dossier sera plus utile après. '+(s.type?'Il contient déjà ton type, '+s.type+'.':'');
   dl.disabled=cp.disabled=false;

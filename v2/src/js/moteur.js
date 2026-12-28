@@ -450,4 +450,4 @@ function cvInit(t){const c=st.cv;if(c&&c.v===CVV&&c.t!==t&&T[c.t]&&P[c.t][0]===P
  if(!c||c.t!==t||c.v!==CVV)st.cv={t,v:CVV,a:{},i:0};return st.cv}
 function cvInfo(t){const alt=typeOf(P[t][1],P[t][0]);return {t,alt,ic:P[t][3],ia:P[alt][3]}}
 function cvScore(c){let C=0,A=0;const F={A:[0,0],B:[0,0],C:[0,0]};CVS.forEach(s=>{const v=c.a[s.id];if(v==='C'){C++;F[s.f][0]++}else if(v==='A'){A++;F[s.f][1]++}});return {C,A,F,verdict:C>=3&&C-A>=2?'ok':A>=3&&A-C>=2?'tension':'open'}}
-export {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,perm,compute,next,label,missing,getScene,prePairs,pairHas,gripKs,typeOf,stats,cvInit,cvInfo,cvScore,ceState,FAMS,ORIENT,ORDS,WIN,MAXQ,axMd,flipJP,fmt};
+export {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,perm,compute,next,label,missing,getScene,prePairs,pairHas,gripKs,typeOf,stats,cvInit,cvInfo,cvScore,ceState,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,axMd,flipJP,fmt};

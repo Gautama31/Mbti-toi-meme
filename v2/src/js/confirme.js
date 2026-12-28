@@ -3,7 +3,7 @@
 import {TYPES,pile,famille} from './regles.js';
 import {F,sig,signer,titreF} from './signes-ui.js';
 import {etiquette,nom} from './types-ui.js';
-import {lireJeu,ecrireJeu,jour} from './voyage.js';
+import {lireJeu,ecrireJeu,moment,consigner} from './voyage.js';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie'),CV=D.conversations,B=D.liens;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const ins=x=>esc(x).replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
@@ -59,7 +59,7 @@ function avancer(){
   const r=z.getBoundingClientRect();if(r.top>innerHeight-150&&r.top<innerHeight+260)scrollBy({top:r.bottom-innerHeight+96,behavior:doux()});
 }
 const aller=id=>{const z=document.getElementById(id);if(z)z.scrollIntoView({behavior:doux(),block:'start'})};
-function noter(juste){if(S.lecture||S.note)return;S.note=1;J.n++;if(juste)J.ok++;if(!J.vus.includes(S.c.id))J.vus.push(S.c.id)}
+function noter(juste){if(S.lecture||S.note)return;S.note=1;consigner('Jeu confirmé : une conversation jouée');J.n++;if(juste)J.ok++;if(!J.vus.includes(S.c.id))J.vus.push(S.c.id)}
 el.addEventListener('click',e=>{const b=e.target.closest('button[data-a]');if(!b)return;const a=b.dataset.a,v=b.dataset.v;
   if(a==='porte'){tirer(PORTES[+v]);rendre();scrollTo(0,0)}
   else if(a==='lire'){S={p:PORTES[0],c:CV.find(c=>c.type===v),i:0,essais:[],su:true,lecture:true};rendre();scrollTo(0,0)}
@@ -67,7 +67,7 @@ el.addEventListener('click',e=>{const b=e.target.closest('button[data-a]');if(!b
   else if(a==='pause'){S.pause=!S.pause;rendre()}
   else if(a==='vitesse'){J.vitesse=(J.vitesse+1)%3;save();rendre()}
   else if(a==='tout'){S.i=S.c.msgs.length;rendre()}
-  else if(a==='type'){noter(v===S.c.type);S.essais.push(v);if(!S.lecture){if(!S.h){S.h={id:S.c.id,le:jour(),porte:S.p[1],essais:[]};J.histo=J.histo.concat(S.h).slice(-200)}S.h.essais.push(v)}if(v===S.c.type){S.su=true;if(S.essais.length===1&&!J.trouves.includes(v))J.trouves.push(v)}save();rendre();aller(S.su?'resultat':'deviner')}
+  else if(a==='type'){noter(v===S.c.type);S.essais.push(v);if(!S.lecture){if(!S.h){S.h={id:S.c.id,le:moment(),porte:S.p[1],essais:[]};J.histo=J.histo.concat(S.h).slice(-200)}S.h.essais.push(v)}if(v===S.c.type){S.su=true;if(S.essais.length===1&&!J.trouves.includes(v))J.trouves.push(v)}save();rendre();aller(S.su?'resultat':'deviner')}
   else if(a==='voir'){S.su=true;save();rendre();aller('resultat')}
   else if(a==='relire')scrollTo({top:0,behavior:doux()});
   else if(a==='encore'){tirer(S.p);rendre();scrollTo(0,0)}

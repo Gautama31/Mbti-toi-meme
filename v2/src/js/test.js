@@ -4,7 +4,7 @@ import * as L from './labyrinthe.js';
 import {pile,famille,estType} from './regles.js';
 import {sig} from './signes-ui.js';
 import {nom} from './types-ui.js';
-import {jour,lire,retenir} from './voyage.js';
+import {moment,consigner,lire,retenir} from './voyage.js';
 const el=document.getElementById('test'),B=el.dataset.base;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const ins=x=>esc(x).replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
@@ -76,10 +76,10 @@ function rendre(haut){
 function agir(a,v,b){
   let haut=true;if(a!=='raz')sur=false;
   if(a==='sw'){if(st.si>=NSW){st.si=0}st.v='sw'}
-  else if(a==='rsw'){st.sw[st.si]=v;st.swLe=jour();st.si++;if(st.si>=NSW)st.v='intro'}
+  else if(a==='rsw'){if(!st.si)consigner('Échauffement : première phrase');st.sw[st.si]=v;st.swLe=moment();st.si++;if(st.si>=NSW){st.v='intro';consigner('Échauffement terminé')}}
   else if(a==='swprec')st.si=Math.max(0,st.si-1);
   else if(a==='swpasse'){st.si=NSW;st.v='intro'}
-  else if(a==='jouer'){if(st.si<NSW)st.si=NSW;const x=lire();if(!st.order.length)st.pre=x.type&&x.origine!=='test'?x.type:null;L.avancer()}
+  else if(a==='jouer'){if(st.si<NSW)st.si=NSW;const x=lire();if(!st.order.length)consigner('Labyrinthe : première scène');if(!st.order.length)st.pre=x.type&&x.origine!=='test'?x.type:null;L.avancer()}
   else if(a==='pick'){const i=+v,d=st.draft||(st.draft=L.brouillon());d.sel=d.sel.includes(i)?d.sel.filter(x=>x!==i):d.sel.concat(i);if(d.sel.length&&d.chip==='none')d.chip=null;haut=false}
   else if(a==='chip'){const d=st.draft||(st.draft=L.brouillon());d.chip=d.chip===v?null:v;if(d.chip==='none')d.sel=[];haut=false}
   else if(a==='valid')L.valider();

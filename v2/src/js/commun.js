@@ -1,5 +1,5 @@
 // Présent sur toutes les pages : pastilles de langue, bouton de reprise, Mon voyage.
-import {lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js';
+import {consigner,lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js';
 import {monterChoix} from './choix-type.js';
 const $=s=>document.querySelector(s);
 const note=$('#note-langue');let t;
@@ -10,6 +10,7 @@ document.querySelectorAll('.lch[data-l]').forEach(b=>b.addEventListener('click',
 }));
 const rep=$('#reprise');
 if(rep){const s=lire(),x=s.type||s.labo;if(x){rep.hidden=false;rep.textContent='Reprendre au laboratoire : '+x;rep.href+='?type='+x}}
+document.querySelectorAll('.fonctions details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)consigner('Fiche de fonction lue : '+d.id)}));
 const mt=$('#mon-type');
 // Page « Se découvrir » : chaque carte dit où on en est et sur quel type elle porte.
 const etats=()=>{const s=lire(),t=lireTest(),n=t?t.order.length:0,cv=t&&t.cv&&t.cv.i>=6&&t.cv.t===s.type;
