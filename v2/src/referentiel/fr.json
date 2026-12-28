@@ -645,5 +645,18 @@
     ]
    }
   }
+ },
+ "apprivoiser": {
+  "avant": "Tant qu’elle n’est pas apprivoisée",
+  "titre": "Comment on l’apprivoise",
+  "textes": [
+   "Par l’expérience. Il faut se frotter à ce qui ne nous ressemble pas : quelqu’un qui fait tout à l’envers de nous, une situation où nos réflexes ne suffisent plus.",
+   "Au début, ça agace. Puis un jour, on comprend pourquoi, dans cette situation précise, l’autre façon de faire était la bonne. À partir de là, on peut l’essayer soi-même, maladroitement d’abord, puis par choix. Ça s’appelle grandir."
+  ],
+  "premiere": "La première à rencontrer ici, c’est",
+  "modeles": "Elle est au premier plan chez",
+  "regarde": "Observe les moments où leur manière de faire tombe juste.",
+  "apres": "Une fois travaillée, elle devient une vraie fonction",
+  "clin": "Et si tu es là, en train de lire tout ça, tu as déjà commencé : tu prends du recul sur tes forces, tes faiblesses et les défauts de tes qualités 😉"
  }
 }

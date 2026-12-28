@@ -1,6 +1,6 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=f0f2cbcf8d';
-import {lire,ecrire,typeV1} from './voyage.js?v=f0f2cbcf8d';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=6ba37b09bc';
+import {lire,ecrire,typeV1} from './voyage.js?v=6ba37b09bc';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
 const SIG=JSON.parse(document.getElementById('signes').textContent);
 const el=document.getElementById('labo');
@@ -41,7 +41,7 @@ function reaction(pl){
   if(etat==='naturel')return '<p class="court">En une phrase : '+ins(X.phrase)+'</p>'+X.portrait.map(p).join('');
   if(etat==='exces')return '<h3>Sa force, quand plus rien ne la tempère</h3>'+p(X.exces.force)+'<h3>La boucle</h3>'+p(X.exces.boucle)+'<h3>La sortie</h3>'+p(X.exces.sortie);
   if(etat==='stress'){const i=pl[3],a=pl[1];return '<h3>Sa fonction inférieure, '+F(i)+', peut prendre le dessus</h3>'+p(maj(R.fonctions[i].debordement))+'<h3>Pour en sortir, s’appuyer sur '+F(a)+'</h3>'+p(maj(R.fonctions[a].appui)+'.')+'<p class="small">Une piste de lecture, pas un diagnostic : le stress a bien d’autres causes que le type.</p>'}
-  return '<h3>Comment elle surgit</h3>'+p(X.ombre.surgit)+'<p class="court">'+ins(X.ombre.phrase)+'</p><h3>Et la bonne nouvelle : elle s’apprivoise</h3><ul>'+X.ombre.atouts.map(a=>'<li>'+ins(a)+'</li>').join('')+'</ul>';
+  const n=pl[4],A=R.apprivoiser;return '<h3>'+A.avant+'</h3>'+p(X.ombre.surgit)+'<p class="court">'+ins(X.ombre.phrase)+'</p><h3>'+A.titre+'</h3>'+A.textes.map(p).join('')+'<p>'+ins(A.premiere)+' '+F(n)+'. '+ins(A.modeles)+' '+typesAvec(n,0).map(t=>'<button class="tlien" data-a="type" data-v="'+t+'">'+t+'</button>').join(' et ')+'. '+ins(A.regarde)+'</p><h3>'+A.apres+'</h3><ul>'+X.ombre.atouts.map(a=>'<li>'+ins(a)+'</li>').join('')+'</ul><p class="clin">'+ins(A.clin)+'</p>';
 }
 function comparer(pl){
   const rel=[['jumeau',jumeau(T),'Même héros'],['inverse',inverse(T),'Son inverse'],['ombre',ombre(T),'Son ombre']];
@@ -70,7 +70,7 @@ function rendre(foc){
    :'<p class="k">Choisis un héros</p><div class="grille">'+FONCTIONS.map(f=>'<button class="'+famille(f)+'" data-a="f1" data-v="'+f+'" aria-pressed="'+(f===a)+'">'+sig(f,17)+' '+f+'</button>').join('')+'</div><p class="k">puis son parent : deux possibles, pas plus</p><div class="grille g2">'+secondaires(a).map(f=>'<button class="'+famille(f)+'" data-a="f2" data-v="'+f+'" aria-pressed="'+(f===b)+'">'+sig(f,17)+' '+f+' <small>'+typeDe(a,f)+'</small></button>').join('')+'</div>')+
    monType()+'</div></div><div class="obs">'+
    '<section><h2>Comment '+T+' est fait</h2><p class="lead">Touche une case pour voir ce que la fonction devient à cette place.</p><div class="card">'+schema(pl)+detail(pl)+'</div></section>'+
-   '<section><h2>Comment '+T+' réagit</h2><div class="seg quatre" role="group" aria-label="Situation">'+ETATS.map(([k,n])=>'<button data-a="etat" data-v="'+k+'" aria-pressed="'+(etat===k)+'">'+n+'</button>').join('')+'</div><div class="card texte">'+reaction(pl)+'</div></section>'+
+   '<section id="reactions"><h2>Comment '+T+' réagit</h2><p class="lead">Touche une situation pour voir ce qui change.</p><div class="colle"><div class="seg quatre" role="group" aria-label="Situation">'+ETATS.map(([k,n])=>'<button data-a="etat" data-v="'+k+'" aria-pressed="'+(etat===k)+'">'+n+'</button>').join('')+'</div></div><div class="card texte">'+reaction(pl)+'</div></section>'+
    '<section><h2>Comparer '+T+' avec un autre</h2><div class="card texte">'+comparer(pl)+'</div></section>'+
    '<p class="small">Des tendances dans le cadre du modèle, pas des certitudes sur une personne.</p></div>';
   if(foc){const n=el.querySelector('[data-a="'+foc[0]+'"][data-v="'+foc[1]+'"]');if(n)n.focus({preventScroll:true})}
@@ -86,6 +86,7 @@ function agir(a,v,n){
   else if(a==='mien')ecrire({type:T});
   else if(a==='v1'){ecrire({type:v});choisir(v)}
   rendre([a,v]);
+  if(a==='etat'){const z=document.getElementById('reactions');if(z.getBoundingClientRect().top<0)z.scrollIntoView()}
   if(y)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 }
 el.addEventListener('click',e=>{const n=e.target.closest('button[data-a],g[data-a]');if(n)agir(n.dataset.a,n.dataset.v,n)});
