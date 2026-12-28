@@ -2643,5 +2643,93 @@
     "ENTJ": 16
    }
   }
+ },
+ "noms_types": {
+  "INTP": "Architecte",
+  "INTJ": "Stratège",
+  "ENTP": "Inventeur",
+  "ENTJ": "Maréchal",
+  "INFJ": "Conseiller",
+  "INFP": "Guérisseur",
+  "ENFJ": "Enseignant",
+  "ENFP": "Champion",
+  "ISTJ": "Inspecteur",
+  "ISFJ": "Protecteur",
+  "ESTJ": "Superviseur",
+  "ESFJ": "Pourvoyeur",
+  "ISTP": "Façonneur",
+  "ISFP": "Compositeur",
+  "ESTP": "Promoteur",
+  "ESFP": "Interprète"
+ },
+ "noms_types_en": {
+  "INTP": "Architect",
+  "INTJ": "Mastermind",
+  "ENTP": "Inventor",
+  "ENTJ": "Fieldmarshal",
+  "INFJ": "Counselor",
+  "INFP": "Healer",
+  "ENFJ": "Teacher",
+  "ENFP": "Champion",
+  "ISTJ": "Inspector",
+  "ISFJ": "Protector",
+  "ESTJ": "Supervisor",
+  "ESFJ": "Provider",
+  "ISTP": "Crafter",
+  "ISFP": "Composer",
+  "ESTP": "Promoter",
+  "ESFP": "Performer"
+ },
+ "conte": {
+  "outils": [
+   {
+    "m": "S",
+    "nom": "La lanterne des sens",
+    "d": "Elle éclaire ce qui est là : les faits, les détails, ce qu’on touche.",
+    "x": "Il remarque le bois ciré des tables, l’odeur du pain, la marche usée près de la porte."
+   },
+   {
+    "m": "N",
+    "nom": "La lanterne des possibles",
+    "d": "Elle éclaire ce qu’on ne voit pas encore : les liens, le sens, ce qui pourrait être.",
+    "x": "Il devine que cette auberge a connu des jours meilleurs, et imagine ce qu’elle pourrait redevenir."
+   },
+   {
+    "m": "F",
+    "nom": "La balance du cœur",
+    "d": "Elle pèse ce qui compte : les valeurs, ce que ça fait aux gens.",
+    "x": "Il s’assoit près de la vieille femme seule, parce que c’est là qu’il se sent juste."
+   },
+   {
+    "m": "T",
+    "nom": "La balance de la raison",
+    "d": "Elle pèse avec des critères : la cohérence, les causes et les effets.",
+    "x": "Il choisit la table près du feu : la plus chaude, la plus proche du comptoir. C’est logique."
+   }
+  ],
+  "attitudes": {
+   "e": {
+    "S": "Il goûte le vin de l’auberge tel qu’il est, ici, ce soir.",
+    "N": "Il voit dix projets possibles pour cette vieille auberge.",
+    "F": "Il sent l’ambiance de la salle et met chacun à l’aise.",
+    "T": "Il organise le service pour que toute la tablée mange à l’heure."
+   },
+   "i": {
+    "S": "Il le compare au vin de son village, dont il se souvient parfaitement.",
+    "N": "Une seule image s’impose : il sait ce que deviendra cette auberge.",
+    "F": "Il reste fidèle à ce qu’il ressent comme juste, même en silence.",
+    "T": "Il cherche à comprendre pourquoi la cheminée tire si mal."
+   }
+  },
+  "tale": {
+   "Se": "Le voyageur posait la main sur l’écorce, goûtait l’eau du torrent, sentait le vent tourner avant tout le monde. Ce qui était là, maintenant, entrait en lui sans détour.",
+   "Si": "Dans sa besace, le voyageur gardait des souvenirs précis : le goût du pain de son enfance, le chemin qui l’avait déjà mené à bon port. Il reconnaissait ce qui avait fait ses preuves.",
+   "Ne": "À chaque carrefour, le voyageur voyait dix routes possibles, et sur chacune une histoire différente. Une idée en allumait une autre, comme une guirlande de lampions.",
+   "Ni": "Le voyageur fermait les yeux et, peu à peu, les indices épars se rassemblaient en une seule image. Il savait où mènerait la route, sans toujours pouvoir dire pourquoi.",
+   "Fe": "En entrant dans l’auberge, le voyageur sentait aussitôt qui était seul, qui était tendu, et ce qu’il fallait dire pour que toute la tablée respire.",
+   "Fi": "Au fond de lui brillait une petite boussole. Elle n’indiquait pas le nord, mais ce qui était juste pour lui. Il ne la montrait à personne, et ne la trahissait jamais.",
+   "Te": "Pour franchir la rivière, le voyageur mesurait, organisait, répartissait les tâches. Ce qui comptait : que le pont tienne, et qu’on passe avant la nuit.",
+   "Ti": "Le voyageur démontait le vieux moulin pièce par pièce, jusqu’à comprendre pourquoi il tournait. Une explication qui ne tenait pas le laissait sans repos."
+  }
  }
 }

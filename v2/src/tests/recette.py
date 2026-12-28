@@ -110,6 +110,20 @@ with sync_playwright() as p:
     if CAP: g.screenshot(path=str(CAP/'fin.png'),full_page=True)
     g.click('[data-a=erreurs]'); ok('révision','1 / 1' in g.inner_text('.avance')); g.click(f".choixr[data-v={it[5]['a']}]"); g.click('#suite'); ok('fin révision','1 sur 1' in g.inner_text('#partie'))
     g.goto(U+'/v2/mon-voyage/'); ok('score au voyage','29 / 30' in g.inner_text('#mon-voyage'))
+    # Le conte et les noms
+    ty=json.loads((V2/'src/referentiel/fr.json').read_text())['noms_types']; CT='/v2/comprendre/conte/'
+    g.goto(U+'/v2/comprendre/'); g.click('main a[href$="/conte/"]'); q=0
+    for k in range(6):
+        ok(f'chapitre {k}',g.locator('.image svg').count()==1 and g.locator('.cps a').count()==6 and 'None' not in g.inner_text('main'))
+        for m in g.locator('.mini').all():
+            q+=1; r=m.get_attribute('data-r'); f=[b.get_attribute('data-v') for b in m.locator('[data-v]').all() if b.get_attribute('data-v')!=r][0]
+            m.locator(f'[data-v={f}]').click(); ok('conte erreur','Pas tout' in m.inner_text()); m.locator(f'[data-v={r}]').click(); ok('conte juste','Oui.' in m.inner_text())
+        if CAP: g.evaluate("document.querySelectorAll('.outil').forEach(d=>d.open=true)"); g.screenshot(path=str(CAP/f'c{k}.png'),full_page=True)
+        if k==1: g.reload(); ok('conte repris',g.locator('.mini .juste').count()==4)
+        if k<5: g.click('text=Tourner la page')
+    ok('16 questions du conte',q==16); g.goto(U+'/v2/mon-voyage/'); ok('conte au voyage','6 / 6' in g.inner_text('#mon-voyage'))
+    g.goto(U+'/v2/se-decouvrir/'); x=g.inner_text('#mon-type'); ok('noms des types',all(v in x for v in ty.values())); g.click('.lien'); ok('inspirations','David Keirsey' in g.inner_text('main') and 'John Beebe' in g.inner_text('main'))
+    g.evaluate('localStorage.clear()')
     # Intermédiaire : 32 scènes, indices, pauses
     Z=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']; sol={x['t']:x['f'] for x in Z['intermediaire']}; norm=lambda s:s.replace('\u00a0',' ')
     g.goto(U+'/v2/jouer/intermediaire/'); g.click('[data-a=neuf]'); opp={'S':'F','N':'T','F':'S','T':'N'}
@@ -152,7 +166,7 @@ with sync_playwright() as p:
     g.evaluate('localStorage.clear()')
     # Isolation : la clé V1 est lue sur demande et reste identique
     g.evaluate("v=>localStorage.setItem('mbti-toi-meme-v1',v)",V1); g.goto(U+L); ok('V1 proposée, pas imposée',T()=='ENFP'); g.click('[data-a=v1]'); g.goto(U+L); ok('résultat V1 repris',T()=='INFJ')
-    ok('clé V1 intacte',g.evaluate("localStorage.getItem('mbti-toi-meme-v1')")==V1); ok('clés',set(g.evaluate('Object.keys(localStorage)'))<={'mbti-toi-meme-v1','mtm-v2-voyage','mtm-v2-jeux','mtm-v2-test'})
+    ok('clé V1 intacte',g.evaluate("localStorage.getItem('mbti-toi-meme-v1')")==V1); ok('clés',set(g.evaluate('Object.keys(localStorage)'))<={'mbti-toi-meme-v1','mtm-v2-voyage','mtm-v2-jeux','mtm-v2-test','mtm-v2-conte'})
     ok('pas de service worker',g.evaluate("async()=>(await navigator.serviceWorker.getRegistrations()).length")==0)
     g.click('[data-a=etat][data-v=ombre]'); ok('apprivoiser','La première à rencontrer ici, c’est Ne. Elle est au premier plan chez ENFP et ENTP' in ' '.join(g.inner_text('#reactions').split()))
     g.evaluate("document.querySelector('.clin').scrollIntoView({block:'center'})"); g.wait_for_timeout(200); y=g.locator('.colle').bounding_box()['y']; ok('boutons toujours visibles',-1<=y<=2)

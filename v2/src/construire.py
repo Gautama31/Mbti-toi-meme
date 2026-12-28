@@ -69,7 +69,9 @@ def page(chemin, titre, desc, corps, univers=None, fil=(), scripts=()):
 PAGES = []
 LABO = 'comprendre/laboratoire/'
 FCT = 'comprendre/fonctions/'
-i_conte = ('Le conte','Le voyageur aux huit outils, en six chapitres illustrés.',None)
+CONTE = 'comprendre/conte/'
+INSP = 'comprendre/inspirations/'
+i_conte = ('Le conte','Le voyageur aux huit outils, en six chapitres illustrés.',CONTE)
 i_labo = ('Le laboratoire','Construis un type, observe comment il est fait et comment il réagit.',LABO)
 i_fct = ('Les 8 fonctions','Leur définition, une par une.',FCT)
 i_types = ('Les 16 types','Choisis un type et ouvre-le au laboratoire.',LABO+'?par=type')
@@ -87,7 +89,7 @@ page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tet
 page('voyage/','Le voyage · MBTI Toi-même V2','Un parcours conseillé en cinq étapes.', tete('inn',
  '<h1>Le voyage en cinq étapes</h1><p class="lead">Un chemin conseillé, jamais obligatoire. Tu peux sauter une étape, revenir en arrière ou t’arrêter où tu veux.</p>')+'<ol class="etapes">'+
  ''.join(f'<li><h2><span>{i}.</span> {t}</h2><p>{d}</p>{liste(l)}</li>' for i,(t,d,l) in enumerate([
-  ('Les fondations','Recueillir et décider, puis se tourner vers la route ou vers la maison.',[i_deb,i_conte]),
+  ('Les fondations','Recueillir et décider, puis se tourner vers la route ou vers la maison.',[i_conte,i_deb]),
   ('Les huit outils','Reconnaître chaque fonction dans la vie de tous les jours.',[i_fct,i_scenes]),
   ('La dynamique','Voir ce que la place change : héros, parent, enfant, inférieure.',[i_labo]),
   ('Les seize types','Construire les piles, puis comparer les types voisins.',[i_types,i_sms]),
@@ -106,14 +108,14 @@ def univers(k, img, intro, items):
     n = dict((u[0],u[1]) for u in UNIVERS)[k]
     page(k+'/', f'{n} · MBTI Toi-même V2', intro, tete(img,f'<h1>{n}</h1><p class="lead">{intro}</p>')+liste(items), k)
 page('jouer/','Jouer · MBTI Toi-même V2','Quatre niveaux, du débutant à l’expert.',tete('inn','<h1>Jouer</h1><p class="lead">Quatre niveaux, chacun s’appuie sur le précédent. Si tu débutes, commence par le premier.</p>')+niveaux(),'jouer')
-univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_labo,i_fct,i_types,i_conte,('Les fondamentaux','Perception, jugement, et ce que ces mots veulent dire.',None),('Les 8 positions','Du héros au démon.',None),('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.',None)])
+univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_conte,i_fct,i_labo,i_types,('Les fondamentaux','Perception, jugement, et ce que ces mots veulent dire.',None),('Les 8 positions','Du héros au démon.',None),('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.',None),('Nos inspirations','Jung, Myers et Briggs, Beebe, Keirsey : qui a apporté quoi.',INSP)])
 def carte(titre, texte, lien, etat):
     return f'<li><a href="{B}{lien}"><span class="tx"><b>{titre}</b><span>{texte}</span><strong data-etat="{etat}"></strong></span><span class="fl" aria-hidden="true">→</span></a></li>'
 DEC = 'se-decouvrir/'
 page(DEC,'Se découvrir · MBTI Toi-même V2','Choisis ton type ou trouve-le avec le test.',tete('eight','<h1>Se découvrir</h1><p class="lead">Une hypothèse à explorer, pas une case. Tu choisis, tu testes, tu changes d’avis : c’est toi qui tranches.</p>')+
  '<div id="mon-type"></div><ul class="liste">'+carte('Trouver mon type','Un échauffement, puis le labyrinthe.',DEC+'test/','test')+carte('Mon portrait','Ton type en détail, section par section.',DEC+'portrait/','portrait')+carte('La contre-validation','Six questions pour mettre ton type à l’épreuve.',DEC+'contre-validation/','contre')+'</ul>','se-decouvrir')
 univers('se-developper','dawn','Des pistes de réflexion, jamais des consignes.',[('Quand la lumière en fait trop, le stress, l’ombre','Observe-les type par type au laboratoire.',LABO),('Mes ressources naturelles','Ce qui te vient sans effort.',None),('Apprivoiser les fonctions qui coûtent','Des pistes pour avancer à ton rythme.',None)])
-page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jouer/"></div>','mon-voyage')
+page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jouer/" data-conte="{B}{CONTE}"></div>','mon-voyage')
 fam = lambda f: 'p' if f[0] in 'SN' else 'j'
 def fiche(f):
     x = R['fonctions'][f]
@@ -139,8 +141,63 @@ page(DEC+'contre-validation/','La contre-validation · MBTI Toi-même V2','Mettr
 page(DEC+'portrait/','Mon portrait · MBTI Toi-même V2','Ton type en détail.',f'<div id="portrait" class="pilev etroit" data-base="{B}{DEC}" data-lab="{B}{LABO}"></div>'
  f'<script type="application/json" id="referentiel">{js({k:R[k] for k in ("fonctions","positions","types","apprivoiser","portrait")})}</script>','se-decouvrir',fd,['portrait.js'])
 
+# ---------- Le conte ----------
+MAN = {m['id']:[(i,x) for i,x in enumerate(m['items']) if not x.get('nouveau')] for m in R['jeux']['debutant']['manches']}
+CH, FN, CO = R['jeux']['debutant']['choix'], R['fonctions'], R['conte']
+typo = lambda t: re.sub(r' ([?!:;»])', '\u00a0\\1', E(t, quote=False)).replace('« ','«\u00a0')
+sig = lambda f,z=20: f'<svg class="sg" viewBox="0 0 48 48" width="{z}" height="{z}" aria-hidden="true">{SIG[f]}</svg>'
+fam2 = lambda k: 'n' if k in 'ei' else 'p' if k=='r' or k[0] in 'SN' else 'j'
+def mini(man, i, x):
+    huit = 't' not in x
+    e, n = [next(k for k in FN if k[0]==x['outil'] and k[1]==a) for a in 'ei'] if huit else ('','')
+    exp = f'La fonction {e} regarde ce qui se présente dehors. La fonction {n} s’appuie sur des repères intérieurs.' if huit else x['x']
+    b = ''.join(f'<button class="choixr {fam2(k)}" data-v="{k}" aria-pressed="false">'+(f'<span>{typo(FN[k]["definition"])}</span>' if huit else f'<b>{CH[k][0]}</b><span>{typo(CH[k][1])}</span>')+'</button>' for k in x['o'])
+    return f'<div class="mini card" data-q="{man}{i}" data-r="{x["a"]}" data-x="{E(exp)}"><p class="dit">'+(typo(x['q']) if huit else '«\u00a0'+typo(x['t'])+'\u00a0»')+f'</p><div class="{"rep" if huit else "rep duo"}">{b}</div><p class="fb" role="status" hidden></p></div>'
+minis = lambda *ms: ''.join(mini(m,i,x) for m in ms for i,x in MAN[m])
+rz = '<button class="link" id="rz">Effacer mes réponses de ce chapitre</button>'
+st = lambda t: f'<p class="story">{t}</p>'
+famh = lambda c,a,b: f'<div class="famh {c}"><b>{a}</b><span>{b}</span></div>'
+def outil(o):
+    m=o['m']; return f'<details class="pli outil {fam(m)}"><summary><b>{m}</b> {CH[m][0].split(" · ")[1]} <small>{o["nom"]}</small></summary><div><p>{typo(o["d"])}</p><p class="story">{typo(o["x"])}</p></div></details>'
+att = lambda a: '<div class="card">'+''.join(f'<p><b class="{fam(m)}">{m}{a}</b> · {typo(CO["attitudes"][a][m])}</p>' for m in 'SNFT')+'</div>'
+CHAP = [
+ ('prologue','Prologue','Le voyageur aux huit outils','road','Prologue',
+  st('Il était une fois un voyageur. Chaque jour, sur la route, il faisait deux gestes, si naturels qu’il n’y pensait jamais.')+st('D’abord, il <b class="p">recueillait</b> : ce qu’il voyait, sentait, devinait. Puis il <b class="j">choisissait</b> : par où passer, à qui se fier, quoi faire.')+
+  famh('p','Prise d’information (perception)','Recueillir. Jung parle de fonctions de perception.')+famh('j','Prise de décision (jugement)','Choisir. Jung parle de fonctions de jugement.')+'<p class="small">Ce sont les deux grandes familles du MBTI. Le conte les suit tout du long.</p>'),
+ ('familles','Familles','Un soir, une auberge','inn','Chapitre 1 · Les deux familles : perception et jugement',
+  st('Ce soir-là, il pousse la porte d’une auberge inconnue. Dans sa tête passent quatre pensées.')+'<h2>À toi de jouer</h2><p>Pour chaque pensée, devine s’il recueille ou s’il choisit.</p>'+minis('gestes')+st('Perception et jugement : deux gestes, souvent dans la même minute.')+rz),
+ ('quatre-fonctions','4 fonctions','Deux lanternes, deux balances','four','Chapitre 2 · Les quatre fonctions de base : S, N, F, T',
+  st('Pour recueillir, le voyageur avait deux lanternes. Pour choisir, deux balances. Touche chaque outil pour voir comment il s’en sert dans l’auberge.')+famh('p','Deux lanternes','pour recueillir')+''.join(outil(o) for o in CO['outils'][:2])+famh('j','Deux balances','pour choisir')+''.join(outil(o) for o in CO['outils'][2:])+
+  '<h2>À toi de jouer</h2><p>Quel outil le voyageur utilise-t-il pour chacune de ces pensées ?</p>'+minis('lanternes','balances')+'<p class="small">Tout le monde se sert des quatre. Le MBTI décrit des préférences, pas des capacités. Le Feeling (F) n’est pas « avoir des émotions », le Thinking (T) n’est pas « ne pas en avoir ».</p>'+rz),
+ ('attitudes','Attitudes','La route et la maison','house','Chapitre 3 · Les deux attitudes : extraversion et introversion',
+  st('Chacune des quatre fonctions pouvait se tourner de deux façons. Vers <b>la route</b> : ce qui se présente, ce qui se vérifie dehors. Ou vers <b>la maison intérieure</b> : ses repères, ses impressions, ses critères.')+'<p class="small">Jung parle de l’attitude d’une fonction. Dans le MBTI, la petite lettre e ou i s’ajoute à la fonction : Se, Si, Fe, Fi…</p><h2>Extravertie (e), vers la route</h2>'+att('e')+'<h2>Introvertie (i), vers la maison</h2>'+att('i')+
+  '<h2>À toi de jouer</h2><p>Pour chacune, l’outil se tourne-t-il vers la route ou vers la maison ?</p>'+minis('attitudes')+'<p class="small">Ce sont des images, pas des règles. L’introversion et l’extraversion au sens de Jung n’ont rien à voir avec être timide ou sociable.</p>'+rz),
+ ('huit-fonctions','8 fonctions','Quatre fonctions, deux attitudes','eight','Chapitre 4 · Les huit fonctions cognitives',
+  st('Quatre fonctions, chacune extravertie ou introvertie : cela fait huit outils. Le MBTI les appelle les <b>fonctions cognitives</b>.')+'<h2>Le voyageur et ses huit outils</h2><div class="huit">'+''.join(f'<div class="place {fam(f)}"><h3><b class="{fam(f)}">{sig(f)} {f}</b> <small>{FN[f]["nom"]}</small></h3><p>{typo(t)}</p></div>' for f,t in CO['tale'].items())+'</div>'
+  '<h2>À toi de jouer</h2><p>On quitte l’auberge pour la vraie description des fonctions. Les voici deux par deux.</p>'+minis('huit')+f'<p class="small">Pas besoin de les retenir : tu les retrouveras dans les jeux et au laboratoire.</p>'+rz),
+ ('epilogue','Épilogue','Les deux outils qui viennent d’abord','dawn','Épilogue · Dominante et auxiliaire',
+  st('Le voyageur portait les huit outils. Mais deux lui venaient à la main avant tous les autres, sans qu’il y pense : son outil de cœur, et celui qui l’accompagnait.')+famh('p','Fonction dominante','la primaire, l’outil de cœur')+famh('j','Fonction auxiliaire','la secondaire, qui l’accompagne')+st('Ensemble, elles donnent ton type MBTI en quatre lettres. Toi aussi, tu as les tiennes.'))]
+url = lambda k: CONTE if k=='prologue' else CONTE+k+'/'
+for i,(k,court,titre,img,sur,corps) in enumerate(CHAP):
+    nav = '<nav class="cps" aria-label="Chapitres du conte">'+''.join(f'<a href="{B}{url(c[0])}" data-c="{c[0]}"{" aria-current=page" if c[0]==k else ""}><i></i>{c[1]}</a>' for c in CHAP)+'</nav>'
+    fin = f'<a class="cta" href="{B}{url(CHAP[i+1][0])}">Tourner la page</a>' if i<5 else f'<a class="cta" href="{B}{DEC}test/">Trouver mon type</a><a class="sec" href="{B}jouer/debutant/">Jouer avec ce que j’ai appris</a><a class="sec" href="{B}{LABO}">Voir comment un type se construit</a>'
+    if i: fin += f'<a class="link" href="{B}{url(CHAP[i-1][0])}">← Page précédente</a>'
+    page(url(k),f'{titre} · Le conte · MBTI Toi-même V2','Le voyageur aux huit outils.',f'<article class="pilev etroit conte" data-chapitre="{k}">{nav}<p class="niv">{sur}</p><h1>{titre}</h1>{image(img)}{corps}<div class="pilev">{fin}</div></article>','comprendre',[('Comprendre','comprendre/')]+([('Le conte',CONTE)] if i else []),['conte.js'])
+
+# ---------- Inspirations ----------
+NT, NE = R['noms_types'], R['noms_types_en']
+TEMP = [('Les idéalistes (NF)',['INFJ','INFP','ENFJ','ENFP']),('Les rationnels (NT)',['INTJ','INTP','ENTJ','ENTP']),('Les gardiens (SJ)',['ISFJ','ISTJ','ESFJ','ESTJ']),('Les artisans (SP)',['ISFP','ISTP','ESFP','ESTP'])]
+page(INSP,'Nos inspirations · MBTI Toi-même V2','Qui a apporté quoi au modèle.','<article class="pilev etroit"><h1>Nos inspirations</h1><p class="lead">Le modèle utilisé ici s’est construit en plusieurs couches. Voici qui a apporté quoi.</p>'
+ '<div class="card"><h2>Carl Gustav Jung</h2><p>Les fonctions : percevoir par la sensation ou l’intuition, juger par la pensée ou le sentiment, chacune tournée vers le dehors ou vers le dedans.</p></div>'
+ '<div class="card"><h2>Isabel Briggs Myers et Katharine Briggs</h2><p>Les seize types et leurs quatre lettres, à partir des idées de Jung.</p></div>'
+ '<div class="card"><h2>John Beebe</h2><p>Les places. Cet analyste jungien a donné un rôle à chacune des huit fonctions : le héros, le parent, l’enfant, et jusqu’au démon dans l’ombre. Nos noms de places viennent de lui, avec quelques adaptations.</p></div>'
+ '<div class="card" id="keirsey"><h2>David Keirsey</h2><p>Les noms des types. Ce psychologue américain a donné un nom à chacun des seize types, comme l’Architecte pour INTP. On a choisi les siens parce qu’on les trouve plus proches de la façon dont chaque type fonctionne.</p><p>Lui raisonnait en quatre tempéraments. Le lien avec les fonctions, c’est notre lecture.</p>'+
+ ''.join(f'<h3>{n}</h3><table><tbody>'+''.join(f'<tr><th scope="row"><a href="{B}{LABO}?type={t}">{t}</a></th><td>{NT[t]}</td><td class="small" lang="en">{NE[t]}</td></tr>' for t in l)+'</tbody></table>' for n,l in TEMP)+'<p class="small">Noms traduits par nos soins depuis l’anglais. D’autres sites emploient d’autres noms : 16Personalities, par exemple, appelle « Architecte » l’INTJ.</p></div>'
+ '<div class="card"><h2>Et l’auteur de ce site</h2><p>Le conte, les jeux, la lecture en élan et en vigilance, et la façon d’apprivoiser son ombre.</p></div><p class="small">Ces couches sont des grilles de lecture. Elles aident à réfléchir sur soi, elles ne forment pas une théorie validée d’un seul bloc.</p></article>','comprendre',[('Comprendre','comprendre/')])
+
 A = V2/'assets'; A.mkdir(exist_ok=True)
 (A/'style.css').write_text((SRC/'css/style.css').read_text('utf-8'),'utf-8')
 for p in (SRC/'js').glob('*.js'):
-    (A/p.name).write_text(re.sub(r"from '(\./[\w]+\.js)'", rf"from '\1?v={version}'", p.read_text('utf-8')),'utf-8')
+    (A/p.name).write_text(re.sub(r"from '(\./[\w-]+\.js)'", rf"from '\1?v={version}'", p.read_text('utf-8')),'utf-8')
+(A/'noms.js').write_text('export const NOMS='+json.dumps(R['noms_types'],ensure_ascii=False)+';\n','utf-8')
 print(len(PAGES),'pages, version',version)

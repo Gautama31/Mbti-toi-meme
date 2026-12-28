@@ -1,6 +1,7 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=34230199cb';
-import {lire,ecrire,retenir,typeV1} from './voyage.js?v=34230199cb';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=b022883b39';
+import {etiquette,nom} from './types-ui.js?v=b022883b39';
+import {lire,ecrire,retenir,typeV1} from './voyage.js?v=b022883b39';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
 const SIG=JSON.parse(document.getElementById('signes').textContent);
 const el=document.getElementById('labo');
@@ -48,7 +49,7 @@ function comparer(pl){
   const B=autre||rel[0][1],pb=pile(B),r=rel.find(x=>x[1]===B),com=pl.slice(0,4).filter(f=>pb.slice(0,4).includes(f)).length;
   const dit=r?{jumeau:'Les deux commencent par '+F(pl[0])+'. C’est la fonction qui l’accompagne qui change tout le reste.',inverse:'Les quatre mêmes fonctions de lumière, dans l’ordre inverse : le héros de l’un est l’inférieure de l’autre.',ombre:'Les mêmes modes aux mêmes places, avec l’attitude inversée. C’est la pile d’ombre de '+T+'.'}[r[0]]
    :com?'Ils partagent '+com+' de leurs quatre fonctions de lumière.':'Aucune fonction de lumière en commun.';
-  return '<div class="rel">'+rel.map(([k,t,n])=>'<button class="opt" data-a="autre" data-v="'+t+'" aria-pressed="'+(t===B)+'"><small>'+n+'</small><b>'+t+'</b></button>').join('')+'</div>'+
+  return '<div class="rel">'+rel.map(([k,t,n])=>'<button class="opt" data-a="autre" data-v="'+t+'" aria-pressed="'+(t===B)+'"><small>'+n+'</small><b>'+t+'</b><small>'+nom(t)+'</small></button>').join('')+'</div>'+
    '<label class="choix"><span>Ou un autre type</span><select data-a="autre">'+(r?'<option value="" selected>Choisir</option>':'')+TYPES.filter(t=>t!==T).map(t=>'<option'+(t===B&&!r?' selected':'')+'>'+t+'</option>').join('')+'</select></label>'+
    '<p>'+dit+'</p><table><thead><tr><th scope="col">Place</th><th scope="col">'+T+'</th><th scope="col">'+B+'</th></tr></thead><tbody>'+
    pl.map((f,i)=>'<tr'+(i===4?' class="sep"':'')+'><th scope="row">'+(i+1)+' · '+R.positions[i].nom+'</th><td>'+F(f)+'</td><td'+(pb[i]===f?' class="egal"':'')+'>'+F(pb[i])+'</td></tr>').join('')+
@@ -64,9 +65,9 @@ function monType(){
 function rendre(foc){
   const pl=pile(T),[a,b]=pl;
   el.innerHTML='<div class="banc"><div class="card paillasse">'+
-   '<div class="eq" aria-live="polite" aria-label="'+a+' plus '+b+' égale '+T+'"><span class="tube '+famille(a)+'">'+sig(a,22)+'<b>'+a+'</b><small>Héros</small></span><i>+</i><span class="tube '+famille(b)+'">'+sig(b,22)+'<b>'+b+'</b><small>Parent</small></span><i>=</i><strong>'+T+'</strong></div>'+
+   '<div class="eq" aria-live="polite" aria-label="'+a+' plus '+b+' égale '+T+'"><span class="tube '+famille(a)+'">'+sig(a,22)+'<b>'+a+'</b><small>Héros</small></span><i>+</i><span class="tube '+famille(b)+'">'+sig(b,22)+'<b>'+b+'</b><small>Parent</small></span><i>=</i><strong>'+T+'</strong></div><p class="nomt droite">'+nom(T)+'</p>'+
    '<div class="seg" role="group" aria-label="Façon de construire">'+[['fonctions','Par les fonctions'],['type','Par le type']].map(([k,n])=>'<button data-a="mode" data-v="'+k+'" aria-pressed="'+(mode===k)+'">'+n+'</button>').join('')+'</div>'+
-   (mode==='type'?'<div class="grille types">'+TYPES.map(t=>'<button data-a="type" data-v="'+t+'" aria-pressed="'+(t===T)+'">'+t+'</button>').join('')+'</div>'
+   (mode==='type'?'<div class="grille types">'+TYPES.map(t=>'<button data-a="type" data-v="'+t+'" aria-pressed="'+(t===T)+'">'+etiquette(t)+'</button>').join('')+'</div>'
    :'<p class="k">Choisis un héros</p><div class="grille">'+FONCTIONS.map(f=>'<button class="'+famille(f)+'" data-a="f1" data-v="'+f+'" aria-pressed="'+(f===a)+'">'+sig(f,17)+' '+f+'</button>').join('')+'</div><p class="k">puis son parent : deux possibles, pas plus</p><div class="grille g2">'+secondaires(a).map(f=>'<button class="'+famille(f)+'" data-a="f2" data-v="'+f+'" aria-pressed="'+(f===b)+'">'+sig(f,17)+' '+f+' <small>'+typeDe(a,f)+'</small></button>').join('')+'</div>')+
    monType()+'</div></div><div class="obs">'+
    '<section><h2>Comment '+T+' est fait</h2><p class="lead">Touche une case pour voir ce que la fonction devient à cette place.</p><div class="card">'+schema(pl)+detail(pl)+'</div></section>'+

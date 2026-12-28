@@ -1,8 +1,9 @@
 // Page « Trouver mon type » : échauffement, labyrinthe, résultat, réponses modifiables.
-import * as M from './moteur.js?v=34230199cb';
-import * as L from './labyrinthe.js?v=34230199cb';
-import {pile,famille,estType} from './regles.js?v=34230199cb';
-import {lire,retenir} from './voyage.js?v=34230199cb';
+import * as M from './moteur.js?v=b022883b39';
+import * as L from './labyrinthe.js?v=b022883b39';
+import {pile,famille,estType} from './regles.js?v=b022883b39';
+import {nom} from './types-ui.js?v=b022883b39';
+import {lire,retenir} from './voyage.js?v=b022883b39';
 const el=document.getElementById('test'),B=el.dataset.base;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const ins=x=>esc(x).replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
@@ -48,7 +49,7 @@ function vFin(){
   const v=lire(),r=v.test,h=M.compute();
   if(!r)return '<h1>Pas encore de conclusion</h1><p class="lead">Plutôt que d’inventer un résultat, voici ce qui reste ouvert.</p><div class="card"><p>'+ins(M.missing(h))+'</p><button class="cta" data-a="cn">Revoir mes réponses</button></div>';
   const p=pile(r),mien=v.type,plus=L.suivant(h);
-  return '<div class="revele"><p>Ton hypothèse, aujourd’hui</p><strong>'+r+'</strong><div>'+p.slice(0,2).map((f,i)=>'<span class="'+famille(f)+'"><b>'+f+'</b><small>'+(i?'Parent':'Héros')+'</small></span>').join('')+'</div></div>'+
+  return '<div class="revele"><p>Ton hypothèse, aujourd’hui</p><strong>'+r+'</strong><em>'+nom(r)+'</em><div>'+p.slice(0,2).map((f,i)=>'<span class="'+famille(f)+'"><b>'+f+'</b><small>'+(i?'Parent':'Héros')+'</small></span>').join('')+'</div></div>'+
   (h.step===3?'<p>L’ordre de tes deux fonctions reste ouvert : '+M.typeOf(h.lo,h.hi)+' est aussi possible.</p>':'')+
   (st.avant&&mien===r?'<div class="contexte"><p>Tu avais <b>'+st.avant+'</b> en tête, le test propose <b>'+r+'</b>. Ton portrait suit maintenant '+r+'.</p><button class="sec" data-a="type" data-v="'+st.avant+'">Garder plutôt '+st.avant+'</button></div>'
    :mien&&mien!==r?'<div class="contexte"><p>Tu as gardé <b>'+mien+'</b>. Ton portrait suit ton choix.</p><button class="sec" data-a="type" data-v="'+r+'">Prendre le résultat du test : '+r+'</button></div>':'')+

@@ -1,5 +1,5 @@
 // Jeu débutant : les questions du conte à la suite, avec le contexte et les deux choix expliqués à chaque fois.
-import {lireJeu,ecrireJeu} from './voyage.js?v=34230199cb';
+import {lireJeu,ecrireJeu} from './voyage.js?v=b022883b39';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie');
 const Q=D.manches.flatMap((m,k)=>m.items.map((x,j)=>({...x,m,k,j,id:m.id+j})));
 const ins=x=>x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
@@ -28,7 +28,7 @@ function vueQuestion(){
   (huit?'':'<blockquote>'+ins('« '+q.t+' »')+'</blockquote>')+'<h2 id="q" tabindex="-1">'+ins(q.q||m.question)+'</h2>'+
   '<div class="rep">'+q.o.map((k,n)=>{const c=huit?['Description '+(n+1),def(q,k)]:D.choix[k];
     const et=r?(k===q.a?' juste':k===r?' faux':' reste'):'';
-    return '<button class="choixr '+(huit?'':fam(k))+et+'" data-a="rep" data-v="'+k+'"'+(r?' disabled':'')+'><b>'+c[0]+(r&&huit?' : '+k:'')+(r&&k===q.a?' <span class="ok">Bonne réponse</span>':r&&k===r?' <span class="ko">Ton choix</span>':'')+'</b><span>'+ins(c[1])+'</span></button>'}).join('')+'</div>'+
+    return '<button class="choixr '+(huit?fam(q.outil):fam(k))+et+'" data-a="rep" data-v="'+k+'"'+(r?' disabled':'')+'><b>'+c[0]+(r&&huit?' : '+k:'')+(r&&k===q.a?' <span class="ok">Bonne réponse</span>':r&&k===r?' <span class="ko">Ton choix</span>':'')+'</b><span>'+ins(c[1])+'</span></button>'}).join('')+'</div>'+
   '<div role="status">'+(r?'<div class="retour '+(juste?'oui':'non')+'"><b>'+(juste?'Oui, c’est ça.':'Pas tout à fait.')+'</b><p>'+ins(huit?explique(q):q.x)+'</p></div>':'')+'</div>'+
   (r?'<button class="cta" id="suite" data-a="suite">'+(P.i+1<P.file.length?'Continuer':'Voir mon résultat')+'</button>':'');
 }
