@@ -18,7 +18,11 @@ ICO = {
  'se-developper':'<path d="M12 21v-9M12 14c0-4 2.500-6.500 8-6.500 0 4.500-3 6.500-8 6.500zM12 11.500C12 8 9.500 5 4 5c0 4.500 3 6.500 8 6.500zM7.500 21h9"/>',
  'mon-voyage':'<path d="M9 4L3 6.500v13.500l6-2.500 6 2.500 6-2.500V4l-6 2.500zM9 4v13.500M15 6.500V20"/>'}
 ico = lambda k: f'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">{ICO[k]}</svg>'
+# Mettre True pour rallumer l’univers « Se développer » (menu, accueil et page). Désactivé tant qu’il n’a pas de contenu propre.
+SE_DEVELOPPER = False
 UNIVERS = [('jouer','Jouer','Observer et deviner','j'),('comprendre','Comprendre','Explorer le modèle','p'),('se-decouvrir','Se découvrir','Chercher son type','p'),('se-developper','Se développer','Trouver son équilibre','j')]
+if not SE_DEVELOPPER: UNIVERS = [u for u in UNIVERS if u[0] != 'se-developper']
+PORTES = UNIVERS if SE_DEVELOPPER else UNIVERS+[('mon-voyage','Mon voyage','Mon type et mon dossier','j')]
 version = hashlib.sha1(b''.join(p.read_bytes() for p in sorted(SRC.rglob('*')) if p.is_file() and '__pycache__' not in str(p))).hexdigest()[:10]
 
 def image(nom, alt=''):
@@ -84,7 +88,7 @@ page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tet
  '<h1>Bienvenue, voyageur</h1><p class="slogan">Joue, comprends, découvre-toi, évolue.</p>'
  '<p class="lead">Explore les fonctions cognitives de Jung, pour mieux comprendre ton fonctionnement et celui des autres.</p>'
  f'<div class="actions"><a class="cta" href="{B}voyage/">Commencer le voyage</a><a class="sec" id="reprise" href="{B}{LABO}" hidden></a></div>')+
- '<h2>Ou choisis ta porte</h2><div class="univers">'+''.join(f'<a class="{c}" href="{B}{k}/">{ico(k)}<b>{n}</b><span>{t}</span></a>' for k,n,t,c in UNIVERS)+'</div>'
+ '<h2>Ou choisis ta porte</h2><div class="univers">'+''.join(f'<a class="{c}" href="{B}{k}/">{ico(k)}<b>{n}</b><span>{t}</span></a>' for k,n,t,c in PORTES)+'</div>'
  '<h2>Accès directs</h2>'+liste([i_fct,i_types,i_test,i_sms]))
 page('voyage/','Le voyage · MBTI Toi-même V2','Un parcours conseillé en cinq étapes.', tete('inn',
  '<h1>Le voyage en cinq étapes</h1><p class="lead">Un chemin conseillé, jamais obligatoire. Tu peux sauter une étape, revenir en arrière ou t’arrêter où tu veux.</p>')+'<ol class="etapes">'+
@@ -93,7 +97,7 @@ page('voyage/','Le voyage · MBTI Toi-même V2','Un parcours conseillé en cinq 
   ('Les huit outils','Reconnaître chaque fonction dans la vie de tous les jours.',[i_fct,i_scenes]),
   ('La dynamique','Voir ce que la place change : héros, parent, enfant, inférieure.',[i_labo]),
   ('Les seize types','Construire les piles, puis comparer les types voisins.',[i_types,i_sms]),
-  ('L’évolution','L’équilibre, l’excès, le stress et l’ombre.',[('Voir un type réagir','Au naturel, en excès, sous stress, et dans son ombre.',LABO)])],1))+'</ol>')
+  ('L’évolution','L’équilibre, l’excès, le stress et l’ombre.',[('Mon portrait','Ton type en excès, sous stress, dans son ombre, et comment l’apprivoiser.','se-decouvrir/portrait/')])],1))+'</ol>')
 NIV = [('Débutant','Les outils du voyageur','30 questions pour poser les bases : prise d’information ou de décision, puis les fonctions une à une.','jouer/debutant/'),
  ('Intermédiaire','Reconnais la fonction','32 petites scènes de tous les jours. À toi de trouver laquelle des 8 fonctions est à l’œuvre.','jouer/intermediaire/'),
  ('Confirmé','Devine le type','Des conversations SMS drôles et caricaturales. À toi de démasquer le type du personnage.','jouer/confirme/'),
@@ -115,7 +119,7 @@ def carte(titre, texte, lien, etat):
 DEC = 'se-decouvrir/'
 page(DEC,'Se découvrir · MBTI Toi-même V2','Choisis ton type ou trouve-le avec le test.',tete('eight','<h1>Se découvrir</h1><p class="lead">Une hypothèse à explorer, pas une case. Tu choisis, tu testes, tu changes d’avis : c’est toi qui tranches.</p>')+
  '<div id="mon-type"></div><ul class="liste">'+carte('Trouver mon type','Un échauffement, puis le labyrinthe.',DEC+'test/','test')+carte('Mon portrait','Ton type en détail, section par section.',DEC+'portrait/','portrait')+carte('La contre-validation','Six questions pour mettre ton type à l’épreuve.',DEC+'contre-validation/','contre')+'</ul>','se-decouvrir')
-univers('se-developper','dawn','Des pistes de réflexion, jamais des consignes.',[('Quand la lumière en fait trop, le stress, l’ombre','Observe-les type par type au laboratoire.',LABO),('Mes ressources naturelles','Ce qui te vient sans effort.',None),('Apprivoiser les fonctions qui coûtent','Des pistes pour avancer à ton rythme.',None)])
+if SE_DEVELOPPER: univers('se-developper','dawn','Des pistes de réflexion, jamais des consignes.',[('Quand la lumière en fait trop, le stress, l’ombre','Observe-les type par type au laboratoire.',LABO),('Mes ressources naturelles','Ce qui te vient sans effort.',None),('Apprivoiser les fonctions qui coûtent','Des pistes pour avancer à ton rythme.',None)])
 DOSSIER = '''<section class="card" id="dossier"><h2>Mon dossier pour une IA</h2><p>Un seul fichier avec tout ton parcours : tes réponses au test, ton type, ta contre-validation, tes jeux, et la méthode du site. Donne-le à Claude, ChatGPT ou une autre IA pour en discuter vraiment.</p><p class="small" id="dos-etat"></p><div class="actions"><button class="cta" id="dos-dl" disabled>Télécharger mon dossier</button><button class="sec" id="dos-cp" disabled>Copier le texte</button></div><p class="small" id="dos-msg" role="status"></p><details class="indices"><summary>Lire ce qu’il contient</summary><textarea id="dos-txt" readonly aria-label="Contenu du dossier"></textarea></details><p class="small">Le fichier est créé sur ton appareil. Rien n’est envoyé : c’est toi qui choisis à qui le donner. Il contient aussi ce que tu as écrit avec tes mots.</p></section>'''
 page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jouer/" data-conte="{B}{CONTE}"></div>'+DOSSIER,'mon-voyage',(),['dossier-page.js'])
 fam = lambda f: 'p' if f[0] in 'SN' else 'j'
@@ -210,4 +214,6 @@ dj = R['jeux']
  'conte':[{'id':c[0],'titre':c[2]} for c in CHAP],'scenes':dj['intermediaire'],'conversations':[{'id':c['id'],'type':c['type'],'name':c['name'],'title':c['title']} for c in dj['confirme']['conversations']]},ensure_ascii=False),'utf-8')
 (A/'signes.js').write_text('export const SIGNES='+json.dumps(SIG)+';\n','utf-8')
 (A/'noms.js').write_text('export const NOMS='+json.dumps(R['noms_types'],ensure_ascii=False)+';\n','utf-8')
+if not SE_DEVELOPPER and (V2/'se-developper').is_dir():
+    import shutil; shutil.rmtree(V2/'se-developper')
 print(len(PAGES),'pages, version',version)

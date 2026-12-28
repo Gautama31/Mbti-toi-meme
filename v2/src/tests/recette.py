@@ -26,11 +26,12 @@ with sync_playwright() as p:
     for u in PAGES:
         g.goto(U+u); ok('noindex '+u,'noindex' in (g.get_attribute('meta[name=robots]','content') or '')); ok('9 langues '+u,g.locator('.lch').count()==9); ok('un h1 '+u,g.locator('h1').count()==1)
         liens|=set(g.evaluate("[...document.querySelectorAll('main a,nav a,header a')].map(a=>a.pathname)"))
-        for w in (320,390,768,1280):
-            g.set_viewport_size({'width':w,'height':844}); ok(f'débordement {w} {u}',g.evaluate('document.documentElement.scrollWidth<=innerWidth')); ok(f'texte coupé {w} {u}',g.evaluate("[...document.querySelectorAll('main *:not(svg *),.nav *:not(svg *)')].filter(e=>e.offsetParent&&!e.closest('svg')).every(e=>{const r=e.getBoundingClientRect(),q=e.parentElement.getBoundingClientRect();return r.right<=q.right+1.5||r.width===0})"))
+        for w in (320,360,366,390,768,1280):
+            g.set_viewport_size({'width':w,'height':844}); ok(f'débordement {w} {u}',g.evaluate('document.documentElement.scrollWidth<=innerWidth')); ok(f'langues à l’écran {w} {u}',g.evaluate("(()=>{const l=[...document.querySelectorAll('.lch')],f=innerWidth-15;return l.every((b,i)=>{const r=b.getBoundingClientRect();return r.right<=f&&b.scrollWidth<=b.clientWidth+1&&(!i||r.left>=l[i-1].getBoundingClientRect().right)})})()")); ok(f'texte coupé {w} {u}',g.evaluate("[...document.querySelectorAll('main *:not(svg *),.nav *:not(svg *)')].filter(e=>e.offsetParent&&!e.closest('svg')).every(e=>{const r=e.getBoundingClientRect(),q=e.parentElement.getBoundingClientRect();return r.right<=q.right+1.5||r.width===0})"))
             if CAP and w in(390,1280): g.screenshot(path=str(CAP/(u.strip('/').replace('/','_')+f'_{w}.png')),full_page=True)
         g.set_viewport_size({'width':390,'height':844})
     for l in liens: ok('lien '+l,l.startswith('/v2/') and (RACINE/l.strip('/')/'index.html').exists())
+    ok('Se développer désactivé',not any('se-developper' in l for l in liens) and not (V2/'se-developper').exists()); g.goto(U+'/v2/'); ok('quatre portes, quatre onglets',g.locator('.univers a').count()==4 and g.locator('.nav a').count()==4)
     T=lambda:g.inner_text('.eq strong')
     g.goto(U+L); ok('exemple par défaut',T()=='ENFP')
     g.click('[data-a=mode][data-v=type]')
