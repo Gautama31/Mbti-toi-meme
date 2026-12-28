@@ -159,3 +159,11 @@ button.cta{border:none}.cta:disabled{opacity:.4;cursor:default}.cta.auto{positio
 }
 @media (max-width:350px){.eq strong{font-size:27px}.nav a{font-size:10.5px;white-space:normal;padding:0 2px}.nav ul{display:grid;grid-template-columns:repeat(5,1fr)}.tube{padding:6px}}
 @media (prefers-reduced-motion:no-preference){.schema .noeud>rect,.grille button{transition:background .15s,stroke .15s}}
+
+/* Fondamentaux, positions, quatre lettres */
+.fond .card{gap:12px}.fond b.p{color:var(--ac)}.fond b.j{color:var(--wm)}.fond .famh{gap:5px}.fond .famh .qj,.qj{font-weight:700;font-size:17px}.fond blockquote{border-left:3px solid var(--ac);padding-left:14px;font-size:20px}
+.regards,.lts,.posl{list-style:none;margin:0;padding:0;display:grid;gap:12px}.regards li,.lts li{display:grid;gap:2px}.lts li{grid-template-columns:64px 1fr;gap:12px;border-top:1px solid var(--ln);padding-top:12px}.lts b{color:var(--ac)}
+.choix-ex{display:flex;align-items:center;gap:12px;font-weight:700;flex-wrap:wrap}.choix-ex select{font:inherit;color:var(--ac);background:var(--sf);border:2px solid var(--ac);border-radius:12px;padding:9px 12px;min-height:46px}
+.barre-ex{position:sticky;top:0;z-index:2;background:var(--bg);padding:8px 0}.pos h3{margin:0;font-size:21px}.exf{display:grid;gap:4px}.pos.omb{border-style:dashed}
+.pilette{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:6px}.decodeur{margin:0;padding-left:22px;display:grid;gap:10px}.faux{border-top:1px solid var(--ln);padding-top:12px;display:grid;gap:3px}
+.fond .actions{flex-wrap:wrap}

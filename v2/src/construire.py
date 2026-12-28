@@ -109,7 +109,7 @@ def univers(k, img, intro, items):
     n = dict((u[0],u[1]) for u in UNIVERS)[k]
     page(k+'/', f'{n} · MBTI Toi-même V2', intro, tete(img,f'<h1>{n}</h1><p class="lead">{intro}</p>')+liste(items), k)
 page('jeu/','Jouer · MBTI Toi-même V2','Quatre niveaux, du débutant à l’expert.',tete('inn','<h1>Jouer</h1><p class="lead">Quatre niveaux, chacun s’appuie sur le précédent. Si tu débutes, commence par le premier.</p>')+niveaux(),'jeu')
-univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_conte,i_fct,i_labo,i_types,('Les fondamentaux','Perception, jugement, et ce que ces mots veulent dire.',None),('Les 8 positions','Du héros au démon.',None),('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.',None),('Nos inspirations','Jung, Myers et Briggs, Beebe, Keirsey : qui a apporté quoi.',INSP)])
+univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_conte,('Les fondamentaux','Perception et jugement, avec les mots de Jung.','comprendre/fondamentaux/'),i_fct,('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.','comprendre/quatre-lettres/'),('Les 8 positions','Du héros au démon.','comprendre/positions/'),i_labo,i_types,('Nos inspirations','Jung, Myers et Briggs, Beebe, Keirsey : qui a apporté quoi.',INSP)])
 def carte(titre, texte, lien, etat):
     return f'<li><a href="{B}{lien}"><span class="tx"><b>{titre}</b><span>{texte}</span><strong data-etat="{etat}"></strong></span><span class="fl" aria-hidden="true">→</span></a></li>'
 DEC = 'se-decouvrir/'
@@ -193,6 +193,11 @@ for i,(k,court,titre,img,sur,corps) in enumerate(CHAP):
 # ---------- Inspirations ----------
 NT, NE = R['noms_types'], R['noms_types_en']
 TEMP = [('Les idéalistes (NF)',['INFJ','INFP','ENFJ','ENFP']),('Les rationnels (NT)',['INTJ','INTP','ENTJ','ENTP']),('Les gardiens (SJ)',['ISFJ','ISTJ','ESFJ','ESTJ']),('Les artisans (SP)',['ISFP','ISTP','ESFP','ESTP'])]
+import comprendre_pages as CP
+TY = list(R['noms_types']); NOMS = f'<script type="application/json" id="noms">{js({k:v["nom"] for k,v in R["fonctions"].items()})}</script>'; FILC = [('Comprendre','comprendre/')]
+page('comprendre/fondamentaux/','Les fondamentaux · MBTI Toi-même V2','La perception et le jugement, avec les mots de Jung.',CP.fondamentaux(B),'comprendre',FILC)
+page('comprendre/positions/','Les 8 positions · MBTI Toi-même V2','Du héros au démon : ce que la place change.',CP.positions(B,R['positions'],TY)+NOMS,'comprendre',FILC,['exemple.js'])
+page('comprendre/quatre-lettres/','Les quatre lettres · MBTI Toi-même V2','Ce qu’elles disent, et ce qu’elles ne disent pas.',CP.lettres(B,TY)+NOMS,'comprendre',FILC,['exemple.js'])
 page(INSP,'Nos inspirations · MBTI Toi-même V2','Qui a apporté quoi au modèle.','<article class="pilev etroit"><h1>Nos inspirations</h1><p class="lead">Le modèle utilisé ici s’est construit en plusieurs couches. Voici qui a apporté quoi.</p>'
  '<div class="card"><h2>Carl Gustav Jung</h2><p>Les fonctions : percevoir par la sensation ou l’intuition, juger par la pensée ou le sentiment, chacune tournée vers le dehors ou vers le dedans.</p></div>'
  '<div class="card"><h2>Isabel Briggs Myers et Katharine Briggs</h2><p>Les seize types et leurs quatre lettres, à partir des idées de Jung.</p></div>'

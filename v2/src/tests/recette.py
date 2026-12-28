@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Recette V2 : règles, liens, laboratoire, isolation. Usage : python3 v2/src/tests/recette.py [dossier_captures]"""
-import sys, json, threading, functools, http.server
+import re, sys, json, threading, functools, http.server
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 V2=Path(__file__).resolve().parents[2]; RACINE=V2.parent; CAP=Path(sys.argv[1]) if len(sys.argv)>1 else None
@@ -175,6 +175,19 @@ with sync_playwright() as p:
     g.click('#rz'); ok('effacer dans le conte',g.locator('.mini .juste').count()==0 and not g.locator('.deja >> nth=2').is_visible())
     g.goto(U+D); g.click('[data-a=neuf]'); ok('tout refaire','1 / 20' in g.inner_text('.avance')); g.evaluate('localStorage.clear()')
     g.goto(U+D); g.click('[data-a=neuf]'); g.click('.choixr[data-v=r]'); g.click('#suite'); g.goto(U+CT+'familles/'); ok('partie en cours visible',g.locator('.deja').first.is_visible()); g.evaluate('localStorage.clear()')
+    # Fondamentaux, positions, quatre lettres
+    g.goto(U+'/v2/comprendre/'); ok('plus rien en préparation dans Comprendre',g.locator('.liste em').count()==0 and g.locator('.liste a').count()==8)
+    REF=json.loads((V2/'src/referentiel/piles_v1.json').read_text())
+    for z in ('fondamentaux','positions','quatre-lettres'):
+        g.goto(U+f'/v2/comprendre/{z}/'); x=g.inner_text('main'); ok(z+' sans tiret long ni trou','—' not in x and 'None' not in x and 'undefined' not in x)
+        for w in (320,367): g.set_viewport_size({'width':w,'height':844}); ok(f'{z} largeur {w}',g.evaluate('document.documentElement.scrollWidth<=innerWidth'))
+        if CAP: g.screenshot(path=str(CAP/f'n-{z}.png'),full_page=True)
+    PIL=g.evaluate("async()=>{const m=await import(document.querySelector('script[src*=\"exemple.js\"]').src.replace('exemple.js','regles.js'));return Object.fromEntries(m.TYPES.map(t=>[t,m.pile(t)]))}")
+    for t9,p9 in PIL.items():
+        g.goto(U+'/v2/comprendre/quatre-lettres/'); g.select_option('#ex-type',t9); x=[' '.join(z.split()) for z in g.locator('#decode li').all_inner_texts()]
+        ok('décodage '+t9,p9[0] in x[2].split(', et ')[0] and p9[1] in x[2].split(', et ')[1] and re.findall('[NSFT][ei]',x[3])==p9[:4] and re.findall(r'\(([NSFT][ei])\)',x[1])==([p9[0],p9[1]] if t9[0]=='E' else [p9[1],p9[0]]))
+        g.goto(U+'/v2/comprendre/positions/'); g.select_option('#ex-type',t9); ok('positions '+t9,g.locator('.exf .revf b').all_inner_texts()==p9 and g.get_attribute('#ex-labo','href').endswith('type='+t9))
+    ok('exemple sans effet sur le type',g.evaluate("JSON.parse(localStorage.getItem('mtm-v2-voyage')||'{}').type||null") is None)
     # Parties commencées quand le jeu avait 30 questions
     ok('4 questions par famille',all(len(m['items'])==4 for m in J['manches']) and len(it)==20)
     ids30=[m['id']+str(k) for m in J['manches'] for k in range(6)]; bon={m['id']+str(k):x['a'] for m in J['manches'] for k,x in enumerate(m['items'])}; bon.update(lanternes2='S',lanternes3='S',lanternes4='N')
