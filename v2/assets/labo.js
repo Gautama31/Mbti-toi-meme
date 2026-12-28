@@ -1,6 +1,6 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=daada94e57';
-import {lire,ecrire,typeV1} from './voyage.js?v=daada94e57';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=f8cbc7db63';
+import {lire,ecrire,retenir,typeV1} from './voyage.js?v=f8cbc7db63';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
 const SIG=JSON.parse(document.getElementById('signes').textContent);
 const el=document.getElementById('labo');
@@ -83,8 +83,8 @@ function agir(a,v,n){
   else if(a==='f2')choisir(typeDe(pile(T)[0],v));
   else if(a==='mode')mode=v;else if(a==='place')place=+v;else if(a==='etat')etat=v;
   else if(a==='autre'){if(!estType(v))return;autre=v}
-  else if(a==='mien')ecrire({type:T});
-  else if(a==='v1'){ecrire({type:v});choisir(v)}
+  else if(a==='mien')retenir(T,'choisi');
+  else if(a==='v1'){retenir(v,'v1');choisir(v)}
   rendre([a,v]);
   if(a==='etat'){const z=document.getElementById('reactions');if(z.getBoundingClientRect().top<0)z.scrollIntoView()}
   if(y)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});

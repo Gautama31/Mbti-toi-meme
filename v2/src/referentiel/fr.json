@@ -268,6 +268,25 @@
      "le passé (Si) devient un ancrage : des rituels qui le ressourcent, le respect de ses limites ;",
      "l’efficacité (Te) l’aide à organiser ses projets pour qu’ils aboutissent vraiment."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : une personne chaleureuse et engageante, mais aussi portée par une vision, qui sait donner du sens à ce qu’on fait ensemble.",
+    "phrase": "tu rassembles les gens autour de ce qu’ils pourraient devenir.",
+    "exces": {
+     "force": "Ton attention aux autres (Fe) porte le groupe. Mais quand elle tourne seule, tu t’oublies complètement, tu portes les émotions de tout le monde, et tu peux vouloir imposer ta propre idée de l’harmonie.",
+     "boucle": "Parfois, ton attention aux autres (Fe) s’allie à l’action (Se), et les deux tournent en rond, tournées vers dehors. Tu t’agites, tu enchaînes les engagements, les sorties, les urgences des autres, sans jamais prendre de recul (Ni).",
+     "sortie": "La clé, c’est ta secondaire, la vision (Ni). Prends un moment seul pour te demander où tout ça mène, et ce qui compte vraiment."
+    },
+    "ombre": {
+     "surgit": "Derrière ton attention aux autres (Fe) se tient son contraire, le repli sur tes propres valeurs (Fi) : blessé, tu peux te sentir incompris et te couper de ceux que tu portais. Ta vision (Ni) a son revers, l’exploration inquiète (Ne) : tu multiplies les scénarios de ce qui pourrait mal tourner. Plus loin, le passé (Si) peut te faire comparer sans cesse avec « avant ». Tout au fond, l’efficacité brutale (Te) peut te faire imposer, au nom du bien commun, une décision sans égards.",
+     "phrase": "Ton ombre, c’est ta générosité qui se sent trahie et ta vision qui s’inquiète.",
+     "atouts": [
+      "tes propres valeurs (Fi) t’aident à savoir ce que toi, tu veux, au-delà des attentes des autres ;",
+      "l’exploration (Ne) t’ouvre à d’autres chemins que celui que tu avais pressenti ;",
+      "le passé (Si) devient un ancrage : des rituels qui te ressourcent, le respect de tes limites ;",
+      "l’efficacité (Te) t’aide à organiser tes projets pour qu’ils aboutissent vraiment."
+     ]
+    }
    }
   },
   "ENFP": {
@@ -293,6 +312,25 @@
      "la logique (Ti) l’aide à vérifier que ses idées tiennent avant de s’y lancer ;",
      "les sens (Se) l’ancrent dans le présent, dans le plaisir de vivre ce qui est là."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : un enthousiasme communicatif, une imagination débordante, portés par des convictions sincères.",
+    "phrase": "tu ouvres des possibles, et tu choisis ceux qui ont du cœur.",
+    "exces": {
+     "force": "Ton exploration (Ne) ouvre mille portes. Mais quand elle tourne seule, tu t’éparpilles, tu commences tout sans rien finir, et la nouveauté devient une fuite en avant.",
+     "boucle": "Parfois, ton exploration (Ne) s’allie à l’efficacité (Te), et les deux tournent en rond, tournées vers dehors. Tu enchaînes les projets, les listes, les défis, sans plus te demander si ça compte pour toi (Fi).",
+     "sortie": "La clé, c’est ta secondaire, ta boussole (Fi). Reviens à ce qui a du sens pour toi, et choisis les pistes qui ont du cœur."
+    },
+    "ombre": {
+     "surgit": "Derrière ton exploration (Ne) se tient son contraire, la vision unique (Ni) : quand tu doutes, tu peux te persuader d’un avenir sombre et inéluctable. Tes valeurs (Fi) ont leur revers, le jugement du groupe (Fe) : blessé, tu peux reprocher aux autres leur manque de cœur, ou te sentir rejeté par tous. Plus loin, la logique froide (Ti) peut te faire rationaliser tes choix après coup. Tout au fond, les sens (Se) peuvent t’entraîner dans l’excès ou la fuite.",
+     "phrase": "Ton ombre, c’est ton élan qui se fige et ton cœur qui se sent rejeté.",
+     "atouts": [
+      "la vision (Ni) t’aide à choisir une voie et à la mener jusqu’au bout ;",
+      "l’attention au groupe (Fe) t’aide à embarquer les autres dans tes projets ;",
+      "la logique (Ti) t’aide à vérifier que tes idées tiennent avant de t’y lancer ;",
+      "les sens (Se) t’ancrent dans le présent, dans le plaisir de vivre ce qui est là."
+     ]
+    }
    }
   },
   "ENTJ": {
@@ -318,6 +356,25 @@
      "le passé (Si) lui apporte des repères, et l’écoute de ses limites physiques ;",
      "l’harmonie collective (Fe) l’aide à prendre soin des personnes qui portent ses projets."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : un leader naturel, exigeant, capable de transformer une vision en réalité.",
+    "phrase": "tu vois où aller, et tu organises le monde pour y parvenir.",
+    "exces": {
+     "force": "Ton efficacité (Te) fait avancer le monde. Mais quand elle tourne seule, tout devient objectif à atteindre : tu contrôles, tu presses, et les personnes deviennent des moyens.",
+     "boucle": "Parfois, ton efficacité (Te) s’allie à l’action (Se), et les deux tournent en rond, tournées vers dehors. Tu fonces, tu enchaînes les défis et les décisions, sans plus prendre de recul (Ni).",
+     "sortie": "La clé, c’est ta secondaire, la vision (Ni). Arrête-toi pour te demander vers quoi tout ça mène vraiment."
+    },
+    "ombre": {
+     "surgit": "Derrière ton efficacité (Te) se tient son contraire, la logique pointilleuse (Ti) : tu peux t’enfermer dans des débats sans fin pour prouver que tu as raison. Ta vision (Ni) a son revers, l’exploration inquiète (Ne) : tu doutes de tout et multiplies les plans B. Plus loin, le passé (Si) peut te faire répéter des méthodes qui ont fait leur temps. Tout au fond, l’harmonie collective (Fe) peut surgir en émotions mal contenues ou en besoin soudain d’approbation.",
+     "phrase": "Ton ombre, c’est ta force qui se crispe et ta vision qui s’inquiète.",
+     "atouts": [
+      "la logique fine (Ti) t’aide à comprendre en profondeur avant de trancher ;",
+      "l’exploration (Ne) t’ouvre à d’autres chemins que le tien ;",
+      "le passé (Si) t’apporte des repères, et l’écoute de tes limites physiques ;",
+      "l’harmonie collective (Fe) t’aide à prendre soin des personnes qui portent tes projets."
+     ]
+    }
    }
   },
   "ENTP": {
@@ -343,6 +400,25 @@
      "les valeurs (Fi) l’aident à savoir ce qui compte pour lui, au-delà du jeu des idées ;",
      "les sens (Se) l’ancrent dans l’instant et le plaisir du corps."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : un esprit vif, inventif, joueur, qui aime débattre pour mieux penser.",
+    "phrase": "tu ouvres des possibles, et tu les passes au crible de ta logique.",
+    "exces": {
+     "force": "Ton exploration (Ne) voit des possibles partout. Mais quand elle tourne seule, tu t’éparpilles, tu provoques, et tu débats pour le plaisir du débat.",
+     "boucle": "Parfois, ton exploration (Ne) s’allie à l’harmonie sociale (Fe), et les deux tournent en rond, tournées vers dehors. Tu amuses la galerie, tu t’adaptes à ton public, tu cherches son approbation, au détriment de ta propre cohérence (Ti).",
+     "sortie": "La clé, c’est ta secondaire, la logique (Ti). Prends le temps de vérifier ce que tu penses vraiment, pour toi-même."
+    },
+    "ombre": {
+     "surgit": "Derrière ton exploration (Ne) se tient son contraire, la vision unique (Ni) : sous tension, tu peux t’accrocher à une seule interprétation, souvent sombre. Ta logique (Ti) a son revers, l’efficacité brutale (Te) : tu peux vouloir imposer ta solution sans écouter. Plus loin, les valeurs intimes (Fi) peuvent surgir en susceptibilité. Tout au fond, les sens (Se) peuvent t’entraîner dans l’excès ou l’agitation.",
+     "phrase": "Ton ombre, c’est ta liberté qui se fige et ta logique qui s’impose.",
+     "atouts": [
+      "la vision (Ni) t’aide à choisir une idée et à la mener au bout ;",
+      "l’efficacité (Te) t’aide à transformer tes inventions en résultats concrets ;",
+      "les valeurs (Fi) t’aident à savoir ce qui compte pour toi, au-delà du jeu des idées ;",
+      "les sens (Se) t’ancrent dans l’instant et le plaisir du corps."
+     ]
+    }
    }
   },
   "ESFJ": {
@@ -368,6 +444,25 @@
      "la vision (Ni) l’aide à prendre du recul sur ce qui se joue vraiment ;",
      "l’efficacité (Te) l’aide à poser un cadre clair, sans culpabilité."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : une personne chaleureuse, présente, sur qui l’on compte pour que les choses se passent bien.",
+    "phrase": "tu fais exister les liens, avec la fidélité du quotidien.",
+    "exces": {
+     "force": "Ton attention aux autres (Fe) fait exister les liens. Mais quand elle tourne seule, tu t’oublies pour tout le monde, tu as besoin d’être approuvé, et tu peux vouloir que chacun suive tes règles de l’harmonie.",
+     "boucle": "Parfois, ton attention aux autres (Fe) s’allie à l’exploration (Ne), et les deux tournent en rond, tournées vers dehors. Tu imagines ce que les gens pensent, tu interprètes, tu t’agites, sans plus t’appuyer sur tes repères (Si).",
+     "sortie": "La clé, c’est ta secondaire, ta mémoire (Si). Reviens à ce que tu sais d’expérience, à tes rituels, à ce qui t’apaise."
+    },
+    "ombre": {
+     "surgit": "Derrière ton attention aux autres (Fe) se tient son contraire, le repli sur tes propres valeurs (Fi) : blessé, tu peux te sentir incompris et rompre net. Ta constance (Si) a son revers, l’impulsion du présent (Se) : épuisé, tu peux céder à l’excès ou à l’agitation. Plus loin, la vision sombre (Ni) peut te faire imaginer le pire pour ceux que tu aimes. Tout au fond, l’efficacité brutale (Te) peut te faire tout contrôler, sans souplesse.",
+     "phrase": "Ton ombre, c’est ta générosité qui se sent trahie et ta constance qui lâche.",
+     "atouts": [
+      "tes propres valeurs (Fi) t’aident à savoir ce que toi, tu veux, au-delà des attentes ;",
+      "le présent (Se) t’aide à lâcher prise et à goûter l’instant pour toi-même ;",
+      "la vision (Ni) t’aide à prendre du recul sur ce qui se joue vraiment ;",
+      "l’efficacité (Te) t’aide à poser un cadre clair, sans culpabilité."
+     ]
+    }
    }
   },
   "ESFP": {
@@ -393,6 +488,25 @@
      "la logique (Ti) l’aide à prendre du recul avant d’agir ;",
      "l’exploration (Ne) l’ouvre à des possibles au-delà de ce qui est là."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : une personne vivante, spontanée, chaleureuse, qui rend les moments plus intenses pour tout le monde.",
+    "phrase": "tu vis l’instant pleinement, guidé par ce que ton cœur sait.",
+    "exces": {
+     "force": "Ton présent (Se) rend la vie intense. Mais quand il tourne seul, tu fuis dans l’instant, tu cherches toujours plus de sensations, et l’excès remplace le plaisir.",
+     "boucle": "Parfois, ton présent (Se) s’allie à l’efficacité (Te), et les deux tournent en rond, tournés vers dehors. Tu enchaînes les activités, les sorties, les choses à faire, sans plus te demander ce qui compte pour toi (Fi).",
+     "sortie": "La clé, c’est ta secondaire, ta boussole (Fi). Arrête-toi un instant pour sentir ce qui te touche vraiment."
+    },
+    "ombre": {
+     "surgit": "Derrière ton présent (Se) se tient son contraire, le passé (Si) : à bout, tu peux te replier sur des souvenirs ou des inquiétudes pour ton corps. Tes valeurs (Fi) ont leur revers, le jugement du groupe (Fe) : blessé, tu peux reprocher aux autres leur manque de cœur, ou te sentir rejeté. Plus loin, la logique froide (Ti) peut te faire rationaliser tes choix après coup. Tout au fond, l’exploration inquiète (Ne) peut te faire voir des menaces partout.",
+     "phrase": "Ton ombre, c’est ton élan qui se replie et ton cœur qui se sent rejeté.",
+     "atouts": [
+      "le passé (Si) t’aide à tirer les leçons de l’expérience et à prendre soin de toi ;",
+      "l’harmonie collective (Fe) t’aide à créer des liens durables, au-delà de l’instant ;",
+      "la logique (Ti) t’aide à prendre du recul avant d’agir ;",
+      "l’exploration (Ne) t’ouvre à des possibles au-delà de ce qui est là."
+     ]
+    }
    }
   },
   "ESTJ": {
@@ -418,6 +532,25 @@
      "la vision (Ni) l’aide à anticiper au-delà des règles connues ;",
      "l’harmonie collective (Fe) l’aide à prendre soin de l’ambiance et des personnes."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : une personne responsable, directe, qui fait tourner les choses et sur qui l’on peut compter.",
+    "phrase": "tu fais avancer le monde, avec ce qui a fait ses preuves.",
+    "exces": {
+     "force": "Ton efficacité (Te) fait tourner les choses. Mais quand elle tourne seule, tu contrôles tout, tu imposes, et le rendement passe avant les personnes.",
+     "boucle": "Parfois, ton efficacité (Te) s’allie à l’exploration (Ne), et les deux tournent en rond, tournées vers dehors. Tu réorganises tout, tu changes de cap, tu multiplies les projets, sans plus t’appuyer sur ton expérience (Si).",
+     "sortie": "La clé, c’est ta secondaire, ta mémoire (Si). Reviens à ce qui a fait ses preuves, et à l’écoute de tes limites."
+    },
+    "ombre": {
+     "surgit": "Derrière ton efficacité (Te) se tient son contraire, la logique pointilleuse (Ti) : tu peux t’enfermer dans des débats de principe pour avoir le dernier mot. Ton ancrage (Si) a son revers, l’impulsion du présent (Se) : à bout, tu peux réagir brutalement ou chercher l’excès. Plus loin, la vision sombre (Ni) peut te faire soupçonner des intentions cachées. Tout au fond, l’harmonie collective (Fe) peut surgir en émotions mal contenues ou en besoin de reconnaissance.",
+     "phrase": "Ton ombre, c’est ta force qui se crispe et ta solidité qui s’emballe.",
+     "atouts": [
+      "la logique fine (Ti) t’aide à comprendre avant de décider ;",
+      "le présent (Se) t’aide à t’adapter à l’imprévu, et à profiter de l’instant ;",
+      "la vision (Ni) t’aide à anticiper au-delà des règles connues ;",
+      "l’harmonie collective (Fe) t’aide à prendre soin de l’ambiance et des personnes."
+     ]
+    }
    }
   },
   "ESTP": {
@@ -443,6 +576,25 @@
      "les valeurs (Fi) l’aident à savoir ce qui compte vraiment pour lui ;",
      "l’exploration (Ne) l’ouvre à des possibles au-delà de l’action immédiate."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : une personne vive, audacieuse, qui aime l’action, le défi et les problèmes à résoudre sur le moment.",
+    "phrase": "tu saisis l’instant, et tu le comprends assez vite pour en tirer parti.",
+    "exces": {
+     "force": "Ton présent (Se) saisit l’occasion. Mais quand il tourne seul, tu fonces sans réfléchir, tu prends des risques, et l’adrénaline devient un besoin.",
+     "boucle": "Parfois, ton présent (Se) s’allie à l’harmonie sociale (Fe), et les deux tournent en rond, tournés vers dehors. Tu cherches l’attention, tu joues pour la galerie, sans plus analyser ce que tu fais (Ti).",
+     "sortie": "La clé, c’est ta secondaire, la logique (Ti). Prends un temps pour comprendre la situation avant d’agir."
+    },
+    "ombre": {
+     "surgit": "Derrière ton présent (Se) se tient son contraire, le passé (Si) : à bout, tu peux t’enfermer dans des habitudes ou des inquiétudes pour ta santé. Ta logique (Ti) a son revers, l’efficacité brutale (Te) : tu peux imposer ta solution sans écouter. Plus loin, les valeurs intimes (Fi) peuvent surgir en susceptibilité. Tout au fond, l’exploration inquiète (Ne) peut te faire voir des complications partout.",
+     "phrase": "Ton ombre, c’est ton élan qui se fige et ta logique qui s’impose.",
+     "atouts": [
+      "le passé (Si) t’aide à tirer les leçons de tes expériences et à écouter ton corps ;",
+      "l’efficacité (Te) t’aide à transformer tes coups d’éclat en projets durables ;",
+      "les valeurs (Fi) t’aident à savoir ce qui compte vraiment pour toi ;",
+      "l’exploration (Ne) t’ouvre à des possibles au-delà de l’action immédiate."
+     ]
+    }
    }
   },
   "INFJ": {
@@ -468,6 +620,25 @@
      "l’efficacité (Te) transforme ses intuitions en actes : un plan, une décision, un cadre quand il en faut un ;",
      "le passé (Si) devient une mémoire précieuse, celle des leçons apprises et de ce qui l’apaise."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange qui te caractérise : une personne très intérieure, que les autres perçoivent pourtant comme attentive et chaleureuse, parfois comme celle qui « lit » la situation.",
+    "phrase": "tu vois loin, et tu mets cette vision au service des liens.",
+    "exces": {
+     "force": "Ta vision (Ni) voit loin. Mais quand elle tourne seule, elle peut devenir une certitude : tu crois savoir où tout va, et ce qui la contredit ne t’atteint plus. La vision se referme sur elle-même.",
+     "boucle": "Parfois, ta vision (Ni) s’allie à ta logique (Ti), et les deux tournent en rond, tournées vers dedans. Tu t’enfermes dans ta tête, tu théorises, tu analyses les gens plutôt que de les rejoindre. Tu peux devenir distant, voire cassant, et te couper des liens (Fe) qui te nourrissent.",
+     "sortie": "La clé, c’est ta secondaire, le lien (Fe) : retourner vers les autres, partager ce que tu vois, sentir ce qui se joue entre vous. Elle ramène ta vision dans le monde."
+    },
+    "ombre": {
+     "surgit": "Derrière ta vision (Ni) se tient son contraire, l’exploration (Ne) : quand tu es inquiet, tu imagines soudain tous les scénarios possibles, souvent les pires. Ta bienveillance (Fe) a son revers, un juge intérieur (Fi) : blessé ou trahi, tu peux devenir d’une fermeté inattendue, et fermer la porte sans appel. Plus loin, l’efficacité sèche (Te) peut te faire décider trop vite et trop froidement. Tout au fond, le passé (Si) peut te faire ressasser ce qui a mal tourné.",
+     "phrase": "Ton ombre, c’est ta vision qui doute et ta bienveillance qui se ferme.",
+     "atouts": [
+      "l’exploration (Ne) t’aide à desserrer ta vision, à rester ouvert à l’imprévu sans t’y perdre ;",
+      "le juge intérieur (Fi) devient une fidélité à toi-même : poser une limite sans attendre d’être à bout ;",
+      "l’efficacité (Te) transforme tes intuitions en actes : un plan, une décision, un cadre quand il en faut un ;",
+      "le passé (Si) devient une mémoire précieuse, celle des leçons apprises et de ce qui t’apaise."
+     ]
+    }
    }
   },
   "INFP": {
@@ -493,6 +664,25 @@
      "les sens (Se) l’ancrent dans le présent : le corps, la nature, le plaisir simple de l’instant ;",
      "la logique (Ti) devient une alliée : clarifier ses idées, défendre ses valeurs avec des arguments solides."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : quelqu’un de profondément fidèle à soi, mais aussi curieux, imaginatif, ouvert à mille pistes.",
+    "phrase": "tu cherches dans le monde ce qui résonne avec ce que tu sais déjà être vrai pour toi.",
+    "exces": {
+     "force": "Ta boussole intérieure (Fi) est ton plus grand repère. Mais quand elle tourne seule, elle peut devenir un tribunal : tout est jugé à l’aune de tes valeurs, le compromis ressemble à une trahison, et tu peux te sentir incompris de tous.",
+     "boucle": "Parfois, ta boussole (Fi) s’allie à ta mémoire (Si), et les deux tournent en rond, tournées vers dedans. Tu te replies, tu ressasses les blessures passées, tu te réfugies dans la nostalgie de ce qui était mieux avant. Et tu ne sors plus explorer les possibles (Ne), ceux-là mêmes qui pourraient t’en sortir.",
+     "sortie": "La clé, c’est ta secondaire, l’exploration (Ne) : aller voir dehors, parler à quelqu’un, essayer une nouvelle piste, laisser une idée t’en donner une autre. Elle rouvre ce que la boucle avait refermé."
+    },
+    "ombre": {
+     "surgit": "Derrière ta boussole (Fi) se tient son contraire, l’harmonie collective (Fe) : incompris, tu peux te sentir écrasé par ce que « les gens » attendent, ou leur reprocher de ne pas voir ce qui compte. Ta curiosité (Ne) a son revers, une vision sombre (Ni) : découragé, tu te persuades que tout est joué d’avance. Plus loin, l’impulsion des sens (Se) peut te pousser à fuir dans l’excès ou l’immédiat. Tout au fond, la logique froide (Ti) peut démonter, point par point, tout ce à quoi tu tiens.",
+     "phrase": "Ton ombre, c’est ta sensibilité qui se sent seule face au monde, et tes possibles qui se referment.",
+     "atouts": [
+      "l’harmonie collective (Fe) t’aide à partager ce qui compte pour toi, avec des mots qui rassemblent ;",
+      "la vision (Ni) devient la capacité de choisir une direction et de t’y tenir, au milieu de tes possibles ;",
+      "les sens (Se) t’ancrent dans le présent : le corps, la nature, le plaisir simple de l’instant ;",
+      "la logique (Ti) devient une alliée : clarifier tes idées, défendre tes valeurs avec des arguments solides."
+     ]
+    }
    }
   },
   "INTJ": {
@@ -518,6 +708,25 @@
      "l’harmonie collective (Fe) l’aide à embarquer les gens, pas seulement à avoir raison ;",
      "le passé (Si) devient une mémoire utile : l’expérience et les habitudes qui le ressourcent."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : un stratège calme, souvent en avance, qui préfère agir que convaincre.",
+    "phrase": "tu vois où aller, et tu construis le chemin pour y arriver.",
+    "exces": {
+     "force": "Ta vision (Ni) voit où aller. Mais quand elle tourne seule, ton plan devient une certitude : tu n’écoutes plus ce qui le contredit, et tu avances seul.",
+     "boucle": "Parfois, ta vision (Ni) s’allie à tes valeurs intimes (Fi), et les deux tournent en rond, tournées vers dedans. Tu te sens incompris, tu rumines tes convictions, tu juges sévèrement, et tu ne passes plus à l’action (Te).",
+     "sortie": "La clé, c’est ta secondaire, l’efficacité (Te). Confronte ta vision au réel : un premier pas concret, un résultat mesurable, un retour extérieur."
+    },
+    "ombre": {
+     "surgit": "Derrière ta vision (Ni) se tient son contraire, l’exploration (Ne) : sous tension, tu peux voir surgir trop d’options, et perdre ton cap. Ton efficacité (Te) a son revers, une logique pointilleuse (Ti) : tu peux démonter le raisonnement des autres avec une précision blessante. Plus loin, l’harmonie collective (Fe) peut te piéger : te croire obligé de plaire, ou mal lire ce que les autres ressentent. Tout au fond, le passé (Si) peut te faire ruminer une erreur ou un détail qui t’échappait.",
+     "phrase": "Ton ombre, c’est ta certitude qui se disperse et ta rigueur qui devient tranchante.",
+     "atouts": [
+      "l’exploration (Ne) t’aide à envisager des alternatives avant de verrouiller ton plan ;",
+      "la logique fine (Ti) t’aide à vérifier tes propres raisonnements, pas seulement ceux des autres ;",
+      "l’harmonie collective (Fe) t’aide à embarquer les gens, pas seulement à avoir raison ;",
+      "le passé (Si) devient une mémoire utile : l’expérience et les habitudes qui te ressourcent."
+     ]
+    }
    }
   },
   "INTP": {
@@ -543,6 +752,25 @@
      "les sens (Se) l’ancrent dans le corps et le présent, hors de sa tête ;",
      "les valeurs (Fi) l’aident à savoir ce qui compte pour lui, au-delà de ce qui est logique."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : un esprit indépendant, curieux de tout, plus intéressé par la justesse d’une idée que par son utilité immédiate.",
+    "phrase": "tu cherches ce qui est vrai, et tu explores sans fin les idées qui y mènent.",
+    "exces": {
+     "force": "Ta compréhension (Ti) cherche ce qui est vrai. Mais quand elle tourne seule, tu analyses sans fin, tu remets tout en question, et le besoin de justesse finit par te paralyser.",
+     "boucle": "Parfois, ta compréhension (Ti) s’allie à ta mémoire (Si), et les deux tournent en rond, tournées vers dedans. Tu t’enfermes dans tes habitudes et tes vieux raisonnements, tu ressasses, et tu cesses d’explorer (Ne).",
+     "sortie": "La clé, c’est ta secondaire, l’exploration (Ne). Laisse entrer une idée nouvelle, une rencontre, une piste inattendue."
+    },
+    "ombre": {
+     "surgit": "Derrière ta compréhension (Ti) se tient son contraire, l’efficacité imposée (Te) : poussé à bout, tu peux devenir autoritaire, sec, exiger des résultats. Ta curiosité (Ne) a son revers, une vision sombre (Ni) : tu te persuades que rien ne changera. Plus loin, les sens (Se) peuvent te faire fuir dans l’immédiat ou l’impulsion. Tout au fond, les valeurs intimes (Fi) peuvent surgir en blessure ou en jugement moral inattendu.",
+     "phrase": "Ton ombre, c’est ta réflexion qui se raidit et ta curiosité qui se ferme.",
+     "atouts": [
+      "l’efficacité (Te) t’aide à concrétiser tes idées, à les mener jusqu’à un résultat ;",
+      "la vision (Ni) t’aide à choisir une direction parmi tes mille pistes ;",
+      "les sens (Se) t’ancrent dans le corps et le présent, hors de ta tête ;",
+      "les valeurs (Fi) t’aident à savoir ce qui compte pour toi, au-delà de ce qui est logique."
+     ]
+    }
    }
   },
   "ISFJ": {
@@ -568,6 +796,25 @@
      "l’efficacité (Te) l’aide à organiser sans s’épuiser, à déléguer ;",
      "la vision (Ni) l’aide à prendre du recul et à voir plus loin que demain."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : une présence fiable, attentive, discrète, sur qui l’on peut compter.",
+    "phrase": "tu prends soin des autres avec la fidélité de ce que tu as vécu.",
+    "exces": {
+     "force": "Ta mémoire (Si) s’appuie sur ce qui a fait ses preuves. Mais quand elle tourne seule, tu t’accroches à tes repères, le changement t’inquiète, et tu refuses ce qui sort de l’habitude.",
+     "boucle": "Parfois, ta mémoire (Si) s’allie à ta logique (Ti), et les deux tournent en rond, tournées vers dedans. Tu te replies, tu ressasses et tu analyses le passé, et tu te coupes des autres (Fe).",
+     "sortie": "La clé, c’est ta secondaire, le lien (Fe). Va vers les autres, partage ce que tu vis, laisse-les prendre soin de toi aussi."
+    },
+    "ombre": {
+     "surgit": "Derrière ta mémoire (Si) se tient son contraire, l’impulsion du présent (Se) : à bout, tu peux te jeter dans l’action ou l’excès, loin de ta prudence habituelle. Ton attention aux autres (Fe) a son revers, un juge intérieur (Fi) : blessé, tu peux te sentir profondément trahi et te fermer. Plus loin, l’efficacité sèche (Te) peut te faire imposer « la bonne façon de faire ». Tout au fond, la vision sombre (Ni) peut te persuader qu’un malheur se prépare.",
+     "phrase": "Ton ombre, c’est ta fidélité qui se sent trahie et ta prudence qui s’emballe.",
+     "atouts": [
+      "le présent (Se) t’aide à profiter de l’instant, à oser la nouveauté sans tout prévoir ;",
+      "tes propres valeurs (Fi) t’aident à savoir ce que toi, tu veux, et à le dire ;",
+      "l’efficacité (Te) t’aide à organiser sans t’épuiser, à déléguer ;",
+      "la vision (Ni) t’aide à prendre du recul et à voir plus loin que demain."
+     ]
+    }
    }
   },
   "ISFP": {
@@ -593,6 +840,25 @@
      "l’exploration (Ne) l’ouvre à d’autres façons de faire et de créer ;",
      "la logique (Ti) l’aide à expliquer ses choix et à défendre ses valeurs avec clarté."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : une personne sensible, authentique, souvent artiste dans l’âme, qui exprime ce qu’elle ressent par ce qu’elle fait plutôt que par de longs discours.",
+    "phrase": "tu vis tes valeurs à travers ce que tu touches, crées et ressens.",
+    "exces": {
+     "force": "Ta boussole intérieure (Fi) te rend authentique. Mais quand elle tourne seule, elle peut devenir un tribunal : tu te fermes à ceux qui ne pensent pas comme toi, et tu te sens incompris.",
+     "boucle": "Parfois, ta boussole (Fi) s’allie à tes pressentiments (Ni), et les deux tournent en rond, tournées vers dedans. Tu te replies, tu imagines le pire, tu te sens condamné d’avance, et tu ne vis plus l’instant (Se).",
+     "sortie": "La clé, c’est ta secondaire, le présent (Se). Reviens au corps, aux sens, à ce que tu peux toucher, créer, goûter maintenant."
+    },
+    "ombre": {
+     "surgit": "Derrière ta boussole (Fi) se tient son contraire, l’harmonie collective (Fe) : incompris, tu peux te sentir étouffé par les attentes des autres, ou les accuser de manquer de cœur. Ton présent (Se) a son revers, le passé (Si) : tu peux ressasser des souvenirs douloureux, des comparaisons avec « avant ». Plus loin, l’exploration inquiète (Ne) peut te faire imaginer mille raisons de douter. Tout au fond, la logique froide (Ti) peut démonter ce qui te tient à cœur.",
+     "phrase": "Ton ombre, c’est ta sensibilité qui se sent incomprise et ton présent qui se fige dans le passé.",
+     "atouts": [
+      "l’harmonie collective (Fe) t’aide à partager ce qui compte pour toi, à créer du lien ;",
+      "le passé (Si) devient une mémoire riche, la trace de ce qui t’a nourri ;",
+      "l’exploration (Ne) t’ouvre à d’autres façons de faire et de créer ;",
+      "la logique (Ti) t’aide à expliquer tes choix et à défendre tes valeurs avec clarté."
+     ]
+    }
    }
   },
   "ISTJ": {
@@ -618,6 +884,25 @@
      "l’harmonie collective (Fe) l’aide à exprimer sa reconnaissance et son attachement ;",
      "la vision (Ni) l’aide à anticiper et à accepter le changement."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : une personne fiable, rigoureuse, qui tient parole et sur qui reposent souvent les choses.",
+    "phrase": "tu construis du solide, sur ce qui a fait ses preuves.",
+    "exces": {
+     "force": "Ta mémoire (Si) construit du solide. Mais quand elle tourne seule, tu deviens rigide : « on a toujours fait comme ça », et ce qui est nouveau te paraît suspect.",
+     "boucle": "Parfois, ta mémoire (Si) s’allie à tes valeurs intimes (Fi), et les deux tournent en rond, tournées vers dedans. Tu te replies, tu nourris des rancœurs, tu te sens lésé, et tu ne passes plus à l’action (Te).",
+     "sortie": "La clé, c’est ta secondaire, l’efficacité (Te). Remets-toi en mouvement : une tâche concrète, un problème à régler, un résultat visible."
+    },
+    "ombre": {
+     "surgit": "Derrière ta mémoire (Si) se tient son contraire, l’impulsion du présent (Se) : à bout, tu peux réagir brusquement, ou chercher une échappée dans l’excès. Ton efficacité (Te) a son revers, une logique pointilleuse (Ti) : tu peux contester chaque détail du raisonnement des autres. Plus loin, l’harmonie collective (Fe) peut te piéger dans un sentiment de culpabilité ou de rejet. Tout au fond, la vision sombre (Ni) peut te faire voir l’avenir comme une menace.",
+     "phrase": "Ton ombre, c’est ta rigueur qui se crispe et ta stabilité qui vacille.",
+     "atouts": [
+      "le présent (Se) t’aide à improviser quand il le faut, et à goûter l’instant ;",
+      "la logique fine (Ti) t’aide à remettre en question une méthode qui ne fonctionne plus ;",
+      "l’harmonie collective (Fe) t’aide à exprimer ta reconnaissance et ton attachement ;",
+      "la vision (Ni) t’aide à anticiper et à accepter le changement."
+     ]
+    }
    }
   },
   "ISTP": {
@@ -643,6 +928,25 @@
      "l’exploration (Ne) l’ouvre à des solutions auxquelles il n’aurait pas pensé ;",
      "les valeurs (Fi) l’aident à savoir ce qui compte pour lui, au-delà de ce qui fonctionne."
     ]
+   },
+   "toi": {
+    "melange": "D’où ce mélange : une personne calme, indépendante, habile, souvent redoutable dans l’urgence ou face à un problème concret.",
+    "phrase": "tu comprends comment ça marche, et tu agis juste au bon moment.",
+    "exces": {
+     "force": "Ta compréhension (Ti) voit comment les choses marchent. Mais quand elle tourne seule, tu te détaches de tout, tu analyses froidement, et tu peux paraître indifférent.",
+     "boucle": "Parfois, ta compréhension (Ti) s’allie à tes pressentiments (Ni), et les deux tournent en rond, tournées vers dedans. Tu t’enfermes dans ta tête, tu échafaudes des théories ou des soupçons, et tu cesses d’agir dans le réel (Se).",
+     "sortie": "La clé, c’est ta secondaire, le présent (Se). Reviens à l’action concrète, à tes mains, à ce qui se passe vraiment autour de toi."
+    },
+    "ombre": {
+     "surgit": "Derrière ta compréhension (Ti) se tient son contraire, l’efficacité imposée (Te) : poussé à bout, tu peux devenir autoritaire et exiger des résultats. Ton présent (Se) a son revers, le passé (Si) : tu peux ruminer une erreur, ou t’accrocher à une habitude. Plus loin, l’exploration inquiète (Ne) peut te faire voir des complications partout. Tout au fond, les valeurs intimes (Fi) peuvent surgir en blessure ou en jugement moral inattendu.",
+     "phrase": "Ton ombre, c’est ta liberté qui se raidit et ton présent qui se fige.",
+     "atouts": [
+      "l’efficacité (Te) t’aide à organiser et à mener un projet jusqu’au bout ;",
+      "le passé (Si) devient une expérience précieuse, des gestes et des repères sûrs ;",
+      "l’exploration (Ne) t’ouvre à des solutions auxquelles tu n’aurais pas pensé ;",
+      "les valeurs (Fi) t’aident à savoir ce qui compte pour toi, au-delà de ce qui fonctionne."
+     ]
+    }
    }
   }
  },
@@ -886,6 +1190,72 @@
      ]
     }
    ]
+  }
+ },
+ "portrait": {
+  "enfance": {
+   "Fi": [
+    "Ta fidélité à tes propres valeurs (Fi) a-t-elle toujours été là ?",
+    "savais-tu déjà, de l’intérieur, ce qui était juste pour toi, même sans le dire ?"
+   ],
+   "Fe": [
+    "Ton attention à ce que vivent les autres (Fe) a-t-elle toujours été là ?",
+    "sentais-tu déjà l’ambiance d’un groupe et ce dont chacun avait besoin ?"
+   ],
+   "Ti": [
+    "Ton besoin de comprendre comment les choses fonctionnent (Ti) a-t-il toujours été là ?",
+    "cherchais-tu déjà le pourquoi des choses, quitte à les démonter ?"
+   ],
+   "Te": [
+    "Ton goût pour organiser et faire avancer les choses (Te) a-t-il toujours été là ?",
+    "aimais-tu déjà organiser, fixer des règles et voir un résultat concret ?"
+   ],
+   "Ni": [
+    "Ta façon de pressentir où vont les choses (Ni) a-t-elle toujours été là ?",
+    "avais-tu déjà des intuitions sur les gens ou les situations, sans savoir les expliquer ?"
+   ],
+   "Ne": [
+    "Ton élan vers les idées et les possibles (Ne) a-t-il toujours été là ?",
+    "inventais-tu déjà sans cesse, une idée en appelant dix autres ?"
+   ],
+   "Si": [
+    "Ton attachement à tes repères et à ce que tu as vécu (Si) a-t-il toujours été là ?",
+    "tenais-tu déjà à tes habitudes, à tes objets, à tes souvenirs précis ?"
+   ],
+   "Se": [
+    "Ta présence à l’instant et à tes sens (Se) a-t-elle toujours été là ?",
+    "étais-tu déjà dans l’action, attiré par tout ce qui se voyait et se touchait ?"
+   ]
+  },
+  "enfance_avant": "Dans la théorie, le type ne change pas au cours de la vie : ta fonction primaire est déjà là chez l’enfant. Repense à celui ou celle que tu étais avant l’adolescence :",
+  "enfance_apres": "Si ce n’est pas le cas, deux questions méritent d’être posées. Pourquoi as-tu dû développer ce trait : un rôle à tenir, un milieu qui l’exigeait, un besoin de te protéger ou de te retrouver ? Et qu’est-ce qui venait en premier, avant ? Ce n’est qu’un indice : les souvenirs d’enfance se recomposent aussi.",
+  "lumiere": {
+   "1e": "Ton terrain naturel, ton « héros ». « {ess} » : c’est ainsi que tu abordes le monde spontanément, même quand rien ne t’est demandé. C’est souvent ce que les autres remarquent en premier.",
+   "1i": "Ton terrain naturel, ton « héros ». « {ess} » : c’est ainsi que tu abordes le monde spontanément, même quand rien ne t’est demandé. Tournée vers l’intérieur, elle n’est pas forcément ce que les autres remarquent en premier : ils voient souvent d’abord ta secondaire.",
+   "2p": "Ton « parent », qui complète la primaire. Ta primaire recueille ({p}), ta secondaire tranche et passe à l’action ({f}).",
+   "2j": "Ton « parent », qui complète la primaire. Ta primaire tranche ({p}), ta secondaire nourrit tes choix en recueillant ({f}).",
+   "3": "Ton « enfant ». « {ess} », mais de façon plus ludique et moins sûre : tu y vas pour te détendre ou créer, sans toujours la maîtriser ; elle mûrit souvent avec les années.",
+   "4": "Ton défi. C’est la fonction qui te coûte le plus (« {ess} »). Elle surgit surtout sous stress ou fatigue, parfois de façon maladroite ou excessive. L’apprivoiser est un travail au long cours."
+  },
+  "liens": {
+   "pdb": {
+    "ISTJ": 1,
+    "ESTJ": 2,
+    "ISFJ": 3,
+    "ESFJ": 4,
+    "ESFP": 5,
+    "ISFP": 6,
+    "ESTP": 7,
+    "ISTP": 8,
+    "INFJ": 9,
+    "ENFJ": 10,
+    "INFP": 11,
+    "ENFP": 12,
+    "INTP": 13,
+    "ENTP": 14,
+    "INTJ": 15,
+    "ENTJ": 16
+   }
   }
  }
 }

@@ -46,7 +46,55 @@ with sync_playwright() as p:
     g.goto(U+L+'?type=<b>x'); ok('type invalide ignoré',T()=='INTJ')
     g.goto(U+'/v2/'); ok('reprise',g.is_visible('#reprise') and 'INTJ' in g.inner_text('#reprise'))
     g.goto(U+'/v2/mon-voyage/'); ok('voyage',('INTJ' in g.inner_text('#mon-voyage')) and '16 / 16' in g.inner_text('#mon-voyage'))
-    g.click('[data-a=effacer]');g.click('[data-a=effacer]'); ok('effacé',g.evaluate("localStorage.getItem('mtm-v2-voyage')") is None)
+    g.click('[data-a=effacer]');g.click('[data-a=effacer]'); g.wait_for_load_state(); ok('effacé',g.evaluate("localStorage.getItem('mtm-v2-voyage')") is None)
+    # Moteur : 200 parcours enregistrés sur la V1, mêmes conclusions et mêmes scènes suivantes
+    e=json.loads((V2/'src/tests/etalon_v1.json').read_text()); g.goto(U+'/v2/')
+    r=g.evaluate("""async L=>{const m=await import('/v2/assets/moteur.js');let k=0;for(const {st,att} of L){m.poser(Object.assign(m.neuf(),st));const h=m.compute(),n=m.next(h);if(JSON.stringify({step:h.step,hi:h.hi,lo:h.lo,c:h.cands.map(x=>x.t),n:n?n[0]:null,why:n?n[1]:null,s:m.stats()})===JSON.stringify(att))k++}return k}""",e)
+    ok(f'moteur identique à la V1 ({r}/200)',r==200)
+    # Se découvrir : choisir, tester, garder, changer
+    DE='/v2/se-decouvrir/'; ty=lambda:g.evaluate("(JSON.parse(localStorage.getItem('mtm-v2-voyage'))||{}).type")
+    g.evaluate('localStorage.clear()'); g.goto(U+DE); ok('aucun type',g.locator('#mon-type .types button').count()==16)
+    if CAP: g.screenshot(path=str(CAP/'dec0.png'),full_page=True)
+    g.click('[data-c=prendre][data-v=INTP]'); ok('type choisi',ty()=='INTP' and 'INTP' in g.inner_text('[data-etat=portrait]'))
+    if CAP: g.screenshot(path=str(CAP/'dec1.png'),full_page=True)
+    g.goto(U+DE+'portrait/'); ok('portrait du type choisi','L’INTP' in g.inner_text('#portrait') and g.locator('.pli').count()==10)
+    def jouer(cible):
+        pl=piles[cible]
+        for _ in range(40):
+            if g.locator('.revele').count(): return True
+            v=g.evaluate("""async pl=>{const L=await import(document.querySelector('script[src*="test.js"]').src.replace('test.js','labyrinthe.js'));const s=L.scene();const n=k=>k===pl[0]?5:k===pl[1]?3:k===pl[0][0]?4:k===pl[1][0]?2:0;return s.ch.map((c,i)=>[n(c.k),i]).sort((a,b)=>b[0]-a[0])[0][1]}""",pl)
+            g.click(f'[data-a=pick][data-v="{v}"]'); g.click('[data-a=valid]')
+        return False
+    g.goto(U+DE+'test/'); ok('deux étapes',g.locator('.niveaux li').count()==2 and 'INTP' in g.inner_text('#test'))
+    if CAP: g.screenshot(path=str(CAP/'t0.png'),full_page=True)
+    g.click('[data-a=sw]')
+    for k in range(16):
+        ok(f'échauffement {k+1}',f'{k+1} / 16' in g.inner_text('.avance'))
+        if k==1 and CAP: g.screenshot(path=str(CAP/'t1.png'))
+        g.click('[data-a=rsw][data-v=d]')
+    g.click('[data-a=jouer]'); g.wait_for_selector('.scene')
+    if CAP: g.screenshot(path=str(CAP/'t2.png'))
+    g.reload(); ok('scène reprise',g.is_visible('.scene'))
+    ok('INFJ trouvé',jouer('INFJ') and g.inner_text('.revele strong')=='INFJ'); ok('le type change',ty()=='INFJ' and 'Garder plutôt INTP' in g.inner_text('#test'))
+    if CAP: g.screenshot(path=str(CAP/'t3.png'),full_page=True)
+    g.click('[data-a=type]'); ok('choix gardé',ty()=='INTP'); g.reload(); ok('choix toujours gardé',ty()=='INTP' and 'Prendre le résultat du test' in g.inner_text('#test')); g.click('[data-a=type]'); ok('résultat repris',ty()=='INFJ')
+    for w in (320,390,1280):
+        g.set_viewport_size({'width':w,'height':844})
+        for u in ('','test/','portrait/','contre-validation/'):
+            g.goto(U+DE+u); g.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); ok(f'largeur {w} {u}',g.evaluate('document.documentElement.scrollWidth<=innerWidth')); x=g.inner_text('main'); ok(f'texte {u}','undefined' not in x and '{' not in x and 'NaN' not in x)
+            if CAP and w==390: g.screenshot(path=str(CAP/('d_'+(u.strip('/') or 'accueil')+'.png')),full_page=True)
+    g.set_viewport_size({'width':390,'height':844})
+    g.goto(U+DE+'contre-validation/')
+    for k in range(6): g.click('.choixr[data-v=A]')
+    ok('tension sans changer le type','Une tension' in g.inner_text('#contre') and ty()=='INFJ')
+    if CAP: g.screenshot(path=str(CAP/'cv.png'),full_page=True)
+    ok('scènes proposées',g.locator('a[href$="#scenes"]').count()==1); g.click('a[href$="#scenes"]'); g.wait_for_selector('.scene'); ok('INFJ rejoué',jouer('ENFJ')); ok('nouvel ordre',ty()=='ENFJ' and g.inner_text('.revele strong')=='ENFJ')
+    for _ in range(3): g.reload(); ok('résultat stable',ty()=='ENFJ')
+    g.click('[data-a=cn]'); ok('réponses',g.locator('.liste-rep .card').count()>=15); g.click('[data-a=edit] >> nth=0'); g.click('[data-a=pick] >> nth=0'); g.click('[data-a=valid]'); ok('modifier',g.is_visible('.liste-rep'))
+    for t in piles:
+        g.goto(U+DE); g.click('[data-c=ouvrir]'); g.click(f'[data-c=prendre][data-v={t}]'); g.goto(U+DE+'portrait/'); g.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); x=g.inner_text('#portrait'); ok('portrait '+t,('’'+t in x) and len(x)>5000 and 'undefined' not in x)
+    g.evaluate('localStorage.clear()'); g.goto(U+DE+'test/'); g.click('[data-a=jouer]'); ok('type direct',jouer('ISTP') and ty()=='ISTP'); g.click('[data-a=raz]'); g.click('[data-a=raz]'); ok('recommencer garde le type',ty()=='ISTP' and g.locator('.niveaux').count()==1)
+    g.evaluate('localStorage.clear()')
     # Jeu débutant : 16 questions, une erreur volontaire, reprise, révision
     J=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']['debutant']; it=[x for m in J['manches'] for x in m['items']]; D='/v2/jouer/debutant/'
     g.goto(U+'/v2/jouer/'); ok('4 niveaux',g.locator('.niveaux li').count()==4 and g.locator('.niveaux a').count()==1); g.click('.niveaux a'); g.click('[data-a=neuf]')
@@ -64,7 +112,7 @@ with sync_playwright() as p:
     g.goto(U+'/v2/mon-voyage/'); ok('score au voyage','15 / 16' in g.inner_text('#mon-voyage'))
     # Isolation : la clé V1 est lue sur demande et reste identique
     g.evaluate("v=>localStorage.setItem('mbti-toi-meme-v1',v)",V1); g.goto(U+L); ok('V1 proposée, pas imposée',T()=='ENFP'); g.click('[data-a=v1]'); g.goto(U+L); ok('résultat V1 repris',T()=='INFJ')
-    ok('clé V1 intacte',g.evaluate("localStorage.getItem('mbti-toi-meme-v1')")==V1); ok('clés',set(g.evaluate('Object.keys(localStorage)'))<={'mbti-toi-meme-v1','mtm-v2-voyage','mtm-v2-jeux'})
+    ok('clé V1 intacte',g.evaluate("localStorage.getItem('mbti-toi-meme-v1')")==V1); ok('clés',set(g.evaluate('Object.keys(localStorage)'))<={'mbti-toi-meme-v1','mtm-v2-voyage','mtm-v2-jeux','mtm-v2-test'})
     ok('pas de service worker',g.evaluate("async()=>(await navigator.serviceWorker.getRegistrations()).length")==0)
     g.click('[data-a=etat][data-v=ombre]'); ok('apprivoiser','La première à rencontrer ici, c’est Ne. Elle est au premier plan chez ENFP et ENTP' in ' '.join(g.inner_text('#reactions').split()))
     g.evaluate("document.querySelector('.clin').scrollIntoView({block:'center'})"); g.wait_for_timeout(200); y=g.locator('.colle').bounding_box()['y']; ok('boutons toujours visibles',-1<=y<=2)

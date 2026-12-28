@@ -73,7 +73,7 @@ i_conte = ('Le conte','Le voyageur aux huit outils, en six chapitres illustrés.
 i_labo = ('Le laboratoire','Construis un type, observe comment il est fait et comment il réagit.',LABO)
 i_fct = ('Les 8 fonctions','Leur définition, une par une.',FCT)
 i_types = ('Les 16 types','Choisis un type et ouvre-le au laboratoire.',LABO+'?par=type')
-i_test = ('Trouver mon type','Le labyrinthe : des scènes de la vie, une par écran.',None)
+i_test = ('Trouver mon type','Un échauffement, puis des scènes de la vie, une par écran.','se-decouvrir/test/')
 i_sms = ('Devine le type','Des conversations SMS drôles et caricaturales.',None)
 i_deb = ('Jeu débutant : les outils du voyageur','16 questions pour poser les bases.','jouer/debutant/')
 i_scenes = ('Reconnais la fonction','32 petites scènes de tous les jours.',None)
@@ -107,7 +107,11 @@ def univers(k, img, intro, items):
     page(k+'/', f'{n} · MBTI Toi-même V2', intro, tete(img,f'<h1>{n}</h1><p class="lead">{intro}</p>')+liste(items), k)
 page('jouer/','Jouer · MBTI Toi-même V2','Quatre niveaux, du débutant à l’expert.',tete('inn','<h1>Jouer</h1><p class="lead">Quatre niveaux, chacun s’appuie sur le précédent. Si tu débutes, commence par le premier.</p>')+niveaux(),'jouer')
 univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_labo,i_fct,i_types,i_conte,('Les fondamentaux','Perception, jugement, et ce que ces mots veulent dire.',None),('Les 8 positions','Du héros au démon.',None),('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.',None)])
-univers('se-decouvrir','eight','Une hypothèse à explorer, pas une case. C’est toi qui tranches.',[i_test,('Mon portrait','Ton hypothèse en détail, section par section.',None),('La contre-validation','Mettre ton type à l’épreuve.',None),('J’ai déjà un type en tête','Indique-le au laboratoire, il s’ouvrira dessus.',LABO+'?par=type')])
+def carte(titre, texte, lien, etat):
+    return f'<li><a href="{B}{lien}"><span class="tx"><b>{titre}</b><span>{texte}</span><strong data-etat="{etat}"></strong></span><span class="fl" aria-hidden="true">→</span></a></li>'
+DEC = 'se-decouvrir/'
+page(DEC,'Se découvrir · MBTI Toi-même V2','Choisis ton type ou trouve-le avec le test.',tete('eight','<h1>Se découvrir</h1><p class="lead">Une hypothèse à explorer, pas une case. Tu choisis, tu testes, tu changes d’avis : c’est toi qui tranches.</p>')+
+ '<div id="mon-type"></div><ul class="liste">'+carte('Trouver mon type','Un échauffement, puis le labyrinthe.',DEC+'test/','test')+carte('Mon portrait','Ton type en détail, section par section.',DEC+'portrait/','portrait')+carte('La contre-validation','Six questions pour mettre ton type à l’épreuve.',DEC+'contre-validation/','contre')+'</ul>','se-decouvrir')
 univers('se-developper','dawn','Des pistes de réflexion, jamais des consignes.',[('Quand la lumière en fait trop, le stress, l’ombre','Observe-les type par type au laboratoire.',LABO),('Mes ressources naturelles','Ce qui te vient sans effort.',None),('Apprivoiser les fonctions qui coûtent','Des pistes pour avancer à ton rythme.',None)])
 page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jouer/debutant/"></div>','mon-voyage')
 fam = lambda f: 'p' if f[0] in 'SN' else 'j'
@@ -118,11 +122,17 @@ page(FCT,'Les 8 fonctions · MBTI Toi-même V2','Quatre modes, deux attitudes : 
  '<h2>Prise d’information (perception)</h2><div class="fonctions">'+''.join(map(fiche,['Ne','Ni','Se','Si']))+'</div><h2>Prise de décision (jugement)</h2><div class="fonctions">'+''.join(map(fiche,['Fe','Fi','Te','Ti']))+'</div>','comprendre',[('Comprendre','comprendre/')])
 js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',',':')).replace('</','<\\/')
 page(LABO,'Le laboratoire · MBTI Toi-même V2','Construis un type et observe comment il réagit.','<h1>Le laboratoire</h1><p class="lead">Assemble deux fonctions ou choisis un type : le reste de la pile en découle.</p><div id="labo"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
- f'<script type="application/json" id="referentiel">{js({k:R[k] for k in ("fonctions","positions","types","apprivoiser")})}</script><script type="application/json" id="signes">{js(SIG)}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
+ f'<script type="application/json" id="referentiel">{js(dict({k:R[k] for k in ("fonctions","positions","apprivoiser")}, types={t:{k:v for k,v in x.items() if k!="toi"} for t,x in R["types"].items()}))}</script><script type="application/json" id="signes">{js(SIG)}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
 
 jeu = dict(R['jeux']['debutant'], definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jouer/'})
 page('jouer/debutant/','Jeu débutant · MBTI Toi-même V2','Les bases des fonctions cognitives en 16 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'
  f'<script type="application/json" id="jeu">{js(jeu)}</script>','jouer',[('Jouer','jouer/')],['debutant.js'])
+
+fd = [('Se découvrir',DEC)]
+page(DEC+'test/','Trouver mon type · MBTI Toi-même V2','Un échauffement, puis le labyrinthe.',f'<div id="test" class="pilev etroit" data-base="{B}{DEC}"><noscript>Le test a besoin de JavaScript.</noscript></div>','se-decouvrir',fd,['test.js'])
+page(DEC+'contre-validation/','La contre-validation · MBTI Toi-même V2','Mettre ton type à l’épreuve en six questions.',f'<h1>La contre-validation</h1><div id="contre" class="pilev etroit" data-base="{B}{DEC}"></div>','se-decouvrir',fd,['contre.js'])
+page(DEC+'portrait/','Mon portrait · MBTI Toi-même V2','Ton type en détail.',f'<div id="portrait" class="pilev etroit" data-base="{B}{DEC}" data-lab="{B}{LABO}"></div>'
+ f'<script type="application/json" id="referentiel">{js({k:R[k] for k in ("fonctions","positions","types","apprivoiser","portrait")})}</script>','se-decouvrir',fd,['portrait.js'])
 
 A = V2/'assets'; A.mkdir(exist_ok=True)
 (A/'style.css').write_text((SRC/'css/style.css').read_text('utf-8'),'utf-8')

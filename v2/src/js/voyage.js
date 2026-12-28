@@ -1,10 +1,11 @@
 // État du voyage V2. Clé propre à la V2 : la V1 n'est jamais modifiée.
 import {estType} from './regles.js';
 const CLE='mtm-v2-voyage';
-const vide=()=>({v:1,type:null,vus:[],labo:null});
+const vide=()=>({v:1,type:null,origine:null,test:null,vus:[],labo:null});
+const ORIGINES=['choisi','test','v1'];
 export function lire(){
   try{const o=JSON.parse(localStorage.getItem(CLE)||'null');
-    if(o&&o.v===1)return {v:1,type:estType(o.type)?o.type:null,vus:(Array.isArray(o.vus)?o.vus:[]).filter(estType),labo:estType(o.labo)?o.labo:null}}catch(e){}
+    if(o&&o.v===1)return {v:1,type:estType(o.type)?o.type:null,origine:ORIGINES.includes(o.origine)?o.origine:estType(o.type)?'choisi':null,test:estType(o.test)?o.test:null,vus:(Array.isArray(o.vus)?o.vus:[]).filter(estType),labo:estType(o.labo)?o.labo:null}}catch(e){}
   return vide();
 }
 export function ecrire(maj){const o=Object.assign(lire(),maj);try{localStorage.setItem(CLE,JSON.stringify(o))}catch(e){}return o}
@@ -12,7 +13,12 @@ const JEUX='mtm-v2-jeux';
 const jeux=()=>{try{const o=JSON.parse(localStorage.getItem(JEUX)||'{}');return o&&typeof o==='object'?o:{}}catch(e){return {}}};
 export const lireJeu=n=>{const j=jeux()[n];return j&&typeof j==='object'?j:null};
 export function ecrireJeu(n,v){try{localStorage.setItem(JEUX,JSON.stringify(Object.assign(jeux(),{[n]:v})))}catch(e){}}
-export function effacer(){try{localStorage.removeItem(CLE);localStorage.removeItem(JEUX)}catch(e){}}
+export function effacer(){try{localStorage.removeItem(CLE);localStorage.removeItem(JEUX);localStorage.removeItem(TEST)}catch(e){}}
+/** Le type retenu. origine : 'choisi' par la personne, proposé par le 'test', ou repris de la 'v1'. */
+export const retenir=(t,origine)=>ecrire({type:estType(t)?t:null,origine:estType(t)?origine:null});
+const TEST='mtm-v2-test';
+export const lireTest=()=>{try{const o=JSON.parse(localStorage.getItem(TEST)||'null');return o&&typeof o==='object'&&o.ans&&Array.isArray(o.order)&&o.sw?o:null}catch(e){return null}};
+export function ecrireTest(x){try{localStorage.setItem(TEST,JSON.stringify(x))}catch(e){}}
 /** Type trouvé sur la version actuelle du site, en lecture seule. Copié seulement si la personne le demande. */
 export function typeV1(){
   try{const o=JSON.parse(localStorage.getItem('mbti-toi-meme-v1')||'null');
