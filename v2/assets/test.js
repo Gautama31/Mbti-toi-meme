@@ -1,10 +1,10 @@
 // Page « Trouver mon type » : échauffement, labyrinthe, résultat, réponses modifiables.
-import * as M from './moteur.js?v=d8003186b0';
-import * as L from './labyrinthe.js?v=d8003186b0';
-import {pile,famille,estType} from './regles.js?v=d8003186b0';
-import {sig} from './signes-ui.js?v=d8003186b0';
-import {nom} from './types-ui.js?v=d8003186b0';
-import {moment,consigner,lire,retenir} from './voyage.js?v=d8003186b0';
+import * as M from './moteur.js?v=f5b8920334';
+import * as L from './labyrinthe.js?v=f5b8920334';
+import {pile,famille,estType} from './regles.js?v=f5b8920334';
+import {sig} from './signes-ui.js?v=f5b8920334';
+import {nom} from './types-ui.js?v=f5b8920334';
+import {moment,consigner,lire,retenir} from './voyage.js?v=f5b8920334';
 const el=document.getElementById('test'),B=el.dataset.base;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const ins=x=>esc(x).replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
@@ -18,7 +18,8 @@ const fait=()=>Object.keys(st.sw).length;
 function vIntro(){
   const v=lire(),n=st.order.length,sw=st.si>=NSW,fini=v.test&&n;
   return '<h1>Trouver mon type</h1><p class="lead">Un test pour t’aider à te reconnaître, jamais pour te coller une étiquette.</p>'+
-  '<div class="contexte"><b>Cherche ton réflexe premier</b><p>Ce vers quoi tu vas le plus souvent, sans effort. Pas ce que tu admires, ni ce qu’on attend de toi au travail.</p></div>'+
+  '<div class="famh p"><b>Avant de commencer</b><span>On se sert tous des huit fonctions. Ici, rien n’est binaire : il ne s’agit pas de dire oui ou non, ni de te ranger dans une case. On cherche ton <strong>réflexe premier</strong>, ce vers quoi tu vas spontanément. Ce sont des tendances et des préférences, jamais des capacités.</span></div>'+
+  '<div class="card avantrep"><h2>🧘 Avant de répondre : trouve ton réflexe premier</h2><p>Pour chaque scène, ne cherche pas ce que tu ferais aujourd’hui, ni ce que tu as fait la dernière fois. Demande-toi plutôt :</p><ul><li>D’habitude, le plus souvent, vers quoi je vais naturellement ?</li><li>Sans effort, sans regard extérieur : pas le moi du travail, ni celui qu’on attend de moi.</li><li>Pas ce que j’admire ou que j’aimerais être, mais ce qui me vient tout seul.</li></ul></div>'+
   (v.type&&!n?'<p class="small">Tu as indiqué <b>'+v.type+'</b>. Le test ne part pas de là : il ajoute seulement, si besoin, une ou deux scènes pour comparer.</p>':'')+
   '<ol class="niveaux un"><li class="'+(sw?'':'ouvert')+'"><div><span class="niv">1 · Environ 1 minute</span><b>L’échauffement</b><span class="d">16 phrases, au premier ressenti. Elles comptent très peu dans le résultat.</span><button class="'+(sw||n?'sec':'cta')+'" data-a="sw">'+(sw?fait()?'Refaire l’échauffement':'Faire l’échauffement':st.si?'Reprendre, phrase '+(st.si+1):'Commencer par l’échauffement')+'</button></div></li>'+
   '<li class="'+(sw||n?'ouvert':'')+'"><div><span class="niv">2 · Environ 5 minutes</span><b>Le labyrinthe</b><span class="d">Des scènes de la vie, une par écran. Une quinzaine si tes réponses sont nettes, un peu plus si tu hésites.</span><button class="'+(sw||n?'cta':'sec')+'" data-a="jouer">'+(fini?'Voir mon résultat':n?'Reprendre le labyrinthe':sw?'Entrer dans le labyrinthe':'Passer l’échauffement')+'</button></div></li></ol>'+
@@ -28,7 +29,7 @@ function vIntro(){
 const bRaz=()=>'<button class="link" data-a="raz">'+(sur?'Toucher encore pour effacer mes réponses':'Recommencer à zéro')+'</button>';
 const barre=(g,d,p)=>'<div class="avance"><div class="ligne"><b>'+g+'</b><span>'+d+'</span></div><div class="jauge"><i style="width:'+p+'%"></i></div></div>';
 function vSw(){
-  const i=st.si;return barre('Échauffement',(i+1)+' / '+NSW,i/NSW*100)+'<h1 class="moyen">Ça te ressemble ?</h1><div class="carte" id="carte"><p>'+ins(SW[i].t)+'</p></div>'+
+  const i=st.si;return barre('Échauffement',(i+1)+' / '+NSW,i/NSW*100)+'<h1 class="moyen">D’habitude, ça te ressemble ?</h1><div class="carte" id="carte"><p>'+ins(SW[i].t)+'</p></div>'+
   '<div class="trois"><button class="sec non" data-a="rsw" data-v="n">Pas moi</button><button class="sec" data-a="rsw" data-v="d">Ça dépend</button><button class="sec oui" data-a="rsw" data-v="y">C’est moi</button></div>'+
   '<p class="small centre">Tu peux aussi glisser la carte : à droite pour oui, à gauche pour non.</p><div class="ligne">'+(i?'<button class="link" data-a="swprec">← Phrase précédente</button>':'<span></span>')+'<button class="link" data-a="swpasse">Passer l’échauffement</button></div>';
 }
@@ -39,7 +40,7 @@ function vSc(){
   return (st.edit?'<p class="niv">Tu modifies ta réponse à la scène '+n+'</p>':barre('Étape '+h.step+' sur 4 · '+ETAPE[h.step],'Scène '+n,[0,8,38,66,92][h.step]))+
   '<p class="k">'+M.CTX[s.ctx]+(s.st==='axis'||s.st==='grip'?' · Vérification':'')+'</p><h1 class="moyen" id="q" tabindex="-1">'+ins(s.title)+'</h1><p class="scene">'+ins(s.text)+'</p>'+
   '<div class="rep" role="group" aria-label="Réponses">'+ordre.map(i=>'<button class="choixr n" data-a="pick" data-v="'+i+'" aria-pressed="'+d.sel.includes(i)+'"><span>'+ins(s.ch[i].t)+'</span></button>').join('')+'</div>'+
-  '<p class="small">'+(au?(d.sel.length>1?'Plusieurs réponses : chacune compte un peu. ':'')+'La suite arrive toute seule. Une autre réponse te parle aussi ? Touche-la vite.':d.sel.length>1?'Plusieurs réponses : chacune compte un peu.':'Ton réflexe le plus fréquent, pas l’idéal. Tu peux en choisir plusieurs.')+'</p>'+
+  '<p class="small">'+(au?(d.sel.length>1?'Plusieurs réponses : chacune compte un peu. ':'')+'La suite arrive toute seule. Une autre réponse te parle aussi ? Touche-la vite.':d.sel.length>1?'Plusieurs réponses : chacune compte un peu.':'D’habitude, le plus souvent. Pas la dernière fois, ni l’idéal. Tu peux en choisir plusieurs.')+'</p>'+
   '<div class="chips">'+[['dep','Ça dépend'],['none','Aucune'],['free','Le dire autrement']].map(([v,t])=>'<button class="chip" data-a="chip" data-v="'+v+'" aria-pressed="'+(d.chip===v)+'">'+t+'</button>').join('')+'</div>'+
   (d.chip==='dep'||d.chip==='free'?'<label class="libre"><span>'+(d.chip==='dep'?'De quoi ça dépend ? (facultatif)':'Avec tes mots')+'</span><textarea id="txt">'+esc(d.text)+'</textarea><span class="small">Gardé avec tes réponses, sur cet appareil. Ça ne change pas le calcul.</span></label>':'')+
   '<button class="cta'+(au?' auto':'')+'" data-a="valid"'+(can?'':' disabled')+'><span>'+(st.edit?'Enregistrer':au?'Suivante':'Valider')+'</span></button>'+

@@ -3,7 +3,7 @@ import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PR
 import {FONCTIONS,TYPES,pile,famille} from './regles.js';
 import {NOMS} from './noms.js';
 const PILES=Object.fromEntries(TYPES.map(t=>[t,pile(t)]));
-const DOSV={format:'3.1',referentiel:'1.2',questionnaire:'1.3',moteur:'1.1'};
+const DOSV={format:'3.2',referentiel:'1.3',questionnaire:'1.3',moteur:'1.1'};
 const ORIG={choisi:'choisi par la personne',test:'proposé par le test',v1:'repris de son résultat à un test précédent'};
 const VISRULE="Une fonction peut prendre toutes ces couleurs, quelle que soit sa place. Ce que la place change, c’est la probabilité : le registre qu’elle prend le plus souvent, son « réglage par défaut ». En 1 et en 3, le registre le plus fréquent est l’élan ; en 2 et en 4, c’est plutôt la vigilance. Et plus on descend dans la pile, moins la fonction est naturelle : elle demande plus d’effort et s’exprime plus maladroitement. C’est l’adage des défauts de nos qualités. Mais ce qui varie, c’est la fréquence, pas la possibilité. Dans l’ombre (positions 5 à 8), c’est l’inverse de l’élan : on peut s’approprier la fonction, mais elle se vit plutôt sur la défensive, et elle stresse plus qu’elle n’exalte.";
 function fnv(x){let h=2166136261;for(const ch of String(x)){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return (h>>>0).toString(16).padStart(8,'0')}
@@ -22,7 +22,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  const oid=(s,c,i)=>qid(s.id)+'.'+String.fromCharCode(97+i);
  const cvAB=t=>{const ci=cvInfo(t);return [ci.ic,ci.ia].sort()};
  const played=st.order.map(id=>{const an=st.ans[id],sc=an&&getScene(id,an.pair);return sc?{id,an,sc}:null}).filter(Boolean);
- const pid='MTM2-'+fnv(JSON.stringify([st.sw,st.order,st.ans,st.cv?[st.cv.t,st.cv.a]:null,voy.type,voy.histoire,jeux,conte]));
+ const pid='MTM-'+fnv(JSON.stringify([st.sw,st.order,st.ans,st.cv?[st.cv.t,st.cv.a]:null,voy.type,voy.histoire,jeux,conte]));
  const DO=st=>st?' _('+st+')_':'';
  const nScenes=new Set([...FAMS.P,...FAMS.J,...Object.values(ORIENT).flat(),'cS','cN','cF','cT',...ORDS]).size;
  const KIND=k=>k==='SN'?'S ou N':k==='FT'?'F ou T':k==='ORD'?'ordre des fonctions de cœur':k[0]==='O'?'attitude de '+k.slice(1)+' (i ou e)':k;
@@ -49,15 +49,15 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  ln('');ln('## 0. Pour toi, qui as fait le parcours');ln('');
  ln('_(À l’IA : cette section ne t’est pas adressée ; ta consigne commence en section 1.)_');ln('');
  all(['- Ce fichier est ton dossier d’exploration. Garde-le : il contient tout ton parcours, et tu peux le donner à n’importe quelle IA (Claude, ChatGPT, Gemini, Mistral…) pour continuer, sans refaire le questionnaire.',
-  '- Les sections 0 à 10 ne changent pas : la consigne et le référentiel (0 à 7), tes réponses (8), leur lecture par le moteur (9 et 10). La section 11 est un journal : à la fin de chaque échange, demande à l’IA l’entrée à y ajouter, puis colle-la à la suite des précédentes.',
+  '- Les sections 0 à 10 et l’annexe A ne changent pas : la consigne et le référentiel (0 à 7), tes réponses (8), leur lecture par le moteur (9 et 10). La section 11 est un journal : à la fin de chaque échange, demande à l’IA l’entrée à y ajouter, puis colle-la à la suite des précédentes.',
   '- Ce n’est pas une évaluation psychologique : c’est un outil d’introspection. Le type proposé est une hypothèse de travail, et tu gardes le dernier mot.']);
 
  /* 1 */
  ln('');ln('## 1. Consigne pour l’IA');ln('');
  ln('À partir d’ici, « tu » désigne l’IA ; la personne qui a fait le parcours est appelée « la personne ».');ln('');
  ln('### 1.1 Ce que contient ce dossier');ln('');
- ln('Tu reçois le dossier d’une personne qui explore sa façon de fonctionner à partir des fonctions cognitives de Jung. Il contient : notre approche (section 2), le référentiel théorique et ses sources (sections 3 à 7), ses réponses brutes au test et à la contre-validation (8.1 à 8.3), tout ce qu’elle a fait d’autre sur le site, conte, jeux, laboratoire et chronologie (8.4 à 8.7), l’interprétation de ces réponses par le moteur de l’app (section 9), les calculs et l’hypothèse du moteur (section 10), et un journal d’exploration que les IA complètent au fil des conversations (section 11).');ln('');
- ln('Les identifiants (W01, Q07.a, cv.a1.b, J01-Q1…) restent les mêmes pour une version donnée du questionnaire : la personne et les IA peuvent s’y référer d’une conversation à l’autre. Ils sont neutres : la fonction associée à chaque option n’apparaît qu’en section 9, et l’hypothèse du moteur, comme le type retenu par la personne et ses changements, qu’en section 10.');
+ ln('Tu reçois le dossier d’une personne qui explore sa façon de fonctionner à partir des fonctions cognitives de Jung. Il contient : notre approche (section 2), le référentiel théorique et ses sources (sections 3 à 7), ses réponses brutes au test et à la contre-validation (8.1 à 8.3), tout ce qu’elle a fait d’autre sur le site, conte, jeux, laboratoire et chronologie (8.4 à 8.7), l’interprétation de ces réponses par le moteur de l’app (section 9), les calculs et l’hypothèse du moteur (section 10), tout le contenu du site (annexe A : explications, jeux, portraits, banque de scènes), et un journal d’exploration que les IA complètent au fil des conversations (section 11).');ln('');
+ ln('Les identifiants (W01, Q07.a, cv.a1.b, J01-Q1…) restent les mêmes pour une version donnée du questionnaire : la personne et les IA peuvent s’y référer d’une conversation à l’autre. Ils sont neutres : la fonction associée à chaque option n’apparaît qu’en section 9, et l’hypothèse du moteur, comme le type retenu par la personne et ses changements, qu’en section 10. L’annexe A, elle, donne les textes et le codage de tout le site : lis d’abord les réponses de la personne (section 8), et garde l’annexe comme documentation.');
  ln('');ln('### 1.2 Ta posture : une hypothèse de travail, pas une conclusion');ln('');
  all(['- Le type proposé par l’app (section 10) est une hypothèse de travail, jamais une conclusion. Ne le présente pas comme acquis.',
   '- Sépare toujours trois lectures. **La tienne** : indépendante, à partir des réponses brutes (section 8) et d’exemples vécus, formée avant de lire les sections 9 et 10. **Celle du moteur** : sections 9 et 10. **La confrontation** : ce qui concorde, ce qui diverge, et pourquoi.',
@@ -122,11 +122,13 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
 
  /* 3 */
  ln('');ln('## 3. Référentiel théorique : qui dit quoi');ln('');
- all(['- **Carl Gustav Jung** (_Types psychologiques_, 1921) : deux attitudes, extraversion et introversion ; quatre fonctions, deux de perception (sensation, intuition, qu’il dit « irrationnelles ») et deux de jugement (pensée, sentiment, « rationnelles ») ; une fonction dominante, une fonction auxiliaire, et une fonction inférieure, la moins différenciée, la plus proche de l’inconscient.',
+ all(['- **Carl Gustav Jung** (_Types psychologiques_, 1921) : deux attitudes, extraversion et introversion ; quatre fonctions, deux de perception (sensation, intuition, qu’il dit « irrationnelles », au sens de hors de la raison et non de contraire à elle) et deux de jugement (pensée, sentiment, « rationnelles ») ; une fonction dominante, une fonction auxiliaire, et une fonction inférieure, la moins différenciée, la plus proche de l’inconscient.',
   '- **Katharine Cook Briggs et Isabel Briggs Myers** (indicateur MBTI, années 1940 à 1960) : le code en quatre lettres, la dimension J/P qui sert à repérer la fonction extravertie, une auxiliaire d’attitude opposée à la dominante, l’ordre dominante, auxiliaire, tertiaire, inférieure, et les 16 types. « MBTI » est une marque déposée : cette app n’utilise pas le questionnaire officiel.',
-  '- **John Beebe** (modèle à huit fonctions, à partir des années 1980) : huit positions associées à des archétypes. Quatre en lumière : le Héros, le Parent, l’Enfant éternel (puer ou puella), l’Anima ou l’Animus. Quatre en ombre : la Personnalité opposante, le Parent critique (senex ou sorcière), le Trickster, le Démon. Dans ce modèle, la tertiaire prend l’attitude de la dominante.',
+  '- **Harold Grant** : un calendrier du développement, où la primaire s’affirme dans l’enfance (6 à 12 ans), puis la secondaire (12 à 20), la tertiaire (20 à 35) et l’inférieure (35 à 50). La Myers & Briggs Foundation donne d’autres âges. Ce sont des repères, pas des règles.',
+  '- **Naomi Quenk** (_Was That Really Me?_, 2002) : ce qui se passe quand la fatigue ou le stress font basculer dans la fonction inférieure. Des épisodes normaux et passagers, dont on revient par le repos et par ses fonctions fortes.',
+  '- **John Beebe** (modèle à huit fonctions, à partir des années 1980 ; « Evolving the eight-function model », 2006) : huit positions associées à des archétypes. Quatre en lumière : le Héros, le Parent, l’Enfant éternel (puer ou puella), l’Anima ou l’Animus. Quatre en ombre : la Personnalité opposante, le Parent critique (senex ou sorcière), le Trickster, le Démon. Dans ce modèle, la tertiaire prend l’attitude de la dominante.',
   '- **David Keirsey** (_Please Understand Me_, 1978, et _Please Understand Me II_, 1998) : quatre tempéraments et seize portraits nommés. Les noms de types utilisés ici (l’Architecte pour INTP, par exemple) sont traduits des siens. Il raisonnait en tempéraments : le lien avec les fonctions est notre lecture.',
-  '- **Contributions propres à MBTI Toi-même** : le vocabulaire lumière/ombre ; l’hypothèse des registres par position (élan en 1 et 3, vigilance en 2 et 4, défensive dans l’ombre, section 6) ; les scènes en duel et leurs règles d’arrêt ; l’échauffement ; les souvenirs d’enfance utilisés comme confirmation ; la contre-validation par l’inférieure face au type voisin ; les noms français des positions. Ce sont des choix de conception et des hypothèses de travail, non validés empiriquement.',
+  '- **Contributions propres à MBTI Toi-même** : le vocabulaire lumière/ombre ; l’hypothèse des registres par position (élan en 1 et 3, vigilance en 2 et 4, défensive dans l’ombre, section 6) ; les scènes en duel et leurs règles d’arrêt ; l’échauffement ; les souvenirs d’enfance utilisés comme confirmation ; la contre-validation par l’inférieure face au type voisin ; les noms français des positions ; les conditions d’apparition des huit positions (section 5). Ce sont des choix de conception et des hypothèses de travail, non validés empiriquement.',
   '- **Statut scientifique** : la typologie MBTI est critiquée pour sa fidélité test-retest et sa validité, et le modèle de Beebe est d’abord clinique et théorique. Ce référentiel sert à s’observer, pas à mesurer.']);
 
  /* 4 */
@@ -145,6 +147,9 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
   '- **6 · Parent critique (ombre de la secondaire)** : la même fonction que la secondaire, attitude inversée. Elle juge et critique, parfois durement, tournée contre soi ou projetée sur les autres ; elle peut aussi porter une forme de sagesse sévère.',
   '- **7 · Trickster (ombre de la tertiaire)** : la même fonction que la tertiaire, attitude inversée. Rusée, elle déjoue, piège ou tourne en dérision ; elle protège l’« enfant » quand il se sent attaqué, et peut semer la confusion, chez soi comme chez les autres.',
   '- **8 · Démon (ombre de l’inférieure)** : la même fonction que l’inférieure, attitude inversée. La plus étrangère, rarement consciente, elle peut se montrer destructrice dans les grandes crises ; explorée avec le temps, elle peut devenir une source de transformation.']);
+ ln('');ln('**Conditions d’apparition** (travail de l’auteur du site, croisé avec Grant et la Myers & Briggs Foundation) :');ln('');
+ R.conditions.forEach((x,i)=>ln('- '+(i+1)+' · '+x));
+ ln('');ln('Le détail, avec l’évolution dans le temps et la confrontation à la vie, est en annexe A.4.');
 
  /* 6 */
  ln('');ln('## 6. Registre le plus probable de chaque fonction selon sa place (lumière, positions 1 à 4)');ln('');
@@ -329,6 +334,16 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
 
  ln('');ln('---');ln('');
  ln('**Fin des données d’origine ('+pid+').** Rien au-dessus de cette ligne ne doit être modifié.');
+
+ /* annexe A : le site, puis la banque de scènes */
+ ln('');ln(R.site.trim());ln('');ln('### A.12 Banque complète des scènes du test, avec leur codage');ln('');
+ ln('_Toutes les scènes possibles, y compris celles que la personne n’a pas vues. Celles qu’elle a jouées sont en 8.2._');ln('');
+ ln('**La consigne donnée avant de répondre** : pour chaque scène, ne pas chercher ce qu’on ferait aujourd’hui, ni ce qu’on a fait la dernière fois. Se demander plutôt : d’habitude, le plus souvent, vers quoi je vais naturellement ? Sans effort, sans regard extérieur : pas le moi du travail, ni celui qu’on attend de moi. Pas ce que j’admire ou que j’aimerais être, mais ce qui me vient tout seul. Ce sont des tendances et des préférences, jamais des capacités. Garde ce même état d’esprit dans tes propres questions.');ln('');
+ const paires=Object.values(P).flatMap(x=>[[x[0],x[1]],[x[1],x[0]]]);
+ Object.keys(SC).forEach(id=>{const x=SC[id];ln('- **'+qid(id)+' · '+x.title+'** : '+x.text);x.ch.forEach(c=>ln('  - '+c.k+' : '+c.t))});
+ Object.keys(OSC).forEach(id=>{const x=OSC[id],v={};paires.forEach(p=>{const s=getScene(id,p);if(s&&s.ch)s.ch.forEach(c=>{v[c.k]=c.t})});ln('- **'+qid(id)+' · '+x.title+'** : '+x.text);Object.keys(v).sort().forEach(k=>ln('  - '+k+' : '+v[k]))});
+ Object.keys(AXSC).forEach(id=>{const x=AXSC[id];ln('- **'+qid(id)+' · '+x.title+'** : '+x.text);Object.entries(x.o).forEach(([k,t])=>ln('  - '+k+' : '+t))});
+ CVS.forEach(x=>{ln('- **cv.'+x.id+' · '+x.title+'** : '+x.text);Object.entries(x.o).forEach(([k,t])=>ln('  - '+k+' : '+t))});
 
  /* 11 */
  ln('');ln('## 11. Journal d’exploration');ln('');

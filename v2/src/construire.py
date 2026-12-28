@@ -216,7 +216,9 @@ A = V2/'assets'; A.mkdir(exist_ok=True)
 for p in (SRC/'js').glob('*.js'):
     (A/p.name).write_text(re.sub(r"from '(\./[\w-]+\.js)'", rf"from '\1?v={version}'", p.read_text('utf-8')),'utf-8')
 dj = R['jeux']
-(A/'dossier-donnees.json').write_text(json.dumps({'fonctions':R['fonctions'],'debutant':[{'id':m['id'],'nom':m['nom'],'question':m.get('question'),'items':m['items']} for m in dj['debutant']['manches']],'choix':dj['debutant']['choix'],'conte_choix':CO['choix'],'conte_q':CO['questions_huit'],
+import dossier_site
+(A/'dossier-site.md').write_text(dossier_site.annexe(R,V2,CHAP,url,NT,NE),'utf-8')
+(A/'dossier-donnees.json').write_text(json.dumps({'conditions':[v[0] for v in CP.VIE],'fonctions':R['fonctions'],'debutant':[{'id':m['id'],'nom':m['nom'],'question':m.get('question'),'items':m['items']} for m in dj['debutant']['manches']],'choix':dj['debutant']['choix'],'conte_choix':CO['choix'],'conte_q':CO['questions_huit'],
  'conte':[{'id':c[0],'titre':c[2]} for c in CHAP],'scenes':dj['intermediaire'],'conversations':[{'id':c['id'],'type':c['type'],'name':c['name'],'title':c['title']} for c in dj['confirme']['conversations']]},ensure_ascii=False),'utf-8')
 (A/'signes.js').write_text('export const SIGNES='+json.dumps(SIG)+';\n','utf-8')
 (A/'noms.js').write_text('export const NOMS='+json.dumps(R['noms_types'],ensure_ascii=False)+';\n','utf-8')

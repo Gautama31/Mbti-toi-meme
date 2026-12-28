@@ -1,5 +1,5 @@
 // État du voyage V2. Clé propre à la V2 : la V1 n'est jamais modifiée.
-import {estType} from './regles.js?v=d8003186b0';
+import {estType} from './regles.js?v=f5b8920334';
 const CLE='mtm-v2-voyage';
 const vide=()=>({v:1,type:null,origine:null,test:null,vus:[],labo:null,histoire:[]});
 /** Date du jour, AAAA-MM-JJ, à l’heure de la personne. */
@@ -33,7 +33,7 @@ export function ecrireJeu(n,v){try{localStorage.setItem(JEUX,JSON.stringify(Obje
 /** Où en est chaque jeu : questions faites, total, partie finie. Les réponses du conte comptent dans le jeu débutant. */
 export function avancement(){
   const a=lireJeu('debutant'),b=lireJeu('intermediaire'),c=lireJeu('confirme'),ct=Object.keys(lireConte().rep),T=20,e=a&&a.sur===T&&a.rep&&Array.isArray(a.file)?a:null;
-  const finA=!!e&&!!e.fini&&(e.file.length<T||e.i>=e.file.length),nA=finA?T:new Set([...(e?Object.keys(e.rep):[]),...(e&&e.refaire?[]:ct)]).size;
+  const finA=!!e&&!!e.fini&&(e.file.length<T||e.i>=e.file.length),nA=finA?T:new Set([...(e?Object.keys(e.rep):[]),...ct.filter(k=>!(e&&Array.isArray(e.ignore)&&e.ignore.includes(k)))]).size;
   const okB=b&&Array.isArray(b.ordre)&&Number.isInteger(b.i),finB=!!okB&&b.i>=b.ordre.length;
   const nB=okB?b.ordre.filter((k,i)=>i<b.i||(b.vu||{})[k]||((b.essais||{})[k]||[]).length&&i<=b.i).length:0;
   const nC=c&&Array.isArray(c.histo)?new Set(c.histo.map(x=>x.id)).size:0;

@@ -176,3 +176,4 @@ button.cta{border:none}.cta:disabled{opacity:.4;cursor:default}.cta.auto{positio
 @media (max-width:419px){#installer{font-size:13.5px;gap:4px}#installer svg{width:14px}}
 @media (max-width:359px){#installer .lg{display:none}}
 @media (max-width:879px){.fil{margin-top:-2px}main{padding-top:0}main:not(:has(.fil)){padding-top:8px}.enjeu main{padding-top:18px}}
+.avantrep h2{font-size:20px}.avantrep ul{margin:0;padding-left:20px;display:grid;gap:8px}

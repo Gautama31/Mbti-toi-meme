@@ -43,3 +43,6 @@ if(mv){
   monter();vue();
   const dos=$('#dossier');if(dos){$('#mv-type').after(dos);if(location.hash==='#dossier')dos.scrollIntoView()}
 }
+
+// Retour en arrière : le navigateur peut ressortir l’ancienne page telle quelle. On la recharge pour que l’avancement soit à jour.
+addEventListener('pageshow',e=>{if(e.persisted)location.reload()});

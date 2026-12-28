@@ -1,6 +1,6 @@
 // Jeu débutant : les questions du conte à la suite, avec le contexte et les deux choix expliqués à chaque fois.
-import {F,sig,signer,titreF} from './signes-ui.js?v=d8003186b0';
-import {lireConte,lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=d8003186b0';
+import {F,sig,signer,titreF} from './signes-ui.js?v=f5b8920334';
+import {lireConte,lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=f5b8920334';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie');
 const Q=D.manches.flatMap((m,k)=>m.items.map((x,j)=>({...x,m,k,j,id:m.id+j})));
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'));
@@ -12,11 +12,12 @@ if(!P||!P.rep||!Array.isArray(P.file)||!P.file.length||!P.file.every(i=>ids.has(
 /** Les 16 questions du conte sont aussi dans le jeu : une réponse donnée là-bas compte ici (la première, pas la correction). */
 const C=lireConte(),ditConte=id=>{const v=(C.prem||{})[id]||C.rep[id],q=Q.find(x=>x.id===id);return q&&q.o.includes(v)?v:null};
 const vusConte=Q.filter(q=>ditConte(q.id)).map(q=>q.id);
-function reprendre(P){if(P.refaire||P.file.length!==Q.length)return;P.conte=P.conte||{};vusConte.forEach(id=>{if(!P.rep[id]){P.rep[id]=ditConte(id);P.conte[id]=1}});if(P.conte[P.file[P.i]])avancer(P)}
+/** « Tout refaire » met de côté les réponses du conte déjà données (P.ignore) ; celles données ensuite comptent. */
+function reprendre(P){if(P.file.length!==Q.length)return;P.conte=P.conte||{};const non=P.ignore||[];vusConte.forEach(id=>{if(!P.rep[id]&&!non.includes(id)){P.rep[id]=ditConte(id);P.conte[id]=1}});if(P.conte[P.file[P.i]])avancer(P)}
 const avancer=P=>{while(P.i<P.file.length&&P.rep[P.file[P.i]])P.i++};
 const neuf=(file)=>({file:file||Q.map(q=>q.id),i:0,rep:{},conte:{},sur:Q.length,meilleur:P&&P.meilleur||0,fini:!!(P&&P.fini),parties:P&&P.parties||[]});
 let accueil=!P||P.i>=P.file.length&&P.fini;
-if(P&&P.i<P.file.length)reprendre(P);
+if(P&&P.i<P.file.length){reprendre(P);if(P.i>=P.file.length&&P.file.length===Q.length)P.fini=true}
 if(!P)P=neuf();
 const complet=()=>P.file.length===Q.length;
 const bons=()=>P.file.filter(i=>{const q=Q.find(x=>x.id===i);return P.rep[i]===q.a}).length;
@@ -54,7 +55,7 @@ el.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)retur
   if(a==='rep'){const q=cur();if(P.rep[q.id])return;P.rep[q.id]=b.dataset.v;P.le=moment();save();rendre('suite');document.getElementById('suite').scrollIntoView({block:'nearest'});return}
   if(a==='suite'){avancer(P);if(P.i>=P.file.length&&complet()){P.fini=true;consigner('Jeu débutant : partie terminée');(P.parties=P.parties||[]).push({le:moment(),ok:bons(),sur:Q.length});P.parties=P.parties.slice(-20);P.meilleur=Math.max(P.meilleur,bons())}}
   if(a==='suivre'){accueil=false;consigner('Jeu débutant : partie commencée');P=neuf();reprendre(P);avancer(P)}
-  if(a==='neuf'){accueil=false;consigner('Jeu débutant : partie commencée');P=neuf();P.refaire=true}
+  if(a==='neuf'){accueil=false;consigner('Jeu débutant : partie commencée');P=neuf();P.ignore=vusConte.slice()}
   if(a==='erreurs')P=neuf(P.file.filter(i=>P.rep[i]!==Q.find(q=>q.id===i).a));
   save();rendre('q');el.scrollIntoView({block:'start'});
 });

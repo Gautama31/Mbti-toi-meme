@@ -58,7 +58,7 @@ with sync_playwright() as p:
     ok(f'moteur identique à la V1 ({r}/200)',r==200)
     # Un calcul indépendant, à partir du seul texte des dossiers, doit retrouver les 200 conclusions
     sys.path.insert(0,str(V2/'src/tests')); from reconstruire import reconstruire
-    ds=g.evaluate("""async L=>{const m=await import('/v2/assets/moteur.js'),d=await import('/v2/assets/dossier.js'),R=await (await fetch('/v2/assets/dossier-donnees.json')).json();const V={type:null,origine:null,test:null,vus:[],labo:null,histoire:[]};return L.map(x=>d.dossier(Object.assign(m.neuf(),x.st),V,{},{lus:[],rep:{}},R))}""",e)
+    ds=g.evaluate("""async L=>{const m=await import('/v2/assets/moteur.js'),d=await import('/v2/assets/dossier.js'),R=await (await fetch('/v2/assets/dossier-donnees.json')).json();R.site=await (await fetch('/v2/assets/dossier-site.md')).text();const V={type:null,origine:null,test:null,vus:[],labo:null,histoire:[]};return L.map(x=>d.dossier(Object.assign(m.neuf(),x.st),V,{},{lus:[],rep:{}},R))}""",e)
     ok('calcul refait depuis les dossiers',all(reconstruire(t)==((a:=x['att'])['step'],a['hi'] if a['step']>2 else None,a['lo'] if a['step']>2 else None) for x,t in zip(e,ds))); ok('dossiers sans trou',not any(m in t for t in ds for m in('undefined','NaN','[object')))
     # Se découvrir : choisir, tester, garder, changer
     DE='/v2/se-decouvrir/'; ty=lambda:g.evaluate("(JSON.parse(localStorage.getItem('mtm-v2-voyage'))||{}).type")
@@ -189,6 +189,8 @@ with sync_playwright() as p:
         ok('décodage '+t9,p9[0] in x[2].split(', et ')[0] and p9[1] in x[2].split(', et ')[1] and re.findall('[NSFT][ei]',x[3])==p9[:4] and re.findall(r'\(([NSFT][ei])\)',x[1])==([p9[0],p9[1]] if t9[0]=='E' else [p9[1],p9[0]]))
         g.goto(U+'/v2/comprendre/positions/'); g.select_option('#ex-type',t9); ok('positions '+t9,g.locator('.exf .revf b').all_inner_texts()==p9 and g.get_attribute('#ex-labo','href').endswith('type='+t9))
     ok('exemple sans effet sur le type',g.evaluate("JSON.parse(localStorage.getItem('mtm-v2-voyage')||'{}').type||null") is None)
+    g.goto(U+'/v2/se-decouvrir/test/'); x=g.inner_text('main'); ok('état d’esprit avant le test',all(z in x for z in ('Avant de commencer','trouve ton réflexe premier','ni ce que tu as fait la dernière fois','pas le moi du travail','des tendances et des préférences, jamais des capacités')))
+    if CAP: g.set_viewport_size({'width':367,'height':844}); g.screenshot(path=str(CAP/'intro.png'),full_page=True)
     # Installation de l'application, sources
     M=json.loads((V2/'manifest.webmanifest').read_text()); ok('fiche de l’application',M['scope']=='/v2/'==M['start_url']==M['id'] and all((RACINE/i['src'].strip('/')).exists() for i in M['icons']))
     g.set_viewport_size({'width':367,'height':844}); g.goto(U+'/v2/comprendre/'); ok('bouton télécharger partout','Télécharger l’application' in g.inner_text('#installer') and g.locator('header #installer').count()==1 and g.get_attribute('link[rel=manifest]','href')=='/v2/manifest.webmanifest')
@@ -216,6 +218,23 @@ with sync_playwright() as p:
     for p9 in (V2/'assets').glob('*.js'):
         c9=re.sub(r'(?s)/\*.*?\*/|(?m:^\s*//.*$)','',p9.read_text()); ok('textes sans version '+p9.name,not re.search(r'\bV[12]\b|version actuelle du site',c9))
     g.goto(U+'/v2/mon-voyage/'); g.wait_for_selector('#dos-dl:not([disabled])'); ok('dossier sans version du site',not re.search(r'\bV[12]\b',g.input_value('#dos-txt')))
+    # Jeu commencé d'abord, conte fait ensuite : tout doit compter, sans relancer la partie
+    CT9='/v2/comprendre/conte/'; g.evaluate('localStorage.clear()'); g.goto(U+'/v2/jeu/debutant/'); g.click('[data-a=neuf]')
+    for k in range(2): g.click('.choixr >> nth=0'); g.click('#suite')
+    def conte9():
+        for z in ('familles','quatre-fonctions','attitudes','huit-fonctions'):
+            g.goto(U+CT9+z+'/')
+            for m in g.locator('.mini').all(): m.locator(f"[data-v={m.get_attribute('data-r')}]").click()
+    conte9(); g.goto(U+'/v2/jeu/'); ok('jeu puis conte : 16 sur 20',g.locator('.avc').first.inner_text()=='16 / 20')
+    g.goto(U+'/v2/mon-voyage/'); ok('jeu puis conte : Mon voyage','16 / 20' in g.inner_text('#mon-voyage'))
+    g.goto(U+'/v2/jeu/debutant/'); vu=[]
+    for k in range(4): vu.append(g.locator('.choixr').count()); g.click('.choixr >> nth=0'); g.click('#suite')
+    ok('il ne restait que 4 questions',vu==[2]*4 and 'sur 20' in g.inner_text('#partie')); g.goto(U+'/v2/jeu/'); ok('20 sur 20',g.locator('.avc').first.inner_text()=='20 / 20')
+    # partie enregistrée avec l'ancien défaut
+    g.evaluate("()=>{const f=[];['gestes','lanternes','balances','attitudes','huit'].forEach(m=>{for(let k=0;k<4;k++)f.push(m+k)});localStorage.setItem('mtm-v2-jeux',JSON.stringify({debutant:{file:f,i:2,rep:{gestes0:'r',gestes1:'c'},conte:{},sur:20,meilleur:0,fini:false,parties:[],refaire:true}}))}")
+    g.goto(U+'/v2/jeu/'); ok('ancienne partie débloquée',g.locator('.avc').first.inner_text()=='16 / 20')
+    g.evaluate("localStorage.removeItem('mtm-v2-jeux')"); g.goto(U+'/v2/jeu/debutant/'); g.click('[data-a=neuf]'); g.click('.choixr >> nth=0'); g.goto(U+'/v2/jeu/'); ok('tout refaire repart de zéro',g.locator('.avc').first.inner_text()=='1 / 20')
+    g.evaluate('localStorage.clear()'); g.goto(U+'/v2/jeu/'); g.goto(U+CT9+'familles/'); g.click('.mini >> nth=0 >> [data-v=r]'); g.go_back(); g.wait_for_timeout(400); ok('retour en arrière à jour',g.locator('.avc').first.inner_text()=='1 / 20'); g.evaluate('localStorage.clear()')
     # Parties commencées quand le jeu avait 30 questions
     ok('4 questions par famille',all(len(m['items'])==4 for m in J['manches']) and len(it)==20)
     ids30=[m['id']+str(k) for m in J['manches'] for k in range(6)]; bon={m['id']+str(k):x['a'] for m in J['manches'] for k,x in enumerate(m['items'])}; bon.update(lanternes2='S',lanternes3='S',lanternes4='N')
@@ -277,6 +296,30 @@ with sync_playwright() as p:
         for m in('undefined','NaN','[object','null'): ok(f'{nom} sans {m}',m not in f)
         for k in range(12): ok(f'{nom} section {k}',f'\n## {k}. ' in f)
         return f
+    # Tout le contenu du site est dans le dossier : chaque paragraphe des pages, et chaque texte du référentiel
+    def plat(t): return ' '.join(re.sub(r'<svg.*?</svg>|<script.*?</script>|<[^>]+>','',t,flags=re.S).replace('**','').replace('\u00a0',' ').replace('&amp;','&').split()).replace(' )',')').replace('( ','(')
+    tout9=plat(telecharger('dossier_site.md')); manque=[]
+    for z in ('comprendre/fondamentaux','comprendre/quatre-lettres','comprendre/positions','comprendre/inspirations','comprendre/fonctions','comprendre/conte','comprendre/conte/familles','comprendre/conte/quatre-fonctions','comprendre/conte/attitudes','comprendre/conte/huit-fonctions','comprendre/conte/epilogue'):
+        h9=(V2/z/'index.html').read_text(); h9=re.sub(r'(?s)<button.*?</button>|<a class="(?:cta|sec|link|lien)[^>]*>.*?</a>','',h9[h9.index('<main'):h9.index('</main>')])
+        n9=0
+        for x9 in re.findall(r'(?s)<(?:p|dd|blockquote)\b[^>]*>(.*?)</(?:p|dd|blockquote)>',h9)+re.findall(r'(?s)<li><b[^>]*>.*?</b><span>(.*?)</span></li>',h9):
+            x9=plat(x9)
+            if len(x9)<20 or x9.startswith(('Tu y as déjà','Quatre modes, chacun','Pour chaque')): continue
+            n9+=1
+            if x9 not in tout9: manque.append((z,x9))
+        ok('page lue '+z,n9>1)
+    F9=json.loads((V2/'src/referentiel/fr.json').read_text())
+    def textes(o,ch=''):
+        if isinstance(o,str): yield ch,o
+        elif isinstance(o,dict):
+            for k9,v9 in o.items(): yield from textes(v9,ch+'/'+k9)
+        elif isinstance(o,list):
+            for v9 in o: yield from textes(v9,ch)
+    for ch,x9 in [y for k9 in ('fonctions','types','jeux','conte','positions') for y in textes(F9[k9],k9)]:
+        if len(x9)<35 or '/toi' in ch: continue
+        if plat(x9).rstrip('.') not in tout9: manque.append((ch,x9))
+    print('MANQUE',len(manque),manque[:25]) if manque else None
+    ok('tout le site est dans le dossier',not manque)
     vide=telecharger('dossier_vide.md'); ok('dossier vide honnête','_Aucune scène jouée pour l’instant._' in vide and 'Type retenu aujourd’hui : aucun' in vide and vide.count('_Pas joué._')==3)
     g.goto(U+DE); g.click('[data-c=prendre][data-v=INTP]')
     typ=telecharger('dossier_type.md'); ok('dossier type seul','**INTP** (Architecte), choisi par la personne' in typ and 'Alternatives à examiner pour INTP' in typ and '### 1.9 Annexe' in typ and '### 1.10 Annexe' in typ)

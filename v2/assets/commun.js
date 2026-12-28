@@ -1,6 +1,6 @@
 // Présent sur toutes les pages : pastilles de langue, bouton de reprise, Mon voyage.
-import {avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js?v=d8003186b0';
-import {monterChoix} from './choix-type.js?v=d8003186b0';
+import {avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js?v=f5b8920334';
+import {monterChoix} from './choix-type.js?v=f5b8920334';
 const $=s=>document.querySelector(s);
 const note=$('#note-langue');let t;
 document.querySelectorAll('.lch[data-l]').forEach(b=>b.addEventListener('click',()=>{
@@ -43,3 +43,6 @@ if(mv){
   monter();vue();
   const dos=$('#dossier');if(dos){$('#mv-type').after(dos);if(location.hash==='#dossier')dos.scrollIntoView()}
 }
+
+// Retour en arrière : le navigateur peut ressortir l’ancienne page telle quelle. On la recharge pour que l’avancement soit à jour.
+addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
