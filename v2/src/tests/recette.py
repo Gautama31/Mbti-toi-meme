@@ -145,7 +145,10 @@ with sync_playwright() as p:
     g.goto(U+'/v2/'); g.click('#debut'); ok('prologue annoncé','bases des fonctions cognitives' in g.inner_text('main')); g.click('text=Tourner la page'); g.wait_for_url('**/familles/'); g.wait_for_timeout(200)
     g.goto(U+'/v2/'); ok('reprendre le conte',g.inner_text('#debut')=='Reprendre le conte' and '2 chapitres lus sur 6' in g.inner_text('#debut-note')); g.goto(U+'/v2/jeu/'); ok('reprise au niveau 1','Reprendre le conte, 2 / 6' in g.inner_text('[data-invite]'))
     g.evaluate("localStorage.setItem('mtm-v2-conte',JSON.stringify({lus:['a','b','c','d','e','f'],rep:{}}))"); g.goto(U+'/v2/jeu/'); ok('conte toujours accessible au niveau 1',g.inner_text('[data-invite]').strip()=='Relire le conte'); g.goto(U+'/v2/jeu/debutant/'); ok('plus d’invitation au jeu','le conte' not in g.inner_text('#partie').lower())
-    g.goto(U+'/v2/'); ok('conte toujours accessible à l’accueil',g.locator('main a[href$="/comprendre/conte/"]').is_visible()); ok('conte lu, puis le test',g.inner_text('#debut')=='Trouver mon type' and '/test/' in g.get_attribute('#debut','href'))
+    CB=lambda:g.inner_text('#debut')=='Relire le conte' and g.get_attribute('#debut','href').endswith('/comprendre/conte/')
+    g.goto(U+'/v2/'); ok('conte lu : bouton du conte gardé',CB()); ok('puis le test',g.inner_text('#reprise')=='Trouver mon type' and '/test/' in g.get_attribute('#reprise','href'))
+    g.goto(U+'/v2/se-decouvrir/portrait/?type=INFJ'); g.evaluate("localStorage.setItem('mtm-v2-voyage',JSON.stringify({v:1,type:'INFJ',origine:'choisi',vus:[],histoire:[]}))"); g.goto(U+'/v2/'); ok('type connu : conte et portrait séparés',CB() and g.inner_text('#reprise')=='Voir mon portrait : INFJ' and '/portrait/' in g.get_attribute('#reprise','href')); ok('slogan',g.inner_text('.slogan')=='Joue, comprends, découvre-toi et les autres.')
+    if CAP: g.screenshot(path=str(CAP/'ac2.png'))
     g.evaluate('localStorage.clear()')
     # Avancement affiché sur les niveaux
     AV=lambda:(g.goto(U+'/v2/jeu/'),[x.inner_text() for x in g.locator('.avc').all()],[x.inner_text() for x in g.locator('.bt').all()])[1:]

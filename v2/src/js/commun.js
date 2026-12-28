@@ -8,14 +8,11 @@ document.querySelectorAll('.lch[data-l]').forEach(b=>b.addEventListener('click',
   note.textContent='La V2 commence en français. '+b.dataset.n+' arrivera plus tard.';note.hidden=false;
   clearTimeout(t);t=setTimeout(()=>{note.hidden=true},3500);
 }));
-const rep=$('#reprise');
-if(rep){const s=lire(),x=s.type||s.labo;if(x){rep.hidden=false;rep.textContent='Reprendre au laboratoire : '+x;rep.href+='?type='+x}}
+const lusC=lireConte().lus.length,rep=$('#reprise');
+if(rep){const s=lire(),d=rep.dataset,x=s.type?['Voir mon portrait : '+s.type,d.portrait]:s.labo?['Reprendre au laboratoire : '+s.labo,rep.href+'?type='+s.labo]:lusC>=6?['Trouver mon type',d.test]:null;
+  if(x){rep.hidden=false;rep.textContent=x[0];rep.href=x[1]}}
 document.querySelectorAll('.fonctions details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)consigner('Fiche de fonction lue : '+d.id)}));
-// Le conte d'abord : l'invitation suit la lecture, puis s'efface une fois les six chapitres ouverts.
-const lusC=lireConte().lus.length,deb=$('#debut');
-if(deb&&lusC){const n=$('#debut-note'),ty=lire().type;
-  if(lusC<6){deb.textContent='Reprendre le conte';n.textContent=lusC+(lusC>1?' chapitres lus':' chapitre lu')+' sur 6. Il explique les bases des fonctions cognitives.'}
-  else{n.hidden=true;deb.textContent=ty?'Voir mon portrait : '+ty:'Trouver mon type';deb.href=ty?deb.dataset.portrait:deb.dataset.test}}
+// Le conte reste accessible au niveau débutant, même lu.
 document.querySelectorAll('[data-invite]').forEach(e=>{if(lusC>=6){e.querySelector('p').hidden=true;e.querySelector('a').textContent='Relire le conte'}else if(lusC)e.querySelector('a').textContent='Reprendre le conte, '+lusC+' / 6'});
 // Page Jouer : où on en est, en haut à droite de chaque niveau.
 document.querySelectorAll('[data-jeu-etat]').forEach(e=>{const a=avancement()[e.dataset.jeuEtat],b=e.closest('li').querySelector('.bt');

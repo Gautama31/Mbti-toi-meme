@@ -84,12 +84,14 @@ i_sms = ('Devine le type','Des conversations SMS drôles et caricaturales.','jeu
 i_deb = ('Jeu débutant : les outils du voyageur','20 questions pour poser les bases.','jeu/debutant/')
 i_scenes = ('Reconnais la fonction','32 petites scènes de tous les jours.','jeu/intermediaire/')
 
-page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tete('road',
- '<h1>Bienvenue, voyageur</h1><p class="slogan">Joue, comprends, découvre-toi, évolue.</p>'
+# Dans la page, juste après le bouton : son texte est bon dès l'affichage, sans changer sous les yeux.
+DEBUT = '''<script>try{const n=(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{}').lus||[]).length,b=document.getElementById('debut'),t=document.getElementById('debut-note');if(n){b.textContent=n<6?'Reprendre le conte':'Relire le conte';t.textContent=n<6?n+(n>1?' chapitres lus':' chapitre lu')+' sur 6. Il explique les bases des fonctions cognitives.':'Les bases des fonctions cognitives, en six courts chapitres.'}}catch(e){}</script>'''
+page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi et les autres.', tete('road',
+ '<h1>Bienvenue, voyageur</h1><p class="slogan">Joue, comprends, découvre-toi et les autres.</p>'
  '<p class="lead">Explore les fonctions cognitives de Jung, pour mieux comprendre ton fonctionnement et celui des autres.</p>'
- f'<div class="actions"><a class="cta" id="debut" href="{B}{CONTE}" data-test="{B}se-decouvrir/test/" data-portrait="{B}se-decouvrir/portrait/">Commencer par le conte</a><p class="small" id="debut-note">Six courts chapitres, environ 10 minutes, pour comprendre les bases des fonctions cognitives.</p><a class="sec" id="reprise" href="{B}{LABO}" hidden></a></div>')+
+ f'<div class="actions"><a class="cta" id="debut" href="{B}{CONTE}">Commencer par le conte</a><p class="small" id="debut-note">Six courts chapitres, environ 10 minutes, pour comprendre les bases des fonctions cognitives.</p>'+DEBUT+f'<a class="sec" id="reprise" href="{B}{LABO}" data-test="{B}se-decouvrir/test/" data-portrait="{B}se-decouvrir/portrait/" hidden></a></div>')+
  '<h2>Ou choisis ta porte</h2><div class="univers">'+''.join(f'<a class="{c}" href="{B}{k}/">{ico(k)}<b>{n}</b><span>{t}</span></a>' for k,n,t,c in PORTES)+'</div>'
- '<h2>Accès directs</h2>'+liste([i_conte,i_fct,i_types,i_test,i_sms]))
+ '<h2>Accès directs</h2>'+liste([i_fct,i_types,i_test,i_sms]))
 NIV = [('Débutant','Les outils du voyageur','20 questions pour poser les bases : prise d’information ou de décision, puis les fonctions une à une.','jeu/debutant/'),
  ('Intermédiaire','Reconnais la fonction','32 petites scènes de tous les jours. À toi de trouver laquelle des 8 fonctions est à l’œuvre.','jeu/intermediaire/'),
  ('Confirmé','Devine le type','Des conversations SMS drôles et caricaturales. À toi de démasquer le type du personnage.','jeu/confirme/'),
