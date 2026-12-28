@@ -323,7 +323,7 @@ function feedback(g,t,name){const a=stack(g),b=stack(t);const same=a.filter(f=>b
  return['',u('f_no'),u('f_no_x')]}
 function result(){const c=S.c,won=S.tries.includes(c.type);return '<div class="card good"><b>'+(won?u('r_bravo'):'')+u('r_title',esc(nm(c.name)),c.type)+'</b>'+stk(c.type)+'<p class="small">'+u('r_note',esc(nm(c.name)))+'</p></div>'+(S.mode==='admin'?'':'<button class="btn" data-a="again">'+u('again',S.entry.b())+'</button>')+'<button class="btn sec" data-a="home">'+u('change')+'</button>'}
 function renderFb(){if(!S.lastG)return;const [cls,t,x]=feedback(S.lastG,S.c.type,nm(S.c.name));S.fb='<div class="card '+cls+'"><b>'+t+'</b>'+(x?'<p class="small" style="margin:4px 0 0">'+x+'</p>':'')+'</div>'}
-function go(){clearTimeout(timer);if(S.v==='chat')renderFb();app.innerHTML=S.v==='home'?home():chat();if(S.v==='chat'&&!S.reveal&&S.i<S.c.msgs.length){const nx=S.c.msgs[S.i];timer=setTimeout(step,nx[0]==='—'?700:Math.min(2600,700+nx[1].length*22))}
+function go(){clearTimeout(timer);if(S.v==='chat')renderFb();app.innerHTML=S.v==='home'?home():chat();if(S.v==='chat'&&!S.reveal&&S.i<S.c.msgs.length){const nx=S.c.msgs[S.i];timer=setTimeout(step,nx[0]==='—'?840:Math.min(3120,840+nx[1].length*26.4))}
  const ms=document.getElementById('msgs');if(ms&&S.v==='chat'&&!S.reveal&&S.i<=S.c.msgs.length&&S.i>0){const last=ms.lastElementChild;if(last)last.scrollIntoView({block:'end',behavior:'smooth'})}}
 function step(){if(S.v!=='chat'||S.reveal)return;S.i=Math.min(S.c.msgs.length,S.i+1);go();if(S.i>=S.c.msgs.length)setTimeout(()=>{const g=document.querySelector('h2');if(g)g.scrollIntoView({behavior:'smooth',block:'start'})},300)}
 app.addEventListener('click',e=>{const el=e.target.closest('[data-a]');
