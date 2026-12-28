@@ -80,7 +80,7 @@ p{line-height:1.5;margin:8px 0}.mu{color:var(--mu)}.small{font-size:13.5px}
 const CONVS=[
 {id:'infj1',type:'INFJ',name:'Samir',title:'Samir & Hugo',msgs:[
 ['Hugo','Grosse nouvelle : je démissionne pour ouvrir un bar à jeux !'],
-['Samir','Waouh. Je sens que tu en avais besoin depuis longtemps. Ça se lisait dans tes messages depuis des mois.','Fe'],
+['Samir','Waouh. Je sens que tu en avais besoin depuis longtemps. Ça se lisait dans tes messages depuis des mois.','Ni+Fe'],
 ['Samir','Je te vois très bien dans ce rôle. Pas tout de suite, mais d’ici deux ans, ce lieu sera LE repaire du quartier.','Ni'],
 ['Hugo','Deux ans ?? Je pensais ouvrir en juin.'],
 ['Samir','Mis bout à bout : le local pas encore trouvé, la banque qui hésite, ton associée qui doute… Je sens que juin, c’est trop tôt.','Ni'],
@@ -324,7 +324,7 @@ function pick(entry){const pool=CONVS.filter(c=>entry.f(c.type));let fresh=pool.
  const c=fresh[Math.floor(Math.random()*fresh.length)];S={v:'chat',entry,c,i:0,tries:[],reveal:false};go()}
 function home(){return '<div class="lchips">'+LANGS.map(([k,n])=>'<button class="lc" data-a="lang" data-v="'+k+'" lang="'+k+'" aria-pressed="'+(k===L)+'">'+n+'</button>').join('')+'</div><p class="small" style="margin:0"><a href="/'+(L==='fr'?'':L+'/')+'" style="color:var(--ac);font-weight:700;text-decoration:none">'+u('back')+'</a></p><h1>'+u('title')+'</h1><p>'+u('intro1')+'</p><p>'+u('intro2')+'</p><p class="small mu">'+(LS.n?'<span class="score">'+u(LS.ok>1?'scoreN':'score1',LS.ok,LS.n)+'</span>':u('none'))+'</p><h2>'+u('doors')+'</h2><div class="grid">'+ENTRIES.map((e,i)=>'<button class="door'+(e.big?' big':'')+'" data-a="entry" data-i="'+i+'"><b>'+e.b()+'</b><span>'+e.s()+'</span></button>').join('')+'</div>'+(ADM?'<h2>'+u('adm')+'</h2><p class="small mu">'+u('adm_s')+'</p><div class="types">'+TYPES.map(x=>'<button class="t" data-a="who" data-v="'+x+'">'+x+'</button>').join('')+'</div>':'')}
 function bubble(m,c,rev){if(m[0]==='—')return '<div class="sep">'+esc(m[1])+'</div>';const me=m[0]===c.name;let h='<div class="m '+(me?'me':'o')+'">'+(me?'':'<span class="who">'+esc(nm(m[0]))+'</span>')+esc(m[1]);
- if(rev&&me&&m[2]){const st=stack(c.type),p=st.indexOf(m[2]);h+='<br><span class="badge '+(per(m[2])?'bp':'bd')+'">'+m[2]+' · '+(p>=0?POS()[p]:'?')+'</span>'+(p>=0?'<span class="lab">'+esc(lab(m[2],p))+'</span>':'')+(p===3&&!S._inf?(S._inf=1,'<span class="cari">'+u('cari')+' '+esc((D().sur||{})[c.id]||G.fr.sur[c.id]||'')+'</span>'):'')}
+ if(rev&&me&&m[2]){const st=stack(c.type);let inf=false;m[2].split('+').forEach((f,k)=>{const p=st.indexOf(f);h+=(k?'<br>':'<br>')+'<span class="badge '+(per(f)?'bp':'bd')+'">'+f+' · '+(p>=0?POS()[p]:'?')+'</span>'+(p>=0?'<span class="lab">'+esc(lab(f,p))+'</span>':'');if(p===3)inf=true});if(inf&&!S._inf){S._inf=1;h+='<span class="cari">'+u('cari')+' '+esc((D().sur||{})[c.id]||G.fr.sur[c.id]||'')+'</span>'}}
  return h+'</div>'}
 function chat(){S._inf=0;const c=conv(S.c),n=S.reveal?c.msgs.length:S.i,others=[...new Set(c.msgs.map(m=>m[0]).filter(w=>w!==c.name&&w!=='—'))];
  let h='<div class="top"><button class="link" data-a="home">'+u('home')+'</button><span>'+S.entry.b()+'</span></div>';
