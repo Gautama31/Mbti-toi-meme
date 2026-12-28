@@ -1,8 +1,8 @@
 // Contre-validation de la V1 : six scènes sur la fonction inférieure du type retenu. Elle alerte, elle ne change jamais seule le type.
-import * as M from './moteur.js?v=c98bde59dd';
-import * as L from './labyrinthe.js?v=c98bde59dd';
-import {moment,consigner,lire,retenir} from './voyage.js?v=c98bde59dd';
-import {monterChoix} from './choix-type.js?v=c98bde59dd';
+import * as M from './moteur.js?v=ff769fcfba';
+import * as L from './labyrinthe.js?v=ff769fcfba';
+import {moment,consigner,lire,retenir} from './voyage.js?v=ff769fcfba';
+import {monterChoix} from './choix-type.js?v=ff769fcfba';
 const el=document.getElementById('contre'),B=el.dataset.base;let st=L.charger();
 const ins=x=>x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
 function vue(){

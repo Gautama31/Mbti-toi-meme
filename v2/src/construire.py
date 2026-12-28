@@ -75,7 +75,7 @@ LABO = 'comprendre/laboratoire/'
 FCT = 'comprendre/fonctions/'
 CONTE = 'comprendre/conte/'
 INSP = 'comprendre/inspirations/'
-i_conte = ('Le conte','Le voyageur aux huit outils, en six chapitres illustrés.',CONTE)
+i_conte = ('Le conte','Les bases des fonctions cognitives, en six courts chapitres illustrés.',CONTE)
 i_labo = ('Le laboratoire','Construis un type, observe comment il est fait et comment il réagit.',LABO)
 i_fct = ('Les 8 fonctions','Leur définition, une par une.',FCT)
 i_types = ('Les 16 types','Choisis un type et ouvre-le au laboratoire.',LABO+'?par=type')
@@ -87,17 +87,9 @@ i_scenes = ('Reconnais la fonction','32 petites scènes de tous les jours.','jeu
 page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tete('road',
  '<h1>Bienvenue, voyageur</h1><p class="slogan">Joue, comprends, découvre-toi, évolue.</p>'
  '<p class="lead">Explore les fonctions cognitives de Jung, pour mieux comprendre ton fonctionnement et celui des autres.</p>'
- f'<div class="actions"><a class="cta" href="{B}voyage/">Commencer le voyage</a><a class="sec" id="reprise" href="{B}{LABO}" hidden></a></div>')+
+ f'<div class="actions"><a class="cta" id="debut" href="{B}{CONTE}" data-test="{B}se-decouvrir/test/" data-portrait="{B}se-decouvrir/portrait/">Commencer par le conte</a><p class="small" id="debut-note">Six courts chapitres, environ 10 minutes, pour comprendre les bases des fonctions cognitives.</p><a class="sec" id="reprise" href="{B}{LABO}" hidden></a></div>')+
  '<h2>Ou choisis ta porte</h2><div class="univers">'+''.join(f'<a class="{c}" href="{B}{k}/">{ico(k)}<b>{n}</b><span>{t}</span></a>' for k,n,t,c in PORTES)+'</div>'
  '<h2>Accès directs</h2>'+liste([i_fct,i_types,i_test,i_sms]))
-page('voyage/','Le voyage · MBTI Toi-même V2','Un parcours conseillé en cinq étapes.', tete('inn',
- '<h1>Le voyage en cinq étapes</h1><p class="lead">Un chemin conseillé, jamais obligatoire. Tu peux sauter une étape, revenir en arrière ou t’arrêter où tu veux.</p>')+'<ol class="etapes">'+
- ''.join(f'<li><h2><span>{i}.</span> {t}</h2><p>{d}</p>{liste(l)}</li>' for i,(t,d,l) in enumerate([
-  ('Les fondations','La perception et le jugement, puis l’extraversion et l’introversion.',[i_conte,i_deb]),
-  ('Les huit outils','Reconnaître chaque fonction dans la vie de tous les jours.',[i_fct,i_scenes]),
-  ('La dynamique','Voir ce que la place change : héros, parent, enfant, inférieure.',[i_labo]),
-  ('Les seize types','Construire les piles, puis comparer les types voisins.',[i_types,i_sms]),
-  ('L’évolution','L’équilibre, l’excès, le stress et l’ombre.',[('Mon portrait','Ton type en excès, sous stress, dans son ombre, et comment l’apprivoiser.','se-decouvrir/portrait/')])],1))+'</ol>')
 NIV = [('Débutant','Les outils du voyageur','30 questions pour poser les bases : prise d’information ou de décision, puis les fonctions une à une.','jeu/debutant/'),
  ('Intermédiaire','Reconnais la fonction','32 petites scènes de tous les jours. À toi de trouver laquelle des 8 fonctions est à l’œuvre.','jeu/intermediaire/'),
  ('Confirmé','Devine le type','Des conversations SMS drôles et caricaturales. À toi de démasquer le type du personnage.','jeu/confirme/'),
@@ -107,6 +99,8 @@ def niveaux():
     for i,(n,t,d,l) in enumerate(NIV,1):
         cle = {1:'debutant',2:'intermediaire',3:'confirme'}.get(i)
         dedans = f'<span class="niv teten">Niveau {i} · {n}'+(f'<span class="avc" data-jeu-etat="{cle}"></span>' if cle else '')+f'</span><b>{t}</b><span class="d">{d}</span>'
+        if i==1:
+            o += f'<li class="ouvert"><div>{dedans}<a class="bt cta" href="{B}{l}">Commencer ici</a><div class="avant" data-invite><p>Tu découvres les fonctions cognitives ? Le conte en explique les bases, en six courts chapitres.</p><a class="sec" href="{B}{CONTE}">Lire d’abord le conte</a></div></div></li>'; continue
         o += f'<li class="{"ouvert" if i==1 else "joue"}"><a href="{B}{l}">{dedans}<span class="bt {"cta" if i==1 else "sec"}">{"Commencer ici" if i==1 else "Jouer"}</span></a></li>' if l else f'<li><div>{dedans}<em>En préparation</em></div></li>'
     return '<ol class="niveaux">'+o+'</ol>'
 def univers(k, img, intro, items):
@@ -172,7 +166,7 @@ def outil(o):
 att = lambda a: '<div class="card">'+''.join(f'<p>{Fx(m+a)} · {typo(CO["attitudes"][a][m])}</p>' for m in 'SNFT')+'</div>'
 CHAP = [
  ('prologue','Prologue','Le voyageur aux huit outils','road','Prologue',
-  st('Il était une fois un voyageur. Chaque jour, sur la route, il faisait deux gestes, si naturels qu’il n’y pensait jamais.')+st('D’abord, il <b class="p">recueillait</b> : ce qu’il voyait, sentait, devinait. Puis il <b class="j">choisissait</b> : par où passer, à qui se fier, quoi faire.')+
+  '<p class="lead">Un conte en six courts chapitres, avec de petits jeux, pour comprendre les bases des fonctions cognitives.</p>'+st('Il était une fois un voyageur. Chaque jour, sur la route, il faisait deux gestes, si naturels qu’il n’y pensait jamais.')+st('D’abord, il <b class="p">recueillait</b> : ce qu’il voyait, sentait, devinait. Puis il <b class="j">choisissait</b> : par où passer, à qui se fier, quoi faire.')+
   famh('p','Prise d’information (perception)','Recueillir. Jung parle de fonctions de perception.')+famh('j','Prise de décision (jugement)','Choisir. Jung parle de fonctions de jugement.')+'<p class="small">Ce sont les deux grandes familles du MBTI. Le conte les suit tout du long.</p>'),
  ('familles','Familles','Un soir, une auberge','inn','Chapitre 1 · Les deux familles : perception et jugement',
   st('Ce soir-là, il pousse la porte d’une auberge inconnue. Dans sa tête passent quatre pensées.')+'<h2>À toi de jouer</h2><p>Pour chaque pensée, devine s’il recueille ou s’il choisit.</p>'+minis('gestes')+st('Perception et jugement : deux gestes, souvent dans la même minute.')+rz),
@@ -217,7 +211,7 @@ dj = R['jeux']
 if not SE_DEVELOPPER and (V2/'se-developper').is_dir():
     import shutil; shutil.rmtree(V2/'se-developper')
 # Anciennes adresses de test (/v2/jouer/…) : renvoi vers /v2/jeu/…, l’adresse déjà partagée.
-for ch in ('','debutant/','intermediaire/','confirme/'):
-    d = V2/'jouer'/ch; d.mkdir(parents=True, exist_ok=True); u = f'{B}jeu/{ch}'
-    (d/'index.html').write_text(f'<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta http-equiv="refresh" content="0;url={u}"><title>Redirection</title><script>location.replace("{u}")</script></head><body><a href="{u}">Aller aux jeux</a></body></html>\n','utf-8')
+for vieux,u in [('jouer/'+c,f'{B}jeu/{c}') for c in ('','debutant/','intermediaire/','confirme/')]+[('voyage/',B+CONTE)]:
+    d = V2/vieux; d.mkdir(parents=True, exist_ok=True)
+    (d/'index.html').write_text(f'<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta http-equiv="refresh" content="0;url={u}"><title>Redirection</title><script>location.replace("{u}")</script></head><body><a href="{u}">Continuer</a></body></html>\n','utf-8')
 print(len(PAGES),'pages, version',version)

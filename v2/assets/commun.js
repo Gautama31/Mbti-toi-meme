@@ -1,6 +1,6 @@
 // Présent sur toutes les pages : pastilles de langue, bouton de reprise, Mon voyage.
-import {avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js?v=c98bde59dd';
-import {monterChoix} from './choix-type.js?v=c98bde59dd';
+import {avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js?v=ff769fcfba';
+import {monterChoix} from './choix-type.js?v=ff769fcfba';
 const $=s=>document.querySelector(s);
 const note=$('#note-langue');let t;
 document.querySelectorAll('.lch[data-l]').forEach(b=>b.addEventListener('click',()=>{
@@ -11,8 +11,14 @@ document.querySelectorAll('.lch[data-l]').forEach(b=>b.addEventListener('click',
 const rep=$('#reprise');
 if(rep){const s=lire(),x=s.type||s.labo;if(x){rep.hidden=false;rep.textContent='Reprendre au laboratoire : '+x;rep.href+='?type='+x}}
 document.querySelectorAll('.fonctions details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)consigner('Fiche de fonction lue : '+d.id)}));
+// Le conte d'abord : l'invitation suit la lecture, puis s'efface une fois les six chapitres ouverts.
+const lusC=lireConte().lus.length,deb=$('#debut');
+if(deb&&lusC){const n=$('#debut-note'),ty=lire().type;
+  if(lusC<6){deb.textContent='Reprendre le conte';n.textContent=lusC+(lusC>1?' chapitres lus':' chapitre lu')+' sur 6. Il explique les bases des fonctions cognitives.'}
+  else{n.hidden=true;deb.textContent=ty?'Voir mon portrait : '+ty:'Trouver mon type';deb.href=ty?deb.dataset.portrait:deb.dataset.test}}
+document.querySelectorAll('[data-invite]').forEach(e=>{if(lusC>=6)e.hidden=true;else if(lusC)e.querySelector('a').textContent='Reprendre le conte, '+lusC+' / 6'});
 // Page Jouer : où on en est, en haut à droite de chaque niveau.
-document.querySelectorAll('[data-jeu-etat]').forEach(e=>{const a=avancement()[e.dataset.jeuEtat],b=e.closest('a').querySelector('.bt');
+document.querySelectorAll('[data-jeu-etat]').forEach(e=>{const a=avancement()[e.dataset.jeuEtat],b=e.closest('li').querySelector('.bt');
   e.textContent=a.n+' / '+a.sur;e.setAttribute('aria-label',a.n+' sur '+a.sur+(e.dataset.jeuEtat==='confirme'?' conversations jouées':' questions faites'));e.classList.toggle('fini',a.fini);if(a.commence)b.textContent=a.fini?'Rejouer':'Continuer'});
 const mt=$('#mon-type');
 // Page « Se découvrir » : chaque carte dit où on en est et sur quel type elle porte.

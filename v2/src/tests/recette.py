@@ -32,6 +32,7 @@ with sync_playwright() as p:
         g.set_viewport_size({'width':390,'height':844})
     for l in liens: ok('lien '+l,l.startswith('/v2/') and (RACINE/l.strip('/')/'index.html').exists())
     for z in('','debutant/','intermediaire/','confirme/'): g.goto(U+'/v2/jouer/'+z); g.wait_for_url(U+'/v2/jeu/'+z); ok('redirection '+z,g.locator('h1').count()==1)
+    g.goto(U+'/v2/voyage/'); g.wait_for_url(U+'/v2/comprendre/conte/'); ok('ancien voyage vers le conte',not any('/voyage/' in l for l in liens if 'mon-voyage' not in l))
     ok('plus aucun lien vers jouer',not any('/jouer/' in l for l in liens))
     ok('Se développer désactivé',not any('se-developper' in l for l in liens) and not (V2/'se-developper').exists()); g.goto(U+'/v2/'); ok('quatre portes, quatre onglets',g.locator('.univers a').count()==4 and g.locator('.nav a').count()==4)
     T=lambda:g.inner_text('.eq strong')
@@ -105,7 +106,7 @@ with sync_playwright() as p:
     g.evaluate('localStorage.clear()')
     # Jeu débutant : 30 questions, une erreur volontaire, reprise, révision
     J=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']['debutant']; it=[x for m in J['manches'] for x in m['items']]; D='/v2/jeu/debutant/'
-    g.goto(U+'/v2/jeu/'); ok('4 niveaux',g.locator('.niveaux li').count()==4 and g.locator('.niveaux a').count()==3); g.click('.niveaux a >> nth=0'); g.click('[data-a=neuf]')
+    g.goto(U+'/v2/jeu/'); ok('4 niveaux',g.locator('.niveaux li').count()==4 and g.locator('.niveaux .bt').count()==3); g.click('.niveaux a >> nth=0'); g.click('[data-a=neuf]')
     for k,x in enumerate(it):
         ok(f'question {k+1}',g.locator('.contexte').count()==1 and g.locator('.choixr').count()==2 and f'{k+1} / 30' in g.inner_text('.avance'))
         if CAP and k in(0,6,8,29): g.screenshot(path=str(CAP/f'q{k}.png'))
@@ -135,6 +136,16 @@ with sync_playwright() as p:
     # Icônes : chaque code de fonction visible dans le portrait et le conte porte la sienne
     g.goto(U+CT+'huit-fonctions/'); m=g.locator('.mini').first; ok('nom caché avant',not m.locator('.revf').first.is_visible()); m.locator('[data-v=Se]').click(); ok('révélation Se et Si',m.locator('.revf').count()==2 and all(z.is_visible() for z in m.locator('.revf').all()) and 'Sensation extravertie' in m.locator('.juste').inner_text() and 'correspond à la Sensation extravertie (Se)' in m.inner_text())
     if CAP: m.screenshot(path=str(CAP/'rev.png'))
+    g.evaluate('localStorage.clear()')
+    # Le conte en premier : l'invitation suit la lecture
+    g.evaluate('localStorage.clear()'); g.goto(U+'/v2/'); ok('accueil vers le conte',g.inner_text('#debut')=='Commencer par le conte' and 'bases des fonctions cognitives' in g.inner_text('#debut-note'))
+    if CAP: g.screenshot(path=str(CAP/'ac0.png'),full_page=True)
+    g.goto(U+'/v2/jeu/'); ok('invitation au niveau 1',g.is_visible('[data-invite]'))
+    if CAP: g.screenshot(path=str(CAP/'ac1.png'),full_page=True)
+    g.goto(U+'/v2/'); g.click('#debut'); ok('prologue annoncé','bases des fonctions cognitives' in g.inner_text('main')); g.click('text=Tourner la page'); g.wait_for_url('**/familles/'); g.wait_for_timeout(200)
+    g.goto(U+'/v2/'); ok('reprendre le conte',g.inner_text('#debut')=='Reprendre le conte' and '2 chapitres lus sur 6' in g.inner_text('#debut-note')); g.goto(U+'/v2/jeu/'); ok('reprise au niveau 1','Reprendre le conte, 2 / 6' in g.inner_text('[data-invite]'))
+    g.evaluate("localStorage.setItem('mtm-v2-conte',JSON.stringify({lus:['a','b','c','d','e','f'],rep:{}}))"); g.goto(U+'/v2/jeu/'); ok('invitation effacée',not g.is_visible('[data-invite]')); g.goto(U+'/v2/jeu/debutant/'); ok('plus d’invitation au jeu','le conte' not in g.inner_text('#partie').lower())
+    g.goto(U+'/v2/'); ok('conte lu, puis le test',g.inner_text('#debut')=='Trouver mon type' and '/test/' in g.get_attribute('#debut','href'))
     g.evaluate('localStorage.clear()')
     # Avancement affiché sur les niveaux
     AV=lambda:(g.goto(U+'/v2/jeu/'),[x.inner_text() for x in g.locator('.avc').all()],[x.inner_text() for x in g.locator('.bt').all()])[1:]
