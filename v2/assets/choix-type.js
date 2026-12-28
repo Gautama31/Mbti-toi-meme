@@ -1,7 +1,8 @@
 // « Mon type » : la personne choisit, change ou oublie son type quand elle veut. Le test ne fait que proposer.
-import {TYPES,pile,famille} from './regles.js?v=c915fcc460';
-import {etiquette,nom} from './types-ui.js?v=c915fcc460';
-import {lire,retenir,typeV1} from './voyage.js?v=c915fcc460';
+import {TYPES,pile} from './regles.js?v=d15a659b75';
+import {F} from './signes-ui.js?v=d15a659b75';
+import {etiquette,nom} from './types-ui.js?v=d15a659b75';
+import {lire,retenir,typeV1} from './voyage.js?v=d15a659b75';
 const ORIGINE={choisi:'C’est toi qui l’as choisi.',test:'C’est le test qui te l’a proposé.',v1:'Repris de ton résultat sur la version actuelle du site.'};
 const ORIGINES_NOMS=new URL('../comprendre/inspirations/',import.meta.url).pathname;
 export function monterChoix(el,change){
@@ -10,7 +11,7 @@ export function monterChoix(el,change){
   const vue=()=>{
     const s=lire(),t=s.type,v1=typeV1();
     el.innerHTML='<div class="card montype">'+(t?
-      '<div class="ligne haut-type"><div><p class="k">Mon type</p><p class="big">'+t+'</p><p class="nomt">'+nom(t)+'</p></div><p class="pilemini">'+pile(t).slice(0,4).map(f=>'<span class="'+famille(f)+'">'+f+'</span>').join(' ')+'</p></div><p class="small">'+ORIGINE[s.origine||'choisi']+' Tu peux en changer quand tu veux.</p>'+
+      '<div class="ligne haut-type"><div><p class="k">Mon type</p><p class="big">'+t+'</p><p class="nomt">'+nom(t)+'</p></div><p class="pilemini">'+pile(t).slice(0,4).map(f=>F(f,16)).join(' ')+'</p></div><p class="small">'+ORIGINE[s.origine||'choisi']+' Tu peux en changer quand tu veux.</p>'+
       (s.test&&s.test!==t?'<button class="sec" data-c="test" data-v="'+s.test+'">Reprendre le résultat du test : '+s.test+'</button>':'')+
       (ouvert?grille(t)+'<button class="link" data-c="oublier">Je ne sais plus, retirer mon type</button>':'<button class="sec" data-c="ouvrir">Changer de type</button>')
      :'<h2>As-tu déjà un type en tête ?</h2><p>Choisis-le, ou laisse le test te proposer une hypothèse. Tu pourras toujours changer.</p>'+

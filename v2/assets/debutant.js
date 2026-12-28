@@ -1,8 +1,9 @@
 // Jeu débutant : les questions du conte à la suite, avec le contexte et les deux choix expliqués à chaque fois.
-import {lireJeu,ecrireJeu,jour} from './voyage.js?v=c915fcc460';
+import {F,sig,signer,titreF} from './signes-ui.js?v=d15a659b75';
+import {lireJeu,ecrireJeu,jour} from './voyage.js?v=d15a659b75';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie');
 const Q=D.manches.flatMap((m,k)=>m.items.map((x,j)=>({...x,m,k,j,id:m.id+j})));
-const ins=x=>x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
+const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'));
 const fam=k=>k==='e'||k==='i'?'n':k==='r'||'SN'.includes(k[0])?'p':'j';
 const def=(q,k)=>q.d?q.d[k]:D.definitions[k];
 let P=lireJeu('debutant');
@@ -28,11 +29,11 @@ function vueQuestion(){
   (r?'':'<a class="lien" href="'+D.liens.conte+{gestes:'familles',lanternes:'quatre-fonctions',balances:'quatre-fonctions',attitudes:'attitudes',huit:'huit-fonctions'}[m.id]+'/">Un doute ? Voir cette étape dans le conte</a>')+(huit?'':'<blockquote>'+ins('« '+q.t+' »')+'</blockquote>')+'<h2 id="q" tabindex="-1">'+ins(q.q||m.question)+'</h2>'+
   '<div class="rep">'+q.o.map((k,n)=>{const c=huit?['Description '+(n+1),def(q,k)]:D.choix[k];
     const et=r?(k===q.a?' juste':k===r?' faux':' reste'):'';
-    return '<button class="choixr '+(huit?fam(q.outil):fam(k))+et+'" data-a="rep" data-v="'+k+'"'+(r?' disabled':'')+'><b>'+c[0]+(r&&huit?' : '+k:'')+(r&&k===q.a?' <span class="ok">Bonne réponse</span>':r&&k===r?' <span class="ko">Ton choix</span>':'')+'</b><span>'+ins(c[1])+'</span></button>'}).join('')+'</div>'+
+    return '<button class="choixr '+(huit?fam(q.outil):fam(k))+et+'" data-a="rep" data-v="'+k+'"'+(r?' disabled':'')+'><b>'+c[0]+(r&&k===q.a?' <span class="ok">Bonne réponse</span>':r&&k===r?' <span class="ko">Ton choix</span>':'')+'</b>'+(r&&huit?titreF(k,D.noms[k]):'')+'<span>'+ins(c[1])+'</span></button>'}).join('')+'</div>'+
   '<div role="status">'+(r?'<div class="retour '+(juste?'oui':'non')+'"><b>'+(juste?'Oui, c’est ça.':'Pas tout à fait.')+'</b><p>'+ins(huit?explique(q):q.x)+'</p></div>':'')+'</div>'+
   (r?'<button class="cta" id="suite" data-a="suite">'+(P.i+1<P.file.length?'Continuer':'Voir mon résultat')+'</button>':'');
 }
-function explique(q){const e=q.o.find(k=>k[1]==='e'),i=q.o.find(k=>k[1]==='i');return 'La fonction '+e+' regarde ce qui se présente dehors. La fonction '+i+' s’appuie sur des repères intérieurs.'}
+function explique(q){const e=q.o.find(k=>k[1]==='e'),i=q.o.find(k=>k[1]==='i');return D.noms[e]+' ('+e+') : regarde ce qui se présente dehors. '+D.noms[i]+' ('+i+') : s’appuie sur des repères intérieurs.'}
 function vueFin(){
   const n=bons(),t=P.file.length,err=P.file.filter(i=>P.rep[i]!==Q.find(q=>q.id===i).a);
   const mot=!err.length?'Tu as les bases bien en main.':n>=t*.7?'Les bases sont là. Revois tranquillement ce qui a coincé.':'C’est normal au début : ces notions s’apprennent en les pratiquant.';

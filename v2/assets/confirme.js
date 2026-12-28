@@ -1,13 +1,13 @@
 // Niveau confirmé : « Devine le type », les conversations SMS de la V1.
 // En plus : tout afficher, pause, vitesse, indices gradués, élisions.
-import {TYPES,pile,famille} from './regles.js?v=c915fcc460';
-import {etiquette,nom} from './types-ui.js?v=c915fcc460';
-import {lireJeu,ecrireJeu,jour} from './voyage.js?v=c915fcc460';
+import {TYPES,pile,famille} from './regles.js?v=d15a659b75';
+import {F,sig,signer,titreF} from './signes-ui.js?v=d15a659b75';
+import {etiquette,nom} from './types-ui.js?v=d15a659b75';
+import {lireJeu,ecrireJeu,jour} from './voyage.js?v=d15a659b75';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie'),CV=D.conversations,B=D.liens;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const ins=x=>esc(x).replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
 const de=n=>(/^[AEIOUYÉÈÊÎÔÂH]/i.test(n)&&!/^Y[aeiou]/i.test(n)?'d’':'de ')+n;
-const F=f=>'<b class="'+famille(f)+'">'+f+'</b>';
 const PORTES=[['tous','Au hasard','Les 16 types, aucun indice',()=>true],['NF','NF','Les idéalistes',t=>t[1]==='N'&&t[2]==='F'],['NT','NT','Les rationnels',t=>t[1]==='N'&&t[2]==='T'],['SJ','SJ','Les gardiens',t=>t[1]==='S'&&t[3]==='J'],['SP','SP','Les artisans',t=>t[1]==='S'&&t[3]==='P'],['I','Introvertis','8 types',t=>t[0]==='I'],['E','Extravertis','8 types',t=>t[0]==='E']];
 let J=lireJeu('confirme');if(!J||!Array.isArray(J.vus))J={vus:[],ok:0,n:0,trouves:[],vitesse:1};
 J.trouves=Array.isArray(J.trouves)?J.trouves:[];J.histo=Array.isArray(J.histo)?J.histo:[];
@@ -25,7 +25,7 @@ function vAccueil(){
 }
 function bulle(m,c,etat){
   if(m[0]==='—')return '<p class="sep2">'+ins(m[1])+'</p>';const moi=m[0]===c.name;let h='<div class="bulle '+(moi?'moi':'')+'"><span class="qui">'+esc(m[0])+'</span>'+ins(m[1]);
-  if(S.su&&moi&&m[2]){const pl=pile(c.type);h+=m[2].split('+').map(f=>{const i=pl.indexOf(f);if(i===3)etat.inf=true;return '<span class="note '+famille(f)+'"><b>'+f+' · '+D.positions[i]+'</b> '+ins(D.etiquettes[f][i])+'</span>'}).join('');
+  if(S.su&&moi&&m[2]){const pl=pile(c.type);h+=m[2].split('+').map(f=>{const i=pl.indexOf(f);if(i===3)etat.inf=true;return '<span class="note '+famille(f)+'"><b>'+sig(f,16)+' '+f+' · '+D.positions[i]+'</b> '+ins(D.etiquettes[f][i])+'</span>'}).join('');
     if(etat.inf&&!etat.dit){etat.dit=true;h+='<span class="cari">'+ins(D.caricature)+' '+ins(c.surprise)+'</span>'}}
   return h+'</div>';
 }
@@ -45,7 +45,7 @@ function vChat(){
   (fini?'':S.pause?'<p class="sep2">En pause</p>':'<div class="ecrit'+(M[n][0]===c.name?' moi':'')+'" aria-label="écrit"><i></i><i></i><i></i></div>')+'</div></div>';
   if(!fini)h+='<div class="cmd"><button class="sec" data-a="pause">'+(S.pause?'Reprendre':'Pause')+'</button><button class="sec" data-a="tout">Tout afficher</button><button class="sec" data-a="vitesse" aria-label="Vitesse : '+VIT[J.vitesse][0]+'">'+VIT[J.vitesse][0]+'</button></div>';
   if(fini&&!S.su){const cand=TYPES.filter(S.p[3]);h+='<section id="deviner" class="pilev"><h2>Quel est le type '+de(esc(c.name))+' ?</h2>'+(S.essais.length?'<div class="retour" role="status">'+indice(S.essais[S.essais.length-1])+'</div>':'')+'<div class="grille types">'+cand.map(t=>'<button data-a="type" data-v="'+t+'"'+(S.essais.includes(t)?' disabled class="rate"':'')+'>'+etiquette(t)+'</button>').join('')+'</div>'+(S.essais.length?'<button class="link" data-a="voir">Voir la réponse</button>':'')+'</section>'}
-  if(S.su){const pl=pile(c.type),won=S.essais.includes(c.type);h+='<section class="card" id="resultat"><h2>'+(won?'Bravo ! ':'')+esc(c.name)+' est '+c.type+', '+nom(c.type).toLowerCase()+'</h2><div class="pilet">'+pl.slice(0,4).map((f,i)=>'<p class="'+famille(f)+'"><b>'+(i+1)+' · '+f+'</b> '+D.positions[i]+' : '+ins(D.etiquettes[f][i])+'</p>').join('')+'</div><p class="small">Dans la conversation, chaque message '+de(esc(c.name))+' porte sa fonction et sa place. Ces étiquettes sont le corrigé d’une fiction : on ne type pas quelqu’un sur une phrase.</p><button class="sec" data-a="relire">Relire la conversation annotée</button><a class="sec" href="'+B.labo+'?type='+c.type+'">Ouvrir '+c.type+' au laboratoire</a>'+(S.lecture?'':'<button class="cta" data-a="encore">Une autre conversation'+(S.p[0]==='tous'?'':' ('+S.p[1]+')')+'</button>')+'</section>'}
+  if(S.su){const pl=pile(c.type),won=S.essais.includes(c.type);h+='<section class="card" id="resultat"><h2>'+(won?'Bravo ! ':'')+esc(c.name)+' est '+c.type+', '+nom(c.type).toLowerCase()+'</h2><div class="pilet">'+pl.slice(0,4).map((f,i)=>'<p class="'+famille(f)+'"><b>'+(i+1)+' · '+sig(f,18)+' '+f+'</b> '+D.positions[i]+' : '+ins(D.etiquettes[f][i])+'</p>').join('')+'</div><p class="small">Dans la conversation, chaque message '+de(esc(c.name))+' porte sa fonction et sa place. Ces étiquettes sont le corrigé d’une fiction : on ne type pas quelqu’un sur une phrase.</p><button class="sec" data-a="relire">Relire la conversation annotée</button><a class="sec" href="'+B.labo+'?type='+c.type+'">Ouvrir '+c.type+' au laboratoire</a>'+(S.lecture?'':'<button class="cta" data-a="encore">Une autre conversation'+(S.p[0]==='tous'?'':' ('+S.p[1]+')')+'</button>')+'</section>'}
   return h;
 }
 function rendre(){

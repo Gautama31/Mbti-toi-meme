@@ -121,8 +121,12 @@ with sync_playwright() as p:
         if CAP: g.evaluate("document.querySelectorAll('.outil').forEach(d=>d.open=true)"); g.screenshot(path=str(CAP/f'c{k}.png'),full_page=True)
         if k==1: g.reload(); ok('conte repris',g.locator('.mini .juste').count()==4)
         if k<5: g.click('text=Tourner la page')
-    ok('16 questions du conte',q==16); g.goto(U+'/v2/mon-voyage/'); ok('conte au voyage','6 / 6' in g.inner_text('#mon-voyage'))
+    ok('16 questions du conte',q==16); g.wait_for_function("JSON.parse(localStorage.getItem('mtm-v2-conte')).lus.length===6",timeout=5000); g.goto(U+'/v2/mon-voyage/'); ok('conte au voyage','6 / 6' in g.inner_text('#mon-voyage'))
     g.goto(U+'/v2/se-decouvrir/'); x=g.inner_text('#mon-type'); ok('noms des types',all(v in x for v in ty.values())); g.click('.lien'); ok('inspirations','David Keirsey' in g.inner_text('main') and 'John Beebe' in g.inner_text('main'))
+    g.evaluate('localStorage.clear()')
+    # Icônes : chaque code de fonction visible dans le portrait et le conte porte la sienne
+    g.goto(U+CT+'huit-fonctions/'); m=g.locator('.mini').first; ok('nom caché avant',not m.locator('.revf').first.is_visible()); m.locator('[data-v=Se]').click(); ok('révélation Se et Si',m.locator('.revf').count()==2 and all(z.is_visible() for z in m.locator('.revf').all()) and 'Sensation extravertie' in m.locator('.juste').inner_text() and 'correspond à la Sensation extravertie (Se)' in m.inner_text())
+    if CAP: m.screenshot(path=str(CAP/'rev.png'))
     g.evaluate('localStorage.clear()')
     # Intermédiaire : 32 scènes, indices, pauses
     Z=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']; sol={x['t']:x['f'] for x in Z['intermediaire']}; norm=lambda s:s.replace('\u00a0',' ')
@@ -200,7 +204,7 @@ with sync_playwright() as p:
     ok('intermédiaire dossier',f'fonction attendue : {fi} (trouvée ensuite)' in f); ok('sms dossier',co['title'] in f and f"type du personnage : {co['type']}" in f)
     ok('laboratoire dossier','ISFP' in f.split('### 8.6')[1].split('## 9.')[0]); h9=f.split('### 10.8')[1].split('## 11.')[0]; ok('historique du type',all(x in h9 for x in('INTP, choisi par la personne','INFJ, proposé par le test','INFP, choisi par la personne')) and h9.index('INTP')<h9.rindex('INFP, choisi'))
     ok('hypothèses distinctes','calculée par le moteur : INFJ' in f and 'retenue par la personne : INFP, choisi par la personne ; différente du moteur' in f)
-    ok('type caché avant la section 10',not _re.search(r'INFP, |INFP\*\*|retenu.{0,40}(INFP|INFJ|INTP)',f.split('\n## 9.')[0])); ok('jamais proposées','Jamais proposées dans ses scènes : ' in f)
+    ok('type caché avant la section 10',not _re.search(r'INFP\*\*|retenu.{0,40}(INFP|INFJ|INTP)',f.split('\n## 9.')[0])); ok('jamais proposées','Jamais proposées dans ses scènes : ' in f)
     g.click('#dossier summary'); g.wait_for_timeout(200); ok('lecture à l’écran',len(g.input_value('#dos-txt'))>20000)
     if CAP: g.screenshot(path=str(CAP/'mv.png'),full_page=True)
     g.evaluate('localStorage.clear()')

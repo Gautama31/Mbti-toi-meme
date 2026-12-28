@@ -1,9 +1,10 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
 import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js';
 import {etiquette,nom} from './types-ui.js';
+import {F,sig,signer,titreF} from './signes-ui.js';
 import {lire,ecrire,retenir,typeV1} from './voyage.js';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
-const SIG=JSON.parse(document.getElementById('signes').textContent);
+import {SIGNES as SIG} from './signes.js';
 const el=document.getElementById('labo');
 const q=new URLSearchParams(location.search),s0=lire();
 const demande=(q.get('type')||'').toUpperCase();
@@ -11,11 +12,9 @@ const demande=(q.get('type')||'').toUpperCase();
 let T=estType(demande)?demande:s0.type||s0.labo||'ENFP';
 const dep=q.get('f');if(!estType(demande)&&FONCTIONS.includes(dep))T=typeDe(dep,secondaires(dep)[0]);
 let mode=q.get('par')==='type'?'type':'fonctions',place=0,etat='naturel',autre=null;
-const sig=(f,z=18)=>'<svg class="sg" viewBox="0 0 48 48" width="'+z+'" height="'+z+'" aria-hidden="true">'+SIG[f]+'</svg>';
-const ins=x=>x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
+const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'));
 const p=x=>'<p>'+ins(x)+'</p>';
 const maj=x=>x[0].toUpperCase()+x.slice(1);
-const F=(f)=>'<b class="'+famille(f)+'">'+f+'</b>';
 
 function schema(pl){
   const X=[38,128,218,308],yL=104,yS=228,H=60,dy=(yL+yS)/2;

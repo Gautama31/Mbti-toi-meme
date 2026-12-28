@@ -1275,7 +1275,7 @@
      "items": [
       {
        "outil": "S",
-       "q": "Laquelle est Se, extravertie ?",
+       "q": "Quelle description correspond à la Sensation extravertie (Se) ?",
        "o": [
         "Si",
         "Se"
@@ -1284,7 +1284,7 @@
       },
       {
        "outil": "N",
-       "q": "Laquelle est Ni, introvertie ?",
+       "q": "Quelle description correspond à l’iNtuition introvertie (Ni) ?",
        "o": [
         "Ne",
         "Ni"
@@ -1293,7 +1293,7 @@
       },
       {
        "outil": "F",
-       "q": "Laquelle est Fe, extravertie ?",
+       "q": "Quelle description correspond au Feeling extraverti (Fe) ?",
        "o": [
         "Fe",
         "Fi"
@@ -1302,7 +1302,7 @@
       },
       {
        "outil": "T",
-       "q": "Laquelle est Ti, introvertie ?",
+       "q": "Quelle description correspond au Thinking introverti (Ti) ?",
        "o": [
         "Ti",
         "Te"
@@ -1311,7 +1311,7 @@
       },
       {
        "outil": "N",
-       "q": "Dans le conte, laquelle est Ne, extravertie ?",
+       "q": "Dans le conte, quel passage correspond à l’iNtuition extravertie (Ne) ?",
        "o": [
         "Ne",
         "Ni"
@@ -1325,7 +1325,7 @@
       },
       {
        "outil": "F",
-       "q": "Dans le conte, laquelle est Fi, introvertie ?",
+       "q": "Dans le conte, quel passage correspond au Feeling introverti (Fi) ?",
        "o": [
         "Fe",
         "Fi"
@@ -2766,10 +2766,10 @@
    ]
   },
   "questions_huit": [
-   "Laquelle est Se, tournée vers la route ?",
-   "Laquelle est Ni, tournée vers la maison ?",
-   "Laquelle est Fe, tournée vers la route ?",
-   "Laquelle est Ti, tournée vers la maison ?"
+   "Quelle description correspond à la Sensation extravertie (Se) ?",
+   "Quelle description correspond à l’iNtuition introvertie (Ni) ?",
+   "Quelle description correspond au Feeling extraverti (Fe) ?",
+   "Quelle description correspond au Thinking introverti (Ti) ?"
   ]
  }
 }

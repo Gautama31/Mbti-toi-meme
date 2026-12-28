@@ -1,6 +1,6 @@
 // Présent sur toutes les pages : pastilles de langue, bouton de reprise, Mon voyage.
-import {lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js?v=c915fcc460';
-import {monterChoix} from './choix-type.js?v=c915fcc460';
+import {lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js?v=d15a659b75';
+import {monterChoix} from './choix-type.js?v=d15a659b75';
 const $=s=>document.querySelector(s);
 const note=$('#note-langue');let t;
 document.querySelectorAll('.lch[data-l]').forEach(b=>b.addEventListener('click',()=>{

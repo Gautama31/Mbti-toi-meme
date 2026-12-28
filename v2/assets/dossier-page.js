@@ -1,7 +1,7 @@
 // Mon voyage : créer le dossier sur l’appareil, le télécharger ou le copier.
-import {neuf} from './moteur.js?v=c915fcc460';
-import {dossier} from './dossier.js?v=c915fcc460';
-import {lire,lireTest,lireJeu,lireConte,jour} from './voyage.js?v=c915fcc460';
+import {neuf} from './moteur.js?v=d15a659b75';
+import {dossier} from './dossier.js?v=d15a659b75';
+import {lire,lireTest,lireJeu,lireConte,jour} from './voyage.js?v=d15a659b75';
 const $=i=>document.getElementById(i),dl=$('dos-dl'),cp=$('dos-cp'),msg=$('dos-msg'),txt=$('dos-txt');
 const u=new URL('./dossier-donnees.json',import.meta.url);u.search=new URL(import.meta.url).search;
 try{

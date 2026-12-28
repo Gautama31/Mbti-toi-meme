@@ -125,16 +125,16 @@ page(FCT,'Les 8 fonctions · MBTI Toi-même V2','Quatre modes, deux attitudes : 
  '<h2>Prise d’information (perception)</h2><div class="fonctions">'+''.join(map(fiche,['Ne','Ni','Se','Si']))+'</div><h2>Prise de décision (jugement)</h2><div class="fonctions">'+''.join(map(fiche,['Fe','Fi','Te','Ti']))+'</div>','comprendre',[('Comprendre','comprendre/')])
 js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',',':')).replace('</','<\\/')
 page(LABO,'Le laboratoire · MBTI Toi-même V2','Construis un type et observe comment il réagit.','<h1>Le laboratoire</h1><p class="lead">Assemble deux fonctions ou choisis un type : le reste de la pile en découle.</p><div id="labo"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
- f'<script type="application/json" id="referentiel">{js(dict({k:R[k] for k in ("fonctions","positions","apprivoiser")}, types={t:{k:v for k,v in x.items() if k!="toi"} for t,x in R["types"].items()}))}</script><script type="application/json" id="signes">{js(SIG)}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
+ f'<script type="application/json" id="referentiel">{js(dict({k:R[k] for k in ("fonctions","positions","apprivoiser")}, types={t:{k:v for k,v in x.items() if k!="toi"} for t,x in R["types"].items()}))}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
 
-jeu = dict(R['jeux']['debutant'], definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jouer/','conte':B+CONTE,'suite':B+'jouer/intermediaire/'})
+jeu = dict(R['jeux']['debutant'], noms={k:v['nom'] for k,v in R['fonctions'].items()}, definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jouer/','conte':B+CONTE,'suite':B+'jouer/intermediaire/'})
 page('jouer/debutant/','Jeu débutant · MBTI Toi-même V2','Les bases des fonctions cognitives en 30 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'
  f'<script type="application/json" id="jeu">{js(jeu)}</script>','jouer',[('Jouer','jouer/')],['debutant.js'])
 
 lj = {'fonctions':B+FCT,'jouer':B+'jouer/','labo':B+LABO}
 def jeu_page(ch, niv, titre, desc, donnees, script):
     page('jouer/'+ch,f'{titre} · MBTI Toi-même V2',desc,f'<p class="niv">{niv}</p><h1>{titre}</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div><script type="application/json" id="jeu">{js(donnees)}</script>','jouer',[('Jouer','jouer/')],[script])
-jeu_page('intermediaire/','Niveau 2 · Intermédiaire','Reconnais la fonction','32 scènes de tous les jours.',{'scenes':R['jeux']['intermediaire'],'signes':SIG,'noms':{k:v['nom'] for k,v in R['fonctions'].items()},'definitions':{k:v['definition'] for k,v in R['fonctions'].items()},'liens':dict(lj,debutant=B+'jouer/debutant/',suite=B+'jouer/confirme/')},'intermediaire.js')
+jeu_page('intermediaire/','Niveau 2 · Intermédiaire','Reconnais la fonction','32 scènes de tous les jours.',{'scenes':R['jeux']['intermediaire'],'noms':{k:v['nom'] for k,v in R['fonctions'].items()},'definitions':{k:v['definition'] for k,v in R['fonctions'].items()},'liens':dict(lj,debutant=B+'jouer/debutant/',suite=B+'jouer/confirme/')},'intermediaire.js')
 jeu_page('confirme/','Niveau 3 · Confirmé','Devine le type','Des conversations SMS à décoder.',dict(R['jeux']['confirme'],positions=[p['nom'] for p in R['positions'][:4]],liens=lj),'confirme.js')
 fd = [('Se découvrir',DEC)]
 page(DEC+'test/','Trouver mon type · MBTI Toi-même V2','Un échauffement, puis le labyrinthe.',f'<div id="test" class="pilev etroit" data-base="{B}{DEC}"><noscript>Le test a besoin de JavaScript.</noscript></div>','se-decouvrir',fd,['test.js'])
@@ -147,20 +147,24 @@ MAN = {m['id']:[(i,x) for i,x in enumerate(m['items']) if not x.get('nouveau')] 
 CH, FN, CO = R['conte']['choix'], R['fonctions'], R['conte']
 typo = lambda t: re.sub(r' ([?!:;»])', '\u00a0\\1', E(t, quote=False)).replace('« ','«\u00a0')
 sig = lambda f,z=20: f'<svg class="sg" viewBox="0 0 48 48" width="{z}" height="{z}" aria-hidden="true">{SIG[f]}</svg>'
+_f = '(Ne|Ni|Se|Si|Fe|Fi|Te|Ti)'
+Fx = lambda f,z=17: f'<b class="fn {fam(f)}">{sig(f,z)}{f}</b>'
+signer = lambda t: re.sub(r'(appelle )'+_f+r'\b', lambda m: m[1]+Fx(m[2]), re.sub(r'\('+_f+r'\)', lambda m: '<span class="nw">('+Fx(m[1])+')</span>', t))
+titref = lambda f: f'<span class="revf {fam(f)}">{sig(f,34)}<b>{f}</b><span>{FN[f]["nom"]}</span></span>'
 fam2 = lambda k: 'n' if k in 'ei' else 'p' if k=='r' or k[0] in 'SN' else 'j'
 def mini(man, i, x):
     huit = 't' not in x
     e, n = [next(k for k in FN if k[0]==x['outil'] and k[1]==a) for a in 'ei'] if huit else ('','')
-    exp = f'La fonction {e} regarde ce qui se présente dehors. La fonction {n} s’appuie sur des repères intérieurs.' if huit else x['x']
-    b = ''.join(f'<button class="choixr {fam2(k)}" data-v="{k}" aria-pressed="false">'+(f'<span>{typo(FN[k]["definition"])}</span>' if huit else f'<b>{CH[k][0]}</b><span>{typo(CH[k][1])}</span>')+'</button>' for k in x['o'])
-    return f'<div class="mini card" data-q="{man}{i}" data-r="{x["a"]}" data-x="{E(exp)}"><p class="dit">'+(typo(CO['questions_huit'][i]) if huit else '«\u00a0'+typo(x['t'])+'\u00a0»')+f'</p><div class="{"rep" if huit else "rep duo"}">{b}</div><p class="fb" role="status" hidden></p></div>'
+    exp = f'{FN[e]["nom"]} ({e}) : regarde ce qui se présente dehors. {FN[n]["nom"]} ({n}) : s’appuie sur des repères intérieurs.' if huit else x['x']
+    b = ''.join(f'<button class="choixr {fam2(k)}" data-v="{k}" aria-pressed="false">'+(f'{titref(k)}<span>{typo(FN[k]["definition"])}</span>' if huit else f'<b>{CH[k][0]}</b><span>{typo(CH[k][1])}</span>')+'</button>' for k in x['o'])
+    return f'<div class="mini card" data-q="{man}{i}" data-r="{x["a"]}" data-x="{E(signer(exp))}"><p class="dit">'+(signer(typo(CO['questions_huit'][i])) if huit else '«\u00a0'+typo(x['t'])+'\u00a0»')+f'</p><div class="{"rep" if huit else "rep duo"}">{b}</div><p class="fb" role="status" hidden></p></div>'
 minis = lambda *ms: ''.join(mini(m,i,x) for m in ms for i,x in MAN[m])
 rz = '<button class="link" id="rz">Effacer mes réponses de ce chapitre</button>'
 st = lambda t: f'<p class="story">{t}</p>'
 famh = lambda c,a,b: f'<div class="famh {c}"><b>{a}</b><span>{b}</span></div>'
 def outil(o):
     m=o['m']; return f'<details class="pli outil {fam(m)}"><summary><b>{m}</b> {CH[m][0].split(" · ")[1]} <small>{o["nom"]}</small></summary><div><p>{typo(o["d"])}</p><p class="story">{typo(o["x"])}</p></div></details>'
-att = lambda a: '<div class="card">'+''.join(f'<p><b class="{fam(m)}">{m}{a}</b> · {typo(CO["attitudes"][a][m])}</p>' for m in 'SNFT')+'</div>'
+att = lambda a: '<div class="card">'+''.join(f'<p>{Fx(m+a)} · {typo(CO["attitudes"][a][m])}</p>' for m in 'SNFT')+'</div>'
 CHAP = [
  ('prologue','Prologue','Le voyageur aux huit outils','road','Prologue',
   st('Il était une fois un voyageur. Chaque jour, sur la route, il faisait deux gestes, si naturels qu’il n’y pensait jamais.')+st('D’abord, il <b class="p">recueillait</b> : ce qu’il voyait, sentait, devinait. Puis il <b class="j">choisissait</b> : par où passer, à qui se fier, quoi faire.')+
@@ -174,7 +178,7 @@ CHAP = [
   st('Chacune des quatre fonctions pouvait se tourner de deux façons. Vers <b>la route</b> : ce qui se présente, ce qui se vérifie dehors. Ou vers <b>la maison intérieure</b> : ses repères, ses impressions, ses critères.')+'<p class="small">Jung parle de l’attitude d’une fonction. Dans le MBTI, la petite lettre e ou i s’ajoute à la fonction : Se, Si, Fe, Fi…</p><h2>Extravertie (e), vers la route</h2>'+att('e')+'<h2>Introvertie (i), vers la maison</h2>'+att('i')+
   '<h2>À toi de jouer</h2><p>Pour chacune, l’outil se tourne-t-il vers la route ou vers la maison ?</p>'+minis('attitudes')+'<p class="small">Ce sont des images, pas des règles. L’introversion et l’extraversion au sens de Jung n’ont rien à voir avec être timide ou sociable.</p>'+rz),
  ('huit-fonctions','8 fonctions','Quatre fonctions, deux attitudes','eight','Chapitre 4 · Les huit fonctions cognitives',
-  st('Quatre fonctions, chacune extravertie ou introvertie : cela fait huit outils. Le MBTI les appelle les <b>fonctions cognitives</b>.')+'<h2>Le voyageur et ses huit outils</h2><div class="huit">'+''.join(f'<div class="place {fam(f)}"><h3><b class="{fam(f)}">{sig(f)} {f}</b> <small>{FN[f]["nom"]}</small></h3><p>{typo(t)}</p></div>' for f,t in CO['tale'].items())+'</div>'
+  st('Quatre fonctions, chacune extravertie ou introvertie : cela fait huit outils. Le MBTI les appelle les <b>fonctions cognitives</b>.')+'<h2>Le voyageur et ses huit outils</h2><div class="huit">'+''.join(f'<div class="place {fam(f)}"><h3>{Fx(f,24)} <small>{FN[f]["nom"]}</small></h3><p>{typo(t)}</p></div>' for f,t in CO['tale'].items())+'</div>'
   '<h2>À toi de jouer</h2><p>On quitte l’auberge pour la vraie description des fonctions. Les voici deux par deux.</p>'+minis('huit')+f'<p class="small">Pas besoin de les retenir : tu les retrouveras dans les jeux et au laboratoire.</p>'+rz),
  ('epilogue','Épilogue','Les deux outils qui viennent d’abord','dawn','Épilogue · Dominante et auxiliaire',
   st('Le voyageur portait les huit outils. Mais deux lui venaient à la main avant tous les autres, sans qu’il y pense : son outil de cœur, et celui qui l’accompagnait.')+famh('p','Fonction dominante','la primaire, l’outil de cœur')+famh('j','Fonction auxiliaire','la secondaire, qui l’accompagne')+st('Ensemble, elles donnent ton type MBTI en quatre lettres. Toi aussi, tu as les tiennes.'))]
@@ -203,5 +207,6 @@ for p in (SRC/'js').glob('*.js'):
 dj = R['jeux']
 (A/'dossier-donnees.json').write_text(json.dumps({'fonctions':R['fonctions'],'debutant':[{'id':m['id'],'nom':m['nom'],'question':m.get('question'),'items':m['items']} for m in dj['debutant']['manches']],'choix':dj['debutant']['choix'],'conte_choix':CO['choix'],'conte_q':CO['questions_huit'],
  'conte':[{'id':c[0],'titre':c[2]} for c in CHAP],'scenes':dj['intermediaire'],'conversations':[{'id':c['id'],'type':c['type'],'name':c['name'],'title':c['title']} for c in dj['confirme']['conversations']]},ensure_ascii=False),'utf-8')
+(A/'signes.js').write_text('export const SIGNES='+json.dumps(SIG)+';\n','utf-8')
 (A/'noms.js').write_text('export const NOMS='+json.dumps(R['noms_types'],ensure_ascii=False)+';\n','utf-8')
 print(len(PAGES),'pages, version',version)

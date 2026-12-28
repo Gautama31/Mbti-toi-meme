@@ -2,11 +2,14 @@
 import * as M from './moteur.js';
 import * as L from './labyrinthe.js';
 import {pile,famille,typesAvec} from './regles.js';
+import {F,sig,signer,titreF} from './signes-ui.js';
 import {lire,retenir} from './voyage.js';
 import {monterChoix} from './choix-type.js';
 const R=JSON.parse(document.getElementById('referentiel').textContent),el=document.getElementById('portrait'),B=el.dataset.base,LAB=el.dataset.lab;
-const ins=x=>x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'),p=x=>'<p>'+ins(x)+'</p>',maj=x=>x[0].toUpperCase()+x.slice(1),F=f=>'<b class="'+famille(f)+'">'+f+'</b>';
+const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0')),p=x=>'<p>'+ins(x)+'</p>',maj=x=>x[0].toUpperCase()+x.slice(1);
 const st=L.charger();
+/** Rappelle une scène du test : la question posée, ce que la personne a répondu, et ce que ça indique. */
+function rappel(e,sens){const a=st.ans[e.id],s=M.getScene(e.id,a.pair);return '<div class="rappel"><p class="small">Dans le test, scène « '+ins(s.title)+' »</p><p>'+ins(s.text)+'</p><p class="court">Tu as répondu : « '+ins(e.label)+' »</p><p>'+sens+'</p></div>'}
 function chiffres(pl){
   const {F:f8,M:m4}=M.stats(),lg=(c,n,o)=>'<div class="chf"><div class="ligne"><span>'+F(c)+' '+n+'</span><span>'+o.y+' fois sur '+o.n+'</span></div><div class="jauge '+famille(c)+'"><i style="width:'+Math.round(100*o.y/o.n)+'%"></i></div></div>';
   const vus=pl.filter(f=>f8[f]&&f8[f].n),non=pl.filter(f=>!(f8[f]&&f8[f].n));
@@ -19,7 +22,7 @@ function sections(t){
   const bloc=(f,i,t1,corps)=>'<div class="place '+famille(f)+(i>3?' om':'')+'"><p class="k">'+(i+1)+' · '+R.positions[i].nom+'</p><h3>'+F(f)+' <small>'+R.fonctions[f].nom+'</small></h3>'+(t1?'<p class="court">'+ins(maj(t1))+'</p>':'')+corps+'</div>';
   const ev=joue&&r&&(t===r||t===M.typeOf(pile(r)[1],pile(r)[0]))?h.ev.filter(e=>e.kind==='ORD').sort((a,b)=>b.w-a.w):[],pour=ev.find(e=>e.tok===pl[0]),contre=ev.find(e=>e.tok===pl[1]);
   S.push(['hypothese','Mon hypothèse','<p>'+(v.origine==='test'?'Le test t’a proposé '+t+'.':v.origine==='v1'?'Tu as repris '+t+' de la version actuelle du site.':'Tu as choisi '+t+'.'+(r&&r!==t?' Le test, lui, proposait '+r+'.':''))+' C’est une lecture d’aujourd’hui, que tu peux changer.</p>'+
-   (pour?'<h3>Ce qui va dans ce sens</h3><p>'+ins(pour.label)+' <span class="small">('+ins(pour.src)+')</span></p>':'')+(contre?'<h3>Ce qui pourrait changer la lecture</h3><p>'+ins(contre.label)+' <span class="small">('+ins(contre.src)+')</span></p>':'')+
+   (pour?'<h3>Une réponse qui va dans ce sens</h3>'+rappel(pour,'C’est ce qui se rapproche le plus de '+F(pour.tok)+', ton héros dans '+t+'.'):'')+(contre?'<h3>Une réponse qui pourrait changer la lecture</h3>'+rappel(contre,'Ça ressemble plutôt à '+F(contre.tok)+', ton parent dans '+t+'.'):'')+
    (r&&r!==t?'<button class="sec" data-a="type" data-v="'+r+'">Prendre le résultat du test : '+r+'</button>':'')+(joue?'':'<a class="sec" href="'+B+'test/">Vérifier avec le test</a>')]);
   S.push(['lumiere','Mes quatre fonctions de lumière',pl.slice(0,4).map((f,i)=>bloc(f,i,R.fonctions[f].places[i].court,p(lum(f,i)))).join('')+'<a class="sec" href="'+LAB+'?type='+t+'">Voir ma pile au laboratoire</a>']);
   S.push(['enfance','Et quand j’étais enfant ?','<h3>'+ins(Q.enfance[pl[0]][0])+'</h3>'+p(Q.enfance_avant+' '+Q.enfance[pl[0]][1])+p(Q.enfance_apres)]);

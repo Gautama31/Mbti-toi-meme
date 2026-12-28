@@ -1,7 +1,7 @@
 // Dossier pour une IA : repris de la V1 (sections 0 à 11), complété avec tout le parcours V2 (8.4 à 8.6, 10.8).
-import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=c915fcc460';
-import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=c915fcc460';
-import {NOMS} from './noms.js?v=c915fcc460';
+import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=d15a659b75';
+import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=d15a659b75';
+import {NOMS} from './noms.js?v=d15a659b75';
 const PILES=Object.fromEntries(TYPES.map(t=>[t,pile(t)]));
 const DOSV={format:'3.0',referentiel:'1.1',questionnaire:'1.3',moteur:'1.1'};
 const ORIG={choisi:'choisi par la personne',test:'proposé par le test',v1:'repris de son résultat sur la V1 du site'};
