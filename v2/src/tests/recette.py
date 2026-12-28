@@ -57,7 +57,7 @@ with sync_playwright() as p:
     if CAP: g.screenshot(path=str(CAP/'dec0.png'),full_page=True)
     g.click('[data-c=prendre][data-v=INTP]'); ok('type choisi',ty()=='INTP' and 'INTP' in g.inner_text('[data-etat=portrait]'))
     if CAP: g.screenshot(path=str(CAP/'dec1.png'),full_page=True)
-    g.goto(U+DE+'portrait/'); ok('portrait du type choisi','L’INTP' in g.inner_text('#portrait') and g.locator('.pli').count()==10)
+    g.goto(U+DE+'portrait/'); ok('portrait du type choisi','L’INTP' in g.inner_text('#portrait') and g.locator('.pli').count()==11)
     def jouer(cible):
         pl=piles[cible]
         for _ in range(40):
@@ -163,6 +163,46 @@ with sync_playwright() as p:
     ok('16 conversations sans répétition',len(vus)==16); g.click('[data-a=portes]'); ok('score sms','13 trouvés du premier coup sur 16' in g.inner_text('#partie'))
     g.click('summary'); g.click('[data-a=lire][data-v=ISTP]'); ok('lecture',g.locator('.note').count()>=7); g.click('[data-a=portes]'); ok('hors score','sur 16 ·' in g.inner_text('#partie'))
     g.goto(U+'/v2/mon-voyage/'); ok('jeux au voyage','29 / 32' in g.inner_text('#mon-voyage') and '13 types' in g.inner_text('#mon-voyage'))
+    g.evaluate('localStorage.clear()')
+    # Dossier IA : parcours complet, puis chaque réponse enregistrée doit se retrouver dans le fichier téléchargé
+    import re as _re
+    ls=lambda k:json.loads(g.evaluate(f"localStorage.getItem('{k}')") or 'null')
+    def telecharger(nom):
+        g.goto(U+'/v2/mon-voyage/'); g.wait_for_selector('#dos-dl:not([disabled])')
+        with g.expect_download() as d: g.click('#dos-dl')
+        ok('nom du fichier',_re.fullmatch(r'mbti-toi-meme-dossier-\d{4}-\d\d-\d\d\.md',d.value.suggested_filename)); f=Path(d.value.path()).read_text('utf-8')
+        if CAP: (CAP/nom).write_text(f,'utf-8')
+        for m in('undefined','NaN','[object','null'): ok(f'{nom} sans {m}',m not in f)
+        for k in range(12): ok(f'{nom} section {k}',f'\n## {k}. ' in f)
+        return f
+    vide=telecharger('dossier_vide.md'); ok('dossier vide honnête','_Aucune scène jouée pour l’instant._' in vide and 'Type retenu aujourd’hui : aucun' in vide and vide.count('_Pas joué._')==3)
+    g.goto(U+DE); g.click('[data-c=prendre][data-v=INTP]')
+    typ=telecharger('dossier_type.md'); ok('dossier type seul','**INTP** (Architecte), choisi par la personne' in typ and 'Alternatives à examiner pour INTP' in typ and '### 1.7 Annexe' in typ)
+    g.goto(U+DE+'test/'); g.click('[data-a=sw]')
+    for k in range(16): g.click(f"[data-a=rsw][data-v={'ynd'[k%3]}]")
+    g.click('[data-a=jouer]'); g.click('[data-a=chip][data-v=dep]'); g.fill('#txt','Selon la fatigue | et le <lieu>'); g.click('[data-a=valid]'); g.click('[data-a=chip][data-v=none]'); g.click('[data-a=valid]'); g.click('[data-a=chip][data-v=free]'); g.fill('#txt','Mes mots à moi'); g.click('[data-a=valid]')
+    ok('INFJ dossier',jouer('INFJ')); g.goto(U+DE+'contre-validation/')
+    for k in range(6): g.click('.choixr[data-v=C]' if k%3 else '.chip[data-v=dep]')
+    g.goto(U+CT); g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=c]'); g.goto(U+'/v2/jouer/debutant/'); g.click('[data-a=neuf]'); g.click('.choixr[data-v=c]'); g.click('#suite'); g.click('.choixr[data-v=c]')
+    g.goto(U+'/v2/jouer/intermediaire/'); g.click('[data-a=neuf]'); fi=sol[norm(g.inner_text('blockquote'))]; g.click(f"[data-a=rep][data-v={fi[0]+('i' if fi[1]=='e' else 'e')}]"); g.click(f'[data-a=rep][data-v={fi}]')
+    g.goto(U+'/v2/jouer/confirme/'); g.click('[data-a=porte][data-v="1"]'); g.click('[data-a=tout]'); co=CO[norm(g.inner_text('.telh b'))]; g.click(f"[data-a=type][data-v={[t for t in('INFJ','INFP') if t!=co['type']][0]}]"); g.click(f"[data-a=type][data-v={co['type']}]")
+    g.goto(U+L+'?type=ESTP'); g.click('[data-a=mode][data-v=type]'); g.click('.grille [data-v=ISFP]'); g.goto(U+DE+'portrait/'); g.click('[data-c=ouvrir]'); g.click('[data-c=prendre][data-v=INFP]')
+    avant=g.evaluate('JSON.stringify(localStorage)'); f=telecharger('dossier_complet.md'); ok('le dossier ne modifie rien',g.evaluate('JSON.stringify(localStorage)')==avant); T9=ls('mtm-v2-test'); V9=ls('mtm-v2-voyage')
+    sc=g.evaluate("""async()=>{const m=await import('/v2/assets/moteur.js');const s=JSON.parse(localStorage.getItem('mtm-v2-test'));return {sw:m.SW.map(c=>c.t),sc:s.order.map(id=>{const a=s.ans[id],x=m.getScene(id,a.pair);return {t:x.title,q:x.text,o:x.ch.map((c,i)=>[a.sel.includes(i),c.t]),chip:a.chip,txt:a.text}}),cv:m.CVS.map(c=>c.title)}}""")
+    rep={'y':'C’est moi','n':'Pas moi','d':'Ça dépend'}
+    for i,t in enumerate(sc['sw']): ok(f'dossier échauffement {i}',f"« {t} » → {rep[T9['sw'][str(i)]]}" in f)
+    blocs=_re.split(r'\n#### ',f.split('### 8.2')[1].split('### 8.3')[0])[1:]; ok('toutes les scènes',len(blocs)==len(sc['sc'])>=15)
+    for b9,x9 in zip(blocs,sc['sc']):
+        ok('scène '+x9['t'],x9['t'] in b9 and x9['q'] in b9 and all(('- [x] ' if c else '- [ ] ') in [l for l in b9.split('\n') if l.endswith(t)][0] for c,t in x9['o']) and (not x9['txt'] or x9['txt'] in b9))
+    ok('contre-validation',all(t in f.split('### 8.3')[1].split('### 8.4')[0] for t in sc['cv']) and f.count('Réponse : « Ça dépend »')==3)
+    ok('conte dossier','Chapitres ouverts : Le voyageur aux huit outils ; Un soir, une auberge (2 sur 6)' in f and 'Il choisit (attendu : Il recueille)' in f)
+    ok('débutant dossier','Dernière partie, 2 réponse(s)' in f and 'Prise de décision (attendu : Prise d’information)' in f and 'Prise de décision (juste)' in f)
+    ok('intermédiaire dossier',f'fonction attendue : {fi} (trouvée ensuite)' in f); ok('sms dossier',co['title'] in f and f"type du personnage : {co['type']}" in f)
+    ok('laboratoire dossier','ISFP' in f.split('### 8.6')[1].split('## 9.')[0]); h9=f.split('### 10.8')[1].split('## 11.')[0]; ok('historique du type',all(x in h9 for x in('INTP, choisi par la personne','INFJ, proposé par le test','INFP, choisi par la personne')) and h9.index('INTP')<h9.rindex('INFP, choisi'))
+    ok('hypothèses distinctes','calculée par le moteur : INFJ' in f and 'retenue par la personne : INFP, choisi par la personne ; différente du moteur' in f)
+    ok('type caché avant la section 10',not _re.search(r'INFP, |INFP\*\*|retenu.{0,40}(INFP|INFJ|INTP)',f.split('\n## 9.')[0])); ok('jamais proposées','Jamais proposées dans ses scènes : ' in f)
+    g.click('#dossier summary'); g.wait_for_timeout(200); ok('lecture à l’écran',len(g.input_value('#dos-txt'))>20000)
+    if CAP: g.screenshot(path=str(CAP/'mv.png'),full_page=True)
     g.evaluate('localStorage.clear()')
     # Isolation : la clé V1 est lue sur demande et reste identique
     g.evaluate("v=>localStorage.setItem('mbti-toi-meme-v1',v)",V1); g.goto(U+L); ok('V1 proposée, pas imposée',T()=='ENFP'); g.click('[data-a=v1]'); g.goto(U+L); ok('résultat V1 repris',T()=='INFJ')

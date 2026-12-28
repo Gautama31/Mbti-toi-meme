@@ -17,7 +17,7 @@ o += bloc('function perm(', 'const KEY')
 o += bloc('const famOf', 'const FAMN') + bloc('const typeOf', 'const PRET')
 o += bloc('function prePairs', 'function getScene') + bloc('function getScene', '/* ---------- vues')
 o += bloc('const FTXT', 'const STEPN') + bloc('function stats()', 'const MNAME')
-o += bloc('const GRIP={', 'window.__ce') + bloc('function ceNext', 'function axMd')
+o += bloc('const GRIP={', 'window.__ce') + bloc('function ceNext', 'function ceCard')
 o += bloc('const CVF=', 'function cvBtn') + bloc('function cvType', 'function cvCard')
 txt = '\n'.join(o)
 Path(__file__).resolve().parents[1].joinpath('js/moteur.js').write_text(f'''// FICHIER GÉNÉRÉ par outils/extraire_moteur.py : moteur de typage de la V1, recopié sans modification.
@@ -28,5 +28,5 @@ let st={{}};
 export const neuf=()=>({{sw:{{}},si:0,ans:{{}},order:[],cur:null,edit:false,fin:null,draft:null,pre:null,auto:true,cv:null,v:'intro'}});
 export const poser=x=>{{st=x}};
 {txt}
-export {{SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,perm,compute,next,label,missing,getScene,prePairs,pairHas,gripKs,typeOf,stats,cvInit,cvInfo,cvScore,ceState}};
+export {{SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,perm,compute,next,label,missing,getScene,prePairs,pairHas,gripKs,typeOf,stats,cvInit,cvInfo,cvScore,ceState,FAMS,ORIENT,ORDS,WIN,MAXQ,axMd,flipJP,fmt}};
 ''', 'utf-8')

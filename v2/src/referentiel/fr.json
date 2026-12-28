@@ -967,12 +967,12 @@
   "debutant": {
    "choix": {
     "r": [
-     "Il recueille",
-     "Perception : une information arrive, rien n’est décidé"
+     "Prise d’information",
+     "Perception : on remarque, on se souvient, on imagine. Rien n’est décidé."
     ],
     "c": [
-     "Il choisit",
-     "Jugement : il s’appuie sur quelque chose pour trancher"
+     "Prise de décision",
+     "Jugement : on tranche, on choisit quoi faire."
     ],
     "S": [
      "S · Sensation",
@@ -991,20 +991,20 @@
      "Des critères : la cohérence, les causes et les effets"
     ],
     "e": [
-     "Vers la route",
-     "Extravertie (e) : ce qui se présente, ce qui se vérifie dehors"
+     "Extravertie (e)",
+     "Tournée vers l’extérieur : ce qui se présente, ce qui se vérifie dehors"
     ],
     "i": [
-     "Vers la maison",
-     "Introvertie (i) : ses repères, ses impressions, ses critères"
+     "Introvertie (i)",
+     "Tournée vers l’intérieur : ses repères, ses impressions, ses critères"
     ]
    },
    "manches": [
     {
      "id": "gestes",
-     "nom": "Recueillir ou choisir",
-     "contexte": "Un voyageur entre dans une auberge. Sans y penser, il fait deux gestes : il recueille ce qui se présente, puis il choisit.",
-     "question": "Que fait-il ici ?",
+     "nom": "Information ou décision",
+     "contexte": "Notre esprit fait deux choses : il prend des informations, puis il prend des décisions. Jung parle de perception et de jugement.",
+     "question": "Que se passe-t-il dans cette pensée ?",
      "items": [
       {
        "t": "La lumière est douce près de la fenêtre.",
@@ -1066,9 +1066,9 @@
     },
     {
      "id": "lanternes",
-     "nom": "Les deux lanternes",
-     "contexte": "On est dans la perception : le voyageur recueille. Pour ça, il a deux lanternes, qui n’éclairent pas la même chose.",
-     "question": "Quelle lanterne utilise-t-il ?",
+     "nom": "Sensation ou iNtuition",
+     "contexte": "On est dans la perception, la prise d’information. Il y a deux façons de percevoir.",
+     "question": "Sensation ou iNtuition ?",
      "items": [
       {
        "t": "Le plancher grince près du comptoir, et la nappe a une tache de vin.",
@@ -1132,10 +1132,9 @@
     },
     {
      "id": "balances",
-     "nom": "Les deux balances",
-     "contexte": "On est dans le jugement : le voyageur choisit. Pour ça, il a deux balances, qui ne pèsent pas la même chose.",
-     "note": "Le Feeling, ce n’est pas « avoir des émotions ». Le Thinking, ce n’est pas « ne pas en avoir ».",
-     "question": "Quelle balance utilise-t-il ?",
+     "nom": "Feeling ou Thinking",
+     "contexte": "On est dans le jugement, la prise de décision. Il y a deux façons de décider.",
+     "question": "Feeling ou Thinking ?",
      "items": [
       {
        "t": "Je laisse la place près du feu à l’aubergiste épuisé : c’est juste.",
@@ -1195,14 +1194,14 @@
        "x": "Une promesse compte plus que son programme : Feeling.",
        "nouveau": true
       }
-     ]
+     ],
+     "note": "Le Feeling, ce n’est pas « avoir des émotions ». Le Thinking, ce n’est pas « ne pas en avoir »."
     },
     {
      "id": "attitudes",
-     "nom": "La route ou la maison",
-     "contexte": "Chaque outil peut se tourner vers la route, au dehors, ou vers la maison intérieure.",
-     "note": "Rien à voir avec le fait d’être timide ou sociable.",
-     "question": "Vers où cet outil se tourne-t-il ?",
+     "nom": "Extravertie ou introvertie",
+     "contexte": "Une même fonction peut se tourner vers l’extérieur (e) ou vers l’intérieur (i).",
+     "question": "Extravertie ou introvertie ?",
      "items": [
       {
        "t": "Ce feu lui rappelle les veillées chez sa grand-mère.",
@@ -1266,16 +1265,17 @@
        "nouveau": true,
        "outil": "T"
       }
-     ]
+     ],
+     "note": "Rien à voir avec le fait d’être timide ou sociable."
     },
     {
      "id": "huit",
-     "nom": "Quatre outils, huit fonctions",
-     "contexte": "Quatre outils, chacun tourné vers la route ou vers la maison : ça fait huit fonctions. En voici deux, décrites côte à côte.",
+     "nom": "Les huit fonctions",
+     "contexte": "Quatre fonctions, deux attitudes : ça fait huit fonctions. En voici deux, décrites côte à côte.",
      "items": [
       {
        "outil": "S",
-       "q": "Laquelle est Se, tournée vers la route ?",
+       "q": "Laquelle est Se, extravertie ?",
        "o": [
         "Si",
         "Se"
@@ -1284,7 +1284,7 @@
       },
       {
        "outil": "N",
-       "q": "Laquelle est Ni, tournée vers la maison ?",
+       "q": "Laquelle est Ni, introvertie ?",
        "o": [
         "Ne",
         "Ni"
@@ -1293,7 +1293,7 @@
       },
       {
        "outil": "F",
-       "q": "Laquelle est Fe, tournée vers la route ?",
+       "q": "Laquelle est Fe, extravertie ?",
        "o": [
         "Fe",
         "Fi"
@@ -1302,7 +1302,7 @@
       },
       {
        "outil": "T",
-       "q": "Laquelle est Ti, tournée vers la maison ?",
+       "q": "Laquelle est Ti, introvertie ?",
        "o": [
         "Ti",
         "Te"
@@ -1311,7 +1311,7 @@
       },
       {
        "outil": "N",
-       "q": "Et dans le conte : laquelle est Ne, tournée vers la route ?",
+       "q": "Dans le conte, laquelle est Ne, extravertie ?",
        "o": [
         "Ne",
         "Ni"
@@ -1325,7 +1325,7 @@
       },
       {
        "outil": "F",
-       "q": "Et dans le conte : laquelle est Fi, tournée vers la maison ?",
+       "q": "Dans le conte, laquelle est Fi, introvertie ?",
        "o": [
         "Fe",
         "Fi"
@@ -2730,6 +2730,46 @@
    "Fi": "Au fond de lui brillait une petite boussole. Elle n’indiquait pas le nord, mais ce qui était juste pour lui. Il ne la montrait à personne, et ne la trahissait jamais.",
    "Te": "Pour franchir la rivière, le voyageur mesurait, organisait, répartissait les tâches. Ce qui comptait : que le pont tienne, et qu’on passe avant la nuit.",
    "Ti": "Le voyageur démontait le vieux moulin pièce par pièce, jusqu’à comprendre pourquoi il tournait. Une explication qui ne tenait pas le laissait sans repos."
-  }
+  },
+  "choix": {
+   "r": [
+    "Il recueille",
+    "Prise d’information (perception) : il remarque, il se souvient, il imagine"
+   ],
+   "c": [
+    "Il choisit",
+    "Prise de décision (jugement) : il tranche, il sait quoi faire"
+   ],
+   "S": [
+    "S · Sensation",
+    "Ce qui est là : les faits, les détails, ce qu’on touche"
+   ],
+   "N": [
+    "N · iNtuition",
+    "Ce qu’on ne voit pas encore : les liens, le sens, ce qui pourrait être"
+   ],
+   "F": [
+    "F · Feeling",
+    "Ce qui compte : les valeurs, ce que ça fait aux gens"
+   ],
+   "T": [
+    "T · Thinking",
+    "Des critères : la cohérence, les causes et les effets"
+   ],
+   "e": [
+    "Vers la route",
+    "Extravertie (e) : ce qui se présente, ce qui se vérifie dehors"
+   ],
+   "i": [
+    "Vers la maison",
+    "Introvertie (i) : ses repères, ses impressions, ses critères"
+   ]
+  },
+  "questions_huit": [
+   "Laquelle est Se, tournée vers la route ?",
+   "Laquelle est Ni, tournée vers la maison ?",
+   "Laquelle est Fe, tournée vers la route ?",
+   "Laquelle est Ti, tournée vers la maison ?"
+  ]
  }
 }

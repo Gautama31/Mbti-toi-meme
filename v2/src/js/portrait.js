@@ -32,6 +32,7 @@ function sections(t){
   const c=st.cv&&st.cv.t===t&&st.cv.i>=M.CVS.length?M.cvScore(st.cv):null;
   S.push(['contre','La contre-validation','<p>'+(c?{ok:'Faite : '+t+' est conforté.',tension:'Faite : il y a une tension avec '+alt+'.',open:'Faite : pas de signal net.'}[c.verdict]:'Six questions pour mettre '+t+' à l’épreuve, par la fonction qui te coûte le plus.')+'</p><a class="sec" href="'+B+'contre-validation/">'+(c?'Voir le détail':'Contre-valider '+t)+'</a>']);
   S.push(['partagent','Ils partagent mon type','<p>Des célébrités et des personnages typés par les internautes, à prendre avec curiosité et recul. Ces sites n’utilisent pas toujours le même modèle qu’ici.</p><a class="sec" target="_blank" rel="noopener" href="https://www.personality-database.com/profile?personality='+Q.liens.pdb[t]+'">Voir sur Personality Database ↗</a><a class="sec" target="_blank" rel="noopener" href="https://www.16personalities.com/fr/la-personnalite-'+t.toLowerCase()+'">Voir sur 16Personalities ↗</a>']);
+  S.push(['ia','En parler avec une IA','<p>Télécharge ton dossier complet et donne-le à l’IA de ton choix : elle pourra confirmer, nuancer ou te challenger.</p><a class="sec" href="'+el.dataset.voyage+'#dossier">Récupérer mon dossier</a>']);
   return S;
 }
 function vue(ouvert){

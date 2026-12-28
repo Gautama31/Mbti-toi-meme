@@ -1,6 +1,6 @@
 // Présent sur toutes les pages : pastilles de langue, bouton de reprise, Mon voyage.
-import {lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js?v=b022883b39';
-import {monterChoix} from './choix-type.js?v=b022883b39';
+import {lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js?v=c915fcc460';
+import {monterChoix} from './choix-type.js?v=c915fcc460';
 const $=s=>document.querySelector(s);
 const note=$('#note-langue');let t;
 document.querySelectorAll('.lch[data-l]').forEach(b=>b.addEventListener('click',()=>{
@@ -34,4 +34,5 @@ if(mv){
     if(!b.dataset.sur){b.dataset.sur=1;b.textContent='Toucher encore pour tout effacer (V2 seulement)';return}
     effacer();location.reload()});
   monter();vue();
+  const dos=$('#dossier');if(dos){$('#mv-type').after(dos);if(location.hash==='#dossier')dos.scrollIntoView()}
 }

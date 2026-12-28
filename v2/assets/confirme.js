@@ -1,8 +1,8 @@
 // Niveau confirmé : « Devine le type », les conversations SMS de la V1.
 // En plus : tout afficher, pause, vitesse, indices gradués, élisions.
-import {TYPES,pile,famille} from './regles.js?v=b022883b39';
-import {etiquette,nom} from './types-ui.js?v=b022883b39';
-import {lireJeu,ecrireJeu} from './voyage.js?v=b022883b39';
+import {TYPES,pile,famille} from './regles.js?v=c915fcc460';
+import {etiquette,nom} from './types-ui.js?v=c915fcc460';
+import {lireJeu,ecrireJeu,jour} from './voyage.js?v=c915fcc460';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie'),CV=D.conversations,B=D.liens;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const ins=x=>esc(x).replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
@@ -10,7 +10,7 @@ const de=n=>(/^[AEIOUYÉÈÊÎÔÂH]/i.test(n)&&!/^Y[aeiou]/i.test(n)?'d’':'de
 const F=f=>'<b class="'+famille(f)+'">'+f+'</b>';
 const PORTES=[['tous','Au hasard','Les 16 types, aucun indice',()=>true],['NF','NF','Les idéalistes',t=>t[1]==='N'&&t[2]==='F'],['NT','NT','Les rationnels',t=>t[1]==='N'&&t[2]==='T'],['SJ','SJ','Les gardiens',t=>t[1]==='S'&&t[3]==='J'],['SP','SP','Les artisans',t=>t[1]==='S'&&t[3]==='P'],['I','Introvertis','8 types',t=>t[0]==='I'],['E','Extravertis','8 types',t=>t[0]==='E']];
 let J=lireJeu('confirme');if(!J||!Array.isArray(J.vus))J={vus:[],ok:0,n:0,trouves:[],vitesse:1};
-J.trouves=Array.isArray(J.trouves)?J.trouves:[];
+J.trouves=Array.isArray(J.trouves)?J.trouves:[];J.histo=Array.isArray(J.histo)?J.histo:[];
 const save=()=>ecrireJeu('confirme',J),VIT=[['Lent',1.7],['Normal',1],['Rapide',.45]];
 let S=null,mt=null;const doux=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 function tirer(p){
@@ -34,7 +34,7 @@ function indice(g){
   const c=S.c,a=pile(g).slice(0,4),b=pile(c.type).slice(0,4),com=a.filter(f=>b.includes(f)),n=S.essais.length,nom=esc(c.name);
   let h='<b>'+(com.length===4?'Tout près !':com.length>=2||a[0]===b[0]?'Tu chauffes.':'Pas cette fois.')+'</b><p>'+(com.length===4?'Les quatre fonctions '+de(nom)+' sont bien celles d’un '+g+', mais dans un autre ordre.':com.length?g+' partage '+com.length+(com.length>1?' fonctions':' fonction')+' sur quatre avec '+nom+'.':'Aucune des quatre fonctions d’un '+g+' n’est chez '+nom+'.')+'</p>';
   if(n>=2&&com.length&&com.length<4)h+='<p>En commun : '+com.map(F).join(' et ')+'.</p>';
-  if(n>=2&&com.length===4||n>=3)h+='<p>Son héros est une fonction de '+(famille(b[0])==='p'?'perception':'jugement')+', '+(b[0][1]==='e'?'tournée vers la route':'tournée vers la maison')+'.</p>';
+  if(n>=2&&com.length===4||n>=3)h+='<p>Son héros est une fonction de '+(famille(b[0])==='p'?'perception':'jugement')+' '+(b[0][1]==='e'?'extravertie':'introvertie')+'.</p>';
   return h+(n===1?'<p class="small">Relis ses messages : ce qui revient le plus trahit souvent son héros.</p>':'');
 }
 function vChat(){
@@ -67,7 +67,7 @@ el.addEventListener('click',e=>{const b=e.target.closest('button[data-a]');if(!b
   else if(a==='pause'){S.pause=!S.pause;rendre()}
   else if(a==='vitesse'){J.vitesse=(J.vitesse+1)%3;save();rendre()}
   else if(a==='tout'){S.i=S.c.msgs.length;rendre()}
-  else if(a==='type'){noter(v===S.c.type);S.essais.push(v);if(v===S.c.type){S.su=true;if(S.essais.length===1&&!J.trouves.includes(v))J.trouves.push(v)}save();rendre();aller(S.su?'resultat':'deviner')}
+  else if(a==='type'){noter(v===S.c.type);S.essais.push(v);if(!S.lecture){if(!S.h){S.h={id:S.c.id,le:jour(),porte:S.p[1],essais:[]};J.histo=J.histo.concat(S.h).slice(-200)}S.h.essais.push(v)}if(v===S.c.type){S.su=true;if(S.essais.length===1&&!J.trouves.includes(v))J.trouves.push(v)}save();rendre();aller(S.su?'resultat':'deviner')}
   else if(a==='voir'){S.su=true;save();rendre();aller('resultat')}
   else if(a==='relire')scrollTo({top:0,behavior:doux()});
   else if(a==='encore'){tirer(S.p);rendre();scrollTo(0,0)}

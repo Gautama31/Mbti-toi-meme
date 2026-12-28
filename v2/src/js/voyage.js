@@ -1,11 +1,13 @@
 // État du voyage V2. Clé propre à la V2 : la V1 n'est jamais modifiée.
 import {estType} from './regles.js';
 const CLE='mtm-v2-voyage';
-const vide=()=>({v:1,type:null,origine:null,test:null,vus:[],labo:null});
+const vide=()=>({v:1,type:null,origine:null,test:null,vus:[],labo:null,histoire:[]});
+/** Date du jour, AAAA-MM-JJ, à l’heure de la personne. */
+export const jour=()=>new Date().toLocaleDateString('sv');
 const ORIGINES=['choisi','test','v1'];
 export function lire(){
   try{const o=JSON.parse(localStorage.getItem(CLE)||'null');
-    if(o&&o.v===1)return {v:1,type:estType(o.type)?o.type:null,origine:ORIGINES.includes(o.origine)?o.origine:estType(o.type)?'choisi':null,test:estType(o.test)?o.test:null,vus:(Array.isArray(o.vus)?o.vus:[]).filter(estType),labo:estType(o.labo)?o.labo:null}}catch(e){}
+    if(o&&o.v===1)return {v:1,type:estType(o.type)?o.type:null,origine:ORIGINES.includes(o.origine)?o.origine:estType(o.type)?'choisi':null,test:estType(o.test)?o.test:null,vus:(Array.isArray(o.vus)?o.vus:[]).filter(estType),labo:estType(o.labo)?o.labo:null,histoire:Array.isArray(o.histoire)?o.histoire:[]}}catch(e){}
   return vide();
 }
 export function ecrire(maj){const o=Object.assign(lire(),maj);try{localStorage.setItem(CLE,JSON.stringify(o))}catch(e){}return o}
@@ -15,7 +17,7 @@ export const lireJeu=n=>{const j=jeux()[n];return j&&typeof j==='object'?j:null}
 export function ecrireJeu(n,v){try{localStorage.setItem(JEUX,JSON.stringify(Object.assign(jeux(),{[n]:v})))}catch(e){}}
 export function effacer(){try{localStorage.removeItem(CLE);localStorage.removeItem(JEUX);localStorage.removeItem(TEST);localStorage.removeItem(CONTE)}catch(e){}}
 /** Le type retenu. origine : 'choisi' par la personne, proposé par le 'test', ou repris de la 'v1'. */
-export const retenir=(t,origine)=>ecrire({type:estType(t)?t:null,origine:estType(t)?origine:null});
+export function retenir(t,origine){const s=lire(),n=estType(t)?t:null;return ecrire({type:n,origine:n?origine:null,histoire:s.type===n&&s.origine===(n?origine:null)?s.histoire:s.histoire.concat({t:n,o:n?origine:null,le:jour()}).slice(-40)})}
 const TEST='mtm-v2-test',CONTE='mtm-v2-conte';
 export const lireConte=()=>{try{const o=JSON.parse(localStorage.getItem(CONTE)||'null');return o&&Array.isArray(o.lus)&&o.rep?o:{lus:[],rep:{}}}catch(e){return {lus:[],rep:{}}}};
 export function ecrireConte(x){try{localStorage.setItem(CONTE,JSON.stringify(x))}catch(e){}}

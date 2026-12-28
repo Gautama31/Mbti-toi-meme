@@ -1,5 +1,5 @@
 // Jeu débutant : les questions du conte à la suite, avec le contexte et les deux choix expliqués à chaque fois.
-import {lireJeu,ecrireJeu} from './voyage.js';
+import {lireJeu,ecrireJeu,jour} from './voyage.js';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie');
 const Q=D.manches.flatMap((m,k)=>m.items.map((x,j)=>({...x,m,k,j,id:m.id+j})));
 const ins=x=>x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
@@ -8,7 +8,7 @@ const def=(q,k)=>q.d?q.d[k]:D.definitions[k];
 let P=lireJeu('debutant');
 const ids=new Set(Q.map(q=>q.id));
 if(!P||!P.rep||!Array.isArray(P.file)||!P.file.length||!P.file.every(i=>ids.has(i))||!(P.i>=0&&P.i<=P.file.length)||P.sur!==Q.length)P=null;
-const neuf=(file)=>({file:file||Q.map(q=>q.id),i:0,rep:{},sur:Q.length,meilleur:P&&P.meilleur||0,fini:!!(P&&P.fini)});
+const neuf=(file)=>({file:file||Q.map(q=>q.id),i:0,rep:{},sur:Q.length,meilleur:P&&P.meilleur||0,fini:!!(P&&P.fini),parties:P&&P.parties||[]});
 let accueil=!P||P.i>=P.file.length&&P.fini;
 if(!P)P=neuf();
 const save=()=>ecrireJeu('debutant',P);
@@ -17,15 +17,15 @@ const complet=()=>P.file.length===Q.length;
 const bons=()=>P.file.filter(i=>{const q=Q.find(x=>x.id===i);return P.rep[i]===q.a}).length;
 
 function vueAccueil(){
-  return '<div class="card"><h2>Ce que tu vas apprendre</h2><ol class="plan">'+D.manches.map(m=>'<li><b>'+m.nom+'</b></li>').join('')+'</ol>'+
-  '<p>'+D.manches.length+' parties de '+D.manches[0].items.length+' questions. Tu peux t’arrêter quand tu veux, la partie t’attendra. À chaque question, deux choix, toujours expliqués. Une erreur n’enlève rien : elle montre la différence.</p>'+(P.meilleur?'<p class="small">Ton meilleur score : '+P.meilleur+' sur '+Q.length+' du premier coup.</p>':'')+'<button class="cta" data-a="neuf">'+(P.meilleur?'Rejouer':'Commencer')+'</button></div>';
+  return '<div class="card"><h2>Deux gestes, tout le temps</h2><div class="famh p"><b>Prise d’information</b><span>La perception : ce qu’on remarque, ce dont on se souvient, ce qu’on imagine.</span></div><div class="famh j"><b>Prise de décision</b><span>Le jugement : ce qu’on pèse, ce qu’on tranche.</span></div><p>Les phrases du jeu sont celles d’un voyageur. Son histoire est dans le conte, et tout s’y éclaire.</p><a class="sec" href="'+D.liens.conte+'">Lire d’abord le conte</a></div><div class="card"><h2>Ce que tu vas reconnaître</h2><ol class="plan">'+D.manches.map(m=>'<li><b>'+m.nom+'</b></li>').join('')+'</ol>'+
+  '<p>30 questions, toujours expliquées. Tu peux t’arrêter quand tu veux, la partie t’attendra.</p>'+(P.meilleur?'<p class="small">Ton meilleur score : '+P.meilleur+' sur '+Q.length+' du premier coup.</p>':'')+'<button class="cta" data-a="neuf">'+(P.meilleur?'Rejouer':'Commencer')+'</button></div>';
 }
 function vueQuestion(){
   const q=cur(),m=q.m,r=P.rep[q.id],juste=r===q.a,huit=!q.t;
   const nomO=q.outil?D.choix[q.outil][0]:'';
   return '<div class="avance"><div class="ligne"><b>'+m.nom+'</b><span>'+(P.i+1)+' / '+P.file.length+'</span></div><div class="jauge"><i style="width:'+(P.i+(r?1:0))/P.file.length*100+'%"></i></div></div>'+
-  '<div class="contexte"><p>'+ins(m.contexte)+'</p>'+(q.outil?'<p>Ici, l’outil est déjà connu : <b class="'+fam(q.outil)+'">'+nomO+'</b>.</p>':'')+(m.note?'<p class="small">'+ins(m.note)+'</p>':'')+'</div>'+
-  (huit?'':'<blockquote>'+ins('« '+q.t+' »')+'</blockquote>')+'<h2 id="q" tabindex="-1">'+ins(q.q||m.question)+'</h2>'+
+  '<div class="contexte"><p>'+ins(m.contexte)+'</p>'+(q.outil?'<p>Ici, la fonction est déjà connue : <b class="'+fam(q.outil)+'">'+nomO+'</b>.</p>':'')+(m.note?'<p class="small">'+ins(m.note)+'</p>':'')+'</div>'+
+  (r?'':'<a class="lien" href="'+D.liens.conte+{gestes:'familles',lanternes:'quatre-fonctions',balances:'quatre-fonctions',attitudes:'attitudes',huit:'huit-fonctions'}[m.id]+'/">Un doute ? Voir cette étape dans le conte</a>')+(huit?'':'<blockquote>'+ins('« '+q.t+' »')+'</blockquote>')+'<h2 id="q" tabindex="-1">'+ins(q.q||m.question)+'</h2>'+
   '<div class="rep">'+q.o.map((k,n)=>{const c=huit?['Description '+(n+1),def(q,k)]:D.choix[k];
     const et=r?(k===q.a?' juste':k===r?' faux':' reste'):'';
     return '<button class="choixr '+(huit?fam(q.outil):fam(k))+et+'" data-a="rep" data-v="'+k+'"'+(r?' disabled':'')+'><b>'+c[0]+(r&&huit?' : '+k:'')+(r&&k===q.a?' <span class="ok">Bonne réponse</span>':r&&k===r?' <span class="ko">Ton choix</span>':'')+'</b><span>'+ins(c[1])+'</span></button>'}).join('')+'</div>'+
@@ -42,8 +42,8 @@ function vueFin(){
 }
 function rendre(f){el.innerHTML=accueil?vueAccueil():P.i>=P.file.length?vueFin():vueQuestion();const n=f&&document.getElementById(f);if(n)n.focus({preventScroll:f!=='suite'})}
 el.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
-  if(a==='rep'){const q=cur();if(P.rep[q.id])return;P.rep[q.id]=b.dataset.v;save();rendre('suite');document.getElementById('suite').scrollIntoView({block:'nearest'});return}
-  if(a==='suite'){P.i++;if(P.i>=P.file.length&&complet()){P.fini=true;P.meilleur=Math.max(P.meilleur,bons())}}
+  if(a==='rep'){const q=cur();if(P.rep[q.id])return;P.rep[q.id]=b.dataset.v;P.le=jour();save();rendre('suite');document.getElementById('suite').scrollIntoView({block:'nearest'});return}
+  if(a==='suite'){P.i++;if(P.i>=P.file.length&&complet()){P.fini=true;(P.parties=P.parties||[]).push({le:jour(),ok:bons(),sur:Q.length});P.parties=P.parties.slice(-20);P.meilleur=Math.max(P.meilleur,bons())}}
   if(a==='neuf'){accueil=false;P=neuf()}
   if(a==='erreurs')P=neuf(P.file.filter(i=>P.rep[i]!==Q.find(q=>q.id===i).a));
   save();rendre('q');el.scrollIntoView({block:'start'});

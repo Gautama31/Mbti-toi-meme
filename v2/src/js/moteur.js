@@ -384,6 +384,8 @@ function ceNext(h){
  if(blank('x1')&&!st.ans.x3)return ['x3',wx]; if(blank('x2')&&!st.ans.x4)return ['x4',wx];
  return null;
 }
+function axMd(id,an,h){const sc=ceScene(id);if(!sc||!an.sel.length)return 'contre-épreuve par axes, sans réponse exploitable';const fam=AXSC[id].f,f=fam==='P'?(famCls(h.hi)==='p'?h.hi:h.lo):(famCls(h.hi)==='p'?h.lo:h.hi),mine=axOf(f),picked=an.sel.map(i=>sc.ch[i].k.slice(2));const ok=picked.length===1&&picked[0]===mine;
+ return 'indice qualitatif de contre-épreuve par axes, hors score principal : axe attendu pour l\u2019hypothèse '+mine+', axe choisi '+picked.join(' + ')+(picked.length>1?' (réponse double, pas d\u2019effet)':ok?' → conforme, pas d\u2019effet':' → non conforme : le moteur rejoue 2 scènes de la famille '+(fam==='P'?'perception (S/N, puis attitude)':'décision (F/T, puis attitude)')+' avant de conclure')+'. Les axes ne départagent pas l\u2019ordre primaire/secondaire (deux types aux fonctions de cœur inversées partagent les mêmes axes)'}
 const CVF={A:'Le rapport de toujours',B:'La trajectoire avec l’âge',C:'Le stress'};
 const CVS=[
  {id:'a3',f:'A',title:'Ce que tu laisses de côté',text:'Quand ton attention est prise ailleurs, ce que tu négliges le plus facilement…',o:{
@@ -448,4 +450,4 @@ function cvInit(t){const c=st.cv;if(c&&c.v===CVV&&c.t!==t&&T[c.t]&&P[c.t][0]===P
  if(!c||c.t!==t||c.v!==CVV)st.cv={t,v:CVV,a:{},i:0};return st.cv}
 function cvInfo(t){const alt=typeOf(P[t][1],P[t][0]);return {t,alt,ic:P[t][3],ia:P[alt][3]}}
 function cvScore(c){let C=0,A=0;const F={A:[0,0],B:[0,0],C:[0,0]};CVS.forEach(s=>{const v=c.a[s.id];if(v==='C'){C++;F[s.f][0]++}else if(v==='A'){A++;F[s.f][1]++}});return {C,A,F,verdict:C>=3&&C-A>=2?'ok':A>=3&&A-C>=2?'tension':'open'}}
-export {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,perm,compute,next,label,missing,getScene,prePairs,pairHas,gripKs,typeOf,stats,cvInit,cvInfo,cvScore,ceState};
+export {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,perm,compute,next,label,missing,getScene,prePairs,pairHas,gripKs,typeOf,stats,cvInit,cvInfo,cvScore,ceState,FAMS,ORIENT,ORDS,WIN,MAXQ,axMd,flipJP,fmt};

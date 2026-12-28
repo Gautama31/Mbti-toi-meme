@@ -34,4 +34,5 @@ if(mv){
     if(!b.dataset.sur){b.dataset.sur=1;b.textContent='Toucher encore pour tout effacer (V2 seulement)';return}
     effacer();location.reload()});
   monter();vue();
+  const dos=$('#dossier');if(dos){$('#mv-type').after(dos);if(location.hash==='#dossier')dos.scrollIntoView()}
 }

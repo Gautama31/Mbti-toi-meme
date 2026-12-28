@@ -89,12 +89,12 @@ page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tet
 page('voyage/','Le voyage · MBTI Toi-même V2','Un parcours conseillé en cinq étapes.', tete('inn',
  '<h1>Le voyage en cinq étapes</h1><p class="lead">Un chemin conseillé, jamais obligatoire. Tu peux sauter une étape, revenir en arrière ou t’arrêter où tu veux.</p>')+'<ol class="etapes">'+
  ''.join(f'<li><h2><span>{i}.</span> {t}</h2><p>{d}</p>{liste(l)}</li>' for i,(t,d,l) in enumerate([
-  ('Les fondations','Recueillir et décider, puis se tourner vers la route ou vers la maison.',[i_conte,i_deb]),
+  ('Les fondations','La perception et le jugement, puis l’extraversion et l’introversion.',[i_conte,i_deb]),
   ('Les huit outils','Reconnaître chaque fonction dans la vie de tous les jours.',[i_fct,i_scenes]),
   ('La dynamique','Voir ce que la place change : héros, parent, enfant, inférieure.',[i_labo]),
   ('Les seize types','Construire les piles, puis comparer les types voisins.',[i_types,i_sms]),
   ('L’évolution','L’équilibre, l’excès, le stress et l’ombre.',[('Voir un type réagir','Au naturel, en excès, sous stress, et dans son ombre.',LABO)])],1))+'</ol>')
-NIV = [('Débutant','Les outils du voyageur','30 questions dans l’ambiance du conte. Deux choix à chaque fois, toujours expliqués.','jouer/debutant/'),
+NIV = [('Débutant','Les outils du voyageur','30 questions pour poser les bases : prise d’information ou de décision, puis les fonctions une à une.','jouer/debutant/'),
  ('Intermédiaire','Reconnais la fonction','32 petites scènes de tous les jours. À toi de trouver laquelle des 8 fonctions est à l’œuvre.','jouer/intermediaire/'),
  ('Confirmé','Devine le type','Des conversations SMS drôles et caricaturales. À toi de démasquer le type du personnage.','jouer/confirme/'),
  ('Expert','Les échanges nuancés','Des personnages plus mûrs, des indices ambigus, et parfois plusieurs réponses défendables.',None)]
@@ -115,7 +115,8 @@ DEC = 'se-decouvrir/'
 page(DEC,'Se découvrir · MBTI Toi-même V2','Choisis ton type ou trouve-le avec le test.',tete('eight','<h1>Se découvrir</h1><p class="lead">Une hypothèse à explorer, pas une case. Tu choisis, tu testes, tu changes d’avis : c’est toi qui tranches.</p>')+
  '<div id="mon-type"></div><ul class="liste">'+carte('Trouver mon type','Un échauffement, puis le labyrinthe.',DEC+'test/','test')+carte('Mon portrait','Ton type en détail, section par section.',DEC+'portrait/','portrait')+carte('La contre-validation','Six questions pour mettre ton type à l’épreuve.',DEC+'contre-validation/','contre')+'</ul>','se-decouvrir')
 univers('se-developper','dawn','Des pistes de réflexion, jamais des consignes.',[('Quand la lumière en fait trop, le stress, l’ombre','Observe-les type par type au laboratoire.',LABO),('Mes ressources naturelles','Ce qui te vient sans effort.',None),('Apprivoiser les fonctions qui coûtent','Des pistes pour avancer à ton rythme.',None)])
-page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jouer/" data-conte="{B}{CONTE}"></div>','mon-voyage')
+DOSSIER = '''<section class="card" id="dossier"><h2>Mon dossier pour une IA</h2><p>Un seul fichier avec tout ton parcours : tes réponses au test, ton type, ta contre-validation, tes jeux, et la méthode du site. Donne-le à Claude, ChatGPT ou une autre IA pour en discuter vraiment.</p><p class="small" id="dos-etat"></p><div class="actions"><button class="cta" id="dos-dl" disabled>Télécharger mon dossier</button><button class="sec" id="dos-cp" disabled>Copier le texte</button></div><p class="small" id="dos-msg" role="status"></p><details class="indices"><summary>Lire ce qu’il contient</summary><textarea id="dos-txt" readonly aria-label="Contenu du dossier"></textarea></details><p class="small">Le fichier est créé sur ton appareil. Rien n’est envoyé : c’est toi qui choisis à qui le donner. Il contient aussi ce que tu as écrit avec tes mots.</p></section>'''
+page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jouer/" data-conte="{B}{CONTE}"></div>'+DOSSIER,'mon-voyage',(),['dossier-page.js'])
 fam = lambda f: 'p' if f[0] in 'SN' else 'j'
 def fiche(f):
     x = R['fonctions'][f]
@@ -126,7 +127,7 @@ js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',',':')).replace('
 page(LABO,'Le laboratoire · MBTI Toi-même V2','Construis un type et observe comment il réagit.','<h1>Le laboratoire</h1><p class="lead">Assemble deux fonctions ou choisis un type : le reste de la pile en découle.</p><div id="labo"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
  f'<script type="application/json" id="referentiel">{js(dict({k:R[k] for k in ("fonctions","positions","apprivoiser")}, types={t:{k:v for k,v in x.items() if k!="toi"} for t,x in R["types"].items()}))}</script><script type="application/json" id="signes">{js(SIG)}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
 
-jeu = dict(R['jeux']['debutant'], definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jouer/','suite':B+'jouer/intermediaire/'})
+jeu = dict(R['jeux']['debutant'], definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jouer/','conte':B+CONTE,'suite':B+'jouer/intermediaire/'})
 page('jouer/debutant/','Jeu débutant · MBTI Toi-même V2','Les bases des fonctions cognitives en 30 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'
  f'<script type="application/json" id="jeu">{js(jeu)}</script>','jouer',[('Jouer','jouer/')],['debutant.js'])
 
@@ -138,12 +139,12 @@ jeu_page('confirme/','Niveau 3 · Confirmé','Devine le type','Des conversations
 fd = [('Se découvrir',DEC)]
 page(DEC+'test/','Trouver mon type · MBTI Toi-même V2','Un échauffement, puis le labyrinthe.',f'<div id="test" class="pilev etroit" data-base="{B}{DEC}"><noscript>Le test a besoin de JavaScript.</noscript></div>','se-decouvrir',fd,['test.js'])
 page(DEC+'contre-validation/','La contre-validation · MBTI Toi-même V2','Mettre ton type à l’épreuve en six questions.',f'<h1>La contre-validation</h1><div id="contre" class="pilev etroit" data-base="{B}{DEC}"></div>','se-decouvrir',fd,['contre.js'])
-page(DEC+'portrait/','Mon portrait · MBTI Toi-même V2','Ton type en détail.',f'<div id="portrait" class="pilev etroit" data-base="{B}{DEC}" data-lab="{B}{LABO}"></div>'
+page(DEC+'portrait/','Mon portrait · MBTI Toi-même V2','Ton type en détail.',f'<div id="portrait" data-voyage="{B}mon-voyage/" class="pilev etroit" data-base="{B}{DEC}" data-lab="{B}{LABO}"></div>'
  f'<script type="application/json" id="referentiel">{js({k:R[k] for k in ("fonctions","positions","types","apprivoiser","portrait")})}</script>','se-decouvrir',fd,['portrait.js'])
 
 # ---------- Le conte ----------
 MAN = {m['id']:[(i,x) for i,x in enumerate(m['items']) if not x.get('nouveau')] for m in R['jeux']['debutant']['manches']}
-CH, FN, CO = R['jeux']['debutant']['choix'], R['fonctions'], R['conte']
+CH, FN, CO = R['conte']['choix'], R['fonctions'], R['conte']
 typo = lambda t: re.sub(r' ([?!:;»])', '\u00a0\\1', E(t, quote=False)).replace('« ','«\u00a0')
 sig = lambda f,z=20: f'<svg class="sg" viewBox="0 0 48 48" width="{z}" height="{z}" aria-hidden="true">{SIG[f]}</svg>'
 fam2 = lambda k: 'n' if k in 'ei' else 'p' if k=='r' or k[0] in 'SN' else 'j'
@@ -152,7 +153,7 @@ def mini(man, i, x):
     e, n = [next(k for k in FN if k[0]==x['outil'] and k[1]==a) for a in 'ei'] if huit else ('','')
     exp = f'La fonction {e} regarde ce qui se présente dehors. La fonction {n} s’appuie sur des repères intérieurs.' if huit else x['x']
     b = ''.join(f'<button class="choixr {fam2(k)}" data-v="{k}" aria-pressed="false">'+(f'<span>{typo(FN[k]["definition"])}</span>' if huit else f'<b>{CH[k][0]}</b><span>{typo(CH[k][1])}</span>')+'</button>' for k in x['o'])
-    return f'<div class="mini card" data-q="{man}{i}" data-r="{x["a"]}" data-x="{E(exp)}"><p class="dit">'+(typo(x['q']) if huit else '«\u00a0'+typo(x['t'])+'\u00a0»')+f'</p><div class="{"rep" if huit else "rep duo"}">{b}</div><p class="fb" role="status" hidden></p></div>'
+    return f'<div class="mini card" data-q="{man}{i}" data-r="{x["a"]}" data-x="{E(exp)}"><p class="dit">'+(typo(CO['questions_huit'][i]) if huit else '«\u00a0'+typo(x['t'])+'\u00a0»')+f'</p><div class="{"rep" if huit else "rep duo"}">{b}</div><p class="fb" role="status" hidden></p></div>'
 minis = lambda *ms: ''.join(mini(m,i,x) for m in ms for i,x in MAN[m])
 rz = '<button class="link" id="rz">Effacer mes réponses de ce chapitre</button>'
 st = lambda t: f'<p class="story">{t}</p>'
@@ -199,5 +200,8 @@ A = V2/'assets'; A.mkdir(exist_ok=True)
 (A/'style.css').write_text((SRC/'css/style.css').read_text('utf-8'),'utf-8')
 for p in (SRC/'js').glob('*.js'):
     (A/p.name).write_text(re.sub(r"from '(\./[\w-]+\.js)'", rf"from '\1?v={version}'", p.read_text('utf-8')),'utf-8')
+dj = R['jeux']
+(A/'dossier-donnees.json').write_text(json.dumps({'fonctions':R['fonctions'],'debutant':[{'id':m['id'],'nom':m['nom'],'question':m.get('question'),'items':m['items']} for m in dj['debutant']['manches']],'choix':dj['debutant']['choix'],'conte_choix':CO['choix'],'conte_q':CO['questions_huit'],
+ 'conte':[{'id':c[0],'titre':c[2]} for c in CHAP],'scenes':dj['intermediaire'],'conversations':[{'id':c['id'],'type':c['type'],'name':c['name'],'title':c['title']} for c in dj['confirme']['conversations']]},ensure_ascii=False),'utf-8')
 (A/'noms.js').write_text('export const NOMS='+json.dumps(R['noms_types'],ensure_ascii=False)+';\n','utf-8')
 print(len(PAGES),'pages, version',version)

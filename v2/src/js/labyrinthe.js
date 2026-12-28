@@ -1,6 +1,6 @@
 // État du test et enchaînement des scènes, autour du moteur de la V1 (moteur.js, inchangé).
 import * as M from './moteur.js';
-import {lire,ecrire,retenir,lireTest,ecrireTest} from './voyage.js';
+import {jour,lire,ecrire,retenir,lireTest,ecrireTest} from './voyage.js';
 export let st;
 export function charger(){st=Object.assign(M.neuf(),lireTest()||{});M.poser(st);return st}
 export function garder(){ecrireTest(st)}
@@ -25,7 +25,7 @@ export function brouillon(){
 }
 export function scene(){const d=st.draft||brouillon();return M.getScene(st.cur,d.pair)}
 export function valider(){
-  const id=st.cur,k=st.order.indexOf(id);st.ans[id]=JSON.parse(JSON.stringify(st.draft));
+  const id=st.cur,k=st.order.indexOf(id);st.ans[id]=JSON.parse(JSON.stringify(st.draft));st.ans[id].le=jour();
   if(k<0)st.order.push(id);else if(!st.edit){st.order.splice(k,1);st.order.push(id)}
   if(st.edit){st.edit=false;st.draft=null;st.cur=null;st.v='cn';const h=M.compute();if(!suivant(h))conclure(h)}else avancer();
 }

@@ -1,7 +1,7 @@
 // Contre-validation de la V1 : six scènes sur la fonction inférieure du type retenu. Elle alerte, elle ne change jamais seule le type.
 import * as M from './moteur.js';
 import * as L from './labyrinthe.js';
-import {lire,retenir} from './voyage.js';
+import {jour,lire,retenir} from './voyage.js';
 import {monterChoix} from './choix-type.js';
 const el=document.getElementById('contre'),B=el.dataset.base;let st=L.charger();
 const ins=x=>x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
@@ -24,7 +24,7 @@ function vue(){
    '<div class="actions">'+(tn&&reste?'<a class="cta" href="'+B+'test/#scenes">Rejouer deux scènes pour trancher</a>':'<a class="cta" href="'+B+'portrait/">Voir mon portrait</a>')+(tn?'<button class="sec" data-a="alt" data-v="'+I.alt+'">Prendre plutôt '+I.alt+'</button>':'')+'</div><button class="link" data-a="refaire">Refaire la contre-validation</button>';
 }
 el.addEventListener('click',e=>{const b=e.target.closest('button[data-a]');if(!b)return;const a=b.dataset.a,c=st.cv;
-  if(a==='rep'){c.a[M.CVS[c.i].id]=b.dataset.v;c.i++;if(c.i>=M.CVS.length)c.at=st.order.length}
+  if(a==='rep'){c.a[M.CVS[c.i].id]=b.dataset.v;c.i++;if(c.i>=M.CVS.length){c.at=st.order.length;c.le=jour()}}
   if(a==='prec')c.i--;if(a==='refaire'){c.a={};c.i=0}
   if(a==='alt')retenir(b.dataset.v,'choisi');
   vue();el.scrollIntoView({block:'start'})});
