@@ -1,10 +1,10 @@
 // Le portrait suit toujours le type retenu : choisi par la personne ou proposé par le test.
-import * as M from './moteur.js?v=052257f6c0';
-import * as L from './labyrinthe.js?v=052257f6c0';
-import {pile,famille,typesAvec} from './regles.js?v=052257f6c0';
-import {F,sig,signer,titreF} from './signes-ui.js?v=052257f6c0';
-import {lire,retenir} from './voyage.js?v=052257f6c0';
-import {monterChoix} from './choix-type.js?v=052257f6c0';
+import * as M from './moteur.js?v=8dfb49c526';
+import * as L from './labyrinthe.js?v=8dfb49c526';
+import {pile,famille,typesAvec} from './regles.js?v=8dfb49c526';
+import {F,sig,signer,titreF} from './signes-ui.js?v=8dfb49c526';
+import {lire,retenir} from './voyage.js?v=8dfb49c526';
+import {monterChoix} from './choix-type.js?v=8dfb49c526';
 const R=JSON.parse(document.getElementById('referentiel').textContent),el=document.getElementById('portrait'),B=el.dataset.base,LAB=el.dataset.lab;
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0')),p=x=>'<p>'+ins(x)+'</p>',maj=x=>x[0].toUpperCase()+x.slice(1);
 const st=L.charger();

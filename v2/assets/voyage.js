@@ -1,5 +1,5 @@
 // État du voyage V2. Clé propre à la V2 : la V1 n'est jamais modifiée.
-import {estType} from './regles.js?v=052257f6c0';
+import {estType} from './regles.js?v=8dfb49c526';
 const CLE='mtm-v2-voyage';
 const vide=()=>({v:1,type:null,origine:null,test:null,vus:[],labo:null,histoire:[]});
 /** Date du jour, AAAA-MM-JJ, à l’heure de la personne. */

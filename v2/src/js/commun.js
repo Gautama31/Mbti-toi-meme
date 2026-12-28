@@ -16,7 +16,7 @@ const lusC=lireConte().lus.length,deb=$('#debut');
 if(deb&&lusC){const n=$('#debut-note'),ty=lire().type;
   if(lusC<6){deb.textContent='Reprendre le conte';n.textContent=lusC+(lusC>1?' chapitres lus':' chapitre lu')+' sur 6. Il explique les bases des fonctions cognitives.'}
   else{n.hidden=true;deb.textContent=ty?'Voir mon portrait : '+ty:'Trouver mon type';deb.href=ty?deb.dataset.portrait:deb.dataset.test}}
-document.querySelectorAll('[data-invite]').forEach(e=>{if(lusC>=6)e.hidden=true;else if(lusC)e.querySelector('a').textContent='Reprendre le conte, '+lusC+' / 6'});
+document.querySelectorAll('[data-invite]').forEach(e=>{if(lusC>=6){e.querySelector('p').hidden=true;e.querySelector('a').textContent='Relire le conte'}else if(lusC)e.querySelector('a').textContent='Reprendre le conte, '+lusC+' / 6'});
 // Page Jouer : où on en est, en haut à droite de chaque niveau.
 document.querySelectorAll('[data-jeu-etat]').forEach(e=>{const a=avancement()[e.dataset.jeuEtat],b=e.closest('li').querySelector('.bt');
   e.textContent=a.n+' / '+a.sur;e.setAttribute('aria-label',a.n+' sur '+a.sur+(e.dataset.jeuEtat==='confirme'?' conversations jouées':' questions faites'));e.classList.toggle('fini',a.fini);if(a.commence)b.textContent=a.fini?'Rejouer':'Continuer'});

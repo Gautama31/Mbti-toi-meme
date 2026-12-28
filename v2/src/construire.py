@@ -89,7 +89,7 @@ page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tet
  '<p class="lead">Explore les fonctions cognitives de Jung, pour mieux comprendre ton fonctionnement et celui des autres.</p>'
  f'<div class="actions"><a class="cta" id="debut" href="{B}{CONTE}" data-test="{B}se-decouvrir/test/" data-portrait="{B}se-decouvrir/portrait/">Commencer par le conte</a><p class="small" id="debut-note">Six courts chapitres, environ 10 minutes, pour comprendre les bases des fonctions cognitives.</p><a class="sec" id="reprise" href="{B}{LABO}" hidden></a></div>')+
  '<h2>Ou choisis ta porte</h2><div class="univers">'+''.join(f'<a class="{c}" href="{B}{k}/">{ico(k)}<b>{n}</b><span>{t}</span></a>' for k,n,t,c in PORTES)+'</div>'
- '<h2>Accès directs</h2>'+liste([i_fct,i_types,i_test,i_sms]))
+ '<h2>Accès directs</h2>'+liste([i_conte,i_fct,i_types,i_test,i_sms]))
 NIV = [('Débutant','Les outils du voyageur','20 questions pour poser les bases : prise d’information ou de décision, puis les fonctions une à une.','jeu/debutant/'),
  ('Intermédiaire','Reconnais la fonction','32 petites scènes de tous les jours. À toi de trouver laquelle des 8 fonctions est à l’œuvre.','jeu/intermediaire/'),
  ('Confirmé','Devine le type','Des conversations SMS drôles et caricaturales. À toi de démasquer le type du personnage.','jeu/confirme/'),

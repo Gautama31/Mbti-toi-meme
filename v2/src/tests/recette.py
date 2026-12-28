@@ -144,8 +144,8 @@ with sync_playwright() as p:
     if CAP: g.screenshot(path=str(CAP/'ac1.png'),full_page=True)
     g.goto(U+'/v2/'); g.click('#debut'); ok('prologue annoncé','bases des fonctions cognitives' in g.inner_text('main')); g.click('text=Tourner la page'); g.wait_for_url('**/familles/'); g.wait_for_timeout(200)
     g.goto(U+'/v2/'); ok('reprendre le conte',g.inner_text('#debut')=='Reprendre le conte' and '2 chapitres lus sur 6' in g.inner_text('#debut-note')); g.goto(U+'/v2/jeu/'); ok('reprise au niveau 1','Reprendre le conte, 2 / 6' in g.inner_text('[data-invite]'))
-    g.evaluate("localStorage.setItem('mtm-v2-conte',JSON.stringify({lus:['a','b','c','d','e','f'],rep:{}}))"); g.goto(U+'/v2/jeu/'); ok('invitation effacée',not g.is_visible('[data-invite]')); g.goto(U+'/v2/jeu/debutant/'); ok('plus d’invitation au jeu','le conte' not in g.inner_text('#partie').lower())
-    g.goto(U+'/v2/'); ok('conte lu, puis le test',g.inner_text('#debut')=='Trouver mon type' and '/test/' in g.get_attribute('#debut','href'))
+    g.evaluate("localStorage.setItem('mtm-v2-conte',JSON.stringify({lus:['a','b','c','d','e','f'],rep:{}}))"); g.goto(U+'/v2/jeu/'); ok('conte toujours accessible au niveau 1',g.inner_text('[data-invite]').strip()=='Relire le conte'); g.goto(U+'/v2/jeu/debutant/'); ok('plus d’invitation au jeu','le conte' not in g.inner_text('#partie').lower())
+    g.goto(U+'/v2/'); ok('conte toujours accessible à l’accueil',g.locator('main a[href$="/comprendre/conte/"]').is_visible()); ok('conte lu, puis le test',g.inner_text('#debut')=='Trouver mon type' and '/test/' in g.get_attribute('#debut','href'))
     g.evaluate('localStorage.clear()')
     # Avancement affiché sur les niveaux
     AV=lambda:(g.goto(U+'/v2/jeu/'),[x.inner_text() for x in g.locator('.avc').all()],[x.inner_text() for x in g.locator('.bt').all()])[1:]
