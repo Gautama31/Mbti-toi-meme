@@ -1,6 +1,6 @@
 // Jeu débutant : les questions du conte à la suite, avec le contexte et les deux choix expliqués à chaque fois.
-import {F,sig,signer,titreF} from './signes-ui.js?v=ff769fcfba';
-import {lireConte,lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=ff769fcfba';
+import {F,sig,signer,titreF} from './signes-ui.js?v=052257f6c0';
+import {lireConte,lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=052257f6c0';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie');
 const Q=D.manches.flatMap((m,k)=>m.items.map((x,j)=>({...x,m,k,j,id:m.id+j})));
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'));
@@ -18,15 +18,16 @@ const neuf=(file)=>({file:file||Q.map(q=>q.id),i:0,rep:{},conte:{},sur:Q.length,
 let accueil=!P||P.i>=P.file.length&&P.fini;
 if(P&&P.i<P.file.length)reprendre(P);
 if(!P)P=neuf();
-const save=()=>ecrireJeu('debutant',P);
-const cur=()=>Q.find(q=>q.id===P.file[P.i]);
 const complet=()=>P.file.length===Q.length;
 const bons=()=>P.file.filter(i=>{const q=Q.find(x=>x.id===i);return P.rep[i]===q.a}).length;
+if(P.fini&&complet()&&P.i>=P.file.length)P.meilleur=Math.max(P.meilleur,bons());
+const save=()=>ecrireJeu('debutant',P);
+const cur=()=>Q.find(q=>q.id===P.file[P.i]);
 
 function vueAccueil(){
   const repris=!vusConte.length?'':'<div class="card montype">'+'<div class="contexte"><p><b>Tu as déjà répondu à '+vusConte.length+(vusConte.length>1?' de ces questions':' de ces questions')+' dans le conte.</b> '+(vusConte.length>1?'Elles sont comptées':'Elle est comptée')+' : il t’en reste '+(Q.length-vusConte.length)+'.</p></div><button class="cta" data-a="suivre">Répondre aux '+(Q.length-vusConte.length)+' autres</button><button class="sec" data-a="neuf">Tout refaire depuis le début</button>'+'</div>';
   return repris+'<div class="card"><h2>Deux gestes, tout le temps</h2><div class="famh p"><b>Prise d’information</b><span>La perception : ce qu’on remarque, ce dont on se souvient, ce qu’on imagine.</span></div><div class="famh j"><b>Prise de décision</b><span>Le jugement : ce qu’on pèse, ce qu’on tranche.</span></div>'+(C.lus.length>=6?'':'<p>Le conte explique ces bases pas à pas, en suivant un voyageur. Si c’est nouveau pour toi, commence par lui.</p><a class="sec" href="'+D.liens.conte+'">'+(C.lus.length?'Reprendre le conte':'Lire d’abord le conte')+'</a>')+'</div><div class="card"><h2>Ce que tu vas reconnaître</h2><ol class="plan">'+D.manches.map((m,k)=>{const l=Q.filter(q=>q.k===k),n=l.filter(q=>vusConte.includes(q.id)).length;return '<li><b>'+m.nom+'</b>'+(n?' <span class="small">'+n+' sur '+l.length+' déjà faites dans le conte</span>':'')+'</li>'}).join('')+'</ol>'+
-  '<p>30 questions, toujours expliquées. Tu peux t’arrêter quand tu veux, la partie t’attendra.</p>'+(P.meilleur?'<p class="small">Ton meilleur score : '+P.meilleur+' sur '+Q.length+' du premier coup.</p>':'')+(vusConte.length?'':'<button class="cta" data-a="neuf">'+(P.meilleur?'Rejouer':'Commencer')+'</button>')+'</div>';
+  '<p>'+Q.length+' questions, toujours expliquées. Tu peux t’arrêter quand tu veux, la partie t’attendra.</p>'+(P.meilleur?'<p class="small">Ton meilleur score : '+P.meilleur+' sur '+Q.length+' du premier coup.</p>':'')+(vusConte.length?'':'<button class="cta" data-a="neuf">'+(P.meilleur?'Rejouer':'Commencer')+'</button>')+'</div>';
 }
 function vueQuestion(){
   const q=cur(),m=q.m,r=P.rep[q.id],juste=r===q.a,huit=!q.t;

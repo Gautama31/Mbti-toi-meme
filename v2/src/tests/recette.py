@@ -104,21 +104,21 @@ with sync_playwright() as p:
         g.goto(U+DE); g.click('[data-c=ouvrir]'); g.click(f'[data-c=prendre][data-v={t}]'); g.goto(U+DE+'portrait/'); g.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); x=g.inner_text('#portrait'); ok('portrait '+t,('’'+t in x) and len(x)>5000 and 'undefined' not in x and all(json.loads((V2/'src/referentiel/fr.json').read_text())['fonctions'][q]['essence'] in x for q in piles[t]))
     g.evaluate('localStorage.clear()'); g.goto(U+DE+'test/'); g.click('[data-a=jouer]'); ok('type direct',jouer('ISTP') and ty()=='ISTP'); g.click('[data-a=raz]'); g.click('[data-a=raz]'); ok('recommencer garde le type',ty()=='ISTP' and g.locator('.niveaux').count()==1)
     g.evaluate('localStorage.clear()')
-    # Jeu débutant : 30 questions, une erreur volontaire, reprise, révision
+    # Jeu débutant : 20 questions, une erreur volontaire, reprise, révision
     J=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']['debutant']; it=[x for m in J['manches'] for x in m['items']]; D='/v2/jeu/debutant/'
     g.goto(U+'/v2/jeu/'); ok('4 niveaux',g.locator('.niveaux li').count()==4 and g.locator('.niveaux .bt').count()==3); g.click('.niveaux a >> nth=0'); g.click('[data-a=neuf]')
     for k,x in enumerate(it):
-        ok(f'question {k+1}',g.locator('.contexte').count()==1 and g.locator('.choixr').count()==2 and f'{k+1} / 30' in g.inner_text('.avance'))
-        if CAP and k in(0,6,8,29): g.screenshot(path=str(CAP/f'q{k}.png'))
+        ok(f'question {k+1}',g.locator('.contexte').count()==1 and g.locator('.choixr').count()==2 and f'{k+1} / 20' in g.inner_text('.avance'))
+        if CAP and k in(0,6,8,19): g.screenshot(path=str(CAP/f'q{k}.png'))
         v=x['a'] if k!=5 else [o for o in x['o'] if o!=x['a']][0]
         g.click(f'.choixr[data-v={v}]'); ok(f'retour {k+1}',('Oui' if k!=5 else 'Pas tout') in g.inner_text('.retour') and g.locator('.choixr.juste').get_attribute('data-v')==x['a'])
-        if CAP and k in(5,29): g.screenshot(path=str(CAP/f'r{k}.png'))
-        if k==8: g.reload(); ok('reprise du jeu','9 / 30' in g.inner_text('.avance') and g.is_visible('.retour'))
+        if CAP and k in(5,19): g.screenshot(path=str(CAP/f'r{k}.png'))
+        if k==8: g.reload(); ok('reprise du jeu','9 / 20' in g.inner_text('.avance') and g.is_visible('.retour'))
         ok(f'largeur {k+1}',g.evaluate('document.documentElement.scrollWidth<=innerWidth')); g.click('#suite')
-    ok('score','29 sur 30' in g.inner_text('#partie'))
+    ok('score','19 sur 20' in g.inner_text('#partie'))
     if CAP: g.screenshot(path=str(CAP/'fin.png'),full_page=True)
     g.click('[data-a=erreurs]'); ok('révision','1 / 1' in g.inner_text('.avance')); g.click(f".choixr[data-v={it[5]['a']}]"); g.click('#suite'); ok('fin révision','1 sur 1' in g.inner_text('#partie'))
-    g.goto(U+'/v2/mon-voyage/'); ok('score au voyage','30 / 30' in g.inner_text('#mon-voyage') and 'débutant 29 / 30' in g.inner_text('#mon-voyage'))
+    g.goto(U+'/v2/mon-voyage/'); ok('score au voyage','20 / 20' in g.inner_text('#mon-voyage') and 'débutant 19 / 20' in g.inner_text('#mon-voyage'))
     # Le conte et les noms
     ty=json.loads((V2/'src/referentiel/fr.json').read_text())['noms_types']; CT='/v2/comprendre/conte/'
     g.goto(U+'/v2/comprendre/'); g.click('main a[href$="/conte/"]'); q=0
@@ -149,29 +149,39 @@ with sync_playwright() as p:
     g.evaluate('localStorage.clear()')
     # Avancement affiché sur les niveaux
     AV=lambda:(g.goto(U+'/v2/jeu/'),[x.inner_text() for x in g.locator('.avc').all()],[x.inner_text() for x in g.locator('.bt').all()])[1:]
-    ok('avancement vide',AV()==(['0 / 30','0 / 32','0 / 16'],['Commencer ici','Jouer','Jouer']))
-    g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=r]'); g.click('.mini >> nth=2 >> [data-v=c]'); ok('avancement avec le conte',AV()[0][0]=='2 / 30')
-    g.goto(U+'/v2/jeu/debutant/'); g.click('[data-a=suivre]'); g.click('.choixr >> nth=0'); ok('avancement en cours',AV()==(['3 / 30','0 / 32','0 / 16'],['Continuer','Jouer','Jouer']))
-    g.goto(U+'/v2/jeu/intermediaire/'); g.click('[data-a=neuf]'); g.click('[data-a=rep] >> nth=0'); g.goto(U+'/v2/jeu/confirme/'); g.click('[data-a=porte] >> nth=0'); g.click('[data-a=tout]'); g.click('[data-a=type] >> nth=0'); ok('avancement des trois',AV()==(['3 / 30','1 / 32','1 / 16'],['Continuer','Continuer','Continuer']))
+    ok('avancement vide',AV()==(['0 / 20','0 / 32','0 / 16'],['Commencer ici','Jouer','Jouer']))
+    g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=r]'); g.click('.mini >> nth=2 >> [data-v=c]'); ok('avancement avec le conte',AV()[0][0]=='2 / 20')
+    g.goto(U+'/v2/jeu/debutant/'); g.click('[data-a=suivre]'); g.click('.choixr >> nth=0'); ok('avancement en cours',AV()==(['3 / 20','0 / 32','0 / 16'],['Continuer','Jouer','Jouer']))
+    g.goto(U+'/v2/jeu/intermediaire/'); g.click('[data-a=neuf]'); g.click('[data-a=rep] >> nth=0'); g.goto(U+'/v2/jeu/confirme/'); g.click('[data-a=porte] >> nth=0'); g.click('[data-a=tout]'); g.click('[data-a=type] >> nth=0'); ok('avancement des trois',AV()==(['3 / 20','1 / 32','1 / 16'],['Continuer','Continuer','Continuer']))
     if CAP: g.screenshot(path=str(CAP/'av.png'),full_page=True)
     g.evaluate('localStorage.clear()')
     # Conte et jeu débutant partagent 16 questions : une réponse donnée d'un côté se voit de l'autre
     D='/v2/jeu/debutant/'; g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=c]'); g.click('.mini >> nth=0 >> [data-v=r]'); g.click('.mini >> nth=1 >> [data-v=c]'); ok('pas de mention à tort',not g.is_visible('.deja >> nth=0'))
-    g.goto(U+D); ok('conte annoncé','Tu as déjà répondu à 2 de ces questions' in g.inner_text('#partie') and 'il t’en reste 28' in g.inner_text('#partie') and '2 sur 6 déjà faites' in g.inner_text('#partie'))
+    g.goto(U+D); ok('conte annoncé','Tu as déjà répondu à 2 de ces questions' in g.inner_text('#partie') and 'il t’en reste 18' in g.inner_text('#partie') and '2 sur 4 déjà faites' in g.inner_text('#partie'))
     if CAP: g.screenshot(path=str(CAP/'l0.png'),full_page=True)
     g.click('[data-a=suivre]'); vu9=0
-    for k in range(28):
+    for k in range(18):
         t9=norm(g.inner_text('blockquote')) if g.locator('blockquote').count() else ''; ok('question du conte non reposée','lumière est douce' not in t9 and 'cette table' not in t9)
         if k==0:
             ok('compte du conte','Tes 2 réponses du conte sont déjà comptées' in g.inner_text('.avance'))
             if CAP: g.screenshot(path=str(CAP/'l1.png'))
         i9=next(x for x in it if (x.get('t') or x['q']) in (t9 or norm(g.inner_text('#q')))); g.click(f".choixr[data-v={i9['a']}]"); g.click('#suite')
-    ok('score avec le conte','29 sur 30' in g.inner_text('#partie') and 'Avec tes 2 réponses du conte' in g.inner_text('#partie'))
+    ok('score avec le conte','19 sur 20' in g.inner_text('#partie') and 'Avec tes 2 réponses du conte' in g.inner_text('#partie'))
     g.goto(U+CT+'familles/'); ok('jeu visible dans le conte',[d.is_visible() for d in g.locator('.deja').all()]==[False,False,True,True] and g.locator('.mini .juste').count()==4)
     if CAP: g.screenshot(path=str(CAP/'l2.png'),full_page=True)
     g.click('#rz'); ok('effacer dans le conte',g.locator('.mini .juste').count()==0 and not g.locator('.deja >> nth=2').is_visible())
-    g.goto(U+D); g.click('[data-a=neuf]'); ok('tout refaire','1 / 30' in g.inner_text('.avance')); g.evaluate('localStorage.clear()')
+    g.goto(U+D); g.click('[data-a=neuf]'); ok('tout refaire','1 / 20' in g.inner_text('.avance')); g.evaluate('localStorage.clear()')
     g.goto(U+D); g.click('[data-a=neuf]'); g.click('.choixr[data-v=r]'); g.click('#suite'); g.goto(U+CT+'familles/'); ok('partie en cours visible',g.locator('.deja').first.is_visible()); g.evaluate('localStorage.clear()')
+    # Parties commencées quand le jeu avait 30 questions
+    ok('4 questions par famille',all(len(m['items'])==4 for m in J['manches']) and len(it)==20)
+    ids30=[m['id']+str(k) for m in J['manches'] for k in range(6)]; bon={m['id']+str(k):x['a'] for m in J['manches'] for k,x in enumerate(m['items'])}; bon.update(lanternes2='S',lanternes3='S',lanternes4='N')
+    met=lambda o:(g.goto(U+'/v2/'),g.evaluate("o=>localStorage.setItem('mtm-v2-jeux',JSON.stringify({debutant:o}))",o))
+    base=dict(file=ids30,conte={},sur=30,parties=[])
+    met(dict(base,i=7,rep={k:bon.get(k,'r') for k in ids30[:7]},meilleur=0,fini=False)); ok('ancienne partie en cours',AV()[0][0]=='5 / 20'); g.goto(U+D); ok('reprise convertie','6 / 20' in g.inner_text('.avance') and 'relais de poste' in g.inner_text('blockquote') and not g.is_visible('.retour'))
+    met(dict(base,i=30,rep={k:bon.get(k,'r') for k in ids30},meilleur=24,fini=True)); ok('ancienne partie finie',AV()[0][0]=='20 / 20'); g.goto(U+D); ok('record recalculé','20 sur 20' in g.inner_text('#partie'))
+    met(dict(base,i=28,rep={k:bon.get(k,'r') for k in ids30[:28]},meilleur=0,fini=False)); ok('plus rien à répondre',AV()[0][0]=='20 / 20')
+    met(dict(base,file=['gestes4'],i=0,rep={},meilleur=29,fini=True)); g.goto(U+D); ok('révision vidée',g.is_visible('[data-a=neuf]') or g.is_visible('.avance'))
+    g.evaluate('localStorage.clear()')
     # Intermédiaire : 32 scènes, indices, pauses
     Z=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']; sol={x['t']:x['f'] for x in Z['intermediaire']}; norm=lambda s:s.replace('\u00a0',' ')
     g.goto(U+'/v2/jeu/intermediaire/'); g.click('[data-a=neuf]'); opp={'S':'F','N':'T','F':'S','T':'N'}

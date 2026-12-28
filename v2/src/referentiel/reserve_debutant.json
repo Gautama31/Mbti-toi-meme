@@ -1,0 +1,122 @@
+{
+ "gestes": [
+  {
+   "t": "Tiens, la pluie s’est arrêtée.",
+   "o": [
+    "c",
+    "r"
+   ],
+   "a": "r",
+   "x": "Il constate, il ne décide de rien. C’est de la perception.",
+   "nouveau": true
+  },
+  {
+   "t": "Je partirai avant l’aube, sinon j’arriverai trop tard.",
+   "o": [
+    "r",
+    "c"
+   ],
+   "a": "c",
+   "x": "Il pèse et il fixe son départ. C’est du jugement.",
+   "nouveau": true
+  }
+ ],
+ "lanternes": [
+  {
+   "t": "Si l’aubergiste sourit si peu, c’est qu’il s’est passé quelque chose ici.",
+   "o": [
+    "S",
+    "N"
+   ],
+   "a": "N",
+   "x": "Il relie un indice à une histoire qu’on ne voit pas : iNtuition.",
+   "nouveau": true
+  },
+  {
+   "t": "Il y a sept tables, et une seule a sa chandelle allumée.",
+   "o": [
+    "N",
+    "S"
+   ],
+   "a": "S",
+   "x": "Il relève un détail précis, tel qu’il est : Sensation.",
+   "nouveau": true
+  }
+ ],
+ "balances": [
+  {
+   "t": "J’évite le raccourci : deux voyageurs sur trois s’y sont perdus.",
+   "o": [
+    "T",
+    "F"
+   ],
+   "a": "T",
+   "x": "Il s’appuie sur un critère vérifiable : Thinking.",
+   "nouveau": true
+  },
+  {
+   "t": "Je reste une nuit de plus : j’ai promis à la petite de finir l’histoire.",
+   "o": [
+    "F",
+    "T"
+   ],
+   "a": "F",
+   "x": "Une promesse compte plus que son programme : Feeling.",
+   "nouveau": true
+  }
+ ],
+ "attitudes": [
+  {
+   "t": "Au carrefour, dix chemins possibles lui viennent, et chacun en ouvre un autre.",
+   "o": [
+    "i",
+    "e"
+   ],
+   "a": "e",
+   "x": "L’iNtuition rebondit ici sur ce qui se présente. On l’appelle Ne.",
+   "nouveau": true,
+   "outil": "N"
+  },
+  {
+   "t": "Avant de croire l’histoire, il vérifie en silence qu’elle se tient.",
+   "o": [
+    "i",
+    "e"
+   ],
+   "a": "i",
+   "x": "Le Thinking vérifie ici selon son propre cadre logique. On l’appelle Ti.",
+   "nouveau": true,
+   "outil": "T"
+  }
+ ],
+ "huit": [
+  {
+   "outil": "N",
+   "q": "Dans le conte, quel passage correspond à l’iNtuition extravertie (Ne) ?",
+   "o": [
+    "Ne",
+    "Ni"
+   ],
+   "a": "Ne",
+   "d": {
+    "Ne": "À chaque carrefour, le voyageur voyait dix routes possibles, et sur chacune une histoire différente. Une idée en allumait une autre, comme une guirlande de lampions.",
+    "Ni": "Le voyageur fermait les yeux et, peu à peu, les indices épars se rassemblaient en une seule image. Il savait où mènerait la route, sans toujours pouvoir dire pourquoi."
+   },
+   "nouveau": true
+  },
+  {
+   "outil": "F",
+   "q": "Dans le conte, quel passage correspond au Feeling introverti (Fi) ?",
+   "o": [
+    "Fe",
+    "Fi"
+   ],
+   "a": "Fi",
+   "d": {
+    "Fe": "En entrant dans l’auberge, le voyageur sentait aussitôt qui était seul, qui était tendu, et ce qu’il fallait dire pour que toute la tablée respire.",
+    "Fi": "Au fond de lui brillait une petite boussole. Elle n’indiquait pas le nord, mais ce qui était juste pour lui. Il ne la montrait à personne, et ne la trahissait jamais."
+   },
+   "nouveau": true
+  }
+ ]
+}

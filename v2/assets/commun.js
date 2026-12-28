@@ -1,6 +1,6 @@
 // Présent sur toutes les pages : pastilles de langue, bouton de reprise, Mon voyage.
-import {avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js?v=ff769fcfba';
-import {monterChoix} from './choix-type.js?v=ff769fcfba';
+import {avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js?v=052257f6c0';
+import {monterChoix} from './choix-type.js?v=052257f6c0';
 const $=s=>document.querySelector(s);
 const note=$('#note-langue');let t;
 document.querySelectorAll('.lch[data-l]').forEach(b=>b.addEventListener('click',()=>{
@@ -33,7 +33,7 @@ if(mv){
   const vue=()=>{
     const s=lire(),j=lireJeu('debutant'),t=lireTest(),av=avancement();
     let h='<div class="card"><div class="ligne"><b>Types observés au laboratoire</b><b>'+s.vus.length+' / 16</b></div><div class="jauge" role="img" aria-label="'+s.vus.length+' types observés sur 16"><i style="width:'+s.vus.length/16*100+'%"></i></div>'+(s.vus.length?'<p class="small">'+s.vus.join(' · ')+'</p>':'')+'<a class="sec" href="'+mv.dataset.lab+'">Ouvrir le laboratoire</a></div>';
-    const j2=lireJeu('intermediaire'),j3=lireJeu('confirme'),nb=x=>Number.isInteger(x)?x:0,best=[j&&j.meilleur?'débutant '+nb(j.meilleur)+' / 30':'',j2&&j2.meilleur?'intermédiaire '+nb(j2.meilleur)+' / 32':'',j3&&nb(j3.ok)?'confirmé '+j3.ok+' / '+j3.n:''].filter(Boolean);
+    const j2=lireJeu('intermediaire'),j3=lireJeu('confirme'),nb=x=>Number.isInteger(x)?x:0,best=[j&&j.meilleur?'débutant '+nb(j.meilleur)+' / 20':'',j2&&j2.meilleur?'intermédiaire '+nb(j2.meilleur)+' / 32':'',j3&&nb(j3.ok)?'confirmé '+j3.ok+' / '+j3.n:''].filter(Boolean);
     const lus=lireConte().lus.length;h+='<div class="card"><div class="ligne"><b>Le conte</b><b>'+lus+' / 6</b></div><a class="sec" href="'+mv.dataset.conte+'">'+(lus&&lus<6?'Reprendre le conte':'Lire le conte')+'</a></div>';
     h+='<div class="card"><h2>Mes jeux</h2>'+[['Débutant',av.debutant],['Intermédiaire',av.intermediaire],['Confirmé',av.confirme]].map(([n,x])=>[n,x.commence?x.n+' / '+x.sur:'À découvrir']).concat([]).map(([n,x])=>'<div class="ligne"><span>'+n+'</span><b>'+x+'</b></div>').join('')+(best.length?'<p class="small">Du premier coup : '+best.join(', ')+'.</p>':'')+'<a class="sec" href="'+mv.dataset.jeu+'">Jouer</a></div>';
     if(s.type||s.vus.length||j||j2||j3||t||lus)h+='<button class="link" data-a="effacer">Effacer mon voyage</button>';

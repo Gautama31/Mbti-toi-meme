@@ -81,7 +81,7 @@ i_fct = ('Les 8 fonctions','Leur définition, une par une.',FCT)
 i_types = ('Les 16 types','Choisis un type et ouvre-le au laboratoire.',LABO+'?par=type')
 i_test = ('Trouver mon type','Un échauffement, puis des scènes de la vie, une par écran.','se-decouvrir/test/')
 i_sms = ('Devine le type','Des conversations SMS drôles et caricaturales.','jeu/confirme/')
-i_deb = ('Jeu débutant : les outils du voyageur','30 questions pour poser les bases.','jeu/debutant/')
+i_deb = ('Jeu débutant : les outils du voyageur','20 questions pour poser les bases.','jeu/debutant/')
 i_scenes = ('Reconnais la fonction','32 petites scènes de tous les jours.','jeu/intermediaire/')
 
 page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tete('road',
@@ -90,7 +90,7 @@ page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tet
  f'<div class="actions"><a class="cta" id="debut" href="{B}{CONTE}" data-test="{B}se-decouvrir/test/" data-portrait="{B}se-decouvrir/portrait/">Commencer par le conte</a><p class="small" id="debut-note">Six courts chapitres, environ 10 minutes, pour comprendre les bases des fonctions cognitives.</p><a class="sec" id="reprise" href="{B}{LABO}" hidden></a></div>')+
  '<h2>Ou choisis ta porte</h2><div class="univers">'+''.join(f'<a class="{c}" href="{B}{k}/">{ico(k)}<b>{n}</b><span>{t}</span></a>' for k,n,t,c in PORTES)+'</div>'
  '<h2>Accès directs</h2>'+liste([i_fct,i_types,i_test,i_sms]))
-NIV = [('Débutant','Les outils du voyageur','30 questions pour poser les bases : prise d’information ou de décision, puis les fonctions une à une.','jeu/debutant/'),
+NIV = [('Débutant','Les outils du voyageur','20 questions pour poser les bases : prise d’information ou de décision, puis les fonctions une à une.','jeu/debutant/'),
  ('Intermédiaire','Reconnais la fonction','32 petites scènes de tous les jours. À toi de trouver laquelle des 8 fonctions est à l’œuvre.','jeu/intermediaire/'),
  ('Confirmé','Devine le type','Des conversations SMS drôles et caricaturales. À toi de démasquer le type du personnage.','jeu/confirme/'),
  ('Expert','Les échanges nuancés','Des personnages plus mûrs, des indices ambigus, et parfois plusieurs réponses défendables.',None)]
@@ -127,7 +127,7 @@ page(LABO,'Le laboratoire · MBTI Toi-même V2','Construis un type et observe co
  f'<script type="application/json" id="referentiel">{js(dict({k:R[k] for k in ("fonctions","positions","apprivoiser")}, types={t:{k:v for k,v in x.items() if k!="toi"} for t,x in R["types"].items()}))}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
 
 jeu = dict(R['jeux']['debutant'], noms={k:v['nom'] for k,v in R['fonctions'].items()}, definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jeu/','conte':B+CONTE,'suite':B+'jeu/intermediaire/'})
-page('jeu/debutant/','Jeu débutant · MBTI Toi-même V2','Les bases des fonctions cognitives en 30 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'
+page('jeu/debutant/','Jeu débutant · MBTI Toi-même V2','Les bases des fonctions cognitives en 20 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'
  f'<script type="application/json" id="jeu">{js(jeu)}</script>','jeu',[('Jouer','jeu/')],['debutant.js'])
 
 lj = {'fonctions':B+FCT,'jouer':B+'jeu/','labo':B+LABO}

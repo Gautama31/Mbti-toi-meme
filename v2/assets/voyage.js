@@ -1,5 +1,5 @@
 // État du voyage V2. Clé propre à la V2 : la V1 n'est jamais modifiée.
-import {estType} from './regles.js?v=ff769fcfba';
+import {estType} from './regles.js?v=052257f6c0';
 const CLE='mtm-v2-voyage';
 const vide=()=>({v:1,type:null,origine:null,test:null,vus:[],labo:null,histoire:[]});
 /** Date du jour, AAAA-MM-JJ, à l’heure de la personne. */
@@ -18,11 +18,21 @@ export function lire(){
 export function ecrire(maj){const o=Object.assign(lire(),maj);try{localStorage.setItem(CLE,JSON.stringify(o))}catch(e){}return o}
 const JEUX='mtm-v2-jeux';
 const jeux=()=>{try{const o=JSON.parse(localStorage.getItem(JEUX)||'{}');return o&&typeof o==='object'?o:{}}catch(e){return {}}};
-export const lireJeu=n=>{const j=jeux()[n];return j&&typeof j==='object'?j:null};
+/** Le jeu débutant est passé de 30 à 20 questions : une partie d'avant garde ses réponses, sans les questions retirées.
+ *  L'ancien record est ramené au minimum certain, car on ne sait pas où étaient les erreurs. */
+function a20(j){
+  if(!j||j.sur!==30||!Array.isArray(j.file)||!j.rep)return j;
+  const chg={lanternes2:'lanternes3',lanternes3:null,lanternes4:'lanternes2'},nv=k=>k in chg?chg[k]:/[45]$/.test(k)?null:k;
+  const tri=o=>Object.fromEntries(Object.entries(o||{}).map(([k,v])=>[nv(k),v]).filter(([k])=>k)),plein=j.file.length===30,rep=tri(j.rep);
+  const file=plein?['gestes','lanternes','balances','attitudes','huit'].flatMap(m=>[0,1,2,3].map(k=>m+k)):j.file.map(nv).filter(Boolean);
+  const reste=file.findIndex(k=>!rep[k]),i=plein?(reste<0?file.length:reste):j.file.slice(0,j.i).map(nv).filter(Boolean).length;
+  return Object.assign({},j,{sur:20,file,rep,conte:tri(j.conte),i,meilleur:Math.max(0,(j.meilleur||0)-10),fini:!!j.fini||plein&&reste<0});
+}
+export const lireJeu=n=>{const j=jeux()[n];return j&&typeof j==='object'?n==='debutant'?a20(j):j:null};
 export function ecrireJeu(n,v){try{localStorage.setItem(JEUX,JSON.stringify(Object.assign(jeux(),{[n]:v})))}catch(e){}}
 /** Où en est chaque jeu : questions faites, total, partie finie. Les réponses du conte comptent dans le jeu débutant. */
 export function avancement(){
-  const a=lireJeu('debutant'),b=lireJeu('intermediaire'),c=lireJeu('confirme'),ct=Object.keys(lireConte().rep),T=30,e=a&&a.sur===T&&a.rep&&Array.isArray(a.file)?a:null;
+  const a=lireJeu('debutant'),b=lireJeu('intermediaire'),c=lireJeu('confirme'),ct=Object.keys(lireConte().rep),T=20,e=a&&a.sur===T&&a.rep&&Array.isArray(a.file)?a:null;
   const finA=!!e&&!!e.fini&&(e.file.length<T||e.i>=e.file.length),nA=finA?T:new Set([...(e?Object.keys(e.rep):[]),...(e&&e.refaire?[]:ct)]).size;
   const okB=b&&Array.isArray(b.ordre)&&Number.isInteger(b.i),finB=!!okB&&b.i>=b.ordre.length;
   const nB=okB?b.ordre.filter((k,i)=>i<b.i||(b.vu||{})[k]||((b.essais||{})[k]||[]).length&&i<=b.i).length:0;
