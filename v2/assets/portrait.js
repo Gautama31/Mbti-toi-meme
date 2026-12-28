@@ -1,10 +1,10 @@
 // Le portrait suit toujours le type retenu : choisi par la personne ou proposé par le test.
-import * as M from './moteur.js?v=36c0a0db8a';
-import * as L from './labyrinthe.js?v=36c0a0db8a';
-import {pile,famille,typesAvec} from './regles.js?v=36c0a0db8a';
-import {F,sig,signer,titreF} from './signes-ui.js?v=36c0a0db8a';
-import {lire,retenir} from './voyage.js?v=36c0a0db8a';
-import {monterChoix} from './choix-type.js?v=36c0a0db8a';
+import * as M from './moteur.js?v=847e0d65b4';
+import * as L from './labyrinthe.js?v=847e0d65b4';
+import {pile,famille,typesAvec} from './regles.js?v=847e0d65b4';
+import {F,sig,signer,titreF} from './signes-ui.js?v=847e0d65b4';
+import {lire,retenir} from './voyage.js?v=847e0d65b4';
+import {monterChoix} from './choix-type.js?v=847e0d65b4';
 const R=JSON.parse(document.getElementById('referentiel').textContent),el=document.getElementById('portrait'),B=el.dataset.base,LAB=el.dataset.lab;
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0')),p=x=>'<p>'+ins(x)+'</p>',maj=x=>x[0].toUpperCase()+x.slice(1);
 const st=L.charger();
@@ -18,8 +18,8 @@ function chiffres(pl){
 }
 function sections(t){
   const v=lire(),X=R.types[t],Y=X.toi,pl=pile(t),alt=M.typeOf(pl[1],pl[0]),Q=R.portrait,h=M.compute(),joue=st.order.length>0,r=v.test,S=[];
-  const lum=(f,i)=>{const k=i===0?'1'+f[1]:i===1?'2'+famille(pl[0]):String(i+1);return Q.lumiere[k].replace('{ess}',R.fonctions[f].essence).replace('{p}',pl[0]).replace('{f}',f)};
-  const bloc=(f,i,t1,corps)=>'<div class="place '+famille(f)+(i>3?' om':'')+'"><p class="k">'+(i+1)+' · '+R.positions[i].nom+'</p><h3>'+F(f)+' <small>'+R.fonctions[f].nom+'</small></h3>'+(t1?'<p class="court">'+ins(maj(t1))+'</p>':'')+corps+'</div>';
+  const lum=(f,i)=>{const k=i===0?'1'+f[1]:i===1?'2'+famille(pl[0]):String(i+1);return Q.lumiere[k].replace('{p}',pl[0]).replace('{f}',f)};
+  const bloc=(f,i,t1,corps)=>'<div class="place '+famille(f)+(i>3?' om':'')+'"><p class="k">'+(i+1)+' · '+R.positions[i].nom+'</p><h3>'+F(f)+' <small>'+R.fonctions[f].nom+'</small></h3><p class="ess">'+ins(R.fonctions[f].essence)+'</p>'+(t1?'<p class="court"><span class="small">À cette place :</span> '+ins(t1)+'</p>':'')+corps+'</div>';
   const ev=joue&&r&&(t===r||t===M.typeOf(pile(r)[1],pile(r)[0]))?h.ev.filter(e=>e.kind==='ORD').sort((a,b)=>b.w-a.w):[],pour=ev.find(e=>e.tok===pl[0]),contre=ev.find(e=>e.tok===pl[1]);
   S.push(['hypothese','Mon hypothèse','<p>'+(v.origine==='test'?'Le test t’a proposé '+t+'.':v.origine==='v1'?'Tu as repris '+t+' de la version actuelle du site.':'Tu as choisi '+t+'.'+(r&&r!==t?' Le test, lui, proposait '+r+'.':''))+' C’est une lecture d’aujourd’hui, que tu peux changer.</p>'+
    (pour?'<h3>Une réponse qui va dans ce sens</h3>'+rappel(pour,'C’est ce qui se rapproche le plus de '+F(pour.tok)+', ton héros dans '+t+'.'):'')+(contre?'<h3>Une réponse qui pourrait changer la lecture</h3>'+rappel(contre,'Ça ressemble plutôt à '+F(contre.tok)+', ton parent dans '+t+'.'):'')+

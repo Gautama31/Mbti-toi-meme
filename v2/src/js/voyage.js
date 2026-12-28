@@ -20,6 +20,15 @@ const JEUX='mtm-v2-jeux';
 const jeux=()=>{try{const o=JSON.parse(localStorage.getItem(JEUX)||'{}');return o&&typeof o==='object'?o:{}}catch(e){return {}}};
 export const lireJeu=n=>{const j=jeux()[n];return j&&typeof j==='object'?j:null};
 export function ecrireJeu(n,v){try{localStorage.setItem(JEUX,JSON.stringify(Object.assign(jeux(),{[n]:v})))}catch(e){}}
+/** Où en est chaque jeu : questions faites, total, partie finie. Les réponses du conte comptent dans le jeu débutant. */
+export function avancement(){
+  const a=lireJeu('debutant'),b=lireJeu('intermediaire'),c=lireJeu('confirme'),ct=Object.keys(lireConte().rep),T=30,e=a&&a.sur===T&&a.rep&&Array.isArray(a.file)?a:null;
+  const finA=!!e&&!!e.fini&&(e.file.length<T||e.i>=e.file.length),nA=finA?T:new Set([...(e?Object.keys(e.rep):[]),...(e&&e.refaire?[]:ct)]).size;
+  const okB=b&&Array.isArray(b.ordre)&&Number.isInteger(b.i),finB=!!okB&&b.i>=b.ordre.length;
+  const nB=okB?b.ordre.filter((k,i)=>i<b.i||(b.vu||{})[k]||((b.essais||{})[k]||[]).length&&i<=b.i).length:0;
+  const nC=c&&Array.isArray(c.histo)?new Set(c.histo.map(x=>x.id)).size:0;
+  return {debutant:{n:nA,sur:T,fini:finA,commence:!!e||nA>0},intermediaire:{n:finB?32:nB,sur:32,fini:finB,commence:!!okB},confirme:{n:nC,sur:16,fini:nC>=16,commence:nC>0}};
+}
 export function effacer(){try{localStorage.removeItem(CLE);localStorage.removeItem(JEUX);localStorage.removeItem(TEST);localStorage.removeItem(CONTE);localStorage.removeItem(JOURNAL)}catch(e){}}
 /** Le type retenu. origine : 'choisi' par la personne, proposé par le 'test', ou repris de la 'v1'. */
 export function retenir(t,origine){const s=lire(),n=estType(t)?t:null;if(s.type!==n)consigner('Type retenu modifié (détail en section 10.8)');return ecrire({type:n,origine:n?origine:null,histoire:s.type===n&&s.origine===(n?origine:null)?s.histoire:s.histoire.concat({t:n,o:n?origine:null,le:jour()}).slice(-40)})}

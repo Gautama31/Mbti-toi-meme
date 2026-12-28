@@ -31,8 +31,8 @@ function schema(pl){
 }
 function detail(pl){
   const f=pl[place],P=R.positions[place],D=R.fonctions[f],c=famille(f),lum=place<4,ts=typesAvec(f,place).filter(t=>t!==T);
-  return '<div class="detail '+c+'" aria-live="polite"><p class="k">'+(place+1)+' · '+P.nom+' · '+P.repere+'</p><h3 class="'+c+'">'+sig(f,24)+' '+f+' <small>'+D.nom+'</small></h3>'+
-   (lum?'<p class="court">'+ins(maj(D.places[place].court))+'</p>'+p(D.places[place].manifestation)+'<p><span class="reg">'+(place%2?'Vigilance':'Élan')+'</span> <span class="small">: c’est le registre le plus fréquent à cette place</span></p>':'')+
+  return '<div class="detail '+c+'" aria-live="polite"><p class="k">'+(place+1)+' · '+P.nom+' · '+P.repere+'</p><h3 class="'+c+'">'+sig(f,24)+' '+f+' <small>'+D.nom+'</small></h3><p class="ess">'+ins(D.essence)+'</p>'+
+   (lum?'<p class="court"><span class="small">À cette place :</span> '+ins(D.places[place].court)+'</p>'+p(D.places[place].manifestation)+'<p><span class="reg">'+(place%2?'Vigilance':'Élan')+'</span> <span class="small">: c’est le registre le plus fréquent à cette place</span></p>':'')+
    p(P.texte)+(ts.length?'<p class="small">Même place chez '+ts.map(t=>'<button class="tlien" data-a="type" data-v="'+t+'">'+t+'</button>').join(', ')+'</p>':'')+'</div>';
 }
 const ETATS=[['naturel','Au naturel'],['exces','En excès'],['stress','Sous stress'],['ombre','Son ombre']];

@@ -97,7 +97,7 @@ with sync_playwright() as p:
     for _ in range(3): g.reload(); ok('résultat stable',ty()=='ENFJ')
     g.click('[data-a=cn]'); ok('réponses',g.locator('.liste-rep .card').count()>=15); g.click('[data-a=edit] >> nth=0'); g.click('[data-a=pick] >> nth=0'); g.click('[data-a=valid]'); ok('modifier',g.is_visible('.liste-rep'))
     for t in piles:
-        g.goto(U+DE); g.click('[data-c=ouvrir]'); g.click(f'[data-c=prendre][data-v={t}]'); g.goto(U+DE+'portrait/'); g.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); x=g.inner_text('#portrait'); ok('portrait '+t,('’'+t in x) and len(x)>5000 and 'undefined' not in x)
+        g.goto(U+DE); g.click('[data-c=ouvrir]'); g.click(f'[data-c=prendre][data-v={t}]'); g.goto(U+DE+'portrait/'); g.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); x=g.inner_text('#portrait'); ok('portrait '+t,('’'+t in x) and len(x)>5000 and 'undefined' not in x and all(json.loads((V2/'src/referentiel/fr.json').read_text())['fonctions'][q]['essence'] in x for q in piles[t]))
     g.evaluate('localStorage.clear()'); g.goto(U+DE+'test/'); g.click('[data-a=jouer]'); ok('type direct',jouer('ISTP') and ty()=='ISTP'); g.click('[data-a=raz]'); g.click('[data-a=raz]'); ok('recommencer garde le type',ty()=='ISTP' and g.locator('.niveaux').count()==1)
     g.evaluate('localStorage.clear()')
     # Jeu débutant : 30 questions, une erreur volontaire, reprise, révision
@@ -114,7 +114,7 @@ with sync_playwright() as p:
     ok('score','29 sur 30' in g.inner_text('#partie'))
     if CAP: g.screenshot(path=str(CAP/'fin.png'),full_page=True)
     g.click('[data-a=erreurs]'); ok('révision','1 / 1' in g.inner_text('.avance')); g.click(f".choixr[data-v={it[5]['a']}]"); g.click('#suite'); ok('fin révision','1 sur 1' in g.inner_text('#partie'))
-    g.goto(U+'/v2/mon-voyage/'); ok('score au voyage','29 / 30' in g.inner_text('#mon-voyage'))
+    g.goto(U+'/v2/mon-voyage/'); ok('score au voyage','30 / 30' in g.inner_text('#mon-voyage') and 'débutant 29 / 30' in g.inner_text('#mon-voyage'))
     # Le conte et les noms
     ty=json.loads((V2/'src/referentiel/fr.json').read_text())['noms_types']; CT='/v2/comprendre/conte/'
     g.goto(U+'/v2/comprendre/'); g.click('main a[href$="/conte/"]'); q=0
@@ -132,6 +132,14 @@ with sync_playwright() as p:
     # Icônes : chaque code de fonction visible dans le portrait et le conte porte la sienne
     g.goto(U+CT+'huit-fonctions/'); m=g.locator('.mini').first; ok('nom caché avant',not m.locator('.revf').first.is_visible()); m.locator('[data-v=Se]').click(); ok('révélation Se et Si',m.locator('.revf').count()==2 and all(z.is_visible() for z in m.locator('.revf').all()) and 'Sensation extravertie' in m.locator('.juste').inner_text() and 'correspond à la Sensation extravertie (Se)' in m.inner_text())
     if CAP: m.screenshot(path=str(CAP/'rev.png'))
+    g.evaluate('localStorage.clear()')
+    # Avancement affiché sur les niveaux
+    AV=lambda:(g.goto(U+'/v2/jouer/'),[x.inner_text() for x in g.locator('.avc').all()],[x.inner_text() for x in g.locator('.bt').all()])[1:]
+    ok('avancement vide',AV()==(['0 / 30','0 / 32','0 / 16'],['Commencer ici','Jouer','Jouer']))
+    g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=r]'); g.click('.mini >> nth=2 >> [data-v=c]'); ok('avancement avec le conte',AV()[0][0]=='2 / 30')
+    g.goto(U+'/v2/jouer/debutant/'); g.click('[data-a=suivre]'); g.click('.choixr >> nth=0'); ok('avancement en cours',AV()==(['3 / 30','0 / 32','0 / 16'],['Continuer','Jouer','Jouer']))
+    g.goto(U+'/v2/jouer/intermediaire/'); g.click('[data-a=neuf]'); g.click('[data-a=rep] >> nth=0'); g.goto(U+'/v2/jouer/confirme/'); g.click('[data-a=porte] >> nth=0'); g.click('[data-a=tout]'); g.click('[data-a=type] >> nth=0'); ok('avancement des trois',AV()==(['3 / 30','1 / 32','1 / 16'],['Continuer','Continuer','Continuer']))
+    if CAP: g.screenshot(path=str(CAP/'av.png'),full_page=True)
     g.evaluate('localStorage.clear()')
     # Conte et jeu débutant partagent 16 questions : une réponse donnée d'un côté se voit de l'autre
     D='/v2/jouer/debutant/'; g.goto(U+CT+'familles/'); g.click('.mini >> nth=0 >> [data-v=c]'); g.click('.mini >> nth=0 >> [data-v=r]'); g.click('.mini >> nth=1 >> [data-v=c]'); ok('pas de mention à tort',not g.is_visible('.deja >> nth=0'))
@@ -188,7 +196,7 @@ with sync_playwright() as p:
         g.click('[data-a=encore]')
     ok('16 conversations sans répétition',len(vus)==16); g.click('[data-a=portes]'); ok('score sms','13 trouvés du premier coup sur 16' in g.inner_text('#partie'))
     g.click('summary'); g.click('[data-a=lire][data-v=ISTP]'); ok('lecture',g.locator('.note').count()>=7); g.click('[data-a=portes]'); ok('hors score','sur 16 ·' in g.inner_text('#partie'))
-    g.goto(U+'/v2/mon-voyage/'); ok('jeux au voyage','29 / 32' in g.inner_text('#mon-voyage') and '13 types' in g.inner_text('#mon-voyage'))
+    g.goto(U+'/v2/mon-voyage/'); ok('jeux au voyage','intermédiaire 29 / 32' in g.inner_text('#mon-voyage') and '16 / 16' in g.inner_text('#mon-voyage'))
     g.evaluate('localStorage.clear()')
     # Dossier IA : parcours complet, puis chaque réponse enregistrée doit se retrouver dans le fichier téléchargé
     import re as _re

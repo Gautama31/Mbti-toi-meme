@@ -101,8 +101,9 @@ NIV = [('Débutant','Les outils du voyageur','30 questions pour poser les bases 
 def niveaux():
     o = ''
     for i,(n,t,d,l) in enumerate(NIV,1):
-        dedans = f'<span class="niv">Niveau {i} · {n}</span><b>{t}</b><span class="d">{d}</span>'
-        o += f'<li class="{"ouvert" if i==1 else "joue"}"><a href="{B}{l}">{dedans}<span class="{"cta" if i==1 else "sec"}">{"Commencer ici" if i==1 else "Jouer"}</span></a></li>' if l else f'<li><div>{dedans}<em>En préparation</em></div></li>'
+        cle = {1:'debutant',2:'intermediaire',3:'confirme'}.get(i)
+        dedans = f'<span class="niv teten">Niveau {i} · {n}'+(f'<span class="avc" data-jeu-etat="{cle}"></span>' if cle else '')+f'</span><b>{t}</b><span class="d">{d}</span>'
+        o += f'<li class="{"ouvert" if i==1 else "joue"}"><a href="{B}{l}">{dedans}<span class="bt {"cta" if i==1 else "sec"}">{"Commencer ici" if i==1 else "Jouer"}</span></a></li>' if l else f'<li><div>{dedans}<em>En préparation</em></div></li>'
     return '<ol class="niveaux">'+o+'</ol>'
 def univers(k, img, intro, items):
     n = dict((u[0],u[1]) for u in UNIVERS)[k]
