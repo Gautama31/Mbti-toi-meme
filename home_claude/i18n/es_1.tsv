@@ -1,0 +1,215 @@
+215	Cuál va primero
+216	: hay dos combinaciones posibles; un pequeño juego las desempata. Esa será tu primaria y la otra tu secundaria.
+217	Cómo funciona
+218	Un calentamiento de ocho frases y luego escenas, una por pantalla. Arriba, las casillas se van llenando: tócalas para ver las pistas. Tu cuaderno guarda tus respuestas, que puedes cambiar en cualquier momento. Al final: tus cuatro funciones «de luz» y lo que significa cada una en su lugar.
+219	Cada pregunta se decide en cuanto un lado tiene {0} respuestas con {1} de ventaja, o {2} respuestas. Si estás seguro de ti, es rápido: unas quince escenas. Si dudas, nos tomamos el tiempo de plantear más escenas, hasta {5} por pregunta.
+220	Empezar el calentamiento
+221	Parte {0}
+222	· Calentamiento {0} / {1}
+223	Saltar
+224	¿Te pareces a esto?
+225	Responde rápido. Desliza a la derecha si es que sí, a la izquierda si es que no.
+226	SOY YO
+227	NO SOY YO
+228	Me doy cuenta enseguida cuando algo ha cambiado de sitio.
+229	Depende
+230	No soy yo
+231	Soy yo
+232	Empezar de cero
+233	Cuando cuento una película, cuento sobre todo lo que quería decir.
+234	Volver a la tarjeta anterior
+235	Antes de decidir, me pregunto qué van a sentir los demás.
+236	Una explicación incoherente me molesta, aunque funcione.
+237	Prefiero un método probado a una idea completamente nueva.
+238	A menudo veo adónde va a llevar una situación antes que los demás.
+239	En el fondo, decido según lo que me importa.
+240	Decido con criterios, aunque no guste.
+241	Parte {0} · El laberinto
+242	Primeras pistas reunidas
+243	Estas respuestas rápidas cuentan poco: orientan las primeras escenas, pero nunca bastan para concluir.
+244	En el laberinto, una escena por pantalla. Puedes elegir varias respuestas, decir «depende» o responder con tus palabras. Arriba, la banda muestra lo que pensamos, y por qué.
+245	Entrar en el laberinto
+246	Repetir el calentamiento
+247	Lo que pensamos por ahora
+248	Buscamos tus dos preferencias
+249	· decidido con {0} respuestas y {1} de ventaja
+250	Etapa {0} / {1} · Tus dos preferencias: {2} o {3}, {4} o {5}
+251	Escena {0} · La vida diaria
+252	La tienda de segunda mano
+253	Recorres una tienda de segunda mano sin buscar nada concreto. ¿Cómo eliges?
+254	Me dejo atrapar por lo que hay: una textura, un color, una caída
+255	Comparo con lo que conozco: me recuerda una sensación familiar
+256	Puedes elegir varias.
+257	Ninguna
+258	Decirlo de otra forma
+259	Validar
+260	Respuestas
+261	Mi cuaderno
+262	Varias respuestas: cada una cuenta un poco.
+263	¿De qué depende? ¿Qué cambia de una situación a otra? (opcional)
+264	Tu respuesta se guarda en tu cuaderno. Por ahora no cambia el cálculo.
+265	Con tus palabras:
+266	Escena {0} · El tiempo libre
+267	De viaje
+268	De viaje, lo que de verdad prefieres…
+269	Recuperar referencias, volver a los lugares queridos, guardar recuerdos precisos
+270	Sumergirme en el momento: probar, moverme, aprovechar lo que surge
+271	Escena {0} · A solas
+272	Una pregunta abierta
+273	A solas con una pregunta que te ronda, las pistas…
+274	se multiplican: una idea lleva a otra, en todas direcciones
+275	convergen: los indicios se unen en una sola lectura
+276	Escena {0} · Los demás
+277	Una conversación estimulante
+278	En una conversación que te entusiasma…
+279	Escucho, y termino viendo adónde lleva todo
+280	Rebato cada idea y lanzo otras nuevas
+281	El desacuerdo en la cena
+282	En la cena, dos amigos chocan sobre un tema que te importa. Lo que te guía…
+283	La armonía del grupo: que todos se sientan respetados
+284	Lo que yo siento como justo, aunque me calle
+285	Una elección que compromete
+286	Tienes que tomar una decisión importante para tu vida. Lo que cuenta primero…
+287	Que sea fiel a mis valores, a quien soy
+288	Lo que provocará en las personas que me importan
+289	Escena {0} · El trabajo
+290	El expediente desordenado
+291	Te confían un expediente mal hecho. Tu primer reflejo…
+292	Organizar: objetivos, etapas, resultados medibles
+293	Comprender: construir en mi cabeza el modelo que lo explica todo
+294	Una afirmación dudosa
+295	Alguien afirma algo que te parece falso. Tú…
+296	compruebas si el razonamiento se sostiene, si es coherente consigo mismo
+297	pides pruebas: hechos, lo que se ha verificado
+298	Recuerdo de infancia · opcional
+299	Escena {0} · La infancia
+300	De niño, cuando jugabas…
+301	No hace falta un recuerdo preciso: basta con lo primero que te venga.
+302	Estaba fuera, trepaba, lo tocaba todo
+303	Me gustaban mis juegos, mis cosas, volver a jugarlos una y otra vez
+304	No me acuerdo
+305	No pasa nada: no penaliza, lo comprobaremos de otra forma.
+306	Estaba en mi mundo, inventaba historias que duraban días
+307	Cambiaba de juego en cuanto llegaba una idea nueva, quería probarlo todo
+308	De niño, con los demás…
+309	Tenía un mundo interior sensible; la injusticia me indignaba en silencio
+310	Me aseguraba de que todos se llevaran bien, consolaba
+311	Desmontaba las cosas para entender cómo funcionaban
+312	Organizaba los juegos, ponía las reglas para que avanzaran
+313	Un expediente nuevo
+314	Te confían un tema que no conoces en absoluto. Empiezas por…
+315	buscar la idea central, lo que todo eso significa
+316	reunir los hechos, las cifras, lo que ya existe
+317	Contar tus vacaciones
+318	A la vuelta de un viaje, cuentas…
+319	lo que hicimos, vimos y probamos: los detalles concretos
+320	el ambiente, lo que me inspiró, lo que me llevo
+321	Un encuentro
+322	Acabas de conocer a alguien. Al día siguiente, te queda sobre todo…
+323	una impresión de conjunto: lo que transmite, lo que podría llegar a ser en mi vida
+324	detalles precisos: su voz, su ropa, frases palabra por palabra
+325	Una decisión difícil en equipo
+326	Hay que decidir y alguien quedará decepcionado. Lo que miras primero…
+327	los argumentos, los criterios, lo más coherente
+328	lo que la decisión provocará en las personas afectadas
+329	Un proyecto con fallos
+330	Un amigo te enseña un proyecto que le importa mucho, pero que tiene fallos. Espontáneamente…
+331	señalo los fallos: es el mejor favor que puedo hacerle
+332	empiezo por lo que está bien, atento a lo que siente
+333	Dos ofertas
+334	Dudas entre dos propuestas. Sueles elegir…
+335	la que encaja con lo que importa para mí y para los míos
+336	la que gana según criterios objetivos
+337	La reunión interminable
+338	Una reunión de arranque dura ya una hora. Lo que más ocupa tu cabeza…
+339	Lo concreto: quién hace qué, las cifras, lo que ya funcionó
+340	Lo que este proyecto podría llegar a ser, sus vínculos con otras cosas
+341	Escena {0} · Aprender
+342	Un campo desconocido
+343	Descubres un tema totalmente nuevo. Lo que más te ayuda al principio…
+344	Ejemplos concretos, probar enseguida, paso a paso
+345	La idea general primero, los detalles después
+346	Un amigo te cuenta su día difícil
+347	Mientras habla, tu mente…
+348	analiza la situación para ver qué se podría arreglar
+349	siente lo que está viviendo y busca cómo calmarlo
+350	La visita a un piso
+351	Visitas un piso. Lo que más pesa en tu decisión…
+352	Los criterios: precio, superficie, trayecto y cómo se comparan
+353	Cómo me siento allí, si va conmigo
+354	Un domingo libre
+355	Nadie te espera. Lo que te tienta primero…
+356	Salir, moverme, aprovechar lo que se presente
+357	Volver a mis pequeños rituales, mis lugares, mis costumbres
+358	Una hora para soñar despierto
+359	Tienes una hora por delante, nada que hacer. En tu cabeza…
+360	Se forma una imagen de conjunto, siento adónde van las cosas
+361	Una idea lleva a diez más, abro un montón de pistas
+362	Un compañero en apuros
+363	Un compañero de trabajo pasa por un mal momento. Espontáneamente…
+364	Movilizo al equipo para arroparlo, cuido el ambiente
+365	Hablo con él a solas, con lo que siento de verdad
+366	Un programa nuevo
+367	Tienes que aprender una herramienta nueva.
+368	Quiero entender su lógica antes de usarla
+369	Aprendo lo que me sirve para producir rápido un resultado
+370	En el museo
+371	Ante una obra que te gusta…
+372	Busco lo que el artista quiso decir, lo que evoca
+373	Miro de cerca: los materiales, los colores, la técnica
+374	En la cocina
+375	Estás preparando un plato.
+376	Parto de una idea y mezclo inspiraciones
+377	Pruebo, dosifico, ajusto cada detalle concreto
+378	Dos amigos en conflicto
+379	Dos amigos discuten y te ponen de testigo.
+380	Busco quién tiene razón en el fondo
+381	Busco que cada uno se sienta comprendido
+382	Una norma absurda
+383	Una norma nueva te parece mala. Lo que te hace reaccionar…
+384	No es ni lógica ni eficaz
+385	Lo que hace pasar a la gente
+386	Una comida con amigos
+387	Lo que más disfrutas…
+388	Probar cosas nuevas, la intensidad del momento
+389	Reencontrar los platos y rituales que me gustan
+390	Una urgencia
+391	Surge un imprevisto, hay que actuar.
+392	Me apoyo en el procedimiento, en lo que funcionó la última vez
+393	Reacciono rápido y me apaño con lo que hay
+394	Un proyecto a largo plazo
+395	Tienes que imaginar la continuación de un proyecto.
+396	Veo bastante rápido el único camino que me parece correcto
+397	Imagino varios escenarios y mantengo opciones abiertas
+398	Un libro que te marca
+399	Lo que te deja…
+400	Un sentido oculto, una idea que perdura mucho tiempo
+401	Las ganas de explorar otros diez temas
+402	Tus emociones
+403	Cuando algo te conmueve…
+404	Me lo guardo, es íntimo
+405	Lo comparto con bastante facilidad, crea vínculo
+406	Una decisión colectiva
+407	En grupo, a la hora de decidir…
+408	Defiendo lo que me parece justo, aunque esté solo contra todos
+409	Me aseguro de que todos estén de acuerdo y a gusto
+410	Una reunión que se descontrola
+411	Los intercambios se dispersan.
+412	Reconduzco: objetivo, orden del día, decisiones
+413	Señalo las contradicciones en lo que se dice
+414	Explicar algo
+415	Cuando le explicas un tema a alguien…
+416	Voy directo al resultado y a los pasos útiles
+417	Parto de los principios para que todo se encadene con lógica
+418	Una tarea manual
+419	Tienes que montar o reparar algo concreto.
+420	Lo hago como aprendí, con mi método probado
+421	Me lanzo y ajusto sobre la marcha, al tacto
+422	Una lluvia de ideas
+423	Una sesión en la que se buscan ideas…
+424	Me encanta: las ideas brotan, no paro de añadir
+425	Dejo que llegue, luego una idea se impone como evidente
+426	Elegir un regalo
+427	Eliges un regalo para alguien. Lo que te guía…
+428	Lo que le hará ilusión y emocionará también a su entorno
+429	Algo con sentido para mí, que me represente tanto como a esa persona

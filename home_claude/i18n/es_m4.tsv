@@ -1,0 +1,58 @@
+K:Suite auto	Avance auto
+K:Choisis une ou plusieurs réponses, puis valide.	Elige una o varias respuestas y luego valida.
+K:Pourquoi cette scène : Contre-épreuve : sous stress, tu réagis plutôt comme si {0} venait en premier. Deux scènes de plus pour trancher l’ordre.	Por qué esta escena: Contraprueba: bajo estrés, reaccionas más bien como si {0} fuera primero. Dos escenas más para decidir el orden.
+K:Ton portrait	Tu retrato
+K:Sommaire	Índice
+K:Mon hypothèse de type	Mi hipótesis de tipo
+K:Mes fonctions primaire et secondaire	Mis funciones primaria y secundaria
+K:L’hypothèse alternative	La hipótesis alternativa
+K:Mes quatre fonctions de lumière	Mis cuatro funciones de luz
+K:Mes quatre fonctions d’ombre	Mis cuatro funciones de sombra
+K:Mon fonctionnement sous stress	Mi funcionamiento bajo estrés
+K:Mes réponses en chiffres	Mis respuestas en cifras
+K:La contre-validation de mon type	La contraprueba de mi tipo
+K:Poursuivre mon exploration avec une IA	Seguir explorando con una IA
+K:{0} en premier, {1} en second.	{0} primero, {1} segundo.
+K:‹ Précédent	‹ Anterior
+K:Sommaire ↑	Índice ↑
+K:Suivant ›	Siguiente ›
+K:Ce que tu décris ressemble à un {0} inférieur. Deux scènes de plus ont pourtant confirmé {1} en premier : les deux lectures restent plausibles.	Lo que describes se parece a una {0} inferior. Sin embargo, dos escenas más confirmaron {1} primero: ambas lecturas siguen siendo plausibles.
+K:Les axes : tu te reconnais dans {0}-{1}, comme prévu.	Los ejes: te reconoces en {0}-{1}, como se esperaba.
+K:Pourquoi cette scène : Contre-épreuve : ta réponse sur les axes ne colle pas à l’hypothèse. Deux scènes de plus pour vérifier.	Por qué esta escena: Contraprueba: tu respuesta sobre los ejes no encaja con la hipótesis. Dos escenas más para comprobarlo.
+K:· La visite d’un appartement	· La visita a un piso
+K:· Un projet qui a des failles	· Un proyecto con fallos
+K:Les axes : tu te reconnais plutôt dans {0}-{1} que dans {2}-{3}. On a rejoué des scènes pour vérifier ta perception.	Los ejes: te reconoces más en {0}-{1} que en {2}-{3}. Hemos repetido escenas para comprobar tu percepción.
+K:Les axes : tu te reconnais plutôt dans {0}-{1} que dans {2}-{3}. On a rejoué des scènes pour vérifier ta prise de décision.	Los ejes: te reconoces más en {0}-{1} que en {2}-{3}. Hemos repetido escenas para comprobar tu toma de decisiones.
+K:· Deux offres	· Dos ofertas
+K:Ta façon de craquer ne ressemble pas à celle prévue.	Tu manera de quebrarte no se parece a la prevista.
+K:L’hypothèse attendait un {0} inférieur. Ce n’est pas forcément un problème : on ne craque pas tous de la même façon, ni au même âge.	La hipótesis esperaba una {0} inferior. No es necesariamente un problema: no todos nos quebramos igual, ni a la misma edad.
+K:Tes deux fonctions avaient la même attitude ; dans le modèle, elles sont toujours opposées. La lecture la plus cohérente avec l’ensemble de tes réponses : {0} plutôt que {1}. Tu peux revoir tes réponses dans le carnet.	Tus dos funciones tenían la misma actitud; en el modelo, siempre son opuestas. La lectura más coherente con el conjunto de tus respuestas: {0} en lugar de {1}. Puedes revisar tus respuestas en el cuaderno.
+K:· Enfant, déjà…	· De niño, ya…
+K:· Ton point fort	· Tu punto fuerte
+K:Tes fonctions {0} et {1} se dégagent, mais leur ordre reste indécis.	Tus funciones {0} y {1} destacan, pero su orden sigue sin decidirse.
+K:Les deux lectures sont possibles :	Ambas lecturas son posibles:
+K:En supposant que {0} vient en premier.	Suponiendo que {0} va primero.
+K:· Fatigué, sans être à bout	· Cansado, sin estar agotado
+K:· Une ville inconnue	· Una ciudad desconocida
+K:✉ Envoie une carte postale à l’auteur	✉ Envía una postal al autor
+K:Pas de cookie, pas de traqueur, juste une carte postale de ton voyage : ton type et deux ou trois chiffres, sans tes réponses. Chaque carte aide à redessiner le labyrinthe pour les prochains voyageurs. (Et l’auteur adore recevoir du courrier.)	Sin cookies, sin rastreadores, solo una postal de tu viaje: tu tipo y dos o tres cifras, sin tus respuestas. Cada postal ayuda a redibujar el laberinto para los próximos viajeros. (Y al autor le encanta recibir correo.)
+K:Écrire ma carte postale	Escribir mi postal
+K:Ta carte postale	Tu postal
+K:Voici exactement ce qui part : ton type, quelques chiffres et un identifiant de voyageur tiré au hasard. Ni ton nom, ni tes réponses.	Esto es exactamente lo que se envía: tu tipo, algunas cifras y un identificador de viajero elegido al azar. Ni tu nombre, ni tus respuestas.
+K:Envoyer par mail	Enviar por correo
+K:Copier le texte	Copiar el texto
+K:{0} ton application mail ne s’ouvre pas, copie le texte et envoie-le à	Si tu aplicación de correo no se abre, copia el texto y envíalo a
+K:Carte postale	Postal
+K:Rejouer deux scènes pour trancher l’ordre	Repetir dos escenas para decidir el orden
+K:Je préfère les explications pratiques, avec des exemples concrets.	Prefiero las explicaciones prácticas, con ejemplos concretos.
+K:Les idées et les concepts m’intéressent plus que les détails concrets.	Las ideas y los conceptos me interesan más que los detalles concretos.
+K:Pour décider, je pèse ce que la décision fera vivre aux personnes concernées, moi compris.	Para decidir, sopeso lo que la decisión hará vivir a las personas afectadas, yo incluido.
+K:Une décision juste doit d’abord être humaine, même si elle est moins logique.	Una decisión justa debe ser ante todo humana, aunque sea menos lógica.
+K:Je préfère une décision logique à une décision qui fait plaisir.	Prefiero una decisión lógica a una decisión que agrade.
+K:ressent ce qu’il vit et en tient compte dans sa façon de l’écouter	siente lo que vive y lo tiene en cuenta en su manera de escucharlo
+K:peser ce que chaque issue fera vivre aux personnes concernées	sopesar lo que cada salida hará vivir a las personas afectadas
+K:l’humain : ce que vit chacun, et ce que ça change pour l’équipe	lo humano: lo que vive cada uno, y lo que eso cambia para el equipo
+K:Je sentais vite l’humeur des autres, et j’en tenais compte	Captaba rápido el humor de los demás, y lo tenía en cuenta
+K:Je pèse ce que chaque option fera vivre au groupe, et je cherche une décision qu’il pourra porter	Sopeso lo que cada opción hará vivir al grupo, y busco una decisión que pueda sostener
+K:Je sens tout de suite l’ambiance d’un groupe, et j’en tiens compte dans ce que je dis ou fais.	Capto enseguida el ambiente de un grupo, y lo tengo en cuenta en lo que digo o hago.
+K:Sentir ce que vit un groupe, et en tenir compte pour le faire avancer	Sentir lo que vive un grupo, y tenerlo en cuenta para hacerlo avanzar

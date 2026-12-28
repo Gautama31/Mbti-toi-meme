@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Devine le type · MBTI Toi-même (test)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5EFE4;--sf:#FCFAF5;--ink:#2A2A2A;--mu:#62605B;--ln:#E5DCCB;--ac:#5A4390;--acs:#E6DEF0;--wm:#9B461C;--wms:#F4DCC8;--chip:#ECE4D6;--btn:#2A2A2A;--btnt:#F5EFE4;--ok:#2F7D4F;--oks:#DDEFE3}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Nunito,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+#app{max-width:520px;margin:0 auto;padding:16px 16px 40px;min-height:100vh}
+h1{font-size:28px;margin:8px 0 6px;font-weight:800}h2{font-size:21px;margin:18px 0 8px;font-weight:800}
+p{line-height:1.5;margin:8px 0}.mu{color:var(--mu)}.small{font-size:13.5px}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:14px 16px;font:inherit;font-weight:800;font-size:16px;background:var(--btn);color:var(--btnt);cursor:pointer;margin:8px 0}
+.btn.sec{background:var(--sf);color:var(--ink);border:1.5px solid var(--ln)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.door{border:1.5px solid var(--ln);background:var(--sf);border-radius:16px;padding:14px;text-align:left;font:inherit;cursor:pointer;color:var(--ink)}
+.door b{display:block;font-size:17px}.door span{font-size:13px;color:var(--mu)}
+.door.big{grid-column:1/-1;background:var(--acs);border-color:var(--ac)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--mu)}
+.link{background:none;border:0;font:inherit;color:var(--ac);font-weight:700;cursor:pointer;padding:6px 0}
+.phone{background:linear-gradient(180deg,#17132E,#3A2A5C);border-radius:24px;padding:0 0 12px;margin:12px 0;min-height:60vh;display:flex;flex-direction:column;overflow:hidden}
+.ph{display:flex;align-items:center;gap:10px;padding:12px 14px;background:rgba(255,255,255,.06);color:#F5EFE4}
+.av{width:34px;height:34px;border-radius:50%;background:#B9A6F0;color:#17132E;display:flex;align-items:center;justify-content:center;font-weight:800}
+.ph b{font-size:15px}.ph span{font-size:12px;opacity:.7;display:block}
+.msgs{flex:1;padding:12px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:82%;padding:9px 12px;border-radius:18px;font-size:15px;line-height:1.4;animation:pop .25s ease}
+.m.o{align-self:flex-start;background:#F5EFE4;color:#2A2A2A;border-bottom-left-radius:6px}
+.m.me{align-self:flex-end;background:#5A4390;color:#fff;border-bottom-right-radius:6px}
+.who{display:block;font-size:11.5px;font-weight:800;opacity:.65;margin-bottom:2px}
+.sep{align-self:center;color:#F5EFE4;opacity:.7;font-size:12px;padding:4px 10px;border:1px solid rgba(255,255,255,.25);border-radius:20px}
+.typing{align-self:flex-end;background:#5A4390;border-radius:18px;padding:12px 14px;display:flex;gap:4px}
+.typing.o{align-self:flex-start;background:#F5EFE4}
+.typing i{width:7px;height:7px;border-radius:50%;background:currentColor;color:#fff;opacity:.5;animation:bl 1s infinite}
+.typing.o i{color:#2A2A2A}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes bl{0%,100%{opacity:.25}50%{opacity:.9}}@keyframes pop{from{transform:translateY(6px);opacity:0}to{transform:none;opacity:1}}
+.tap{color:#F5EFE4;opacity:.6;text-align:center;font-size:12.5px;padding:4px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;border-radius:10px;padding:2px 8px;margin-top:6px;margin-right:4px}
+.bp{background:#F2A774;color:#17132E}.bd{background:#B9A6F0;color:#17132E}
+.cari{display:block;font-size:12.5px;margin-top:8px;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.12);line-height:1.45}
+.lab{display:inline-block;font-size:13px;font-weight:800;margin-left:2px;vertical-align:middle}
+.why{display:block;font-size:12.5px;opacity:.9;margin-top:4px;font-style:italic}
+.types{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+.t{border:1.5px solid var(--ln);background:var(--sf);border-radius:12px;padding:12px 0;font:inherit;font-weight:800;font-size:15px;cursor:pointer;color:var(--ink)}
+.t.no{opacity:.35;text-decoration:line-through}.t.yes{background:var(--oks);border-color:var(--ok);color:var(--ok)}
+.card{background:var(--sf);border:1.5px solid var(--ln);border-radius:16px;padding:14px;margin:10px 0}
+.card.good{border-color:var(--ok);background:var(--oks)}.card.warm{border-color:var(--wm);background:var(--wms)}
+.stack{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}.stack span{font-size:13px;font-weight:800;border-radius:10px;padding:4px 9px}
+.score{font-weight:800;color:var(--ac)}
+</style>
+</head>
+<body><div id="app"></div>
+<script>
+/*CONVS*/
+const VIS=/*VIS*/;
+const SURPRISE={"infj1": "Samir pourrait très bien finir au micro du karaoké et tous vous surprendre.", "intj1": "Adrien pourrait très bien revenir du kayak en parlant d’en faire tous les étés.", "enfj1": "Julie pourrait très bien démonter en trois arguments implacables celui qui conteste le partage des frais.", "enfp1": "Zoé pourrait très bien retrouver ses fiches de paie, classées par mois, dans une jolie boîte.", "entp1": "Inès pourrait très bien te ressortir, mot pour mot, ce que tu lui as dit il y a trois ans.", "infp1": "Camille pourrait très bien rendre son discours trois jours en avance, minuté à la seconde.", "isfp1": "Jade pourrait très bien revenir avec un budget au centime près pour ses cours de poterie.", "intp1": "Théo pourrait très bien organiser la prochaine soirée de la coloc et mettre tout le monde à l’aise.", "istp1": "Mathis pourrait très bien accepter le resto et passer la soirée à faire rire Léa.", "isfj1": "Nora pourrait très bien être celle qui propose le lac au dernier moment, et adorer l’imprévu.", "istj1": "Paul pourrait très bien sortir trois idées de déco géniales au milieu des cartons.", "esfj1": "Karim pourrait très bien calculer les parts au gramme près, et avoir raison.", "esfp1": "Lilou pourrait très bien avoir senti, dès l’arrivée, que ces vacances allaient tout changer.", "estp1": "Yanis pourrait très bien avoir commandé le cadeau de sa mère depuis un mois.", "estj1": "Tom pourrait très bien écrire à Mme Petit un mot qui l’émeut aux larmes.", "entj1": "Maëlle pourrait très bien raconter un soir pourquoi cette asso compte tant pour elle, et émouvoir tout le monde."};
+const LAB={"Ne": ["les idées fusent", "explore pour éviter l’impasse", "des idées pour le plaisir", "scénarios catastrophe"], "Ni": ["voit où tout va mener", "relie les indices, anticipe", "des intuitions joueuses", "sombres pressentiments"], "Se": ["à fond dans l’instant", "réagit vite, sur le terrain", "le plaisir des sens, en récré", "les sensations, à petite dose"], "Si": ["s’appuie sur le vécu", "se souvient pour protéger", "rituels et souvenirs doux", "routines et détails : « plus tard »"], "Te": ["fixe le cap et organise", "organise pour sécuriser", "organiser comme un jeu", "chiffrer, planifier : « un jour… »"], "Ti": ["cherche la logique de tout", "vérifie que tout tient", "joue avec la logique", "les calculs fins : laborieux"], "Fe": ["crée du lien, porte le groupe", "veille à ce que chacun aille bien", "anime la galerie", "les émotions des autres : gêné"], "Fi": ["fidèle à ses valeurs", "défend ce qui est juste", "des coups de cœur sincères", "dire ce qu’il ressent : ça coince"]};
+const FNAME={Ne:'Intuition extravertie',Ni:'Intuition introvertie',Se:'Sensation extravertie',Si:'Sensation introvertie',Fe:'Sentiment extraverti',Fi:'Sentiment introverti',Te:'Pensée extravertie',Ti:'Pensée introvertie'};
+const POS=['Héros','Parent','Enfant','Inférieure'];
+const TYPES=['INFJ','INFP','ENFJ','ENFP','INTJ','INTP','ENTJ','ENTP','ISFJ','ISTJ','ESFJ','ESTJ','ISFP','ISTP','ESFP','ESTP'];
+function stack(t){const E=t[0]==='E',N=t[1],J=t[3]==='J',P=t[1]==='N'?'N':'S',D=t[2];
+ const ext=J?D:P, intr=J?P:D, a=ext+'e', b=(J?P:D)+'i';
+ const first=E?ext+'e':intr+'i', second=E?intr+'i':ext+'e';
+ const opp=x=>({N:'S',S:'N',T:'F',F:'T'})[x[0]]+(x[1]==='e'?'i':'e');
+ const tert=opp(second).replace(/.$/,first[1]), inf=opp(first);
+ return [first,second,tert,inf]}
+const per=f=>'NS'.includes(f[0]);
+const ENTRIES=[
+ {k:'all',b:'🎲 Au hasard',s:'Les 16 types, aucun indice',big:1,f:t=>true},
+ {k:'NF',b:'NF',s:'Les idéalistes',f:t=>t[1]==='N'&&t[2]==='F'},
+ {k:'NT',b:'NT',s:'Les rationnels',f:t=>t[1]==='N'&&t[2]==='T'},
+ {k:'SJ',b:'SJ',s:'Les gardiens',f:t=>t[1]==='S'&&t[3]==='J'},
+ {k:'SP',b:'SP',s:'Les artisans',f:t=>t[1]==='S'&&t[3]==='P'},
+ {k:'I',b:'Introvertis',s:'8 types',f:t=>t[0]==='I'},
+ {k:'E',b:'Extravertis',s:'8 types',f:t=>t[0]==='E'}];
+let ADM=false;try{ADM=localStorage.getItem('mtm-jeu-admin')==='1'}catch(e){};let admT=[];
+const GCJ={};function gcj(n,once){if(once){if(GCJ[n])return;GCJ[n]=1}const send=k=>{try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:n,title:n,event:true});else if(k<15)setTimeout(()=>send(k+1),1000)}catch(e){}};send(0)}
+let S={v:'home'};let LS={};try{LS=JSON.parse(localStorage.getItem('mtm-jeu')||'{}')}catch(e){}
+LS.seen=LS.seen||[];LS.ok=LS.ok||0;LS.n=LS.n||0;
+const save=()=>{try{localStorage.setItem('mtm-jeu',JSON.stringify(LS))}catch(e){}};
+const app=document.getElementById('app');const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+let timer=null;
+function pick(entry){const pool=CONVS.filter(c=>entry.f(c.type));let fresh=pool.filter(c=>!LS.seen.includes(c.id));if(!fresh.length){LS.seen=LS.seen.filter(id=>!pool.some(c=>c.id===id));fresh=pool}
+ const c=fresh[Math.floor(Math.random()*fresh.length)];S={v:'chat',entry,c,i:0,tries:[],reveal:false};go()}
+function home(){return '<p class="small" style="margin:0"><a href="/" style="color:var(--ac);font-weight:700;text-decoration:none">← MBTI Toi-même</a></p><h1 data-a="adm">🎮 Devine le type, le jeu</h1><p>Certains romanciers s’appuient sur le MBTI pour construire leurs personnages : on leur donne des fonctions, une place pour chacune, et ils se mettent à parler d’eux-mêmes.</p><p>Ici, on joue à l’inverse. Une conversation SMS défile, un seul personnage est typé, et il force volontairement le trait. Lis et trouve son type !</p><p class="small mu">'+(LS.n?'<span class="score">'+LS.ok+' trouvé'+(LS.ok>1?'s':'')+' du premier coup sur '+LS.n+'</span>':'aucune partie jouée')+'</p><h2>Par quelle porte entrer ?</h2><div class="grid">'+ENTRIES.map((e,i)=>'<button class="door'+(e.big?' big':'')+'" data-a="entry" data-i="'+i+'"><b>'+e.b+'</b><span>'+e.s+'</span></button>').join('')+'</div>'+(ADM?'<h2>Admin · voir un type</h2><p class="small mu">Accès direct à la conversation d’un type (mode temporaire, pour les tests).</p><div class="types">'+TYPES.map(x=>'<button class="t" data-a="who" data-v="'+x+'">'+x+'</button>').join('')+'</div>':'')}
+function bubble(m,c,rev){if(m[0]==='—')return '<div class="sep">'+esc(m[1])+'</div>';const me=m[0]===c.name, right=me&&(S.mode!=='who'||rev);let h='<div class="m '+(right?'me':'o')+'">'+(right?'':'<span class="who">'+esc(m[0])+'</span>')+esc(m[1]);
+ if(rev&&me&&m[2]){const st=stack(c.type),p=st.indexOf(m[2]);h+='<br><span class="badge '+(per(m[2])?'bp':'bd')+'">'+m[2]+' · '+(p>=0?POS[p]:'?')+'</span>'+(p>=0&&LAB[m[2]]?'<span class="lab">'+esc(LAB[m[2]][p])+'</span>':'')+(p===3&&!S._inf?(S._inf=1,'<span class="cari">🎭 Bien sûr, c’est une caricature : on force le trait pour que la fonction se voie. L’inférieure est la plus subtile des quatre, et elle se développe avec le temps. '+esc(SURPRISE[c.id]||'')+'</span>'):'')}
+ return h+'</div>'}
+function chat(){S._inf=0;const c=S.c,n=S.reveal?c.msgs.length:S.i,others=[...new Set(c.msgs.map(m=>m[0]).filter(w=>w!==c.name&&w!=='—'))];
+ let h='<div class="top"><button class="link" data-a="home">← Accueil</button><span>'+S.entry.b+'</span></div>';
+ h+='<div class="phone"><div class="ph"><div class="av">'+(S.mode==='who'?'?':esc(c.name[0]))+'</div><div><b>'+esc(c.title)+'</b><span>'+esc((S.mode==='who'?S.names:[c.name,...others]).join(', '))+'</span></div></div><div class="msgs" id="msgs">'+c.msgs.slice(0,n).map(m=>bubble(m,c,S.reveal)).join('');
+ const done=n>=c.msgs.length;
+ if(!done){const nx=c.msgs[n];if(nx[0]!=='—')h+='<div class="typing'+(nx[0]===c.name&&S.mode!=='who'?'':' o')+'"><i></i><i></i><i></i></div>'}
+ h+='</div>'+(!done?'<div class="tap">Touche pour accélérer</div>':'')+'</div>';
+ if(done&&!S.reveal)h+=guess();
+ if(S.reveal)h+=result();
+ return h}
+function guessWho(){const c=S.c,found=S.tries.includes(c.name);return '<h2>Qui est l’'+c.type+' ?</h2>'+(S.fb||'')+'<div class="grid">'+S.names.map(n=>'<button class="t'+(S.tries.includes(n)?(n===c.name?' yes':' no'):'')+'" data-a="guesswho" data-v="'+esc(n)+'"'+(S.tries.includes(n)||found?' disabled':'')+'>'+esc(n)+'</button>').join('')+'</div>'+(S.tries.length&&!found?'<button class="btn sec" data-a="reveal">Voir la réponse</button>':'')+(found?'<button class="btn" data-a="reveal">Voir les fonctions dans la conversation</button>':'')}
+function cands(){return TYPES.filter(S.entry.f)}
+function guess(){const found=S.tries.includes(S.c.type);return '<h2>Quel est le type de '+esc(S.c.name)+' ?</h2>'+(S.fb?S.fb:'')+'<div class="types">'+cands().map(t=>'<button class="t'+(S.tries.includes(t)?(t===S.c.type?' yes':' no'):'')+'" data-a="guess" data-v="'+t+'"'+(S.tries.includes(t)||found?' disabled':'')+'>'+t+'</button>').join('')+'</div>'+(S.tries.length&&!found?'<button class="btn sec" data-a="reveal">Voir la réponse</button>':'')+(found?'<button class="btn" data-a="reveal">Voir les fonctions dans la conversation</button>':'')}
+function stk(t){return '<div class="stack">'+stack(t).map((f,i)=>'<span class="'+(per(f)?'bp':'bd')+'">'+(i+1)+' '+f+' · '+POS[i]+' : '+LAB[f][i]+'</span>').join('')+'</div>'}
+function feedback(g,t,name){const a=stack(g),b=stack(t);const same=a.filter(f=>b.includes(f));
+ if(g===t)return ['good','Bravo, c’est bien un '+t+' !',''];
+ if(same.length===4){if(a[0]===b[3])return['warm','Mêmes fonctions, mais à l’envers !','Tu as repéré ses quatre fonctions, mais '+g+' est son type inverse. Chez '+name+', celle qui parle en premier, c’est '+b[0]+', pas '+a[0]+'.'];
+  return['warm','Tu as les bonnes fonctions, pas dans le bon ordre.','Regarde laquelle domine : chez '+name+', c’est '+b[0]+' qui mène, et '+b[1]+' qui suit.']}
+ if(a[0]===b[0])return['warm','Bon moteur !',a[0]+' est bien au volant. Mais son copilote n’est pas '+a[1]+'. Regarde quelle autre fonction revient souvent.'];
+ if(same.length>=2)return['warm','Tu chauffes.','Vous avez '+same.length+' fonctions en commun ('+same.join(', ')+'), mais l’ordre change tout. Quelle fonction revient le plus dans ses messages ?'];
+ return['','Pas cette fois.','Relis ses messages : ceux qui reviennent le plus trahissent sa fonction dominante.']}
+function result(){const c=S.c,won=S.tries.includes(c.type);return '<div class="card good"><b>'+(won?'Bravo ! ':'')+esc(c.name)+' est '+c.type+'</b>'+stk(c.type)+'<p class="small">Dans la conversation, chaque message de '+esc(c.name)+' porte maintenant sa fonction et sa place.</p></div>'+(S.mode==='admin'?'':'<button class="btn" data-a="again">Une autre conversation ('+S.entry.b+')</button>')+'<button class="btn sec" data-a="home">Changer de porte</button>'}
+function go(){clearTimeout(timer);app.innerHTML=S.v==='home'?home():chat();if(S.v==='chat'&&!S.reveal&&S.i<S.c.msgs.length){const nx=S.c.msgs[S.i];timer=setTimeout(step,nx[0]==='—'?700:Math.min(2600,700+nx[1].length*22))}
+ const ms=document.getElementById('msgs');if(ms&&S.v==='chat'&&!S.reveal&&S.i<=S.c.msgs.length&&S.i>0){const last=ms.lastElementChild;if(last)last.scrollIntoView({block:'end',behavior:'smooth'})}}
+function step(){if(S.v!=='chat'||S.reveal)return;S.i=Math.min(S.c.msgs.length,S.i+1);go();if(S.i>=S.c.msgs.length)setTimeout(()=>{const g=document.querySelector('h2');if(g)g.scrollIntoView({behavior:'smooth',block:'start'})},300)}
+app.addEventListener('click',e=>{const el=e.target.closest('[data-a]');
+ if(!el){if(S.v==='chat'&&!S.reveal&&S.i<S.c.msgs.length&&e.target.closest('.phone'))step();return}
+ const a=el.dataset.a;
+ if(a==='adm'){const n=Date.now();admT=admT.filter(x=>n-x<3000);admT.push(n);if(admT.length>=5){admT=[];ADM=!ADM;try{ADM?localStorage.setItem('mtm-jeu-admin','1'):localStorage.removeItem('mtm-jeu-admin')}catch(e){}go()}return}
+ if(a==='entry'){gcj('jeu-porte-'+ENTRIES[+el.dataset.i].k);pick(ENTRIES[+el.dataset.i])}
+ else if(a==='home'){S={v:'home'};go();scrollTo(0,0)}
+ else if(a==='again'){pick(S.entry);scrollTo(0,0)}
+ else if(a==='guess'){const g=el.dataset.v;if(!S.tries.length&&S.mode!=='admin'){gcj((g===S.c.type?'jeu-trouve-':'jeu-rate-')+S.c.type);LS.n++;if(g===S.c.type)LS.ok++;if(!LS.seen.includes(S.c.id))LS.seen.push(S.c.id);save()}S.tries.push(g);const [cls,t,x]=feedback(g,S.c.type,S.c.name);S.fb='<div class="card '+cls+'"><b>'+t+'</b>'+(x?'<p class="small" style="margin:4px 0 0">'+x+'</p>':'')+'</div>';if(g===S.c.type){S.reveal=true;go();scrollTo(0,0)}else go()}
+ else if(a==='who'){const ty=el.dataset.v,pool=CONVS.filter(c=>c.type===ty);const c=pool[Math.floor(Math.random()*pool.length)];const names=[...new Set(c.msgs.map(m=>m[0]).filter(w=>w!=='—'))].sort(()=>Math.random()-.5);S={v:'chat',mode:'admin',entry:{b:'Admin · '+ty,f:t=>true},c,i:0,tries:[],names,reveal:false};go();scrollTo(0,0)}
+ else if(a==='guesswho'){const g=el.dataset.v,c=S.c;S.tries.push(g);const ok=g===c.name;const st=stack(c.type);S.fb='<div class="card '+(ok?'good':'')+'"><b>'+(ok?'Bravo, c’est bien '+esc(g)+' !':'Ce n’est pas '+esc(g)+'.')+'</b>'+(ok?'':'<p class="small" style="margin:4px 0 0">Indice : chez l’'+c.type+', c’est '+st[0]+' ('+FNAME[st[0]].toLowerCase()+') qui parle en premier. Qui l’exprime le plus ?</p>')+'</div>';go()}
+ else if(a==='reveal'){S.reveal=true;go();scrollTo(0,0)}
+});
+go();
+</script></body></html>

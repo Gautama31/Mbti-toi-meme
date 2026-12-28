@@ -1,0 +1,58 @@
+K:Suite auto	Auto next
+K:Choisis une ou plusieurs réponses, puis valide.	Choose one or more answers, then confirm.
+K:Pourquoi cette scène : Contre-épreuve : sous stress, tu réagis plutôt comme si {0} venait en premier. Deux scènes de plus pour trancher l’ordre.	Why this scene: Cross-check: under stress, you react rather as if {0} came first. Two more scenes to settle the order.
+K:Ton portrait	Your portrait
+K:Sommaire	Contents
+K:Mon hypothèse de type	My type hypothesis
+K:Mes fonctions primaire et secondaire	My dominant and auxiliary functions
+K:L’hypothèse alternative	The alternative hypothesis
+K:Mes quatre fonctions de lumière	My four light functions
+K:Mes quatre fonctions d’ombre	My four shadow functions
+K:Mon fonctionnement sous stress	How I work under stress
+K:Mes réponses en chiffres	My answers in numbers
+K:La contre-validation de mon type	The cross-check of my type
+K:Poursuivre mon exploration avec une IA	Keep exploring with an AI
+K:{0} en premier, {1} en second.	{0} first, {1} second.
+K:‹ Précédent	‹ Previous
+K:Sommaire ↑	Contents ↑
+K:Suivant ›	Next ›
+K:Ce que tu décris ressemble à un {0} inférieur. Deux scènes de plus ont pourtant confirmé {1} en premier : les deux lectures restent plausibles.	What you describe looks like an inferior {0}. Yet two more scenes confirmed {1} first: both readings remain plausible.
+K:Les axes : tu te reconnais dans {0}-{1}, comme prévu.	The axes: you recognise yourself in {0}-{1}, as expected.
+K:Pourquoi cette scène : Contre-épreuve : ta réponse sur les axes ne colle pas à l’hypothèse. Deux scènes de plus pour vérifier.	Why this scene: Cross-check: your answer on the axes doesn't fit the hypothesis. Two more scenes to check.
+K:· La visite d’un appartement	· Visiting a flat
+K:· Un projet qui a des failles	· A project with flaws
+K:Les axes : tu te reconnais plutôt dans {0}-{1} que dans {2}-{3}. On a rejoué des scènes pour vérifier ta perception.	The axes: you recognise yourself more in {0}-{1} than in {2}-{3}. We replayed some scenes to check your perception.
+K:Les axes : tu te reconnais plutôt dans {0}-{1} que dans {2}-{3}. On a rejoué des scènes pour vérifier ta prise de décision.	The axes: you recognise yourself more in {0}-{1} than in {2}-{3}. We replayed some scenes to check your decision-making.
+K:· Deux offres	· Two offers
+K:Ta façon de craquer ne ressemble pas à celle prévue.	The way you crack doesn't look like the expected one.
+K:L’hypothèse attendait un {0} inférieur. Ce n’est pas forcément un problème : on ne craque pas tous de la même façon, ni au même âge.	The hypothesis expected an inferior {0}. That's not necessarily a problem: we don't all crack the same way, or at the same age.
+K:Tes deux fonctions avaient la même attitude ; dans le modèle, elles sont toujours opposées. La lecture la plus cohérente avec l’ensemble de tes réponses : {0} plutôt que {1}. Tu peux revoir tes réponses dans le carnet.	Your two functions had the same attitude; in the model, they are always opposite. The reading most consistent with all your answers: {0} rather than {1}. You can review your answers in the notebook.
+K:· Enfant, déjà…	· As a child, already…
+K:· Ton point fort	· Your strong point
+K:Tes fonctions {0} et {1} se dégagent, mais leur ordre reste indécis.	Your functions {0} and {1} stand out, but their order is still undecided.
+K:Les deux lectures sont possibles :	Both readings are possible:
+K:En supposant que {0} vient en premier.	Assuming {0} comes first.
+K:· Fatigué, sans être à bout	· Tired, but not at the end of your rope
+K:· Une ville inconnue	· An unfamiliar city
+K:✉ Envoie une carte postale à l’auteur	✉ Send the author a postcard
+K:Pas de cookie, pas de traqueur, juste une carte postale de ton voyage : ton type et deux ou trois chiffres, sans tes réponses. Chaque carte aide à redessiner le labyrinthe pour les prochains voyageurs. (Et l’auteur adore recevoir du courrier.)	No cookies, no trackers, just a postcard from your journey: your type and two or three numbers, without your answers. Each card helps redraw the labyrinth for the next travellers. (And the author loves getting mail.)
+K:Écrire ma carte postale	Write my postcard
+K:Ta carte postale	Your postcard
+K:Voici exactement ce qui part : ton type, quelques chiffres et un identifiant de voyageur tiré au hasard. Ni ton nom, ni tes réponses.	Here is exactly what gets sent: your type, a few numbers and a randomly drawn traveller ID. Not your name, not your answers.
+K:Envoyer par mail	Send by email
+K:Copier le texte	Copy the text
+K:{0} ton application mail ne s’ouvre pas, copie le texte et envoie-le à	If your mail app doesn't open, copy the text and send it to
+K:Carte postale	Postcard
+K:Rejouer deux scènes pour trancher l’ordre	Replay two scenes to settle the order
+K:Je préfère les explications pratiques, avec des exemples concrets.	I prefer practical explanations, with concrete examples.
+K:Les idées et les concepts m’intéressent plus que les détails concrets.	Ideas and concepts interest me more than concrete details.
+K:Pour décider, je pèse ce que la décision fera vivre aux personnes concernées, moi compris.	To decide, I weigh what the decision will mean for the people involved, myself included.
+K:Une décision juste doit d’abord être humaine, même si elle est moins logique.	A fair decision must first be humane, even if it is less logical.
+K:Je préfère une décision logique à une décision qui fait plaisir.	I prefer a logical decision to one that pleases people.
+K:ressent ce qu’il vit et en tient compte dans sa façon de l’écouter	senses what they’re going through and takes it into account in how you listen
+K:peser ce que chaque issue fera vivre aux personnes concernées	weighing what each way out will mean for the people involved
+K:l’humain : ce que vit chacun, et ce que ça change pour l’équipe	the human side: what each person is going through, and what it changes for the team
+K:Je sentais vite l’humeur des autres, et j’en tenais compte	I quickly sensed other people’s mood, and I took it into account
+K:Je pèse ce que chaque option fera vivre au groupe, et je cherche une décision qu’il pourra porter	I weigh what each option will mean for the group, and look for a decision it can carry
+K:Je sens tout de suite l’ambiance d’un groupe, et j’en tiens compte dans ce que je dis ou fais.	I sense a group’s atmosphere right away, and I take it into account in what I say or do.
+K:Sentir ce que vit un groupe, et en tenir compte pour le faire avancer	Sensing what a group is going through, and taking it into account to move it forward

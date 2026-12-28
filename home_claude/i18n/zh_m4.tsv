@@ -1,0 +1,58 @@
+K:Suite auto	自动下一题
+K:Choisis une ou plusieurs réponses, puis valide.	选择一个或多个回答，然后确认。
+K:Pourquoi cette scène : Contre-épreuve : sous stress, tu réagis plutôt comme si {0} venait en premier. Deux scènes de plus pour trancher l’ordre.	为什么是这个场景：反向验证：压力之下，你的反应更像是{0}排在前面。再来两个场景来确定顺序。
+K:Ton portrait	你的画像
+K:Sommaire	目录
+K:Mon hypothèse de type	我的类型假设
+K:Mes fonctions primaire et secondaire	我的主导和辅助功能
+K:L’hypothèse alternative	另一种假设
+K:Mes quatre fonctions de lumière	我的四种光明功能
+K:Mes quatre fonctions d’ombre	我的四种阴影功能
+K:Mon fonctionnement sous stress	我在压力下的状态
+K:Mes réponses en chiffres	我的回答数据
+K:La contre-validation de mon type	我的类型反向验证
+K:Poursuivre mon exploration avec une IA	用AI继续探索
+K:{0} en premier, {1} en second.	{0}在前，{1}在后。
+K:‹ Précédent	‹ 上一节
+K:Sommaire ↑	目录 ↑
+K:Suivant ›	下一节 ›
+K:Ce que tu décris ressemble à un {0} inférieur. Deux scènes de plus ont pourtant confirmé {1} en premier : les deux lectures restent plausibles.	你描述的像是劣势{0}。但又两个场景确认了{1}在前：两种解读都仍有可能。
+K:Les axes : tu te reconnais dans {0}-{1}, comme prévu.	轴：你认同{0}-{1}，与预期一致。
+K:Pourquoi cette scène : Contre-épreuve : ta réponse sur les axes ne colle pas à l’hypothèse. Deux scènes de plus pour vérifier.	为什么是这个场景：反向验证：你在轴上的回答与假设不符。再来两个场景核实。
+K:· La visite d’un appartement	· 看房
+K:· Un projet qui a des failles	· 一个有漏洞的项目
+K:Les axes : tu te reconnais plutôt dans {0}-{1} que dans {2}-{3}. On a rejoué des scènes pour vérifier ta perception.	轴：比起{2}-{3}，你更认同{0}-{1}。我们重新做了几个场景来核实你的感知。
+K:Les axes : tu te reconnais plutôt dans {0}-{1} que dans {2}-{3}. On a rejoué des scènes pour vérifier ta prise de décision.	轴：比起{2}-{3}，你更认同{0}-{1}。我们重新做了几个场景来核实你的决策方式。
+K:· Deux offres	· 两份工作邀请
+K:Ta façon de craquer ne ressemble pas à celle prévue.	你崩溃的方式与预期不同。
+K:L’hypothèse attendait un {0} inférieur. Ce n’est pas forcément un problème : on ne craque pas tous de la même façon, ni au même âge.	假设预期的是劣势{0}。这不一定是问题：每个人崩溃的方式不同，年龄也不同。
+K:Tes deux fonctions avaient la même attitude ; dans le modèle, elles sont toujours opposées. La lecture la plus cohérente avec l’ensemble de tes réponses : {0} plutôt que {1}. Tu peux revoir tes réponses dans le carnet.	你的两种功能态度相同；在模型中它们总是相反的。与你所有回答最一致的解读是：{0}而不是{1}。你可以在笔记本里回看你的回答。
+K:· Enfant, déjà…	· 小时候就……
+K:· Ton point fort	· 你的强项
+K:Tes fonctions {0} et {1} se dégagent, mais leur ordre reste indécis.	你的{0}和{1}功能很突出，但顺序还没确定。
+K:Les deux lectures sont possibles :	两种解读都有可能：
+K:En supposant que {0} vient en premier.	假设{0}在前。
+K:· Fatigué, sans être à bout	· 累了，但还没到极限
+K:· Une ville inconnue	· 陌生的城市
+K:✉ Envoie une carte postale à l’auteur	✉ 给作者寄一张明信片
+K:Pas de cookie, pas de traqueur, juste une carte postale de ton voyage : ton type et deux ou trois chiffres, sans tes réponses. Chaque carte aide à redessiner le labyrinthe pour les prochains voyageurs. (Et l’auteur adore recevoir du courrier.)	没有Cookie，没有追踪，只是一张旅途明信片：你的类型和两三个数字，不含你的回答。每张明信片都帮助为下一批旅人重绘迷宫。（而且作者很喜欢收到信。）
+K:Écrire ma carte postale	写我的明信片
+K:Ta carte postale	你的明信片
+K:Voici exactement ce qui part : ton type, quelques chiffres et un identifiant de voyageur tiré au hasard. Ni ton nom, ni tes réponses.	发送的内容就是这些：你的类型、几个数字和一个随机生成的旅人编号。不含你的名字，也不含你的回答。
+K:Envoyer par mail	通过邮件发送
+K:Copier le texte	复制文本
+K:{0} ton application mail ne s’ouvre pas, copie le texte et envoie-le à	如果邮件应用没有打开，请复制文本并发送到
+K:Carte postale	明信片
+K:Rejouer deux scènes pour trancher l’ordre	再做两个场景来确定顺序
+K:Je préfère les explications pratiques, avec des exemples concrets.	我更喜欢实用的解释，配上具体的例子。
+K:Les idées et les concepts m’intéressent plus que les détails concrets.	比起具体细节，我对想法和概念更感兴趣。
+K:Pour décider, je pèse ce que la décision fera vivre aux personnes concernées, moi compris.	做决定时，我会权衡这个决定会让相关的人（包括我自己）经历什么。
+K:Une décision juste doit d’abord être humaine, même si elle est moins logique.	公正的决定首先要有人情味，即使它不那么合乎逻辑。
+K:Je préfère une décision logique à une décision qui fait plaisir.	比起让人高兴的决定，我更喜欢合乎逻辑的决定。
+K:ressent ce qu’il vit et en tient compte dans sa façon de l’écouter	感受他的经历，并在倾听时把这一点考虑进去
+K:peser ce que chaque issue fera vivre aux personnes concernées	权衡每种出路会让相关的人经历什么
+K:l’humain : ce que vit chacun, et ce que ça change pour l’équipe	人的方面：每个人的感受，以及这对团队意味着什么
+K:Je sentais vite l’humeur des autres, et j’en tenais compte	我很快就能感觉到别人的情绪，并把它考虑进去
+K:Je pèse ce que chaque option fera vivre au groupe, et je cherche une décision qu’il pourra porter	我权衡每个选项会让团队经历什么，并寻找一个大家都能承担的决定
+K:Je sens tout de suite l’ambiance d’un groupe, et j’en tiens compte dans ce que je dis ou fais.	我能立刻感受到一个团体的氛围，并在言行中把它考虑进去。
+K:Sentir ce que vit un groupe, et en tenir compte pour le faire avancer	感受一个团体的状态，并考虑这一点来推动它前进

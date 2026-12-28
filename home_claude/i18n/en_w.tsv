@@ -1,0 +1,25 @@
+K:contrepoids	counterweight
+K:réponse	answer
+K:LUMIÈRE	LIGHT
+K:OMBRE	SHADOW
+K:{0} ↔ {1} · contrepoids	{0} ↔ {1} · counterweight
+K:: la secondaire équilibre la primaire. {0} l’une est une prise d’information, l’autre est une prise de décision ; si l’une est introvertie, l’autre est extravertie.	: the secondary balances the primary. If one is information gathering, the other is decision making; if one is introverted, the other is extraverted.
+K:{0} ↔ {1} · réponse	{0} ↔ {1} · answer
+K:: la tertiaire répond à la secondaire. Même famille, l’autre fonction, l’autre attitude.	: the tertiary answers the secondary. Same family, the other function, the other attitude.
+K:: l’inférieure reflète la primaire. Même famille, la fonction opposée, l’attitude opposée.	: the inferior reflects the primary. Same family, the opposite function, the opposite attitude.
+K:Lumière ↕ ombre · reflet	Light ↕ shadow · reflection
+K:: chaque fonction d’ombre reprend celle d’en face, avec l’attitude inversée. L’ombre a donc la même structure que la lumière, comme un reflet dans l’eau.	: each shadow function takes the one facing it, with the opposite attitude. The shadow therefore has the same structure as the light, like a reflection in water.
+K:{0} · Anti-héros · le reflet de la primaire	{0} · Anti-hero · the reflection of the primary
+K:Même fonction que la primaire, attitude inversée. On y accède presque aussi facilement, mais sur la défensive : elle sort quand on se sent contredit ou poussé.	Same function as the primary, opposite attitude. You reach it almost as easily, but defensively: it comes out when you feel contradicted or pushed.
+K:Chez toi	For you
+K:reflète	reflects
+K:{0} · Parent critique · le reflet de la secondaire	{0} · Critical parent · the reflection of the secondary
+K:Même fonction que la secondaire, attitude inversée. Elle juge et critique, tournée contre soi ou projetée sur les autres.	Same function as the secondary, opposite attitude. It judges and criticizes, turned against oneself or projected onto others.
+K:{0} · Enfant rebelle · le reflet de la tertiaire	{0} · Rebel child · the reflection of the tertiary
+K:Même fonction que la tertiaire, attitude inversée. Rusée et frondeuse, elle protège l’« enfant » quand il se sent attaqué.	Same function as the tertiary, opposite attitude. Cunning and defiant, it protects the “child” when it feels attacked.
+K:{0} · Démon · le reflet de l’inférieure	{0} · Demon · the reflection of the inferior
+K:Même fonction que l’inférieure, attitude inversée. La plus étrangère : destructrice dans les grandes crises, source de transformation une fois apprivoisée.	Same function as the inferior, opposite attitude. The most foreign: destructive in major crises, a source of transformation once tamed.
+K:: le reflet (même fonction, attitude inversée).	: the reflection (same function, opposite attitude).
+K:Schéma de la pile {0} {1} {2} {3}	Diagram of the stack {0} {1} {2} {3}
+K:Dans l’exemple {0}	In the example {0}
+K:Dans cet exemple ({0} puis {1})	In this example ({0} then {1})

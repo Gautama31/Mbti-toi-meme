@@ -1,0 +1,27 @@
+K:L’enquête : comment on décode {0}	Расследование: как расшифровать {0}
+K:Ce n’est pas du par cœur : quatre indices et trois règles suffisent pour retrouver les huit fonctions.	Не нужно ничего зубрить: четырёх улик и трёх правил достаточно, чтобы найти все восемь функций.
+K:Indice {0}	Улика {0}
+K:La fonction extravertie du duo de tête est une fonction de décision. Le duo contient donc {0} ou {1}, et ni {2} ni {3}.	Экстравертная функция ведущего дуэта — функция решения. Значит, в дуэте есть {0} или {1}, и нет ни {2}, ни {3}.
+K:C’est le Feeling. La fonction extravertie est donc	Это чувство (Feeling). Значит, экстравертная функция —
+K:Les deux fonctions du duo ont toujours des attitudes opposées.	Две функции дуэта всегда имеют противоположные установки.
+K:L’autre fonction du duo est l’iNtuition, forcément introvertie :	Другая функция дуэта — интуиция, обязательно интровертная:
+K:La primaire est l’extravertie :	Ведущая функция — экстравертная:
+K:en premier,	первой,
+K:en second.	второй.
+K:La tertiaire est l’opposée de la secondaire, avec l’attitude de la primaire :	Третичная — противоположность вспомогательной, с установкой ведущей:
+K:L’inférieure est l’opposée de la primaire, attitude inversée :	Подчинённая — противоположность ведущей, с обратной установкой:
+K:Les quatre fonctions d’ombre sont les mêmes, attitudes inversées :	Четыре теневые функции — те же самые, с обратными установками:
+K:Affaire résolue :	Дело раскрыто:
+K:{0} › {1} › {2} › {3} › {4} › {5} › {6} › {7}	{0} › {1} › {2} › {3} › {4} › {5} › {6} › {7}
+K:La fonction extravertie du duo de tête est une fonction de perception. Le duo contient donc {0} ou {1}, et ni {2} ni {3}.	Экстравертная функция ведущего дуэта — функция восприятия. Значит, в дуэте есть {0} или {1}, и нет ни {2}, ни {3}.
+K:C’est l’iNtuition. La fonction extravertie est donc	Это интуиция. Значит, экстравертная функция —
+K:L’autre fonction du duo est le Feeling, forcément introvertie :	Другая функция дуэта — чувство (Feeling), обязательно интровертное:
+K:La primaire est l’introvertie :	Ведущая функция — интровертная:
+K:Piège classique : chez un I, la lettre P décrit la secondaire. {0} a beau être P, sa primaire est une fonction de décision.	Классическая ловушка: у I буква P описывает вспомогательную функцию. Пусть {0} и P, его ведущая — функция решения.
+K:C’est le Thinking. La fonction extravertie est donc	Это мышление (Thinking). Значит, экстравертная функция —
+K:L’autre fonction du duo est le Thinking, forcément introvertie :	Другая функция дуэта — мышление (Thinking), обязательно интровертное:
+K:L’autre fonction du duo est la Sensation, forcément introvertie :	Другая функция дуэта — ощущение, обязательно интровертное:
+K:C’est la Sensation. La fonction extravertie est donc	Это ощущение. Значит, экстравертная функция —
+K:Piège classique : chez un I, la lettre J décrit la secondaire. {0} a beau être J, sa primaire est une fonction de perception.	Классическая ловушка: у I буква J описывает вспомогательную функцию. Пусть {0} и J, его ведущая — функция восприятия.
+K:Touche une ligne pour lire sa description.	Нажми на строку, чтобы прочитать описание.
+K:Quatre modes, chacun orienté vers l’intérieur ({0}) ou l’extérieur ({1}) : ça fait huit fonctions. Touche une ligne pour lire sa description.	Четыре способа, каждый направлен внутрь ({0}) или наружу ({1}): получается восемь функций. Нажми на строку, чтобы прочитать описание.

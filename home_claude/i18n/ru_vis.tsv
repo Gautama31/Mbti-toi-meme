@@ -1,0 +1,4 @@
+K:Une fonction ne se vit pas de la même façon selon sa place dans la pile : en {0} et en {1}, elle est plutôt dans l’élan ; en {2} et en {3}, plutôt dans la vigilance. Et plus elle est bas dans la pile, plus elle demande d’effort.	Функция проживается по-разному в зависимости от её места в стеке: на местах {0} и {1} она скорее в порыве, на местах {2} и {3} — скорее в настороженности. И чем ниже она в стеке, тем больше усилий требует.
+K:Ci-dessous, l’exemple de	Ниже — пример
+K:. Touche une autre fonction pour voir ses quatre états, et chez quels types elle occupe chaque place.	. Нажмите на другую функцию, чтобы увидеть её четыре состояния и у каких типов она занимает каждое место.
+K:C’est sa place chez	Это её место у

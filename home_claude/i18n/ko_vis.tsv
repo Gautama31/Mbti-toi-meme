@@ -1,0 +1,4 @@
+K:Une fonction ne se vit pas de la même façon selon sa place dans la pile : en {0} et en {1}, elle est plutôt dans l’élan ; en {2} et en {3}, plutôt dans la vigilance. Et plus elle est bas dans la pile, plus elle demande d’effort.	같은 기능도 스택에서의 자리에 따라 다르게 살아져요. {0}번과 {1}번 자리에서는 활력 쪽으로, {2}번과 {3}번 자리에서는 경계 쪽으로 기울어요. 그리고 스택 아래로 갈수록 더 많은 노력이 필요해요.
+K:Ci-dessous, l’exemple de	아래는 이 기능의 예예요:
+K:. Touche une autre fonction pour voir ses quatre états, et chez quels types elle occupe chaque place.	. 다른 기능을 누르면 네 가지 상태와, 각 자리를 차지하는 유형을 볼 수 있어요.
+K:C’est sa place chez	이 자리를 차지하는 유형:

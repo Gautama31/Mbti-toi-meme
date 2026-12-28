@@ -1,0 +1,170 @@
+0	e
+1	NF
+2	NT
+3	SF
+4	ST
+5	ou
+6	{0}
+7	Eu
+8	Com
+9	impulso
+10	Sua vez
+11	{0}?
+12	Demônio
+13	ou um
+14	sombra
+15	SOMBRA
+16	Abrir
+17	Fechar
+18	Pular
+19	Nenhuma
+20	diante de
+21	Copiar
+22	Copiado.
+23	No limite
+24	Partes
+25	Feeling
+26	NÃO SOU EU
+27	Não sou eu
+28	Confirmar
+29	Cancelar
+30	· Demônio
+31	facilidade
+32	Em um
+33	Mais para…
+34	inverso
+35	resposta
+36	LUZ
+37	reflete
+38	O conto
+39	Prólogo
+40	Famílias
+41	Epílogo
+42	Thinking
+43	a estrada
+44	Respostas
+45	No museu
+46	Primária
+47	Editar
+48	responde a
+49	Posição
+50	Verificar
+51	Próxima
+52	Meu cartão
+53	Sumário
+54	(impulso):
+55	Em você
+56	Os dois
+57	Atitudes
+58	Sensação
+59	iNtuição
+60	a casa
+61	SOU EU
+62	Depende
+63	Sou eu
+64	Em viagem
+65	Terciária
+66	equilíbrio
+67	Em resumo
+68	Dominante
+69	Próximo ›
+70	vigilância
+71	seu demônio
+72	{0} · {1}
+73	O estresse
+74	(julgamento)
+75	Parte {0}
+76	Meu caderno
+77	Na cozinha
+78	{0} e {1}
+79	Secundária
+80	Seu caderno
+81	Inferior
+82	Auxiliar
+83	Anti-herói
+84	· No museu
+85	Sua resposta
+86	Pista {0}
+87	em segundo.
+88	Avanço automático
+89	Sumário ↑
+90	Opcional
+91	Labirinto
+92	Primeiro, ele
+93	recolhia
+94	escolhia
+95	(julgamento).
+96	Extrovertida
+97	Introvertida
+98	O brechó
+99	Duas ofertas
+100	Uma emergência
+101	{0} encontrada
+102	Recomeçar
+103	Tem certeza?
+104	· Dominante
+105	· Terciária
+106	· Em viagem
+107	Praticar
+108	Baixar
+109	No fundo do poço
+110	Sob estresse
+111	em primeiro,
+112	‹ Anterior
+113	Totalmente
+114	Bastante
+115	em primária
+116	contrapeso
+117	{0} · Demônio
+118	(percepção)
+119	{0} ou {1}?
+120	Suas emoções
+121	No começo
+122	{0} depois {1}
+123	Aquecimento
+124	Pista: {0}
+125	Apagar tudo
+126	sua dominante
+127	· Auxiliar
+128	· Inferior
+129	· Anti-herói
+130	Onde estamos
+131	Não era você
+132	Seu retrato
+133	Nem tanto
+134	sua terciária
+135	{0} funções
+136	Duas balanças
+137	{0} · Feeling
+138	· introvertida
+139	· extrovertida
+140	Feeling ({0})
+141	A atitude delas
+142	Um encontro
+143	Sua pilha: {0}
+144	· O brechó
+145	Já na infância…
+146	· Uma emergência
+147	· Duas ofertas
+148	Cartão-postal
+149	Em parte
+150	(vigilância):
+151	Nesta posição
+152	Sua vez de jogar
+153	Duas lanternas
+154	{0} · Thinking
+155	Thinking ({0})
+156	Voltar ao jogo
+157	· No começo
+158	sua auxiliar
+159	Criança rebelde
+160	Etapa atual
+161	Contraprova
+162	(na sombra)
+163	Seu ponto forte
+164	Seu tipo sombra
+165	seu anti-herói
+166	Ver detalhes
+167	Virar a página
+168	Página anterior
+169	{0} · iNtuição

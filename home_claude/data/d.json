@@ -1,0 +1,2115 @@
+{
+  "version": "1.0",
+  "source": {
+    "url": "https://public.tableau.com/app/profile/cyril.belmehdi/viz/MBTIToimeme/MBTI",
+    "nom": "MBTI Toi meme",
+    "collecte": "2026-12-16",
+    "extraction": "Classeur Tableau Public, deux extraits Hyper et définitions TWB"
+  },
+  "tables": {
+    "piles": [
+      {
+        "type": "ENFJ",
+        "rang": 1,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENFJ",
+        "rang": 2,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENFJ",
+        "rang": 3,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENFJ",
+        "rang": 4,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENFJ",
+        "rang": 5,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENFJ",
+        "rang": 6,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENFJ",
+        "rang": 7,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENFJ",
+        "rang": 8,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENFP",
+        "rang": 1,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENFP",
+        "rang": 2,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENFP",
+        "rang": 3,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENFP",
+        "rang": 4,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENFP",
+        "rang": 5,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENFP",
+        "rang": 6,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENFP",
+        "rang": 7,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENFP",
+        "rang": 8,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENTJ",
+        "rang": 1,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENTJ",
+        "rang": 2,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENTJ",
+        "rang": 3,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENTJ",
+        "rang": 4,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENTJ",
+        "rang": 5,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENTJ",
+        "rang": 6,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENTJ",
+        "rang": 7,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENTJ",
+        "rang": 8,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENTP",
+        "rang": 1,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENTP",
+        "rang": 2,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENTP",
+        "rang": 3,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENTP",
+        "rang": 4,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENTP",
+        "rang": 5,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENTP",
+        "rang": 6,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ENTP",
+        "rang": 7,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ENTP",
+        "rang": 8,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESFJ",
+        "rang": 1,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESFJ",
+        "rang": 2,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESFJ",
+        "rang": 3,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESFJ",
+        "rang": 4,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESFJ",
+        "rang": 5,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESFJ",
+        "rang": 6,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESFJ",
+        "rang": 7,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESFJ",
+        "rang": 8,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESFP",
+        "rang": 1,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESFP",
+        "rang": 2,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESFP",
+        "rang": 3,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESFP",
+        "rang": 4,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESFP",
+        "rang": 5,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESFP",
+        "rang": 6,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESFP",
+        "rang": 7,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESFP",
+        "rang": 8,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESTJ",
+        "rang": 1,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESTJ",
+        "rang": 2,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESTJ",
+        "rang": 3,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESTJ",
+        "rang": 4,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESTJ",
+        "rang": 5,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESTJ",
+        "rang": 6,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESTJ",
+        "rang": 7,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESTJ",
+        "rang": 8,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESTP",
+        "rang": 1,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESTP",
+        "rang": 2,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESTP",
+        "rang": 3,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESTP",
+        "rang": 4,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESTP",
+        "rang": 5,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESTP",
+        "rang": 6,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ESTP",
+        "rang": 7,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ESTP",
+        "rang": 8,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INFJ",
+        "rang": 1,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INFJ",
+        "rang": 2,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INFJ",
+        "rang": 3,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INFJ",
+        "rang": 4,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INFJ",
+        "rang": 5,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INFJ",
+        "rang": 6,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INFJ",
+        "rang": 7,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INFJ",
+        "rang": 8,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INFP",
+        "rang": 1,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INFP",
+        "rang": 2,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INFP",
+        "rang": 3,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INFP",
+        "rang": 4,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INFP",
+        "rang": 5,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INFP",
+        "rang": 6,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INFP",
+        "rang": 7,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INFP",
+        "rang": 8,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INTJ",
+        "rang": 1,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INTJ",
+        "rang": 2,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INTJ",
+        "rang": 3,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INTJ",
+        "rang": 4,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INTJ",
+        "rang": 5,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INTJ",
+        "rang": 6,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INTJ",
+        "rang": 7,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INTJ",
+        "rang": 8,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INTP",
+        "rang": 1,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INTP",
+        "rang": 2,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INTP",
+        "rang": 3,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INTP",
+        "rang": 4,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INTP",
+        "rang": 5,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INTP",
+        "rang": 6,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "INTP",
+        "rang": 7,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "INTP",
+        "rang": 8,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISFJ",
+        "rang": 1,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISFJ",
+        "rang": 2,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISFJ",
+        "rang": 3,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISFJ",
+        "rang": 4,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISFJ",
+        "rang": 5,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISFJ",
+        "rang": 6,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISFJ",
+        "rang": 7,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISFJ",
+        "rang": 8,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISFP",
+        "rang": 1,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISFP",
+        "rang": 2,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISFP",
+        "rang": 3,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISFP",
+        "rang": 4,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISFP",
+        "rang": 5,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISFP",
+        "rang": 6,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISFP",
+        "rang": 7,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISFP",
+        "rang": 8,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISTJ",
+        "rang": 1,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISTJ",
+        "rang": 2,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISTJ",
+        "rang": 3,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISTJ",
+        "rang": 4,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISTJ",
+        "rang": 5,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISTJ",
+        "rang": 6,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISTJ",
+        "rang": 7,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISTJ",
+        "rang": 8,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISTP",
+        "rang": 1,
+        "fonction": "Ti",
+        "libelle": "(T)hinking Introverti",
+        "base": "(T)hinking",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISTP",
+        "rang": 2,
+        "fonction": "Se",
+        "libelle": "(S)ensation Extraverti",
+        "base": "(S)ensation",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISTP",
+        "rang": 3,
+        "fonction": "Ni",
+        "libelle": "i(N)tuition Introverti",
+        "base": "i(N)tuition",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISTP",
+        "rang": 4,
+        "fonction": "Fe",
+        "libelle": "(F)eeling Extraverti",
+        "base": "(F)eeling",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISTP",
+        "rang": 5,
+        "fonction": "Te",
+        "libelle": "(T)hinking Extraverti",
+        "base": "(T)hinking",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISTP",
+        "rang": 6,
+        "fonction": "Si",
+        "libelle": "(S)ensation Introverti",
+        "base": "(S)ensation",
+        "orientation": "Introverti"
+      },
+      {
+        "type": "ISTP",
+        "rang": 7,
+        "fonction": "Ne",
+        "libelle": "i(N)tuition Extraverti",
+        "base": "i(N)tuition",
+        "orientation": "Extraverti"
+      },
+      {
+        "type": "ISTP",
+        "rang": 8,
+        "fonction": "Fi",
+        "libelle": "(F)eeling Introverti",
+        "base": "(F)eeling",
+        "orientation": "Introverti"
+      }
+    ],
+    "positions": [
+      {
+        "rang": 1,
+        "nom": "Dominante",
+        "abreviation": "Dom",
+        "role": "Fonction Héros, elle correspond à la façon dont une personne traite les informations et prend des décisions. Elle est souvent la plus visible chez les autres et représente la force la plus utilisée",
+        "conditions": "La fonction dominante se développe généralement pendant l'enfance et l'adolescence, entre l'âge de 6 et 18 ans environ. C'est la fonction que l'on utilise le plus naturellement et avec laquelle on se sent le plus à l'aise"
+      },
+      {
+        "rang": 2,
+        "nom": "Auxiliaire",
+        "abreviation": "Aux",
+        "role": "Fonction Parent, elle est complémentaire à la fonction Hero et aide à atteindre les objectifs. Elle est souvent développée et peut sembler presque aussi forte que la fonction Hero",
+        "conditions": "La fonction auxiliaire commence également à se développer pendant l'enfance et l'adolescence, mais elle peut prendre plus de temps à se développer complètement. Cela peut se produire au début de l'âge adulte, vers 18 à 25 ans"
+      },
+      {
+        "rang": 3,
+        "nom": "Tertiaire",
+        "abreviation": "Ter",
+        "role": "Fonction Enfant, elle est liée à la créativité et à l'expression de soi. Elle peut souvent sembler immature et être moins développée que les deux premières fonctions",
+        "conditions": "La fonction tertiaire se développe généralement plus tard dans la vie, souvent après l'âge de 25 ans, lorsque l'on commence à explorer plus activement d'autres aspects de sa personnalité et de ses intérêts"
+      },
+      {
+        "rang": 4,
+        "nom": "Inférieure",
+        "abreviation": "Inf",
+        "role": "Fonction Inférieure ou Infirmière, parfois appelée anima/animus, elle est souvent moins visible et moins développée que les autres fonctions. Elle peut émerger lors de situations de stress ou de crises",
+        "conditions": "La fonction inférieure peut ne pas apparaître avant la fin de la vingtaine ou au début de la trentaine. Elle peut être plus difficile à reconnaître et à intégrer que les autres fonctions, car elle représente souvent un défi pour la personnalité et peut être moins confortable à utiliser"
+      },
+      {
+        "rang": 5,
+        "nom": "Anti-héros",
+        "abreviation": "Anti",
+        "role": "Fonction Critique, elle est en opposition à la fonction Héros et peut être utilisée pour fournir une perspective différente. Elle est souvent plus développée chez les individus introvertis que chez les extravertis",
+        "conditions": "La fonction anti héros peut se développer à tout âge, mais elle est souvent mise en évidence lors de périodes de stress ou de changement important dans la vie"
+      },
+      {
+        "rang": 6,
+        "nom": "Parent critique",
+        "abreviation": "Parent",
+        "role": "Fonction de parent critique, elle est en soutien à la fonction Parent et peut aider à résoudre des problèmes ou à atteindre des objectifs. Elle est souvent moins développée que la précédente. Elle peut se manifester vers l’intérieur de l’ego, ou bien être projetée sur les autres",
+        "conditions": "La fonction critique de parent critique peut émerger lorsque l'on est confronté à des situations qui sont en opposition avec notre personnalité ou nos valeurs. Elle peut aussi être plus facilement accessible en période de stress ou de conflit"
+      },
+      {
+        "rang": 7,
+        "nom": "Enfant rebelle",
+        "abreviation": "Enfant",
+        "role": "Fonction d'enfant rebelle qui s'oppose à l'éternel enfant, elle est souvent peu développée et peu visible. Elle peut être utile pour résoudre des problèmes. Son but est de protéger l’éternel enfant contre les attaques d’autrui",
+        "conditions": "La fonction rebelle peut être plus difficile à reconnaître et à intégrer, car elle est souvent cachée ou refoulée dans l'inconscient. Elle peut émerger lors de périodes de stress, de changement ou peut nécessiter une exploration plus profonde de soi-même pour être intégrée."
+      },
+      {
+        "rang": 8,
+        "nom": "Démon",
+        "abreviation": "Démon",
+        "role": "Fonction démons opposée à l'inférieure, elle est la moins développée de toutes les fonctions et est rarement utilisée de manière consciente. Elle peut être explorée et développée grâce à la pratique et la connaissance de soi mais elle reste souvent celle qui nous semble la plus étrangère",
+        "conditions": "La fonction démon est la fonction la moins développée dans notre personnalité, et elle peut parfois ne pas apparaître clairement dans notre vie quotidienne. Elle peut cependant influencer nos choix et nos comportements de manière subtile, et peut être explorée pour mieux comprendre notre personnalité globale"
+      }
+    ],
+    "types": [
+      {
+        "code": "ENFJ",
+        "nom": "Protagoniste",
+        "part_source": 0.025,
+        "temperament": "Idéalistes (NF)",
+        "part_temperament_source": 0.15500000000000003
+      },
+      {
+        "code": "ENFP",
+        "nom": "Inspirateur",
+        "part_source": 0.07,
+        "temperament": "Idéalistes (NF)",
+        "part_temperament_source": 0.15500000000000003
+      },
+      {
+        "code": "ENTJ",
+        "nom": "Commandant",
+        "part_source": 0.02,
+        "temperament": "Rationnels (NT)",
+        "part_temperament_source": 0.135
+      },
+      {
+        "code": "ENTP",
+        "nom": "Innovateur",
+        "part_source": 0.055,
+        "temperament": "Rationnels (NT)",
+        "part_temperament_source": 0.135
+      },
+      {
+        "code": "ESFJ",
+        "nom": "Consul",
+        "part_source": 0.11,
+        "temperament": "Gardien (SJ)",
+        "part_temperament_source": 0.45499999999999996
+      },
+      {
+        "code": "ESFP",
+        "nom": "Amuseur",
+        "part_source": 0.065,
+        "temperament": "Artisans (SP)",
+        "part_temperament_source": 0.255
+      },
+      {
+        "code": "ESTJ",
+        "nom": "Directeur",
+        "part_source": 0.09,
+        "temperament": "Gardien (SJ)",
+        "part_temperament_source": 0.45499999999999996
+      },
+      {
+        "code": "ESTP",
+        "nom": "Entrepreneur",
+        "part_source": 0.06,
+        "temperament": "Artisans (SP)",
+        "part_temperament_source": 0.255
+      },
+      {
+        "code": "INFJ",
+        "nom": "Avocat",
+        "part_source": 0.01,
+        "temperament": "Idéalistes (NF)",
+        "part_temperament_source": 0.15500000000000003
+      },
+      {
+        "code": "INFP",
+        "nom": "Médiateur",
+        "part_source": 0.05,
+        "temperament": "Idéalistes (NF)",
+        "part_temperament_source": 0.15500000000000003
+      },
+      {
+        "code": "INTJ",
+        "nom": "Architecte",
+        "part_source": 0.015,
+        "temperament": "Rationnels (NT)",
+        "part_temperament_source": 0.135
+      },
+      {
+        "code": "INTP",
+        "nom": "Logicien",
+        "part_source": 0.045,
+        "temperament": "Rationnels (NT)",
+        "part_temperament_source": 0.135
+      },
+      {
+        "code": "ISFJ",
+        "nom": "Défenseur",
+        "part_source": 0.13,
+        "temperament": "Gardien (SJ)",
+        "part_temperament_source": 0.45499999999999996
+      },
+      {
+        "code": "ISFP",
+        "nom": "Aventurier",
+        "part_source": 0.06,
+        "temperament": "Artisans (SP)",
+        "part_temperament_source": 0.255
+      },
+      {
+        "code": "ISTJ",
+        "nom": "Logisticien",
+        "part_source": 0.125,
+        "temperament": "Gardien (SJ)",
+        "part_temperament_source": 0.45499999999999996
+      },
+      {
+        "code": "ISTP",
+        "nom": "Virtuose",
+        "part_source": 0.07,
+        "temperament": "Artisans (SP)",
+        "part_temperament_source": 0.255
+      }
+    ],
+    "fonctions": [
+      {
+        "code": "Fe",
+        "essence": "Harmonie sociale",
+        "description": "Détecter l'harmonie des autres ou des groupes, voir à travers les gens et ressentir leurs émotions/sentiments et les émotions/sentiments de groupes. Chercher plutôt l'harmonie sociale. Sentir les dynamiques de groupe, sentir les nuances émotionnelles, comprendre les besoins des autres",
+        "famille": "Jugement",
+        "libelle": "(F)eeling Extraverti",
+        "part_source": 0.135
+      },
+      {
+        "code": "Fi",
+        "essence": "Harmonie interne",
+        "description": "Facilité à trouver en soi et honorer un équilibre dans ses valeurs morales. Essayer de toujours accorder émotions, pensées et actions en quête d'une harmonie interne et en quête d'évolution. Etre sensible aux sentiments des autres et avoir une conscience de son propre monde intérieur. Aversion pour les conflits, chercher à éviter les situations pouvant compromettre ses valeurs. Considérer ses valeurs et celles des autres avant de prendre une décision.",
+        "famille": "Jugement",
+        "libelle": "(F)eeling Introverti",
+        "part_source": 0.11
+      },
+      {
+        "code": "Ne",
+        "essence": "Ce qui peut être",
+        "description": "Aimer comprendre le potentiel des choses, ce dont elles sont faites et comprendre leur nature sans trop d'efforts à travers leur étude, l'examen des liens qui composent les choses. Comprendre facilement ce qui pourrait être à partir de ce qui est. Avoir tendance à être imaginatif, curieux et à voir les possibilités dans toutes les situations. aimer explorer de nouvelles idées et concepts, et être souvent bons pour trouver des solutions créatives à des problèmes complexes.",
+        "famille": "Perception",
+        "libelle": "i(N)tuition Extraverti",
+        "part_source": 0.125
+      },
+      {
+        "code": "Ni",
+        "essence": "Ce qui est et sera",
+        "description": "Etre a l'aise avec la nature des choses sans pour autant pouvoir toujours les nommer, comprendre facilement ce qui est et ce qui sera, les tenants et les aboutissants. Etre fréquemment doté d'un sixième sens. Aimer aller à l'essence des choses et les anticiper, distinguer l'important du superflu.",
+        "famille": "Perception",
+        "libelle": "i(N)tuition Introverti",
+        "part_source": 0.025
+      },
+      {
+        "code": "Se",
+        "essence": "Déploiement des sens, sens observation",
+        "description": "S'imprégner des sensations physique de l'environnement extérieur. Remarquer les détails dans son environnement. Aimer jouer de ses 5 sens et aimer les nouvelles expériences. Etre connecté à son corps et aimer profiter de l'instant présent. Etre tolérant à l'inconfort physique ou aux sensations intenses.",
+        "famille": "Perception",
+        "libelle": "(S)ensation Extraverti",
+        "part_source": 0.125
+      },
+      {
+        "code": "Si",
+        "essence": "Ce qui était, mémoire historique",
+        "description": "S'imprégner du vécu, y trouver du sens, se remémorer facilement les choses passées. Reconnaître ce qui fait ses preuves, aimer ancrer des habitudes. Aimer fédérer dans le temps. Etre fidèle à ses amis et à sa famille et avoir un fort sens de la responsabilité. Etre orienté vers les détails et les faits concrets, et être souvent doué pour observer son environnement avec précision.",
+        "famille": "Perception",
+        "libelle": "(S)ensation Introverti",
+        "part_source": 0.255
+      },
+      {
+        "code": "Te",
+        "essence": "Productivité/efficacité/logique",
+        "description": "Rationaliser les données du monde extérieur en modèle logique étayé de faits avec une efficacité démontrée par des actions. Avoir souvent besoin de preuves tangibles. Etre efficace et pragmatique dans la mise en œuvre de projets. Traiter rapidement les informations que l'on récolte dans le monde extérieur. Recherche de solutions concrètes aux problèmes. Etre très direct et efficace en communication. Avoir tendance à mettre en avant les faits.",
+        "famille": "Jugement",
+        "libelle": "(T)hinking Extraverti",
+        "part_source": 0.11
+      },
+      {
+        "code": "Ti",
+        "essence": "Compréhension du monde",
+        "description": "Chercher un sens logique aux choses. Créer un cadre intérieur pour comprendre la manière dont le monde fonctionne. Besoin de logique interne et de comprendre par l'expérience et l'intériorisation. Avoir des capacités de raisonnement rigoureux, chercher à être objectif. Identifier les erreurs et les incohérences de raisonnement.",
+        "famille": "Jugement",
+        "libelle": "(T)hinking Introverti",
+        "part_source": 0.115
+      }
+    ],
+    "lettres": [
+      {
+        "masque": "X",
+        "axe": "Source d'énergie",
+        "rang": 1,
+        "lettre": "E",
+        "libelle": "Extravert (E)",
+        "description": "Décrit la préférence pour l'extraversion, tendance à tirer son énergie de l'extérieur de soi",
+        "signes_physiques_source": "Résidence dans les membres supérieurs, épaules en arrière de la ligne du bassin, épaules et hanches ouvertes, recharge à l'extérieur de soi",
+        "comportements_source": "Tire son énergie du contact/action, brise facilement la glace. Tendance Action/Réflexion/Action. Elabore sa pensée en parlant. S’exprime spontanément : communication intense et forte interactivité"
+      },
+      {
+        "masque": "X",
+        "axe": "Source d'énergie",
+        "rang": 1,
+        "lettre": "I",
+        "libelle": "Introvert (I)",
+        "description": "Décrit la préférence pour l'introvertion, tendance à tirer son énergie de l'intérieur de soi",
+        "signes_physiques_source": "Résidence dans les membres inférieurs, épaules sur la ligne du bassin ou plus en avant, épaules et hanches fermées, recharge en soi",
+        "comportements_source": "Aime s’isoler pour se ressourcer.Tendance Réflexion/Action/Réflexion. Parle après avoir élaboré sa pensée. Manifeste de la réserve : contacts approfondis sans être interrompus"
+      },
+      {
+        "masque": "X",
+        "axe": "Prise d'information",
+        "rang": 2,
+        "lettre": "N",
+        "libelle": "Intuition (N)",
+        "description": "Décrit la préférence pour l'intuition pour recueillir des informations. Préférence abstraite, symbolique, systémique",
+        "signes_physiques_source": "Abduction, tendance à éloigner les bras du corps. Marche par le haut : donne l'impression de chute en avant, pose tranche du pied, épaules engagées, menton baissé. Se lève en chute en avant",
+        "comportements_source": "Porte son attention sur les possibilités, les relations. Imaginatif, conceptuel, attiré par la nouveauté. Procède par à-coups, avec des méthodes originales saute à la conclusion. Donne une vue d'ensemble. Préfère la nouveauté"
+      },
+      {
+        "masque": "X",
+        "axe": "Prise d'information",
+        "rang": 2,
+        "lettre": "S",
+        "libelle": "Sensation (S)",
+        "description": "Décrit la préférence pour la sensation pour recueillir des informations. Préférence factuelle, concrête, séquentielle",
+        "signes_physiques_source": "Adduction, tendance à approcher les bras du corps. Marche par le bas : lève le pied pose le talon, bassin engagé, menton levé. Se lève tout droit",
+        "comportements_source": "Porte son attention sur les faits, les éléments. Réaliste, pratique, orienté vers le résultat. Procède par étapes, avec des méthodes éprouvées, de façon progressive. Donne beaucoup de détails. Préfère améliorer ce qui existe"
+      },
+      {
+        "masque": "X",
+        "axe": "Prise de décision",
+        "rang": 3,
+        "lettre": "F",
+        "libelle": "Feeling (F)",
+        "description": "Décrit la préférence pour la prise de décision au feeling, préférence pour les sentiments, valeurs et émotions",
+        "signes_physiques_source": "Balayage des yeux, regard flou, colonne vertébrale tassée, respiration abdominale",
+        "comportements_source": "Décide en évaluant la cohérence avec son échelle de valeurs. Plutôt personnel, chaleureux. Empathique, en recherche d’harmonie. Fait attention à la forme en premier. Difficulté pour critiquer, évite les conflits"
+      },
+      {
+        "masque": "X",
+        "axe": "Prise de décision",
+        "rang": 3,
+        "lettre": "T",
+        "libelle": "Thinking (T)",
+        "description": "Décrit la préférence pour la prise de décision au thinking, préférence pour les décisions logiques et objectives",
+        "signes_physiques_source": "Regard fixe, colonne vertébrale étirée, respiration thoracique",
+        "comportements_source": "Décide en appliquant une grille de critères objectifs. Plutôt impersonnel, juste, ferme, sceptique. Logique, indépendant. Privilégie le fond à la forme. Peut paraitre ferme et critique facilement"
+      },
+      {
+        "masque": "X",
+        "axe": "Style de vie",
+        "rang": 4,
+        "lettre": "J",
+        "libelle": "Jugement (J)",
+        "description": "Décrit la préférence dans sa façon de gérer son environnement de façon organisé et anticipé",
+        "signes_physiques_source": "Œil moteur droit, tête tournée vers la gauche",
+        "comportements_source": "Organisation, Planification. Structure, Classement. Prévision, aime savoir à l’avance. Agit par anticipation, évite le stress de dernière minute. Aiment prendre des décisions rapidement. Aime être proactif"
+      },
+      {
+        "masque": "X",
+        "axe": "Style de vie",
+        "rang": 4,
+        "lettre": "P",
+        "libelle": "Perception (P)",
+        "description": "Décrit la préférence dans sa façon de gérer son environnement de façon souple et adaptable",
+        "signes_physiques_source": "Œil moteur gauche, tête tournée vers la droite",
+        "comportements_source": "Adaptation, Flexibilité. Souplesse, Dispersion. Improvisation, Agit le moment venu. Stimulé par le stress, Agit sous la pression. Retardent la décision par désir de ne rien manquer. Aime être réactif"
+      }
+    ]
+  },
+  "dictionnaire": {
+    "piles": {
+      "table_tableau": "Data",
+      "champs": {
+        "type": "Type",
+        "rang": "Position fonction",
+        "fonction": "Fonction Cognitive court",
+        "libelle": "Fonction Cognitive",
+        "base": "Fonction",
+        "orientation": "Sens"
+      }
+    },
+    "positions": {
+      "table_tableau": "Position",
+      "champs": {
+        "rang": "Position",
+        "nom": "Description Position",
+        "abreviation": "Description Position Court",
+        "role": "Rôle position",
+        "conditions": "Condition apparition"
+      }
+    },
+    "types": {
+      "table_tableau": "Type",
+      "champs": {
+        "code": "Type",
+        "nom": "Description Type",
+        "part_source": "Répartition type",
+        "temperament": "Tempérament",
+        "part_temperament_source": "Tempérament %"
+      }
+    },
+    "fonctions": {
+      "table_tableau": "Fonction",
+      "champs": {
+        "code": "Fonction Cognitive court",
+        "essence": "Essence fonction",
+        "description": "Description fonction",
+        "famille": "Type fonction",
+        "libelle": "Description FC",
+        "part_source": "Répartition fonction"
+      }
+    },
+    "lettres": {
+      "table_tableau": "Modele type lettre",
+      "champs": {
+        "masque": "Lettre Mystère",
+        "axe": "Rôle",
+        "rang": "Position lettre",
+        "lettre": "Lettre",
+        "libelle": "Description courte lettre",
+        "description": "Rôle Lettre",
+        "signes_physiques_source": "Signes physiques",
+        "comportements_source": "Comportements"
+      }
+    }
+  },
+  "relations": {
+    "pk": {
+      "lettres": [
+        "lettre"
+      ],
+      "fonctions": [
+        "code"
+      ],
+      "positions": [
+        "rang"
+      ],
+      "types": [
+        "code"
+      ],
+      "piles": [
+        "type",
+        "rang"
+      ]
+    },
+    "fk": {
+      "piles.type": "types.code",
+      "piles.fonction": "fonctions.code",
+      "piles.rang": "positions.rang"
+    },
+    "lettres_du_type": "types.code[position-1] est la lettre de cet axe (position 1 à 4).",
+    "positions_groupes": {
+      "lumiere": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "ombre": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "percentages": "fractions source sans normalisation; ne pas sommer la même part de tempérament répétée par type",
+    "jeu": "Extension proposée, pas de banque de questions ni de scores inventés."
+  },
+  "controles": {
+    "lignes": {
+      "piles": 128,
+      "positions": 8,
+      "types": 16,
+      "fonctions": 8,
+      "lettres": 8
+    },
+    "somme_fractions": {
+      "types": 1.0,
+      "fonctions": 1.0,
+      "temperaments_par_groupe": 1.0
+    },
+    "temperaments": [
+      {
+        "nom": "Artisans (SP)",
+        "parts_source_distinctes": [
+          0.255
+        ],
+        "somme_parts_types": 0.255
+      },
+      {
+        "nom": "Gardien (SJ)",
+        "parts_source_distinctes": [
+          0.45499999999999996
+        ],
+        "somme_parts_types": 0.455
+      },
+      {
+        "nom": "Idéalistes (NF)",
+        "parts_source_distinctes": [
+          0.15500000000000003
+        ],
+        "somme_parts_types": 0.155
+      },
+      {
+        "nom": "Rationnels (NT)",
+        "parts_source_distinctes": [
+          0.135
+        ],
+        "somme_parts_types": 0.135
+      }
+    ],
+    "dominantes": {
+      "Fe": {
+        "types": [
+          "ENFJ",
+          "ESFJ"
+        ],
+        "part_calculee": 0.135,
+        "part_source": 0.135
+      },
+      "Fi": {
+        "types": [
+          "INFP",
+          "ISFP"
+        ],
+        "part_calculee": 0.11,
+        "part_source": 0.11
+      },
+      "Ne": {
+        "types": [
+          "ENFP",
+          "ENTP"
+        ],
+        "part_calculee": 0.125,
+        "part_source": 0.125
+      },
+      "Ni": {
+        "types": [
+          "INFJ",
+          "INTJ"
+        ],
+        "part_calculee": 0.025,
+        "part_source": 0.025
+      },
+      "Se": {
+        "types": [
+          "ESFP",
+          "ESTP"
+        ],
+        "part_calculee": 0.125,
+        "part_source": 0.125
+      },
+      "Si": {
+        "types": [
+          "ISFJ",
+          "ISTJ"
+        ],
+        "part_calculee": 0.255,
+        "part_source": 0.255
+      },
+      "Te": {
+        "types": [
+          "ENTJ",
+          "ESTJ"
+        ],
+        "part_calculee": 0.11,
+        "part_source": 0.11
+      },
+      "Ti": {
+        "types": [
+          "INTP",
+          "ISTP"
+        ],
+        "part_calculee": 0.115,
+        "part_source": 0.115
+      }
+    },
+    "candidats_par_fonction_et_rang": 2
+  },
+  "tableau": {
+    "navigation": [
+      {
+        "libelle": "Les 4 lettres d’un type",
+        "dashboard": "1 - Comprendre les 4 lettres d'un type"
+      },
+      {
+        "libelle": "Organisation fonctions",
+        "dashboard": "2 - Organisation fonctions"
+      },
+      {
+        "libelle": "Les fonctions",
+        "dashboard": "3 - Les fonctions"
+      },
+      {
+        "libelle": "Outil typage",
+        "dashboard": "Outil"
+      },
+      {
+        "libelle": "Analyser un type",
+        "dashboard": "5 - Analyser un type"
+      },
+      {
+        "libelle": "Répartition",
+        "dashboard": "4 - répartition france"
+      }
+    ],
+    "tableaux_de_bord": [
+      {
+        "nom": "1 - Comprendre les 4 lettres d'un type",
+        "feuilles": [
+          "10 - 4 lettres",
+          "11 - 2 orientations",
+          "12 - Physique",
+          "13 - Psycho"
+        ],
+        "textes": [
+          "Comprendre les 4 lettres d'un type",
+          "Chaque lettre derrière un type MBTI correspond à une préférence.Æ\n\n(Cliquez sur  une des quatres positions pour comprendre chaque préférence et ses effets. Cliquez sur une préférence pour découvrir ses aspects physiques et comportementaux)",
+          "E                              N                              T                              J",
+          "I                               S                              F                              P"
+        ],
+        "controles": []
+      },
+      {
+        "nom": "2 - Organisation fonctions",
+        "feuilles": [
+          "20 Base ombre",
+          "21 positions",
+          "21 positions (role)",
+          "21 positions (condition)"
+        ],
+        "textes": [
+          "Il est important de comprendre que chaque profil dispose de 4 fonctions de \"lumière\" et 4 fonctions d'\"ombre\" en fonction de la maturité et des expériences de chacun.Æ\n\n(Cliquez sur une position pour avoir plus de détails sur son rôle)",
+          "Comprendre l'organisation des fonctions cognitives d'un profil MBTI"
+        ],
+        "controles": []
+      },
+      {
+        "nom": "3 - Les fonctions",
+        "feuilles": [
+          "31 - Usage",
+          "32 - Fonctions court",
+          "33 - Fonctions long",
+          "30 - Image",
+          "Lien"
+        ],
+        "textes": [
+          "C.G. Jung a défini 4 fonctions (Thinking qui s'oppose à Feeling et Intuition qui s'oppose à sensation). Chaque fonction peut être soit Introvertie (i) soit extravertie (e). Ces fonctions sont rangées dans deux familles.Æ\n\n(Cliquez sur une famille pour découvrir les fonctions, cliquez sur une fonction pour avoir sa description)",
+          "Comprendre les fonctions"
+        ],
+        "controles": []
+      },
+      {
+        "nom": "4 - répartition france",
+        "feuilles": [
+          "40 Fonctions",
+          "42 types",
+          "41 tempérament"
+        ],
+        "textes": [
+          "Répartition des types",
+          "Si l'on raisonne seulement en pourcentage de la population ayant telle ou telle fonction en première position, voici la répartition",
+          "Si l'on raisonne seulement en pourcentage de la population ayant tel ou tel type, voici la répartition",
+          "On peut galement regrouper les types par grande famille de tempéraments"
+        ],
+        "controles": []
+      },
+      {
+        "nom": "5 - Analyser un type",
+        "feuilles": [
+          "50 Desc",
+          "51 Desc",
+          "52 Type",
+          "53 Type"
+        ],
+        "textes": [
+          "Analyser un type"
+        ],
+        "controles": [
+          {
+            "fixed-size": "433",
+            "h": "9288",
+            "id": "21",
+            "is-fixed": "true",
+            "mode": "dropdown",
+            "name": "53 Type",
+            "param": "[federated.1m3qjmg1si5kte1fxd7181sr6a79].[Type fonction position]",
+            "show-all": "false",
+            "type-v2": "filter",
+            "values": "database",
+            "w": "49230",
+            "x": "49957",
+            "y": "8473"
+          },
+          {
+            "fixed-size": "473",
+            "h": "9288",
+            "id": "18",
+            "is-fixed": "true",
+            "mode": "dropdown",
+            "name": "50 Desc",
+            "param": "[federated.1m3qjmg1si5kte1fxd7181sr6a79].[Type fonction position]",
+            "show-all": "false",
+            "type-v2": "filter",
+            "values": "database",
+            "w": "49144",
+            "x": "813",
+            "y": "8473"
+          },
+          {
+            "fixed-size": "433",
+            "h": "9288",
+            "id": "21",
+            "mode": "dropdown",
+            "name": "53 Type",
+            "param": "[federated.1m3qjmg1si5kte1fxd7181sr6a79].[Type fonction position]",
+            "show-all": "false",
+            "type-v2": "filter",
+            "values": "database",
+            "w": "49230",
+            "x": "49957",
+            "y": "8473"
+          },
+          {
+            "fixed-size": "473",
+            "h": "9288",
+            "id": "18",
+            "mode": "dropdown",
+            "name": "50 Desc",
+            "param": "[federated.1m3qjmg1si5kte1fxd7181sr6a79].[Type fonction position]",
+            "show-all": "false",
+            "type-v2": "filter",
+            "values": "database",
+            "w": "49144",
+            "x": "813",
+            "y": "8473"
+          }
+        ]
+      },
+      {
+        "nom": "MBTI",
+        "feuilles": [],
+        "textes": [
+          "Chaque lettre derrière un type MBTI correspond à une préférence entre 2 tendances cognitives.Æ\n\n(Cliquez sur  une des quatre positions pour comprendre chaque préférence et ses effets. Cliquez sur une préférence pour découvrir ses aspects physiques et comportementaux)",
+          "Il est important de comprendre que chaque profil dispose de 4 fonctions de base et 4 fonctions dites \"ombre\" en fonction de la maturité et des expériences de chacun.Æ\n(Cliquez sur une position pour avoir plus de détails sur son rôle)",
+          "C.G. Jung a défini 4 fonctions (Thinking qui s'oppose à Feeling et iNtuition qui s'oppose à Sensation). Chaque fonction peut être soit Introvertie (i) soit extravertie (e). Ces fonctions sont rangées dans deux familles.Æ\n\n(Cliquez sur une famille pour découvrir les fonctions, cliquez sur une fonction pour avoir sa description)",
+          "Si l'on raisonne seulement en pourcentage de la population ayant telle ou telle fonction en première position, voici la répartition",
+          "Si l'on raisonne seulement en pourcentage de la population ayant tel ou tel type, voici la répartition",
+          "On peut galement regrouper les types par grande famille de tempéraments"
+        ],
+        "controles": []
+      },
+      {
+        "nom": "Outil",
+        "feuilles": [
+          "Feuille 21",
+          "Feuille 22"
+        ],
+        "textes": [
+          "Outil de typage",
+          "Vous êtes sûr que telle ou telle fonction est en premier, en deux ou autre ? Cliquez pour trouver les deux types associés à ce couple fonction/position"
+        ],
+        "controles": []
+      }
+    ],
+    "feuilles": [
+      "10 - 4 lettres",
+      "11 - 2 orientations",
+      "12 - Physique",
+      "13 - Psycho",
+      "20 Base ombre",
+      "21 positions",
+      "21 positions (condition)",
+      "21 positions (role)",
+      "30 - Image",
+      "31 - Usage",
+      "32 - Fonctions court",
+      "33 - Fonctions long",
+      "40 Fonctions",
+      "41 tempérament",
+      "42 types",
+      "50 Desc",
+      "51 Desc",
+      "52 Type",
+      "53 Type",
+      "Feuille 21",
+      "Feuille 22",
+      "Lien"
+    ],
+    "actions": [
+      {
+        "nom": "Filtre1",
+        "id": "[Action1]",
+        "activation": {
+          "auto-clear": "true",
+          "type": "on-select"
+        },
+        "source": {
+          "dashboard": "1 - Comprendre les 4 lettres d'un type",
+          "type": "sheet",
+          "worksheet": "10 - 4 lettres"
+        },
+        "commande": "tsc:tsl-filter",
+        "parametres": {
+          "exclude": "12 - Physique,13 - Psycho",
+          "on-empty": "none",
+          "special-fields": "all",
+          "target": "1 - Comprendre les 4 lettres d'un type"
+        }
+      },
+      {
+        "nom": "Filtre2",
+        "id": "[Action2]",
+        "activation": {
+          "auto-clear": "true",
+          "type": "on-select"
+        },
+        "source": {
+          "dashboard": "1 - Comprendre les 4 lettres d'un type",
+          "type": "sheet",
+          "worksheet": "11 - 2 orientations"
+        },
+        "commande": "tsc:tsl-filter",
+        "parametres": {
+          "exclude": "10 - 4 lettres,11 - 2 orientations",
+          "on-empty": "none",
+          "special-fields": "all",
+          "target": "1 - Comprendre les 4 lettres d'un type"
+        }
+      },
+      {
+        "nom": "Filtre3",
+        "id": "[Action3]",
+        "activation": {
+          "auto-clear": "true",
+          "type": "on-select"
+        },
+        "source": {
+          "dashboard": "2 - Organisation fonctions",
+          "type": "sheet",
+          "worksheet": "21 positions"
+        },
+        "commande": "tsc:tsl-filter",
+        "parametres": {
+          "exclude": "20 Base ombre,21 positions",
+          "on-empty": "none",
+          "special-fields": "all",
+          "target": "2 - Organisation fonctions"
+        }
+      },
+      {
+        "nom": "Filtre4",
+        "id": "[Action4]",
+        "activation": {
+          "auto-clear": "true",
+          "type": "on-select"
+        },
+        "source": {
+          "dashboard": "3 - Les fonctions",
+          "type": "sheet",
+          "worksheet": "32 - Fonctions court"
+        },
+        "commande": "tsc:tsl-filter",
+        "parametres": {
+          "exclude": "31 - Usage,32 - Fonctions court,Lien",
+          "on-empty": "none",
+          "special-fields": "all",
+          "target": "3 - Les fonctions"
+        }
+      },
+      {
+        "nom": "Filtre5",
+        "id": "[Action5]",
+        "activation": {
+          "auto-clear": "true",
+          "type": "on-select"
+        },
+        "source": {
+          "dashboard": "3 - Les fonctions",
+          "type": "sheet",
+          "worksheet": "31 - Usage"
+        },
+        "commande": "tsc:tsl-filter",
+        "parametres": {
+          "exclude": "30 - Image,31 - Usage,33 - Fonctions long,Lien",
+          "on-empty": "none",
+          "special-fields": "all",
+          "target": "3 - Les fonctions"
+        }
+      },
+      {
+        "nom": "Filtre6",
+        "id": "[Action6]",
+        "activation": {
+          "auto-clear": "true",
+          "type": "on-select"
+        },
+        "source": {
+          "dashboard": "5 - Analyser un type",
+          "type": "sheet",
+          "worksheet": "52 Type"
+        },
+        "commande": "tsc:tsl-filter",
+        "parametres": {
+          "exclude": "51 Desc,52 Type,53 Type",
+          "on-empty": "none",
+          "special-fields": "all",
+          "target": "5 - Analyser un type"
+        }
+      },
+      {
+        "nom": "Filtre7",
+        "id": "[Action7]",
+        "activation": {
+          "auto-clear": "true",
+          "type": "on-select"
+        },
+        "source": {
+          "dashboard": "5 - Analyser un type",
+          "type": "sheet",
+          "worksheet": "53 Type"
+        },
+        "commande": "tsc:tsl-filter",
+        "parametres": {
+          "exclude": "50 Desc,52 Type,53 Type",
+          "on-empty": "none",
+          "special-fields": "all",
+          "target": "5 - Analyser un type"
+        }
+      },
+      {
+        "nom": "Hyperlien1",
+        "id": "[Action8]",
+        "activation": {
+          "type": "on-select"
+        },
+        "source": {
+          "dashboard": "3 - Les fonctions",
+          "type": "sheet",
+          "worksheet": "Lien"
+        },
+        "lien": "https://psychopersonnalite.com/mbti-fonctions-cognitives-pour-debutants"
+      },
+      {
+        "nom": "Filtre 1 (généré)",
+        "id": "[Action9_0A42951498B14E1A8FCC5FEBEDA303E7]",
+        "activation": {
+          "auto-clear": "true",
+          "type": "on-select"
+        },
+        "source": {
+          "dashboard": "Outil",
+          "type": "sheet",
+          "worksheet": "Feuille 21"
+        },
+        "commande": "tsc:tsl-filter",
+        "parametres": {
+          "special-fields": "all",
+          "target": "Outil"
+        }
+      }
+    ],
+    "calculs": [
+      {
+        "portee": "Data+ (MBTI)",
+        "champ": "[Calculation_633318716166017024]",
+        "libelle": "Lettre 1",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"MID([Type (Type)],1,1)\" />"
+      },
+      {
+        "portee": "Data+ (MBTI)",
+        "champ": "[Calculation_716635309353275392]",
+        "libelle": "Lien",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"&quot;Faites le quizz sur ce site pour connaître le niveau de vos 8 fonctions : https://psychopersonnalite.com/mbti-fonctions-cognitives-pour-debutants&quot;\" />"
+      },
+      {
+        "portee": "Data+ (MBTI)",
+        "champ": "[Lettre 1 (copie)_633318716166291457]",
+        "libelle": "Lettre 2",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"MID([Type (Type)],2,1)\" />"
+      },
+      {
+        "portee": "Data+ (MBTI)",
+        "champ": "[Lettre 2 (copie) (copie)_633318716166414339]",
+        "libelle": "Lettre 4",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"MID([Type (Type)],4,1)\" />"
+      },
+      {
+        "portee": "Data+ (MBTI)",
+        "champ": "[Lettre 2 (copie)_633318716166389762]",
+        "libelle": "Lettre 3",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"MID([Type (Type)],3,1)\" />"
+      },
+      {
+        "portee": "Data+ (MBTI)",
+        "champ": "[Type fonction position]",
+        "libelle": null,
+        "definition_xml": "<calculation class=\"categorical-bin\" column=\"[Position]\" new-bin=\"true\">\n          <bin default-name=\"false\" value=\"&quot;Fonctions lumières&quot;\">\n            <value>1</value>\n            <value>2</value>\n            <value>3</value>\n            <value>4</value>\n          </bin>\n          <bin default-name=\"false\" value=\"&quot;Fonctions ombres&quot;\">\n            <value>5</value>\n            <value>6</value>\n            <value>7</value>\n            <value>8</value>\n          </bin>\n        </calculation>"
+      },
+      {
+        "portee": "20 Base ombre",
+        "champ": "[Type fonction position]",
+        "libelle": null,
+        "definition_xml": "<calculation class=\"categorical-bin\" column=\"[Position]\" new-bin=\"true\">\n                <bin default-name=\"false\" value=\"&quot;Fonctions lumières&quot;\">\n                  <value>1</value>\n                  <value>2</value>\n                  <value>3</value>\n                  <value>4</value>\n                </bin>\n                <bin default-name=\"false\" value=\"&quot;Fonctions ombres&quot;\">\n                  <value>5</value>\n                  <value>6</value>\n                  <value>7</value>\n                  <value>8</value>\n                </bin>\n              </calculation>"
+      },
+      {
+        "portee": "21 positions",
+        "champ": "[Type fonction position]",
+        "libelle": null,
+        "definition_xml": "<calculation class=\"categorical-bin\" column=\"[Position]\" new-bin=\"true\">\n                <bin default-name=\"false\" value=\"&quot;Fonctions lumières&quot;\">\n                  <value>1</value>\n                  <value>2</value>\n                  <value>3</value>\n                  <value>4</value>\n                </bin>\n                <bin default-name=\"false\" value=\"&quot;Fonctions ombres&quot;\">\n                  <value>5</value>\n                  <value>6</value>\n                  <value>7</value>\n                  <value>8</value>\n                </bin>\n              </calculation>"
+      },
+      {
+        "portee": "21 positions (condition)",
+        "champ": "[Type fonction position]",
+        "libelle": null,
+        "definition_xml": "<calculation class=\"categorical-bin\" column=\"[Position]\" new-bin=\"true\">\n                <bin default-name=\"false\" value=\"&quot;Fonctions lumières&quot;\">\n                  <value>1</value>\n                  <value>2</value>\n                  <value>3</value>\n                  <value>4</value>\n                </bin>\n                <bin default-name=\"false\" value=\"&quot;Fonctions ombres&quot;\">\n                  <value>5</value>\n                  <value>6</value>\n                  <value>7</value>\n                  <value>8</value>\n                </bin>\n              </calculation>"
+      },
+      {
+        "portee": "21 positions (role)",
+        "champ": "[Type fonction position]",
+        "libelle": null,
+        "definition_xml": "<calculation class=\"categorical-bin\" column=\"[Position]\" new-bin=\"true\">\n                <bin default-name=\"false\" value=\"&quot;Fonctions lumières&quot;\">\n                  <value>1</value>\n                  <value>2</value>\n                  <value>3</value>\n                  <value>4</value>\n                </bin>\n                <bin default-name=\"false\" value=\"&quot;Fonctions ombres&quot;\">\n                  <value>5</value>\n                  <value>6</value>\n                  <value>7</value>\n                  <value>8</value>\n                </bin>\n              </calculation>"
+      },
+      {
+        "portee": "40 Fonctions",
+        "champ": "[Calculation_931682191276560385]",
+        "libelle": "min(1)",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"min(1)\" />"
+      },
+      {
+        "portee": "40 Fonctions",
+        "champ": "[Calculation_931682191276597251]",
+        "libelle": "min(1)",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"min(1)\" />"
+      },
+      {
+        "portee": "41 tempérament",
+        "champ": "[Calculation_931682191276560385]",
+        "libelle": "min(1)",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"min(1)\" />"
+      },
+      {
+        "portee": "41 tempérament",
+        "champ": "[Calculation_931682191276597251]",
+        "libelle": "min(1)",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"min(1)\" />"
+      },
+      {
+        "portee": "42 types",
+        "champ": "[Calculation_931682191276560385]",
+        "libelle": "min(1)",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"min(1)\" />"
+      },
+      {
+        "portee": "42 types",
+        "champ": "[Calculation_931682191276597251]",
+        "libelle": "min(1)",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"min(1)\" />"
+      },
+      {
+        "portee": "50 Desc",
+        "champ": "[Calculation_633318716166017024]",
+        "libelle": "Lettre 1",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"MID([Type (Type)],1,1)\" />"
+      },
+      {
+        "portee": "50 Desc",
+        "champ": "[Type fonction position]",
+        "libelle": null,
+        "definition_xml": "<calculation class=\"categorical-bin\" column=\"[Position]\" new-bin=\"true\">\n                <bin default-name=\"false\" value=\"&quot;Fonctions lumières&quot;\">\n                  <value>1</value>\n                  <value>2</value>\n                  <value>3</value>\n                  <value>4</value>\n                </bin>\n                <bin default-name=\"false\" value=\"&quot;Fonctions ombres&quot;\">\n                  <value>5</value>\n                  <value>6</value>\n                  <value>7</value>\n                  <value>8</value>\n                </bin>\n              </calculation>"
+      },
+      {
+        "portee": "51 Desc",
+        "champ": "[Calculation_633318716166017024]",
+        "libelle": "Lettre 1",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"MID([Type (Type)],1,1)\" />"
+      },
+      {
+        "portee": "51 Desc",
+        "champ": "[Type fonction position]",
+        "libelle": null,
+        "definition_xml": "<calculation class=\"categorical-bin\" column=\"[Position]\" new-bin=\"true\">\n                <bin default-name=\"false\" value=\"&quot;Fonctions lumières&quot;\">\n                  <value>1</value>\n                  <value>2</value>\n                  <value>3</value>\n                  <value>4</value>\n                </bin>\n                <bin default-name=\"false\" value=\"&quot;Fonctions ombres&quot;\">\n                  <value>5</value>\n                  <value>6</value>\n                  <value>7</value>\n                  <value>8</value>\n                </bin>\n              </calculation>"
+      },
+      {
+        "portee": "52 Type",
+        "champ": "[Calculation_633318716166017024]",
+        "libelle": "Lettre 1",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"MID([Type (Type)],1,1)\" />"
+      },
+      {
+        "portee": "53 Type",
+        "champ": "[Calculation_633318716166017024]",
+        "libelle": "Lettre 1",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"MID([Type (Type)],1,1)\" />"
+      },
+      {
+        "portee": "53 Type",
+        "champ": "[Type fonction position]",
+        "libelle": null,
+        "definition_xml": "<calculation class=\"categorical-bin\" column=\"[Position]\" new-bin=\"true\">\n                <bin default-name=\"false\" value=\"&quot;Fonctions lumières&quot;\">\n                  <value>1</value>\n                  <value>2</value>\n                  <value>3</value>\n                  <value>4</value>\n                </bin>\n                <bin default-name=\"false\" value=\"&quot;Fonctions ombres&quot;\">\n                  <value>5</value>\n                  <value>6</value>\n                  <value>7</value>\n                  <value>8</value>\n                </bin>\n              </calculation>"
+      },
+      {
+        "portee": "Feuille 21",
+        "champ": "[Type fonction position]",
+        "libelle": null,
+        "definition_xml": "<calculation class=\"categorical-bin\" column=\"[Position]\" new-bin=\"true\">\n                <bin default-name=\"false\" value=\"&quot;Fonctions lumières&quot;\">\n                  <value>1</value>\n                  <value>2</value>\n                  <value>3</value>\n                  <value>4</value>\n                </bin>\n                <bin default-name=\"false\" value=\"&quot;Fonctions ombres&quot;\">\n                  <value>5</value>\n                  <value>6</value>\n                  <value>7</value>\n                  <value>8</value>\n                </bin>\n              </calculation>"
+      },
+      {
+        "portee": "Feuille 22",
+        "champ": "[Calculation_633318716166017024]",
+        "libelle": "Lettre 1",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"MID([Type (Type)],1,1)\" />"
+      },
+      {
+        "portee": "Feuille 22",
+        "champ": "[Type fonction position]",
+        "libelle": null,
+        "definition_xml": "<calculation class=\"categorical-bin\" column=\"[Position]\" new-bin=\"true\">\n                <bin default-name=\"false\" value=\"&quot;Fonctions lumières&quot;\">\n                  <value>1</value>\n                  <value>2</value>\n                  <value>3</value>\n                  <value>4</value>\n                </bin>\n                <bin default-name=\"false\" value=\"&quot;Fonctions ombres&quot;\">\n                  <value>5</value>\n                  <value>6</value>\n                  <value>7</value>\n                  <value>8</value>\n                </bin>\n              </calculation>"
+      },
+      {
+        "portee": "Lien",
+        "champ": "[Calculation_716635309353275392]",
+        "libelle": "Lien",
+        "definition_xml": "<calculation class=\"tableau\" formula=\"&quot;Faites le quizz sur ce site pour connaître le niveau de vos 8 fonctions : https://psychopersonnalite.com/mbti-fonctions-cognitives-pour-debutants&quot;\" />"
+      }
+    ]
+  }
+}

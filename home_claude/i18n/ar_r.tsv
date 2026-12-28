@@ -1,0 +1,15 @@
+K:Pourquoi, parmi les {0} types, deux types ont la même dominante	لماذا يتشارك نمطان، من بين الأنماط الـ{0}، الوظيفة المهيمنة نفسها
+K:C’est mathématique. La secondaire prend toujours l’attitude inverse de la primaire (si l’une est introvertie, l’autre est extravertie) et l’autre famille (si l’une est une prise de décision, l’autre est une prise d’information). Il ne reste donc que deux candidates.	إنها مسألة رياضية. فالوظيفة الثانية تأخذ دائمًا التوجّه المعاكس للأولى (إذا كانت إحداهما منطوية، فالأخرى منبسطة) والعائلة الأخرى (إذا كانت إحداهما اتخاذًا للقرار، فالأخرى تلقٍّ للمعلومات). فلا يبقى إذن إلا مرشّحتان.
+K:Avec	مع
+K:en primaire	كوظيفة أولى
+K:(prise de décision, extravertie)	(اتخاذ القرار، منبسطة)
+K:, la secondaire est forcément	، تكون الثانية حتمًا
+K:une prise d’information introvertie	تلقّيًا منطويًا للمعلومات
+K:ou	أو
+K:{0} fonctions possibles en primaire × {1} secondaires possibles = {2} types.	{0} وظائف ممكنة كأولى × {1} ثانيتان ممكنتان = {2} نمطًا.
+K:(prise d’information, extravertie)	(تلقّي المعلومات، منبسطة)
+K:une prise de décision introvertie	اتخاذًا منطويًا للقرار
+K:(prise de décision, introvertie)	(اتخاذ القرار، منطوية)
+K:une prise d’information extravertie	تلقّيًا منبسطًا للمعلومات
+K:(prise d’information, introvertie)	(تلقّي المعلومات، منطوية)
+K:une prise de décision extravertie	اتخاذًا منبسطًا للقرار

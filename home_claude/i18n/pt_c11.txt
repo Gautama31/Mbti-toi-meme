@@ -1,0 +1,73 @@
+1650	Você pulou o conto?
+1651	(Senão, siga direto para a continuação.)
+1652	Calma, o viajante não está bravo com você. Eis o resumo da jornada dele em trinta segundos.
+1653	Na sua cabeça, duas grandes famílias de funções dividem o trabalho:
+1654	Perceber, ou seja, como você coleta a informação. Ou pelo concreto, o que está ali, os fatos e os detalhes: é a {0} (Sensação). Ou pelas ligações, o sentido oculto e as possibilidades: é a {1} (iNtuição).
+1655	Decidir, ou seja, como você escolhe. Ou pela lógica, o que se sustenta: é o {0} (Pensamento). Ou pelos valores, o que importa para você e para os outros: é o {1} (Sentimento).
+1656	Cada uma pode se voltar para dentro ({0}) ou para fora ({1}). Quatro vezes dois dá oito funções. Você usa todas, mas duas conduzem a dança. É essa dupla que vamos buscar.
+1657	Quer a viagem completa? O conto te espera na primeira aba. Não leva muito tempo, e tem desenhos.
+1658	Ler o conto
+1659	🧪 Um teste ainda em fase de testes.
+1660	Este percurso está em construção. O objetivo não é colar um rótulo em você (até porque talvez não fosse o certo 😉), mas te ajudar a entender o modelo e a se reconhecer nele. Seus comentários são bem-vindos.
+1661	🧪 Um resultado para explorar, não um veredito.
+1662	O método ainda está sendo ajustado: se este retrato não tem a ver com você, não mude de personalidade, talvez seja o teste que precise mudar. Leia também os tipos vizinhos, e me escreva: seus comentários me ajudam a refiná-lo.
+1663	🧘 Antes de responder: encontre seu primeiro reflexo
+1664	Em cada cena, não procure o que você faria hoje, nem o que fez da última vez. Pergunte-se antes:
+1665	Normalmente, na maioria das vezes, para onde eu vou naturalmente?
+1666	Sem esforço, sem olhar externo: não o eu do trabalho, nem aquele que esperam de mim.
+1667	Não o que admiro ou gostaria de ser, mas o que me vem sozinho.
+1668	Seu reflexo mais frequente, não o ideal.
+1669	Visão de conjunto
+1670	Está gostando da viagem? Leve-a no bolso.
+1671	Sua viagem continua: leve-a no bolso.
+1672	Instalar agora
+1673	Se nada acontecer:
+1674	Um conto ilustrado em seis páginas, com pequenos jogos, para entender o que está em jogo antes de responder. O teste vem depois, e suas respostas serão ainda mais certeiras.
+1675	O atalho: descobrir meu tipo agora
+1676	⭐ Recomendado
+1677	Você está alterando uma resposta
+1678	Salvar
+1679	Retomar: descobrir meu tipo
+1680	Refinar com outra cena
+1681	{0} encontrada · buscamos a outra preferência
+1682	Nenhuma cena jogada ainda.
+1683	Última confirmação. Tudo o que você respondeu no labirinto será apagado definitivamente.
+1684	Você já tem um tipo em mente?
+1685	Opcional. Se um teste ou uma leitura já te deu um tipo, indique-o: o labirinto vai garantir que também te proponha as funções do coração dele. Ele não decide por você.
+1686	Nenhum tipo em mente
+1687	O tipo que você tinha em mente
+1688	Você achava que era {0}: são as mesmas funções do coração, na ordem inversa. Compare as duas pilhas mais abaixo: quem decide é você.
+1689	{0} sempre esteve presente?
+1690	Na teoria, o tipo não muda ao longo da vida: a função primária já está presente na criança. Pense de novo em quem você era antes da adolescência: {0} já tinha a ver com você?
+1691	Se não for o caso, vale a pena fazer duas perguntas. Por que você precisou desenvolvê-la: um papel a cumprir, um ambiente que exigia, uma necessidade de se proteger ou de se reencontrar? E o que vinha primeiro, antes? A resposta pode apontar seu tipo de origem: você pode jogar o labirinto de novo pensando na criança que você era.
+1692	Por que esta cena: Você achava que era {0}: uma cena para colocar frente a frente {1} e {2}.
+1693	Você achava que era {0}: uma cena para colocar frente a frente {1} e {2}.
+1694	Você achava que era {0} ({1} depois {2}). Suas respostas pendem para {3} ({4} depois {5}).
+1695	{0} diante de {1}: você escolheu {2}.
+1696	{0} diante de {1}: você escolheu as duas.
+1697	{0} diante de {1}: você não escolheu nenhuma das duas.
+1698	As duas leituras podem se encontrar: um teste muitas vezes mede o que você se tornou, e uma função pode ter se desenvolvido tarde. A pergunta mais abaixo, sobre sua função primária, te ajuda a separar as coisas.
+1699	Você achava que era {0}: o labirinto chega ao mesmo tipo.
+1700	Quando penso de novo num momento vivido, ele volta com precisão, até nos detalhes.
+1701	Sua IA acha que te conhece… e acha que conhece o MBTI.
+1702	Este arquivo ensina as duas coisas a ela: seu percurso completo, e o método que vem junto. Cole-o no Claude, no ChatGPT ou na IA da sua escolha, e abra uma conversa de verdade sobre seu tipo: ela poderá confirmar, matizar ou te desafiar.
+1703	Baixar meu dossiê
+1704	💬 Conversar sobre meu tipo com minha IA
+1705	Sua fidelidade aos seus próprios valores ({0}) sempre esteve presente?
+1706	você já sabia, por dentro, o que era justo para você, mesmo sem dizer?
+1707	Sua atenção ao que os outros vivem ({0}) sempre esteve presente?
+1708	você já sentia o clima de um grupo e do que cada um precisava?
+1709	Sua necessidade de entender como as coisas funcionam ({0}) sempre esteve presente?
+1710	você já procurava o porquê das coisas, nem que fosse desmontando?
+1711	Seu gosto por organizar e fazer as coisas avançarem ({0}) sempre esteve presente?
+1712	você já gostava de organizar, definir regras e ver um resultado concreto?
+1713	Seu jeito de pressentir para onde as coisas vão ({0}) sempre esteve presente?
+1714	você já tinha intuições sobre as pessoas ou as situações, sem saber explicar?
+1715	Seu impulso para as ideias e as possibilidades ({0}) sempre esteve presente?
+1716	você já inventava sem parar, uma ideia puxando outras dez?
+1717	Seu apego às suas referências e ao que você viveu ({0}) sempre esteve presente?
+1718	você já era apegado aos seus hábitos, aos seus objetos, às suas lembranças precisas?
+1719	Sua presença no instante e nos seus sentidos ({0}) sempre esteve presente?
+1720	você já estava na ação, atraído por tudo o que se via e se tocava?
+1721	Na teoria, o tipo não muda ao longo da vida: sua função primária já está presente na criança. Pense de novo em quem você era antes da adolescência:
+1722	Se não for o caso, vale a pena fazer duas perguntas. Por que você precisou desenvolver esse traço: um papel a cumprir, um ambiente que exigia, uma necessidade de se proteger ou de se reencontrar? E o que vinha primeiro, antes? A resposta pode apontar seu tipo de origem: você pode jogar o labirinto de novo pensando na criança que você era.

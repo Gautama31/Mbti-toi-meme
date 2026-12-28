@@ -1,0 +1,58 @@
+K:Suite auto	انتقال تلقائي
+K:Choisis une ou plusieurs réponses, puis valide.	اختر إجابة أو أكثر، ثم أكّد.
+K:Pourquoi cette scène : Contre-épreuve : sous stress, tu réagis plutôt comme si {0} venait en premier. Deux scènes de plus pour trancher l’ordre.	لماذا هذا المشهد: تحقق مضاد: تحت الضغط، تتصرف كأن {0} تأتي أولًا. مشهدان إضافيان لحسم الترتيب.
+K:Ton portrait	صورتك
+K:Sommaire	الفهرس
+K:Mon hypothèse de type	فرضية نمطي
+K:Mes fonctions primaire et secondaire	وظيفتاي الأولى والثانية
+K:L’hypothèse alternative	الفرضية البديلة
+K:Mes quatre fonctions de lumière	وظائفي المضيئة الأربع
+K:Mes quatre fonctions d’ombre	وظائف الظل الأربع
+K:Mon fonctionnement sous stress	كيف أتصرف تحت الضغط
+K:Mes réponses en chiffres	إجاباتي بالأرقام
+K:La contre-validation de mon type	التحقق المضاد من نمطي
+K:Poursuivre mon exploration avec une IA	مواصلة الاستكشاف مع ذكاء اصطناعي
+K:{0} en premier, {1} en second.	{0} أولًا، {1} ثانيًا.
+K:‹ Précédent	‹ السابق
+K:Sommaire ↑	الفهرس ↑
+K:Suivant ›	التالي ›
+K:Ce que tu décris ressemble à un {0} inférieur. Deux scènes de plus ont pourtant confirmé {1} en premier : les deux lectures restent plausibles.	ما تصفه يشبه {0} دنيا. ومع ذلك أكّد مشهدان إضافيان أن {1} تأتي أولًا: القراءتان تبقيان محتملتين.
+K:Les axes : tu te reconnais dans {0}-{1}, comme prévu.	المحاور: تجد نفسك في {0}-{1}، كما هو متوقع.
+K:Pourquoi cette scène : Contre-épreuve : ta réponse sur les axes ne colle pas à l’hypothèse. Deux scènes de plus pour vérifier.	لماذا هذا المشهد: تحقق مضاد: إجابتك عن المحاور لا تتوافق مع الفرضية. مشهدان إضافيان للتأكد.
+K:· La visite d’un appartement	· زيارة شقة
+K:· Un projet qui a des failles	· مشروع فيه ثغرات
+K:Les axes : tu te reconnais plutôt dans {0}-{1} que dans {2}-{3}. On a rejoué des scènes pour vérifier ta perception.	المحاور: تجد نفسك في {0}-{1} أكثر من {2}-{3}. أعدنا بعض المشاهد للتحقق من إدراكك.
+K:Les axes : tu te reconnais plutôt dans {0}-{1} que dans {2}-{3}. On a rejoué des scènes pour vérifier ta prise de décision.	المحاور: تجد نفسك في {0}-{1} أكثر من {2}-{3}. أعدنا بعض المشاهد للتحقق من طريقة اتخاذك للقرار.
+K:· Deux offres	· عرضان
+K:Ta façon de craquer ne ressemble pas à celle prévue.	طريقة انهيارك لا تشبه المتوقعة.
+K:L’hypothèse attendait un {0} inférieur. Ce n’est pas forcément un problème : on ne craque pas tous de la même façon, ni au même âge.	كانت الفرضية تتوقع {0} دنيا. ليس هذا بالضرورة مشكلة: لا ننهار جميعًا بالطريقة نفسها ولا في العمر نفسه.
+K:Tes deux fonctions avaient la même attitude ; dans le modèle, elles sont toujours opposées. La lecture la plus cohérente avec l’ensemble de tes réponses : {0} plutôt que {1}. Tu peux revoir tes réponses dans le carnet.	كان لوظيفتيك الاتجاه نفسه؛ وفي النموذج هما دائمًا متعاكستان. القراءة الأكثر اتساقًا مع كل إجاباتك: {0} بدلًا من {1}. يمكنك مراجعة إجاباتك في الدفتر.
+K:· Enfant, déjà…	· منذ الطفولة…
+K:· Ton point fort	· نقطة قوتك
+K:Tes fonctions {0} et {1} se dégagent, mais leur ordre reste indécis.	وظيفتاك {0} و{1} واضحتان، لكن ترتيبهما لم يُحسم بعد.
+K:Les deux lectures sont possibles :	القراءتان ممكنتان:
+K:En supposant que {0} vient en premier.	بافتراض أن {0} تأتي أولًا.
+K:· Fatigué, sans être à bout	· متعب، لكن لست في آخر طاقتك
+K:· Une ville inconnue	· مدينة مجهولة
+K:✉ Envoie une carte postale à l’auteur	✉ أرسل بطاقة بريدية إلى المؤلف
+K:Pas de cookie, pas de traqueur, juste une carte postale de ton voyage : ton type et deux ou trois chiffres, sans tes réponses. Chaque carte aide à redessiner le labyrinthe pour les prochains voyageurs. (Et l’auteur adore recevoir du courrier.)	لا ملفات تعريف ارتباط ولا تتبّع، مجرد بطاقة بريدية من رحلتك: نمطك ورقمان أو ثلاثة، من دون إجاباتك. كل بطاقة تساعد على إعادة رسم المتاهة للمسافرين القادمين. (والمؤلف يحب أن يصله البريد.)
+K:Écrire ma carte postale	اكتب بطاقتي البريدية
+K:Ta carte postale	بطاقتك البريدية
+K:Voici exactement ce qui part : ton type, quelques chiffres et un identifiant de voyageur tiré au hasard. Ni ton nom, ni tes réponses.	هذا بالضبط ما يُرسل: نمطك، وبعض الأرقام، ومعرّف مسافر عشوائي. لا اسمك ولا إجاباتك.
+K:Envoyer par mail	أرسل بالبريد الإلكتروني
+K:Copier le texte	انسخ النص
+K:{0} ton application mail ne s’ouvre pas, copie le texte et envoie-le à	إذا لم يفتح تطبيق البريد، انسخ النص وأرسله إلى
+K:Carte postale	بطاقة بريدية
+K:Rejouer deux scènes pour trancher l’ordre	أعد مشهدين لحسم الترتيب
+K:Je préfère les explications pratiques, avec des exemples concrets.	أفضّل الشروح العملية، مع أمثلة ملموسة.
+K:Les idées et les concepts m’intéressent plus que les détails concrets.	الأفكار والمفاهيم تهمّني أكثر من التفاصيل الملموسة.
+K:Pour décider, je pèse ce que la décision fera vivre aux personnes concernées, moi compris.	لكي أقرر، أوازن ما سيعيشه الأشخاص المعنيون بسبب القرار، وأنا منهم.
+K:Une décision juste doit d’abord être humaine, même si elle est moins logique.	القرار العادل يجب أن يكون إنسانيًا أولًا، حتى لو كان أقل منطقية.
+K:Je préfère une décision logique à une décision qui fait plaisir.	أفضّل قرارًا منطقيًا على قرار يُرضي الناس.
+K:ressent ce qu’il vit et en tient compte dans sa façon de l’écouter	يحسّ بما يعيشه ويأخذ ذلك في الحسبان في طريقة الإصغاء إليه
+K:peser ce que chaque issue fera vivre aux personnes concernées	موازنة ما سيعيشه الأشخاص المعنيون مع كل مخرج
+K:l’humain : ce que vit chacun, et ce que ça change pour l’équipe	الجانب الإنساني: ما يعيشه كل واحد، وما يغيّره ذلك للفريق
+K:Je sentais vite l’humeur des autres, et j’en tenais compte	كنت أشعر بسرعة بمزاج الآخرين، وآخذه في الحسبان
+K:Je pèse ce que chaque option fera vivre au groupe, et je cherche une décision qu’il pourra porter	أوازن ما سيعيشه الفريق مع كل خيار، وأبحث عن قرار يمكنه أن يتبنّاه
+K:Je sens tout de suite l’ambiance d’un groupe, et j’en tiens compte dans ce que je dis ou fais.	أشعر فورًا بجوّ المجموعة، وآخذه في الحسبان في ما أقوله أو أفعله.
+K:Sentir ce que vit un groupe, et en tenir compte pour le faire avancer	الإحساس بما تعيشه المجموعة، وأخذه في الحسبان لدفعها إلى الأمام

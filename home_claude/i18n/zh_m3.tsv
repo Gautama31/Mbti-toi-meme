@@ -1,0 +1,27 @@
+K:L’enquête : comment on décode {0}	推理：如何破解{0}
+K:Ce n’est pas du par cœur : quatre indices et trois règles suffisent pour retrouver les huit fonctions.	不用死记硬背：四条线索加三条规则，就能找出全部八种功能。
+K:Indice {0}	线索{0}
+K:La fonction extravertie du duo de tête est une fonction de décision. Le duo contient donc {0} ou {1}, et ni {2} ni {3}.	核心二人组中外倾的是一个判断功能。所以二人组里有{0}或{1}，没有{2}也没有{3}。
+K:C’est le Feeling. La fonction extravertie est donc	是情感（Feeling）。所以外倾功能是
+K:Les deux fonctions du duo ont toujours des attitudes opposées.	二人组中的两种功能态度总是相反。
+K:L’autre fonction du duo est l’iNtuition, forcément introvertie :	二人组中的另一个功能是直觉，必然是内倾的：
+K:La primaire est l’extravertie :	主导功能是外倾的那个：
+K:en premier,	在前，
+K:en second.	在后。
+K:La tertiaire est l’opposée de la secondaire, avec l’attitude de la primaire :	第三功能是辅助功能的对立面，态度与主导功能相同：
+K:L’inférieure est l’opposée de la primaire, attitude inversée :	劣势功能是主导功能的对立面，态度相反：
+K:Les quatre fonctions d’ombre sont les mêmes, attitudes inversées :	四种阴影功能就是同样的功能，态度反转：
+K:Affaire résolue :	破案：
+K:{0} › {1} › {2} › {3} › {4} › {5} › {6} › {7}	{0} › {1} › {2} › {3} › {4} › {5} › {6} › {7}
+K:La fonction extravertie du duo de tête est une fonction de perception. Le duo contient donc {0} ou {1}, et ni {2} ni {3}.	核心二人组中外倾的是一个感知功能。所以二人组里有{0}或{1}，没有{2}也没有{3}。
+K:C’est l’iNtuition. La fonction extravertie est donc	是直觉。所以外倾功能是
+K:L’autre fonction du duo est le Feeling, forcément introvertie :	二人组中的另一个功能是情感（Feeling），必然是内倾的：
+K:La primaire est l’introvertie :	主导功能是内倾的那个：
+K:Piège classique : chez un I, la lettre P décrit la secondaire. {0} a beau être P, sa primaire est une fonction de décision.	经典陷阱：对I型来说，字母P描述的是辅助功能。{0}虽然是P，主导功能却是判断功能。
+K:C’est le Thinking. La fonction extravertie est donc	是思维（Thinking）。所以外倾功能是
+K:L’autre fonction du duo est le Thinking, forcément introvertie :	二人组中的另一个功能是思维（Thinking），必然是内倾的：
+K:L’autre fonction du duo est la Sensation, forcément introvertie :	二人组中的另一个功能是感觉，必然是内倾的：
+K:C’est la Sensation. La fonction extravertie est donc	是感觉。所以外倾功能是
+K:Piège classique : chez un I, la lettre J décrit la secondaire. {0} a beau être J, sa primaire est une fonction de perception.	经典陷阱：对I型来说，字母J描述的是辅助功能。{0}虽然是J，主导功能却是感知功能。
+K:Touche une ligne pour lire sa description.	点一行即可查看说明。
+K:Quatre modes, chacun orienté vers l’intérieur ({0}) ou l’extérieur ({1}) : ça fait huit fonctions. Touche une ligne pour lire sa description.	四种方式，每种朝向内部（{0}）或外部（{1}）：一共八种功能。点一行即可查看说明。

@@ -1,0 +1,215 @@
+430	Scene {0} · A problem
+431	A broken appliance
+432	An appliance breaks down at home.
+433	I want to understand where the fault comes from, even if it takes longer
+434	I look for the quickest fix: manual, tutorial, repair shop
+435	Why this scene: information gathering (perception): {0} or {1}? So far {2} {3} – {4} {5}. Settled at {6} answers with a lead of {7}, or {8} answers.
+436	A question is settled as soon as one side has {0} answers with a lead of {1}, or {2} answers. If you hesitate, we ask more scenes, up to {4}.
+437	{0} or {1} (perception)
+438	{0} or {1} (judgment)
+439	Where the trail stands
+440	What is still missing
+441	A question is settled at {0} answers with a lead of {1}, or {2} answers ({3} scenes at most): {4} or {5}, then {6} or {7}.
+442	My answers ({0})
+443	Back to the game
+444	Why this scene: decision making (judgment): {0} or {1}? So far {2} {3} – {4} {5}. Settled at {6} answers with a lead of {7}, or {8} answers.
+445	Your latest answers
+446	· The never-ending meeting
+447	· A friend tells you about a hard day
+448	· A new file
+449	· A difficult team decision
+450	{0} found
+451	· looking for the other preference
+452	A question is settled at {0} answers with a lead of {1}, or {2} answers ({3} scenes at most): {4} or {5}.
+453	{0} and {1}
+454	· looking for their attitude: {0} or {1}
+455	Step {0} / {1} · Their attitude: {2} or {3}
+456	Why this scene: {0}: introverted ({1}) or extraverted ({2})? So far {3} {4} – {5} {6}. Settled at {7} answers with a lead of {8}, or {9} answers.
+457	Attitude of {0}
+458	{0} {1} – {2} {3}
+459	Same rule for the attitude: {0} or {1}, then {2} or {3}. In the model, your two functions have opposite attitudes.
+460	{0}?
+461	· An hour of daydreaming
+462	· The disagreement at dinner
+463	· An open question
+464	· A colleague in trouble
+465	· {0} {1} – {2} {3}
+466	Same rule for the attitude: {0} or {1}. In the model, your two functions have opposite attitudes.
+467	Order: {0} or {1} first? {2} {3} – {4} {5}
+468	· which one comes first?
+469	Step {0} / {1} · Which one comes first?
+470	Two possible combinations
+471	Your two most present functions seem to be
+472	(Introverted iNtuition) and
+473	(Extraverted Feeling). The model allows two orders:
+474	{0} {1} comes first
+475	Primary
+476	Secondary
+477	The four light functions:
+478	{0} · {1} · {2} · {3}
+479	In MBTI, this stack is written {0}.
+480	Your primary function is the one that comes back even when nothing is asked of you, the one that costs you nothing, often already there when you were a child. A few scenes to decide.
+481	Play to decide
+482	Which one first
+483	Which of {0} or {1} comes first: that will be your primary function. First to {2}.
+484	Nobody is waiting for you
+485	A whole day with no obligations, nothing to achieve or explain. What comes back first, on its own…
+486	Letting an intuition ripen until a clear image forms
+487	Thinking of others, checking in on them, organizing time together
+488	Why this scene: between {0} and {1}, which comes first? So far {2} {3} – {4} {5}. Settled at {6} answers with a lead of {7}, or {8} answers: that will be your primary function.
+489	At the start
+490	When you start something new, your very first reflex…
+491	I first sense where all this is going
+492	I look at who is involved and how to bring everyone along
+493	· Nobody is waiting for you
+494	What costs you nothing
+495	What you do effortlessly, to the point of not even noticing…
+496	Sensing how a situation will turn out
+497	Feeling the mood of a group and what each person needs
+498	· At the start
+499	Your hypothesis, today
+500	Your primary function and your secondary function
+501	{0} · Primary function (dominant)
+502	Social harmony · decision making (judgment)
+503	{0} · Secondary function (auxiliary)
+504	What is and will be · information gathering (perception)
+505	The other combination, if {0} came first
+506	What comes up most
+507	What could change the reading
+508	Nothing clearly contrary so far.
+509	Your four light functions
+510	Once the primary and secondary are found, the next two follow from them. What matters is each function's position: it does not express itself the same way in first or in fourth place.
+511	{0} · Primary (dominant)
+512	Your natural ground, your “hero”. “Social harmony”: this is how you spontaneously approach the world, even when nothing is asked of you. It is often what others notice first.
+513	{0} · Secondary (auxiliary)
+514	Your “parent”, which completes the primary. Your primary decides ({0}), your secondary feeds your choices by gathering ({1}). It takes the opposite attitude: introverted, turned inward.
+515	{0} · Tertiary
+516	Your “child”. “Unfolding of the senses, observation”, but in a more playful and less sure way: you go there to relax or create, without always mastering it; it often matures over the years.
+517	{0} · Inferior
+518	Your challenge. It is the function that costs you most (“Understanding the world”). It surfaces mostly under stress or fatigue, sometimes clumsily or excessively. Taming it is long-term work.
+519	I keep {0} then {1}
+520	Rather {0} then {1}
+521	I keep both
+522	Review an answer
+523	Understanding the {0} functions
+524	and how a type is built
+525	You keep {0} then {1}.
+526	You have the last word: change your mind whenever you like.
+527	You keep both combinations: {0} then {1}, or {2} then {3}.
+528	{0} then {1}
+529	· primary and secondary found
+530	Your notebook
+531	Change an answer whenever you like: it replaces the old one and everything is recalculated.
+532	Warm-up
+533	{0} “that’s me” out of {1}
+534	Me
+535	Clue: {0}
+536	Edit
+537	Clue: {0} first
+538	Start over
+539	Start from scratch?
+540	All your maze answers will be erased: the warm-up, the scenes and your notebook. The tale is not affected.
+541	Cancel
+542	Yes, start from scratch
+543	Are you sure?
+544	Last confirmation. The {0} answers in your notebook will be permanently erased.
+545	No, I keep everything
+546	Erase everything
+547	← Back to my conclusion
+548	Four modes, each oriented inward ({0}) or outward ({1}): that makes eight functions. Tap one for its description.
+549	Information gathering (perception)
+550	your auxiliary
+551	Decision making (judgment)
+552	your dominant
+553	Your stack: {0}
+554	Each type arranges the eight functions in an order. The first four are the “light”, the next four the “shadow”. Tap a position for its role.
+555	Light functions
+556	· Dominant
+557	· Auxiliary
+558	· Tertiary
+559	· Inferior
+560	Shadow functions
+561	· Anti-hero
+562	· Critical parent
+563	· Rebel child
+564	· Demon
+565	How a stack is built
+566	A stack is not a random list: each function answers another. Here is the general rule, illustrated with yours.
+567	Tertiary
+568	Inferior
+569	{0} → {1} · counterweight
+570	: we change column
+571	and
+572	row. If the primary is information gathering, the secondary is decision making, and vice versa; if the primary is introverted, the secondary is extraverted, and vice versa.
+573	{0} → {1} · answer
+574	: we stay in the secondary's column and change row: same family, the other function, the other attitude.
+575	{0} ↔ {1} · mirror
+576	: we stay in the primary's column and change row: the opposite function, with the opposite attitude.
+577	Result: the four light functions always fill the four boxes. The {0} and the {1} share the same attitude, the {2} and the {3} the other.
+578	Try with another primary
+579	and its secondary
+580	{0} · Primary · the hero
+581	This is where you draw your energy: the first reflex, what you do effortlessly. For you,
+582	: decision making (judgment), extraverted.
+583	{0} · Secondary · the parent
+584	It counterbalances the primary. If the first is information gathering, the second is decision making, and vice versa; its attitude is also reversed. For you,
+585	balances
+586	: information gathering (perception), introverted.
+587	{0} · Tertiary · the child
+588	It answers the second: same family as it, but the other function and the other attitude. For you,
+589	answers
+590	. More playful, less mastered.
+591	{0} · Inferior · the mirror
+592	It is the mirror of the primary: same family, opposite function, opposite attitude. For you,
+593	faces
+594	. It is the saying about the flaws of our qualities: the stronger the primary, the more this one costs, especially under stress.
+595	In summary
+596	: the counterweight (opposite family and attitude).
+597	: the answer (same family, opposite function and attitude).
+598	: the mirror (same family, opposite function and attitude).
+599	The shadow functions, from {0} to {1}, repeat the first four with the reversed attitude: {2} · {3} · {4} · {5}.
+600	Why two types share the same dominant
+601	{0} and {1} both start with {2}. What changes is the function that goes with it: {3} for {4}, {5} for {6}. The whole rest of the stack follows from that.
+602	Position
+603	Dominant
+604	Auxiliary
+605	Anti-hero
+606	Critical parent
+607	Rebel child
+608	Demon
+609	The four letters do not list the functions
+610	: the way of deciding ({0}) is turned outward: {1}. So the way of perceiving is inner: {2}.
+611	: the dominant is the outer function: {0}. The other becomes the auxiliary.
+612	That is why {0} gives {1} then {2}.
+613	{0} little everyday scenes, in random order. For each one, find the function at work.
+614	Practice recognizing the functions
+615	To go further:
+616	the Sakinorva cognitive functions test
+617	, which measures the level of each of your {0} functions ({1} questions, available in several languages).
+618	This result describes a hypothesis within the MBTI framework, and how you recognize yourself in it today. It is not a diagnosis.
+619	Hero function: it corresponds to how a person processes information and makes decisions. It is often the most visible to others and represents the most used strength.
+620	Parent function: it complements the Hero function and helps reach goals. It is often well developed and can seem almost as strong as the Hero function.
+621	Child function: it is linked to creativity and self-expression. It can often seem immature and is less developed than the first two functions.
+622	Inferior or Nurse function, sometimes called anima/animus: it is often less visible and less developed than the other functions. It can emerge in situations of stress or crisis.
+623	Critic function: it opposes the Hero function and can be used to provide a different perspective. It is often more developed in introverted individuals than in extraverts.
+624	Critical parent function: it supports the Parent function and can help solve problems or reach goals. It is often less developed than the previous one. It can show up inwardly, within the ego, or be projected onto others.
+625	Rebel child function, opposing the eternal child: it is often underdeveloped and not very visible. It can be useful for solving problems. Its purpose is to protect the eternal child against attacks from others.
+626	Demon function, opposite the inferior: it is the least developed of all the functions and is rarely used consciously. It can be explored and developed through practice and self-knowledge, but it often remains the one that feels most foreign to us.
+627	· An unknown field
+628	· Telling about your holidays
+629	· Meeting someone
+630	· At the museum
+631	· A free Sunday
+632	· The thrift shop
+633	Your two functions had the same attitude, which happens when a tertiary function stands out strongly. The reading most consistent with all your answers: {0} rather than {1}. You can review your answers in the notebook.
+634	What your loved ones would say
+635	Those who know you well would say of you, first of all…
+636	They see far ahead, they sense things before others
+637	Attentive to everyone, they create connection
+638	· What costs you nothing
+639	As a child, already…
+640	What your loved ones noticed in you when you were little…
+641	I was in my own world, lost in my inner stories
+642	· What your loved ones would say
+643	(Extraverted iNtuition) and
+644	(Introverted Feeling). The model allows two orders:

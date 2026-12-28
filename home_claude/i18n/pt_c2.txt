@@ -1,0 +1,200 @@
+360	({0})hinking Introvertido
+361	Não me lembro
+362	Uma decisão coletiva
+363	Explicar alguma coisa
+364	Cena {0} · Um problema
+365	{0} ou {1} (percepção)
+366	· O desacordo no jantar
+367	O que não te custa nada
+368	Fico com {0} depois {1}
+369	Pista: {0} em primeiro
+370	{0} → {1} · contrapeso
+371	· Contar as férias
+372	A hipótese alternativa
+373	Escrever meu cartão-postal
+374	{0} ↔ {1} · contrapeso
+375	Contravalidação · {0}
+376	Contravalidar meu tipo
+377	o veredito e o detalhe
+378	O problema que resiste
+379	Página {0}: {1} funções
+380	({0})ensação Extrovertida
+381	({0})ensação Introvertida
+382	Informação (percepção)
+383	Começar o aquecimento
+384	· Aquecimento {0} / {1}
+385	Cena {0} · O dia a dia
+386	Uma afirmação duvidosa
+387	Quando criança, brincando…
+388	Quando criança, com os outros…
+389	{0} {1} vem primeiro
+390	Você fica com {0} depois {1}.
+391	← Voltar à minha conclusão
+392	· O dossiê bagunçado
+393	· Um projeto de longo prazo
+394	· Um livro que te marca
+395	Ainda sem conclusão
+396	{0} · Feeling extrovertido
+397	{0} · Feeling introvertido
+398	Uma viagem em preparação
+399	Minhas respostas em números
+400	A ordem foi verificada de novo.
+401	É o lugar dela em você.
+402	Também pode, às vezes…
+403	Luz ↕ sombra · reflexo
+404	Suas respostas em números
+405	{0} em {1} (vigilância):
+406	A lanterna dos possíveis
+407	Qual vem primeiro
+408	Entrar no labirinto
+409	Uma conversa estimulante
+410	A reunião que não acaba
+411	Um colega com dificuldades
+412	{0} « sou eu » em {1}
+413	{0} · Primária · o herói
+414	· O que não te custa nada
+415	{0} · Thinking extrovertido
+416	{0} · Thinking introvertido
+417	{0} / {1} de primeira
+418	Voltar às {0} funções
+419	Cansado, sem estar no limite
+420	O que você deixa de lado
+421	Ver minha contravalidação
+422	A trajetória com a idade
+423	{0}({1})tuição Extrovertida
+424	{0}({1})tuição Introvertida
+425	Parte {0} · O labirinto
+426	Cena {0} · O tempo livre
+427	A visita a um apartamento
+428	Sua hipótese, hoje
+429	{0} · Primária (dominante)
+430	{0} · Terciária · a criança
+431	· Uma afirmação duvidosa
+432	← Voltar às {0} funções
+433	Redefinir as respostas
+434	O que vêm te pedir
+435	O viajante dos oito instrumentos
+436	Um projeto com falhas
+437	As conversas se dispersam.
+438	· A reunião que não acaba
+439	· Um colega com dificuldades
+440	Duas combinações possíveis
+441	O que seus próximos diriam
+442	· Uma conversa estimulante
+443	{0} · Sensação extrovertida
+444	{0} · Sensação introvertida
+445	{0} · iNtuição extrovertida
+446	{0} · iNtuição introvertida
+447	Um desacordo no grupo
+448	· Cansado, sem estar no limite
+449	É o lugar dela em um {0}.
+450	Hipótese que você escolheu
+451	MBTI Toi-même · versão {0}
+452	Quando te pedem conselho
+453	Sua hipótese se confirma
+454	a primária, a ferramenta do coração
+455	O que você mais aprecia…
+456	Entender as {0} funções
+457	Tomada de decisão (julgamento)
+458	{0} · Secundária · o pai
+459	{0} · Inferior · o espelho
+460	· A atitude delas: {0} ou {1}
+461	Validar meu tipo com uma IA
+462	Minhas quatro funções de sombra
+463	· A visita a um apartamento
+464	Ainda sem pista sobre a ordem.
+465	As quatro funções de base
+466	Suas quatro funções de sombra
+467	Refazer a contravalidação
+468	Duas lanternas, duas balanças
+469	Parte {0} · Descobrir meu tipo
+470	Voltar ao cartão anterior
+471	O que pensamos por enquanto
+472	Você pode escolher várias.
+473	· qual vem primeiro?
+474	{0} · Secundária (auxiliar)
+475	Como se constrói uma pilha
+476	· O que seus próximos diriam
+477	(({0})ensação Introvertida) e
+478	(({0})ensação Extrovertida) e
+479	As oito posições de uma pilha
+480	· Qual vem primeiro?
+481	· Um projeto com falhas
+482	, para quem ela é a primária.
+483	Seu funcionamento geral
+484	, a secundária é necessariamente
+485	As oito funções cognitivas
+486	Função da descrição {0}
+487	Diante de uma obra de que você gosta…
+488	O que ela faz as pessoas passarem
+489	Quando algo te toca…
+490	Uma reunião que sai do controle
+491	Tente com outra primária
+492	Descobrir meu tipo agora
+493	Descobrir meu retrato completo
+494	Sem sinal claro sob estresse.
+495	Meu funcionamento sob estresse
+496	{0} em primeiro, {1} em segundo.
+497	Na maioria das vezes nesta posição…
+498	O detalhe, faceta por faceta
+499	Retomar a contravalidação
+500	Um domingo sem nada planejado
+501	Produtividade/eficácia/lógica
+502	a secundária, que a acompanha
+503	Buscamos suas duas preferências
+504	Lembrança de infância · opcional
+505	Uma decisão de equipe difícil
+506	· buscamos a outra preferência
+507	({0}({1})tuição Introvertida) e
+508	Suas quatro funções de luz
+509	e como um tipo se constrói
+510	({0}({1})tuição Extrovertida) e
+511	Que função está em ação?
+512	um dossiê completo para entregar a ela
+513	ou {0}, se {1} vier primeiro
+514	A primária é a extrovertida:
+515	A primária é a introvertida:
+516	Minhas quatro funções de luz
+517	Neste exemplo ({0} depois {1})
+518	{0} cenas, cerca de {1} minutos
+519	Quatro funções, duas atitudes
+520	O que era, memória histórica
+521	Enquanto ele fala, sua mente…
+522	Um imprevisto acontece, é preciso agir.
+523	Coleta de informação (percepção)
+524	. Mais lúdica, menos dominada.
+525	Uma mudança de cargo para decidir
+526	A contravalidação do meu tipo
+527	a dominante é a extrovertida:
+528	a dominante é a introvertida:
+529	Hipótese calculada pelo motor
+530	(tomada de decisão, extrovertida)
+531	(tomada de decisão, introvertida)
+532	O que minha vida poderia se tornar ali
+533	De volta de viagem, você conta…
+534	Ela não é nem lógica nem eficiente
+535	Em grupo, na hora de decidir…
+536	· Uma decisão de equipe difícil
+537	As quatro funções de luz:
+538	· primária e secundária encontradas
+539	Era {0} · Feeling introvertido.
+540	Era {0} · Feeling extrovertido.
+541	A investigação: como se decodifica {0}
+542	As duas famílias da dupla principal.
+543	uma tomada de decisão introvertida
+544	uma tomada de decisão extrovertida
+545	Uma mesma função, quatro rostos
+546	Esquema da pilha {0} {1} {2} {3}
+547	Organizar, decidir, fazer avançar
+548	Epílogo · Dominante e auxiliar
+549	Você precisa aprender uma ferramenta nova.
+550	Guardo para mim, é íntimo
+551	O que poderia mudar a leitura
+552	Era {0} · Thinking introvertido.
+553	Era {0} · Thinking extrovertido.
+554	dormir muito, me isolar de tudo
+555	Aprender algo novo
+556	As duas leituras são possíveis:
+557	(coleta de informação, extrovertida)
+558	(coleta de informação, introvertida)
+559	Seu tipo, sua sombra e seu inverso

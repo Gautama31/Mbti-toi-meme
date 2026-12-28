@@ -1,0 +1,24 @@
+1480	Sua « criança ». « Harmonia social », mas de um jeito mais lúdico e menos seguro: você vai até ela para relaxar ou criar, sem sempre dominá-la; ela muitas vezes amadurece com os anos.
+1481	Sua « criança ». « O que pode ser », mas de um jeito mais lúdico e menos seguro: você vai até ela para relaxar ou criar, sem sempre dominá-la; ela muitas vezes amadurece com os anos.
+1482	Sua « criança ». « Harmonia interna », mas de um jeito mais lúdico e menos seguro: você vai até ela para relaxar ou criar, sem sempre dominá-la; ela muitas vezes amadurece com os anos.
+1485	Sua « criança ». « O que é e será », mas de um jeito mais lúdico e menos seguro: você vai até ela para relaxar ou criar, sem sempre dominá-la; ela muitas vezes amadurece com os anos.
+1491	Sua « criança ». « Compreensão do mundo », mas de um jeito mais lúdico e menos seguro: você vai até ela para relaxar ou criar, sem sempre dominá-la; ela muitas vezes amadurece com os anos.
+1504	Sua « criança ». « Produtividade/eficácia/lógica », mas de um jeito mais lúdico e menos seguro: você vai até ela para relaxar ou criar, sem sempre dominá-la; ela muitas vezes amadurece com os anos.
+1508	Sua « criança ». « O que era, memória histórica », mas de um jeito mais lúdico e menos seguro: você vai até ela para relaxar ou criar, sem sempre dominá-la; ela muitas vezes amadurece com os anos.
+1517	Sua « criança ». « Desdobramento dos sentidos, sentido de observação », mas de um jeito mais lúdico e menos seguro: você vai até ela para relaxar ou criar, sem sempre dominá-la; ela muitas vezes amadurece com os anos.
+1505	Seu terreno natural, seu « herói ». « Harmonia social »: é assim que você aborda o mundo espontaneamente, mesmo quando nada lhe é pedido. Muitas vezes é o que os outros notam primeiro.
+1506	Seu terreno natural, seu « herói ». « O que pode ser »: é assim que você aborda o mundo espontaneamente, mesmo quando nada lhe é pedido. Muitas vezes é o que os outros notam primeiro.
+1507	Seu terreno natural, seu « herói ». « Harmonia interna »: é assim que você aborda o mundo espontaneamente, mesmo quando nada lhe é pedido. Muitas vezes é o que os outros notam primeiro.
+1512	Seu terreno natural, seu « herói ». « O que é e será »: é assim que você aborda o mundo espontaneamente, mesmo quando nada lhe é pedido. Muitas vezes é o que os outros notam primeiro.
+1518	Seu terreno natural, seu « herói ». « Compreensão do mundo »: é assim que você aborda o mundo espontaneamente, mesmo quando nada lhe é pedido. Muitas vezes é o que os outros notam primeiro.
+1527	Seu terreno natural, seu « herói ». « Produtividade/eficácia/lógica »: é assim que você aborda o mundo espontaneamente, mesmo quando nada lhe é pedido. Muitas vezes é o que os outros notam primeiro.
+1529	Seu terreno natural, seu « herói ». « O que era, memória histórica »: é assim que você aborda o mundo espontaneamente, mesmo quando nada lhe é pedido. Muitas vezes é o que os outros notam primeiro.
+1540	Seu terreno natural, seu « herói ». « Desdobramento dos sentidos, sentido de observação »: é assim que você aborda o mundo espontaneamente, mesmo quando nada lhe é pedido. Muitas vezes é o que os outros notam primeiro.
+1514	Seu desafio. É a função que mais te custa (« Harmonia interna »). Ela surge sobretudo sob estresse ou cansaço, às vezes de forma desajeitada ou excessiva. Domá-la é um trabalho de longo prazo.
+1515	Seu desafio. É a função que mais te custa (« Harmonia social »). Ela surge sobretudo sob estresse ou cansaço, às vezes de forma desajeitada ou excessiva. Domá-la é um trabalho de longo prazo.
+1516	Seu desafio. É a função que mais te custa (« O que pode ser »). Ela surge sobretudo sob estresse ou cansaço, às vezes de forma desajeitada ou excessiva. Domá-la é um trabalho de longo prazo.
+1521	Seu desafio. É a função que mais te custa (« O que é e será »). Ela surge sobretudo sob estresse ou cansaço, às vezes de forma desajeitada ou excessiva. Domá-la é um trabalho de longo prazo.
+1525	Seu desafio. É a função que mais te custa (« Compreensão do mundo »). Ela surge sobretudo sob estresse ou cansaço, às vezes de forma desajeitada ou excessiva. Domá-la é um trabalho de longo prazo.
+1534	Seu desafio. É a função que mais te custa (« Produtividade/eficácia/lógica »). Ela surge sobretudo sob estresse ou cansaço, às vezes de forma desajeitada ou excessiva. Domá-la é um trabalho de longo prazo.
+1536	Seu desafio. É a função que mais te custa (« O que era, memória histórica »). Ela surge sobretudo sob estresse ou cansaço, às vezes de forma desajeitada ou excessiva. Domá-la é um trabalho de longo prazo.
+1547	Seu desafio. É a função que mais te custa (« Desdobramento dos sentidos, sentido de observação »). Ela surge sobretudo sob estresse ou cansaço, às vezes de forma desajeitada ou excessiva. Domá-la é um trabalho de longo prazo.

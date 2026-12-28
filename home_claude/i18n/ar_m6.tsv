@@ -1,0 +1,16 @@
+K:As-tu déjà un type en tête ?	هل لديك نمط في ذهنك مسبقًا؟
+K:Facultatif. {0} un test ou une lecture t’a déjà donné un type, indique-le : le labyrinthe s’assurera de te proposer aussi ses fonctions de cœur. Il ne décide pas à ta place.	اختياري. إذا أعطاك اختبار أو قراءة نمطًا من قبل، فاختره: ستحرص المتاهة على أن تعرض عليك وظائفه الأساسية أيضًا. ولن تقرّر عنك.
+K:Aucun type en tête	لا نمط في ذهني
+K:Le type que tu avais en tête	النمط الذي كان في ذهنك
+K:Tu pensais être {0} : ce sont les mêmes fonctions de cœur, dans l’ordre inverse. Compare les deux piles plus bas : c’est toi qui tranches.	كنت تظن أنك {0}: إنها الوظائف الأساسية نفسها، بترتيب معكوس. قارن بين الترتيبين أدناه: القرار لك.
+K:{0} a-t-elle toujours été là ?	هل كانت {0} موجودة دائمًا؟
+K:Dans la théorie, le type ne change pas au cours de la vie : la fonction primaire est déjà là chez l’enfant. Repense à celui ou celle que tu étais avant l’adolescence : {0} te ressemblait-elle déjà ?	في النظرية، لا يتغيّر النمط طوال الحياة: الوظيفة الأولى موجودة منذ الطفولة. تذكّر من كنت قبل المراهقة: هل كانت {0} تشبهك آنذاك؟
+K:{0} ce n’est pas le cas, deux questions méritent d’être posées. Pourquoi as-tu dû la développer : un rôle à tenir, un milieu qui l’exigeait, un besoin de te protéger ou de te retrouver ? Et qu’est-ce qui venait en premier, avant ? La réponse peut désigner ton type d’origine : tu peux rejouer le labyrinthe en pensant à l’enfant que tu étais.	إن لم يكن الأمر كذلك، فسؤالان يستحقان الطرح. لماذا اضطررت إلى تطويرها: دور كان عليك أداؤه، أو بيئة تفرضها، أو حاجة إلى حماية نفسك أو إلى العثور عليها؟ وما الذي كان يأتي أولًا من قبل؟ قد يدلّ الجواب على نمطك الأصلي: يمكنك إعادة اللعب في المتاهة وأنت تفكّر في الطفل الذي كنته.
+K:Pourquoi cette scène : Tu pensais être {0} : une scène pour mettre face à face {1} et {2}.	لماذا هذا المشهد: كنت تظن أنك {0}: مشهد يضع {1} و{2} وجهًا لوجه.
+K:Tu pensais être {0} : une scène pour mettre face à face {1} et {2}.	كنت تظن أنك {0}: مشهد يضع {1} و{2} وجهًا لوجه.
+K:Tu pensais être {0} ({1} puis {2}). Tes réponses penchent vers {3} ({4} puis {5}).	كنت تظن أنك {0} ({1} ثم {2}). إجاباتك تميل نحو {3} ({4} ثم {5}).
+K:{0} face à {1} : tu as choisi {2}.	{0} مقابل {1}: اخترت {2}.
+K:{0} face à {1} : tu as choisi les deux.	{0} مقابل {1}: اخترت الاثنتين.
+K:{0} face à {1} : tu n’as choisi ni l’une ni l’autre.	{0} مقابل {1}: لم تختر أيًّا منهما.
+K:Les deux lectures peuvent se rejoindre : un test mesure souvent ce que tu es devenu, et une fonction peut s’être développée sur le tard. La question plus bas, sur ta fonction primaire, t’aide à faire le tri.	قد تلتقي القراءتان: كثيرًا ما يقيس الاختبار ما صرت عليه، وقد تكون وظيفة ما تطوّرت في وقت لاحق. السؤال أدناه عن وظيفتك الأولى يساعدك على الفرز.
+K:Tu pensais être {0} : le labyrinthe arrive au même type.	كنت تظن أنك {0}: تصل المتاهة إلى النمط نفسه.

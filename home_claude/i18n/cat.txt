@@ -1,0 +1,860 @@
+0	Le conte
+1	Trouver mon type
+2	Les {0} fonctions
+3	Partie {0} · Le conte
+4	Prologue
+5	Familles
+6	{0} fonctions
+7	Attitudes
+8	Épilogue
+9	Le voyageur aux huit outils
+10	Il était une fois un voyageur. Chaque jour, sur la route, il faisait deux gestes, si naturels qu’il n’y pensait jamais.
+11	D’abord, il
+12	recueillait
+13	: ce qu’il voyait, sentait, devinait. Puis il
+14	choisissait
+15	: par où passer, à qui se fier, quoi faire.
+16	Prise d’information
+17	(perception)
+18	Recueillir. Jung parle de fonctions de perception.
+19	Prise de décision
+20	(jugement)
+21	Choisir. Jung parle de fonctions de jugement.
+22	Ce sont les deux grandes familles du MBTI. Le conte les suit tout du long.
+23	Tourner la page
+24	Parties
+25	Chapitres du conte
+26	Page {0} : Prologue
+27	Page {0} : Familles
+28	Page {0} : {1} fonctions
+29	Page {0} : Attitudes
+30	Page {0} : Épilogue
+31	Chapitre {0} · Les deux familles : perception et jugement
+32	Un soir, une auberge
+33	Ce soir-là, il pousse la porte d’une auberge inconnue. Dans sa tête passent quatre pensées.
+34	À toi de jouer
+35	Devine, pour chaque pensée, s’il s’agit d’une
+36	prise d’information
+37	(perception) ou d’une
+38	prise de décision
+39	(jugement).
+40	« La lumière est douce près de la fenêtre. »
+41	« Je prends cette table : on y sera tranquilles. »
+42	« Je commande la soupe, c’est plus raisonnable ce soir. »
+43	« Cette salle me rappelle l’auberge de mon village. »
+44	Page précédente
+45	Oui : une information arrive, rien n’est encore décidé. C’est de la perception.
+46	Pas tout à fait : ici, il tranche (jugement). Touche l’autre réponse pour corriger.
+47	Perception et jugement : deux gestes, souvent dans la même minute.
+48	Pas tout à fait : ici, il recueille seulement (perception). Touche l’autre réponse pour corriger.
+49	Oui : il s’appuie sur quelque chose pour trancher. C’est du jugement.
+50	Chapitre {0} · Les quatre fonctions de base : {1}, {2}, {3}, {4}
+51	Deux lanternes, deux balances
+52	Pour recueillir, le voyageur avait deux lanternes. Pour choisir, deux balances. Touche chaque outil pour ouvrir sa description et voir comment il s’en sert dans l’auberge.
+53	Deux lanternes
+54	Sensation
+55	La lanterne des sens
+56	Ouvrir
+57	iNtuition
+58	La lanterne des possibles
+59	Deux balances
+60	Feeling
+61	La balance du cœur
+62	Thinking
+63	La balance de la raison
+64	À toi
+65	Quelle fonction le voyageur utilise-t-il pour chacune de ces pensées ?
+66	« Le plancher grince près du comptoir, et la nappe a une tache de vin. »
+67	{0} · iNtuition
+68	{0} · Sensation
+69	« Cette auberge a dû être un relais de poste, autrefois. »
+70	« Je laisse la place près du feu à l’aubergiste épuisé : c’est juste. »
+71	{0} · Feeling
+72	{0} · Thinking
+73	« Je prends la chambre à la semaine : c’est moins cher au total. »
+74	Tout le monde se sert des quatre. Le MBTI décrit des préférences, pas des capacités. Le Feeling ({0}) n’est pas « avoir des émotions », le Thinking ({1}) n’est pas « ne pas en avoir ».
+75	Fermer
+76	Elle éclaire ce qui est là : les faits, les détails, ce qu’on touche.
+77	Il remarque le bois ciré des tables, l’odeur du pain, la marche usée près de la porte.
+78	Elle éclaire ce qu’on ne voit pas encore : les liens, le sens, ce qui pourrait être.
+79	Il devine que cette auberge a connu des jours meilleurs, et imagine ce qu’elle pourrait redevenir.
+80	Elle pèse ce qui compte : les valeurs, ce que ça fait aux gens.
+81	Il s’assoit près de la vieille femme seule, parce que c’est là qu’il se sent juste.
+82	Elle pèse avec des critères : la cohérence, les causes et les effets.
+83	Il choisit la table près du feu : la plus chaude, la plus proche du comptoir. C’est logique.
+84	Plutôt {0} · Sensation : un fait concret, perçu par les sens : Sensation. Touche la bonne réponse pour corriger.
+85	Plutôt {0} · iNtuition : un lien, une hypothèse sur ce qu’on ne voit pas : iNtuition. Touche la bonne réponse pour corriger.
+86	Oui : il pèse ce qui compte pour les gens : Feeling.
+87	Oui : il applique un critère logique : Thinking.
+88	Bien vu. Garde ces images en tête, elles reviendront dans le labyrinthe.
+89	Oui : un fait concret, perçu par les sens : Sensation.
+90	Oui : un lien, une hypothèse sur ce qu’on ne voit pas : iNtuition.
+91	Plutôt {0} · Feeling : il pèse ce qui compte pour les gens : Feeling. Touche la bonne réponse pour corriger.
+92	Plutôt {0} · Thinking : il applique un critère logique : Thinking. Touche la bonne réponse pour corriger.
+93	Chapitre {0} · Les deux attitudes : extraversion et introversion
+94	La route et la maison
+95	Chacune des quatre fonctions pouvait se tourner de deux façons. Vers
+96	la route
+97	: ce qui se présente, ce qui se vérifie dehors. Ou vers
+98	la maison intérieure
+99	: ses repères, ses impressions, ses critères.
+100	Extravertie
+101	tournée vers la route
+102	Introvertie
+103	tournée vers la maison
+104	Jung parle de l’attitude d’une fonction. Dans le MBTI, la petite lettre {0} ou {1} s’ajoute à la fonction : {2}, {3}, {4}, {5}…
+105	Extravertie ({0})
+106	Introvertie ({0})
+107	la maison
+108	{0}
+109	Il goûte le vin de l’auberge tel qu’il est, ici, ce soir.
+110	· Sensation extravertie
+111	Il voit dix projets possibles pour cette vieille auberge.
+112	· iNtuition extravertie
+113	Il sent l’ambiance de la salle et met chacun à l’aise.
+114	· Feeling extraverti
+115	Il organise le service pour que toute la tablée mange à l’heure.
+116	· Thinking extraverti
+117	Pour chacune : la fonction est-elle extravertie (la route) ou introvertie (la maison) ?
+118	« Ce feu lui rappelle les veillées chez sa grand-mère. »
+119	{0} · extravertie
+120	{0} · introvertie
+121	« Il savoure la chaleur du feu qui crépite, là, maintenant. »
+122	« Il propose un jeu à la tablée pour détendre l’atmosphère. »
+123	« Il sait ce qui est juste pour lui, sans avoir besoin de le dire. »
+124	Ce sont des images, pas des règles. L’introversion et l’extraversion au sens de Jung n’ont rien à voir avec être timide ou sociable.
+125	Il le compare au vin de son village, dont il se souvient parfaitement.
+126	· Sensation introvertie
+127	Une seule image s’impose : il sait ce que deviendra cette auberge.
+128	· iNtuition introvertie
+129	Il reste fidèle à ce qu’il ressent comme juste, même en silence.
+130	· Feeling introverti
+131	Il cherche à comprendre pourquoi la cheminée tire si mal.
+132	· Thinking introverti
+133	Plutôt {0} · introvertie : la Sensation qui puise dans ses repères intérieurs : {1}. Touche la bonne réponse pour corriger.
+134	Oui : la Sensation tournée vers ce qui se présente : {0}.
+135	Oui : le Feeling tourné vers le groupe : {0}.
+136	Plutôt {0} · introvertie : le Feeling réglé sur ses valeurs intérieures : {1}. Touche la bonne réponse pour corriger.
+137	Oui : la Sensation qui puise dans ses repères intérieurs : {0}.
+138	Plutôt {0} · extravertie : la Sensation tournée vers ce qui se présente : {1}. Touche la bonne réponse pour corriger.
+139	Plutôt {0} · extravertie : le Feeling tourné vers le groupe : {1}. Touche la bonne réponse pour corriger.
+140	Oui : le Feeling réglé sur ses valeurs intérieures : {0}.
+141	Chapitre {0} · Les huit fonctions cognitives
+142	Quatre fonctions, deux attitudes
+143	Quatre fonctions, chacune extravertie ou introvertie : cela fait huit outils. Le MBTI les appelle les
+144	fonctions cognitives
+145	On quitte maintenant l’auberge pour la vraie description des fonctions. Les voici deux par deux, sans leur nom. Pour chaque description, choisis sa fonction : on te dit si c’est juste une fois les deux réponses données.
+146	Sensation ({0})
+147	{0} ou {1} ?
+148	Description {0}
+149	Comparer le présent à des impressions vécues et gardées en soi. S’appuyer sur ses repères, ce qui a fait ses preuves, la mémoire précise des expériences ; aimer ancrer des habitudes. Être attentif à ses sensations intérieures, au corps, et trouver du sens dans le vécu.
+150	· introvertie
+151	· extravertie
+152	Être pleinement dans le présent et dans ses sens. S’imprégner des sensations de l’environnement, remarquer tout de suite ce qui se passe, réagir vite et agir concrètement sur la situation. Aimer l’intensité, les nouvelles expériences et le contact direct avec le monde physique.
+153	Réponds pour les deux descriptions.
+154	iNtuition ({0})
+155	Voir ce qui pourrait être à partir de ce qui est. Rebondir sur ce qui se présente pour ouvrir des pistes, relier des idées éloignées, explorer le nouveau. Les possibles se multiplient au contact du monde. Être imaginatif, curieux, et souvent doué pour trouver des solutions créatives.
+156	Être à l’aise avec la nature des choses sans toujours pouvoir les nommer, comprendre facilement ce qui est et ce qui sera, les tenants et les aboutissants. Les indices s’assemblent en une seule lecture, parfois d’un coup. Aller à l’essence des choses, distinguer l’important du superflu et pressentir où elles mènent.
+157	Feeling ({0})
+158	Décider en tenant compte de l’harmonie du groupe, des valeurs partagées et de l’effet sur les autres. Sentir les dynamiques de groupe, les nuances émotionnelles et les besoins de chacun, et ajuster sa façon d’être pour que le lien tienne. Exprimer ses émotions vers l’extérieur.
+159	Juger selon une échelle de valeurs personnelle et intime. Chercher l’accord entre ce qu’on ressent, pense et fait : l’authenticité avant tout, en quête d’harmonie intérieure et d’évolution. Savoir très vite si quelque chose est juste pour soi, même sans pouvoir l’expliquer, et considérer ses valeurs avant de décider.
+160	Thinking ({0})
+161	Chercher un sens logique aux choses. Créer un cadre intérieur pour comprendre la manière dont le monde fonctionne, par l’expérience et l’intériorisation. Tenir à la précision des définitions et à la cohérence d’un cadre logique personnel, qui n’a pas besoin de validation extérieure. Repérer les erreurs et les incohérences de raisonnement.
+162	Rationaliser les données du monde extérieur en un modèle logique étayé de faits, avec une efficacité démontrée par des actions. Organiser le monde extérieur selon des critères objectifs et mesurables. Avoir besoin de preuves tangibles, être pragmatique dans la mise en œuvre et chercher des solutions concrètes.
+163	Pas besoin de les retenir : on les retrouvera à la fin, avec les tiennes.
+164	Fonction de la description {0}
+165	Les deux descriptions ne peuvent pas avoir la même fonction : l’une est extravertie, l’autre introvertie.
+166	{0}({1})tuition Extraverti
+167	Ce qui peut être
+168	{0}({1})tuition Introverti
+169	Ce qui est et sera
+170	({0})ensation Extraverti
+171	Déploiement des sens, sens observation
+172	({0})ensation Introverti
+173	Ce qui était, mémoire historique
+174	({0})eeling Extraverti
+175	Harmonie sociale
+176	({0})eeling Introverti
+177	Harmonie interne
+178	({0})hinking Extraverti
+179	Productivité/efficacité/logique
+180	({0})hinking Introverti
+181	Compréhension du monde
+182	Description {0} ·
+183	· ({0})ensation Introverti · Ce qui était, mémoire historique
+184	· ({0})ensation Extraverti · Déploiement des sens, sens observation
+185	Pas tout à fait : la description {0} est {1}, la description {2} est {3}. Change tes choix pour corriger. La première s’appuie sur des repères intérieurs (introvertie) ; la seconde se tourne vers ce qui se présente dehors (extravertie).
+186	· {0}({1})tuition Extraverti · Ce qui peut être
+187	· {0}({1})tuition Introverti · Ce qui est et sera
+188	Oui, les deux sont justes. La première se tourne vers ce qui se présente dehors (extravertie) ; la seconde s’appuie sur des repères intérieurs (introvertie).
+189	· ({0})eeling Extraverti · Harmonie sociale
+190	· ({0})eeling Introverti · Harmonie interne
+191	· ({0})hinking Introverti · Compréhension du monde
+192	· ({0})hinking Extraverti · Productivité/efficacité/logique
+193	Oui, les deux sont justes. La première s’appuie sur des repères intérieurs (introvertie) ; la seconde se tourne vers ce qui se présente dehors (extravertie).
+194	Pas tout à fait : la description {0} est {1}, la description {2} est {3}. Change tes choix pour corriger. La première se tourne vers ce qui se présente dehors (extravertie) ; la seconde s’appuie sur des repères intérieurs (introvertie).
+195	Épilogue · Dominante et auxiliaire
+196	Les deux outils qui viennent d’abord
+197	Le voyageur portait les huit outils. Mais deux lui venaient à la main avant tous les autres, sans qu’il y pense : son outil de cœur, et celui qui l’accompagnait.
+198	Fonction dominante
+199	la primaire, l’outil de cœur
+200	Fonction auxiliaire
+201	la secondaire, qui l’accompagne
+202	Ensemble, elles donnent ton type MBTI en quatre lettres. Toi aussi, tu as les tiennes. Allons les chercher, scène après scène.
+203	Partie {0} · Trouver mon type
+204	Avant de commencer
+205	On se sert tous des huit fonctions. Ici, rien n’est binaire : il ne s’agit pas de dire oui ou non, ni de te ranger dans une case. On cherche ton
+206	réflexe premier
+207	, ce vers quoi tu vas spontanément. Ce sont des tendances et des préférences, jamais des capacités.
+208	Maintenant, c’est toi le voyageur. On cherche tes deux outils de cœur : ta fonction primaire et ta fonction secondaire.
+209	Information (perception)
+210	Décision (jugement)
+211	Tes deux préférences
+212	: {0} ou {1} pour la prise d’information (perception), {2} ou {3} pour la prise de décision (jugement).
+213	Leur attitude
+214	: pour chacune : introvertie ({0}) ou extravertie ({1}) ? Les questions s’adaptent à tes deux fonctions.
+215	Laquelle vient en premier
+216	: deux combinaisons sont possibles : un petit jeu les départage. Ce sera ta primaire, l’autre ta secondaire.
+217	Comment ça se passe
+218	Un échauffement de huit phrases, puis des scènes, une par écran. En haut, les cases se remplissent au fur et à mesure : touche-les pour voir les indices. Ton carnet garde tes réponses, modifiables à tout moment. À la fin : tes quatre fonctions de lumière et ce que chacune veut dire à sa place.
+219	Chaque question est tranchée dès qu’un côté a {0} réponses avec {1} d’avance, ou {2} réponses. {3} tu es sûr de toi, c’est rapide : une quinzaine de scènes. {4} tu hésites, on prend le temps de poser plus de scènes, jusqu’à {5} par question.
+220	Commencer l’échauffement
+221	Partie {0}
+222	· Échauffement {0} / {1}
+223	Passer
+224	Ça te ressemble ?
+225	Réponds vite. Glisse à droite si oui, à gauche si non.
+226	C’EST MOI
+227	PAS MOI
+228	Je remarque tout de suite quand quelque chose a changé de place.
+229	Ça dépend
+230	Pas moi
+231	C’est moi
+232	Repartir à zéro
+233	Quand je raconte un film, je raconte surtout ce qu’il voulait dire.
+234	Revenir à la carte précédente
+235	Avant de décider, je me demande ce que les autres vont ressentir.
+236	Une explication incohérente m’agace, même si elle marche.
+237	Je préfère une méthode éprouvée à une idée toute neuve.
+238	Je vois souvent où une situation va mener avant les autres.
+239	Au fond, je décide selon ce qui compte pour moi.
+240	Je tranche avec des critères, même si ça déplaît.
+241	Partie {0} · Le labyrinthe
+242	Premiers indices posés
+243	Ces réponses rapides comptent peu : elles orientent les premières scènes, sans jamais suffire à conclure.
+244	Dans le labyrinthe, une scène par écran. Tu peux choisir plusieurs réponses, dire « ça dépend » ou répondre avec tes mots. En haut, le bandeau montre ce qu’on pense, et pourquoi.
+245	Entrer dans le labyrinthe
+246	Refaire l’échauffement
+247	Ce qu’on pense pour l’instant
+248	On cherche tes deux préférences
+249	· tranché à {0} réponses avec {1} d’avance
+250	Étape {0} / {1} · Tes deux préférences : {2} ou {3}, {4} ou {5}
+251	Scène {0} · Le quotidien
+252	La friperie
+253	Tu traverses une friperie sans rien chercher de précis. Comment ton choix se fait-il ?
+254	Je me laisse attraper par ce qui est là : une texture, une couleur, un tombé
+255	Je compare à ce que je connais : ça me rappelle une sensation familière
+256	Tu peux en choisir plusieurs.
+257	Aucune
+258	Le dire autrement
+259	Valider
+260	Réponses
+261	Mon carnet
+262	Plusieurs réponses : chacune compte un peu.
+263	De quoi ça dépend ? Qu’est-ce qui change d’une situation à l’autre ? (facultatif)
+264	Ta réponse est gardée dans ton carnet. Pour l’instant elle ne change pas le calcul.
+265	Avec tes mots :
+266	Scène {0} · Le temps libre
+267	En voyage
+268	En voyage, ce que tu préfères vraiment…
+269	Retrouver des repères, revenir aux lieux aimés, garder des souvenirs précis
+270	Plonger dans l’instant : goûter, bouger, saisir ce qui se présente
+271	Scène {0} · Seul
+272	Une question ouverte
+273	Seul avec une question qui te travaille, les pistes…
+274	se multiplient : une idée en appelle une autre, dans tous les sens
+275	convergent : des indices s’assemblent vers une seule lecture
+276	Scène {0} · Les autres
+277	Une discussion stimulante
+278	Dans une conversation qui t’emballe…
+279	J’écoute, et je finis par voir où tout ça mène
+280	Je rebondis sur chaque idée, j’en lance de nouvelles
+281	Le désaccord au dîner
+282	Au dîner, deux amis s’opposent sur un sujet qui te touche. Ce qui te guide…
+283	L’harmonie du groupe : que chacun se sente respecté
+284	Ce que moi je ressens comme juste, même si je me tais
+285	Un choix qui engage
+286	Tu dois prendre une décision importante pour ta vie. Ce qui compte d’abord…
+287	Qu’elle soit fidèle à mes valeurs, à qui je suis
+288	Ce qu’elle va produire chez les gens qui comptent pour moi
+289	Scène {0} · Le travail
+290	Le dossier en désordre
+291	On te confie un dossier mal fichu. Ton premier réflexe…
+292	Organiser : objectifs, étapes, résultats mesurables
+293	Comprendre : construire en tête le modèle qui explique tout
+294	Une affirmation douteuse
+295	Quelqu’un affirme quelque chose qui te paraît faux. Tu…
+296	vérifies si le raisonnement tient, s’il est cohérent avec lui-même
+297	demandes des preuves : des faits, ce qui a été vérifié
+298	Souvenir d’enfance · facultatif
+299	Scène {0} · L’enfance
+300	Enfant, quand tu jouais…
+301	Pas besoin d’un souvenir précis : ce qui te revient en premier suffit.
+302	J’étais dehors, je grimpais, je touchais à tout
+303	J’aimais mes jeux, mes objets à moi, les rejouer encore
+304	Je ne m’en souviens pas
+305	Aucun souci : ça ne pénalise rien, on vérifie autrement.
+306	J’étais dans mon monde, j’inventais des histoires qui duraient des jours
+307	Je changeais de jeu dès qu’une nouvelle idée arrivait, je voulais tout essayer
+308	Enfant, avec les autres…
+309	J’avais un monde intérieur sensible, l’injustice me révoltait en silence
+310	Je veillais à ce que tout le monde s’entende, je consolais
+311	Je démontais les choses pour comprendre comment elles marchent
+312	J’organisais les jeux, je fixais les règles pour que ça avance
+313	Un nouveau dossier
+314	On te confie un sujet que tu ne connais pas du tout. Tu commences par…
+315	chercher l’idée centrale, ce que tout ça veut dire
+316	rassembler les faits, les chiffres, ce qui existe déjà
+317	Raconter ses vacances
+318	De retour de voyage, tu racontes…
+319	ce qu’on a fait, vu et goûté : les détails concrets
+320	l’ambiance, ce que ça m’a inspiré, ce que j’en retiens
+321	Une rencontre
+322	Tu viens de rencontrer quelqu’un. Le lendemain, il t’en reste surtout…
+323	une impression d’ensemble : ce qu’elle dégage, ce qu’elle pourrait devenir dans ma vie
+324	des détails précis : sa voix, sa tenue, des phrases mot pour mot
+325	Une décision d’équipe difficile
+326	Il faut trancher, et quelqu’un sera déçu. Ce que tu regardes d’abord…
+327	les arguments, les critères, ce qui est le plus cohérent
+328	ce que la décision va faire aux personnes concernées
+329	Un projet qui a des failles
+330	Un ami te montre un projet qui lui tient à cœur, mais qui a des failles. Spontanément…
+331	je pointe les failles : c’est le meilleur service à lui rendre
+332	je commence par ce qui est beau, attentif à ce qu’il ressent
+333	Deux offres
+334	Tu hésites entre deux propositions. Tu choisis plutôt…
+335	celle qui correspond à ce qui compte pour moi et pour mes proches
+336	celle qui l’emporte sur des critères objectifs
+337	La réunion qui s’éternise
+338	Une réunion de lancement dure depuis une heure. Ce qui occupe le plus ta tête…
+339	Le concret : qui fait quoi, les chiffres, ce qui a déjà marché
+340	Ce que ce projet pourrait devenir, ses liens avec d’autres choses
+341	Scène {0} · Apprendre
+342	Un domaine inconnu
+343	Tu découvres un sujet totalement nouveau. Ce qui t’aide le plus au début…
+344	Des exemples concrets, essayer tout de suite, pas à pas
+345	L’idée générale d’abord, les détails ensuite
+346	Un ami raconte sa journée difficile
+347	Pendant qu’il parle, ton esprit…
+348	analyse la situation pour voir ce qui pourrait se régler
+349	ressent ce qu’il vit et cherche comment l’apaiser
+350	La visite d’un appartement
+351	Tu visites un appartement. Ce qui pèse le plus dans ta décision…
+352	Les critères : prix, surface, trajet, et le rapport entre tout ça
+353	Comment je m’y sens, si ça me ressemble
+354	Un dimanche libre
+355	Personne ne t’attend. Ce qui te tente d’abord…
+356	Sortir, bouger, profiter de ce qui se présente
+357	Retrouver mes petits rituels, mes lieux, mes habitudes
+358	Une heure à rêvasser
+359	Tu as une heure devant toi, rien à faire. Dans ta tête…
+360	Une image d’ensemble se forme, je sens où les choses vont
+361	Une idée en appelle dix autres, j’ouvre plein de pistes
+362	Un collègue en difficulté
+363	Un collègue traverse une mauvaise passe. Spontanément…
+364	Je mobilise l’équipe pour l’entourer, je veille à l’ambiance
+365	Je lui parle seul à seul, avec ce que je ressens sincèrement
+366	Un nouveau logiciel
+367	Tu dois apprendre un nouvel outil.
+368	Je veux comprendre sa logique avant de m’en servir
+369	J’apprends ce qui me sert à produire vite un résultat
+370	Au musée
+371	Devant une œuvre qui te plaît…
+372	Je cherche ce que l’artiste a voulu dire, ce que ça évoque
+373	Je regarde de près : les matières, les couleurs, la technique
+374	En cuisine
+375	Tu prépares un plat.
+376	Je pars d’une idée et je mélange des inspirations
+377	Je goûte, je dose, je règle chaque détail concret
+378	Deux amis en conflit
+379	Deux amis se disputent et te prennent à témoin.
+380	Je cherche qui a raison sur le fond
+381	Je cherche à ce que chacun se sente compris
+382	Une règle absurde
+383	Une nouvelle règle te paraît mauvaise. Ce qui te fait réagir…
+384	Elle n’est ni logique ni efficace
+385	Ce qu’elle fait subir aux gens
+386	Un repas entre amis
+387	Ce que tu apprécies le plus…
+388	Goûter des choses nouvelles, l’intensité du moment
+389	Retrouver les plats et les rituels que j’aime
+390	Une urgence
+391	Un imprévu arrive, il faut agir.
+392	Je m’appuie sur la procédure, sur ce qui a marché la dernière fois
+393	Je réagis vite et je fais avec ce qui est là
+394	Un projet à long terme
+395	Tu dois imaginer la suite d’un projet.
+396	Je vois assez vite le seul chemin qui me paraît juste
+397	J’imagine plusieurs scénarios et je garde des options ouvertes
+398	Un livre qui te marque
+399	Ce qu’il te laisse…
+400	Un sens caché, une idée qui reste longtemps
+401	L’envie d’explorer dix autres sujets
+402	Tes émotions
+403	Quand quelque chose te touche…
+404	Je le garde pour moi, c’est intime
+405	Je le partage assez facilement, ça crée du lien
+406	Une décision collective
+407	En groupe, au moment de trancher…
+408	Je défends ce qui me semble juste, même seul contre tous
+409	Je veille à ce que tout le monde soit d’accord et à l’aise
+410	Une réunion qui part en vrille
+411	Les échanges s’éparpillent.
+412	Je recadre : objectif, ordre du jour, décisions
+413	Je relève les contradictions dans ce qui se dit
+414	Expliquer quelque chose
+415	Quand tu expliques un sujet à quelqu’un…
+416	Je vais droit au résultat et aux étapes utiles
+417	Je pars des principes pour que tout s’enchaîne logiquement
+418	Une tâche manuelle
+419	Tu dois monter ou réparer quelque chose de concret.
+420	Je refais comme j’ai appris, avec ma méthode éprouvée
+421	Je me lance et j’ajuste en direct, au toucher
+422	Un brainstorming
+423	Une séance où l’on cherche des idées…
+424	J’adore : les idées fusent, j’en ajoute sans cesse
+425	Je laisse venir, puis une idée s’impose comme évidente
+426	Un cadeau à choisir
+427	Tu choisis un cadeau pour quelqu’un. Ce qui te guide…
+428	Ce qui lui fera plaisir et touchera aussi son entourage
+429	Quelque chose qui a du sens pour moi, qui me ressemble autant qu’à elle
+430	Scène {0} · Un problème
+431	Un appareil en panne
+432	Un appareil tombe en panne chez toi.
+433	Je veux comprendre d’où vient la panne, même si c’est plus long
+434	Je cherche la solution la plus rapide : notice, tutoriel, réparateur
+435	Pourquoi cette scène : Prise d’information (perception) : {0} ou {1} ? Pour l’instant {2} {3} – {4} {5}. Tranché à {6} réponses avec {7} d’avance, ou {8} réponses.
+436	Une question est tranchée dès qu’un côté a {0} réponses avec {1} d’avance, ou {2} réponses. {3} tu hésites, on pose plus de scènes, jusqu’à {4}.
+437	{0} ou {1} (perception)
+438	{0} ou {1} (jugement)
+439	Où en est la piste
+440	Ce qui manque encore
+441	Une question est tranchée à {0} réponses avec {1} d’avance, ou {2} réponses ({3} scènes au plus) : {4} ou {5}, puis {6} ou {7}.
+442	Mes réponses ({0})
+443	Revenir au jeu
+444	Pourquoi cette scène : Prise de décision (jugement) : {0} ou {1} ? Pour l’instant {2} {3} – {4} {5}. Tranché à {6} réponses avec {7} d’avance, ou {8} réponses.
+445	Tes dernières réponses
+446	· La réunion qui s’éternise
+447	· Un ami raconte sa journée difficile
+448	· Un nouveau dossier
+449	· Une décision d’équipe difficile
+450	{0} trouvée
+451	· on cherche l’autre préférence
+452	Une question est tranchée à {0} réponses avec {1} d’avance, ou {2} réponses ({3} scènes au plus) : {4} ou {5}.
+453	{0} et {1}
+454	· on cherche leur attitude : {0} ou {1}
+455	Étape {0} / {1} · Leur attitude : {2} ou {3}
+456	Pourquoi cette scène : {0} : introvertie ({1}) ou extravertie ({2}) ? Pour l’instant {3} {4} – {5} {6}. Tranché à {7} réponses avec {8} d’avance, ou {9} réponses.
+457	Attitude de {0}
+458	{0} {1} – {2} {3}
+459	Même règle pour l’attitude : {0} ou {1}, puis {2} ou {3}. Dans le modèle, tes deux fonctions ont des attitudes opposées.
+460	{0} ?
+461	· Une heure à rêvasser
+462	· Le désaccord au dîner
+463	· Une question ouverte
+464	· Un collègue en difficulté
+465	· {0} {1} – {2} {3}
+466	Même règle pour l’attitude : {0} ou {1}. Dans le modèle, tes deux fonctions ont des attitudes opposées.
+467	Ordre : {0} ou {1} en premier ? {2} {3} – {4} {5}
+468	· laquelle vient en premier ?
+469	Étape {0} / {1} · Laquelle vient en premier ?
+470	Deux combinaisons possibles
+471	Tes deux fonctions les plus présentes semblent être
+472	({0}({1})tuition Introverti) et
+473	(({0})eeling Extraverti). Le modèle permet deux ordres :
+474	{0} {1} vient en premier
+475	Primaire
+476	Secondaire
+477	Les quatre fonctions de lumière :
+478	{0} · {1} · {2} · {3}
+479	Dans le MBTI, cette pile s’écrit {0}.
+480	Ta fonction primaire est celle qui revient même quand rien ne t’est demandé, celle qui ne te coûte rien, souvent déjà là quand tu étais enfant. Quelques scènes pour départager.
+481	Jouer pour départager
+482	Laquelle en premier
+483	Laquelle de {0} ou {1} vient en premier : ce sera ta fonction primaire. Premier à {2}.
+484	Personne ne t’attend
+485	Une journée entière sans obligation, rien à réussir ni à expliquer. Ce qui revient en premier, de soi-même…
+486	Laisser mûrir une intuition jusqu’à ce qu’une image claire se forme
+487	Penser aux autres, prendre des nouvelles, organiser un moment ensemble
+488	Pourquoi cette scène : Entre {0} et {1}, laquelle vient en premier ? Pour l’instant {2} {3} – {4} {5}. Tranché à {6} réponses avec {7} d’avance, ou {8} réponses : ce sera ta fonction primaire.
+489	Au démarrage
+490	Quand tu commences quelque chose de nouveau, ton tout premier réflexe…
+491	Je sens d’abord où tout ça va mener
+492	Je regarde qui est concerné et comment embarquer tout le monde
+493	· Personne ne t’attend
+494	Ce qui ne te coûte rien
+495	Ce que tu fais sans effort, au point de ne même pas t’en rendre compte…
+496	Pressentir comment une situation va tourner
+497	Sentir l’ambiance d’un groupe et ce dont chacun a besoin
+498	· Au démarrage
+499	Ton hypothèse, aujourd’hui
+500	Ta fonction primaire et ta fonction secondaire
+501	{0} · Fonction primaire (dominante)
+502	Harmonie sociale · prise de décision (jugement)
+503	{0} · Fonction secondaire (auxiliaire)
+504	Ce qui est et sera · prise d’information (perception)
+505	L’autre combinaison, si {0} venait en premier
+506	Ce qui revient le plus
+507	Ce qui pourrait changer la lecture
+508	Rien de franchement contraire pour l’instant.
+509	Tes quatre fonctions de lumière
+510	Une fois la primaire et la secondaire trouvées, les deux suivantes en découlent. Ce qui compte, c’est la place de chaque fonction : elle ne s’exprime pas de la même façon en première ou en quatrième position.
+511	{0} · Primaire (dominante)
+512	Ton terrain naturel, ton « héros ». « Harmonie sociale » : c’est ainsi que tu abordes le monde spontanément, même quand rien ne t’est demandé. C’est souvent ce que les autres remarquent en premier.
+513	{0} · Secondaire (auxiliaire)
+514	Ton « parent », qui complète la primaire. Ta primaire tranche ({0}), ta secondaire nourrit tes choix en recueillant ({1}). Elle prend l’attitude inverse : introvertie, tournée vers l’intérieur.
+515	{0} · Tertiaire
+516	Ton « enfant ». « Déploiement des sens, sens observation », mais de façon plus ludique et moins sûre : tu y vas pour te détendre ou créer, sans toujours la maîtriser ; elle mûrit souvent avec les années.
+517	{0} · Inférieure
+518	Ton défi. C’est la fonction qui te coûte le plus (« Compréhension du monde »). Elle surgit surtout sous stress ou fatigue, parfois de façon maladroite ou excessive. L’apprivoiser est un travail au long cours.
+519	Je retiens {0} puis {1}
+520	Plutôt {0} puis {1}
+521	Je garde les deux
+522	Revoir une réponse
+523	Comprendre les {0} fonctions
+524	et comment un type se construit
+525	Tu retiens {0} puis {1}.
+526	Tu gardes le dernier mot : change d’avis quand tu veux.
+527	Tu gardes les deux combinaisons : {0} puis {1}, ou {2} puis {3}.
+528	{0} puis {1}
+529	· primaire et secondaire trouvées
+530	Ton carnet
+531	Modifie une réponse quand tu veux : elle remplace l’ancienne et tout se recalcule.
+532	Échauffement
+533	{0} « c’est moi » sur {1}
+534	Moi
+535	Indice : {0}
+536	Modifier
+537	Indice : {0} en premier
+538	Recommencer
+539	Repartir à zéro ?
+540	Toutes tes réponses du labyrinthe seront effacées : l’échauffement, les scènes et ton carnet. Le conte n’est pas touché.
+541	Annuler
+542	Oui, repartir à zéro
+543	Tu es sûr ?
+544	Dernière confirmation. Les {0} réponses de ton carnet seront définitivement effacées.
+545	Non, je garde tout
+546	Tout effacer
+547	← Retour à ma conclusion
+548	Quatre modes, chacun orienté vers l’intérieur ({0}) ou l’extérieur ({1}) : ça fait huit fonctions. Touche-en une pour sa description.
+549	Prise d’information (perception)
+550	ton auxiliaire
+551	Prise de décision (jugement)
+552	ta dominante
+553	Ta pile : {0}
+554	Chaque type range les huit fonctions dans un ordre. Les quatre premières sont la « lumière », les quatre suivantes l’« ombre ». Touche une position pour son rôle.
+555	Fonctions de lumière
+556	· Dominante
+557	· Auxiliaire
+558	· Tertiaire
+559	· Inférieure
+560	Fonctions d’ombre
+561	· Anti-héros
+562	· Parent critique
+563	· Enfant rebelle
+564	· Démon
+565	Comment se construit une pile
+566	Une pile n’est pas une liste au hasard : chaque fonction répond à une autre. Voici la règle générale, illustrée avec la tienne.
+567	Tertiaire
+568	Inférieure
+569	{0} → {1} · contrepoids
+570	: on change de colonne
+571	et
+572	de ligne. {0} la primaire est une prise d’information, la secondaire est une prise de décision, et inversement ; si la primaire est introvertie, la secondaire est extravertie, et inversement.
+573	{0} → {1} · réponse
+574	: on reste dans la colonne de la secondaire et on change de ligne : même famille, l’autre fonction, l’autre attitude.
+575	{0} ↔ {1} · miroir
+576	: on reste dans la colonne de la primaire et on change de ligne : la fonction opposée, avec l’attitude opposée.
+577	Résultat : les quatre fonctions de lumière occupent toujours les quatre cases. La {0} et la {1} partagent la même attitude, la {2} et la {3} l’autre.
+578	Essaie avec une autre primaire
+579	et sa secondaire
+580	{0} · Primaire · le héros
+581	C’est là qu’on puise son énergie : le réflexe premier, ce qu’on fait sans effort. Chez toi,
+582	: prise de décision (jugement), extravertie.
+583	{0} · Secondaire · le parent
+584	Elle contrebalance la primaire. {0} la première est une prise d’information, la seconde est une prise de décision, et inversement ; son attitude est aussi inversée. Chez toi,
+585	équilibre
+586	: prise d’information (perception), introvertie.
+587	{0} · Tertiaire · l’enfant
+588	Elle répond à la deuxième : même famille qu’elle, mais l’autre fonction et l’autre attitude. Chez toi,
+589	répond à
+590	. Plus ludique, moins maîtrisée.
+591	{0} · Inférieure · le miroir
+592	Elle est le miroir de la primaire : même famille, fonction opposée, attitude opposée. Chez toi,
+593	face à
+594	. C’est l’adage des défauts de nos qualités : plus la primaire est forte, plus celle-ci coûte, surtout sous stress.
+595	En résumé
+596	: le contrepoids (famille et attitude opposées).
+597	: la réponse (même famille, fonction et attitude opposées).
+598	: le miroir (même famille, fonction et attitude opposées).
+599	Les fonctions d’ombre, de {0} à {1}, reprennent les quatre premières avec l’attitude inversée : {2} · {3} · {4} · {5}.
+600	Pourquoi deux types ont la même dominante
+601	{0} et {1} commencent tous deux par {2}. Ce qui change, c’est la fonction qui l’accompagne : {3} chez {4}, {5} chez {6}. Toute la suite de la pile en découle.
+602	Position
+603	Dominante
+604	Auxiliaire
+605	Anti-héros
+606	Parent critique
+607	Enfant rebelle
+608	Démon
+609	Les quatre lettres ne listent pas les fonctions
+610	: la façon de décider ({0}) est tournée vers l’extérieur : {1}. La façon de percevoir est donc intérieure : {2}.
+611	: la dominante est la fonction extérieure : {0}. L’autre devient l’auxiliaire.
+612	C’est pour ça que {0} donne {1} puis {2}.
+613	{0} petites scènes de la vie de tous les jours, dans le désordre. Pour chacune, trouve la fonction à l’œuvre.
+614	S’entraîner à reconnaître les fonctions
+615	Pour aller plus loin :
+616	le test des fonctions cognitives de Sakinorva
+617	, qui mesure le niveau de chacune de tes {0} fonctions ({1} questions, en français).
+618	Ce résultat décrit une hypothèse dans le cadre MBTI, et la façon dont tu t’y reconnais aujourd’hui. Ce n’est pas un diagnostic.
+619	Fonction Héros, elle correspond à la façon dont une personne traite les informations et prend des décisions. Elle est souvent la plus visible chez les autres et représente la force la plus utilisée.
+620	Fonction Parent, elle est complémentaire à la fonction Hero et aide à atteindre les objectifs. Elle est souvent développée et peut sembler presque aussi forte que la fonction Hero.
+621	Fonction Enfant, elle est liée à la créativité et à l'expression de soi. Elle peut souvent sembler immature et être moins développée que les deux premières fonctions.
+622	Fonction Inférieure ou Infirmière, parfois appelée anima/animus, elle est souvent moins visible et moins développée que les autres fonctions. Elle peut émerger lors de situations de stress ou de crises.
+623	Fonction Critique, elle est en opposition à la fonction Héros et peut être utilisée pour fournir une perspective différente. Elle est souvent plus développée chez les individus introvertis que chez les extravertis.
+624	Fonction de parent critique, elle est en soutien à la fonction Parent et peut aider à résoudre des problèmes ou à atteindre des objectifs. Elle est souvent moins développée que la précédente. Elle peut se manifester vers l’intérieur de l’ego, ou bien être projetée sur les autres.
+625	Fonction d'enfant rebelle qui s'oppose à l'éternel enfant, elle est souvent peu développée et peu visible. Elle peut être utile pour résoudre des problèmes. Son but est de protéger l’éternel enfant contre les attaques d’autrui.
+626	Fonction démons opposée à l'inférieure, elle est la moins développée de toutes les fonctions et est rarement utilisée de manière consciente. Elle peut être explorée et développée grâce à la pratique et la connaissance de soi mais elle reste souvent celle qui nous semble la plus étrangère.
+627	· Un domaine inconnu
+628	· Raconter ses vacances
+629	· Une rencontre
+630	· Au musée
+631	· Un dimanche libre
+632	· La friperie
+633	Tes deux fonctions avaient la même attitude, ce qui arrive quand une fonction tertiaire ressort fort. La lecture la plus cohérente avec l’ensemble de tes réponses : {0} plutôt que {1}. Tu peux revoir tes réponses dans le carnet.
+634	Ce que diraient tes proches
+635	Ceux qui te connaissent bien diraient de toi, en premier…
+636	Il voit loin, il sent les choses avant les autres
+637	Attentif à tout le monde, il crée du lien
+638	· Ce qui ne te coûte rien
+639	Enfant, déjà…
+640	Ce que tes proches remarquaient chez toi quand tu étais petit…
+641	J’étais dans mon monde, plongé dans mes histoires intérieures
+642	· Ce que diraient tes proches
+643	({0}({1})tuition Extraverti) et
+644	(({0})eeling Introverti). Le modèle permet deux ordres :
+645	Revenir à ce qui compte pour moi, à ce que je ressens vraiment
+646	Laisser les idées s’enchaîner, explorer plein de pistes
+647	Je vérifie que c’est en accord avec mes valeurs
+648	J’ouvre toutes les possibilités avant de choisir
+649	Savoir tout de suite si quelque chose est juste ou non pour moi
+650	Voir des liens et des idées là où les autres n’en voient pas
+651	Ce qui peut être · prise d’information (perception)
+652	Harmonie interne · prise de décision (jugement)
+653	Ton terrain naturel, ton « héros ». « Ce qui peut être » : c’est ainsi que tu abordes le monde spontanément, même quand rien ne t’est demandé. C’est souvent ce que les autres remarquent en premier.
+654	Ton « parent », qui complète la primaire. Ta primaire recueille ({0}), ta secondaire tranche et passe à l’action ({1}). Elle prend l’attitude inverse : introvertie, tournée vers l’intérieur.
+655	Ton « enfant ». « Productivité/efficacité/logique », mais de façon plus ludique et moins sûre : tu y vas pour te détendre ou créer, sans toujours la maîtriser ; elle mûrit souvent avec les années.
+656	Ton défi. C’est la fonction qui te coûte le plus (« Ce qui était, mémoire historique »). Elle surgit surtout sous stress ou fatigue, parfois de façon maladroite ou excessive. L’apprivoiser est un travail au long cours.
+657	: prise d’information (perception), extravertie.
+658	: prise de décision (jugement), introvertie.
+659	: la façon de percevoir ({0}) est tournée vers l’extérieur : {1}. La façon de décider est donc intérieure : {2}.
+660	Ton terrain naturel, ton « héros ». « Harmonie interne » : c’est ainsi que tu abordes le monde spontanément, même quand rien ne t’est demandé. C’est souvent ce que les autres remarquent en premier.
+661	Ton « parent », qui complète la primaire. Ta primaire tranche ({0}), ta secondaire nourrit tes choix en recueillant ({1}). Elle prend l’attitude inverse : extravertie, tournée vers l’extérieur.
+662	Ton « enfant ». « Ce qui était, mémoire historique », mais de façon plus ludique et moins sûre : tu y vas pour te détendre ou créer, sans toujours la maîtriser ; elle mûrit souvent avec les années.
+663	Ton défi. C’est la fonction qui te coûte le plus (« Productivité/efficacité/logique »). Elle surgit surtout sous stress ou fatigue, parfois de façon maladroite ou excessive. L’apprivoiser est un travail au long cours.
+664	: la dominante est la fonction intérieure : {0}. L’autre devient l’auxiliaire.
+665	· Le dossier en désordre
+666	· Un nouveau logiciel
+667	(({0})hinking Extraverti). Le modèle permet deux ordres :
+668	Ranger, planifier, avancer sur mes projets concrets
+669	Je fixe l’objectif, les étapes, et je m’organise
+670	Organiser les choses et les rendre efficaces
+671	Productivité/efficacité/logique · prise de décision (jugement)
+672	Ton terrain naturel, ton « héros ». « Productivité/efficacité/logique » : c’est ainsi que tu abordes le monde spontanément, même quand rien ne t’est demandé. C’est souvent ce que les autres remarquent en premier.
+673	Ton défi. C’est la fonction qui te coûte le plus (« Harmonie interne »). Elle surgit surtout sous stress ou fatigue, parfois de façon maladroite ou excessive. L’apprivoiser est un travail au long cours.
+674	Organisé, efficace, il fait avancer les choses
+675	(({0})hinking Introverti). Le modèle permet deux ordres :
+676	Démonter une question jusqu’à la comprendre vraiment
+677	Je cherche d’abord à comprendre comment ça marche
+678	Repérer une incohérence dans un raisonnement
+679	Compréhension du monde · prise de décision (jugement)
+680	Ton « enfant ». « Harmonie sociale », mais de façon plus ludique et moins sûre : tu y vas pour te détendre ou créer, sans toujours la maîtriser ; elle mûrit souvent avec les années.
+681	Ton terrain naturel, ton « héros ». « Compréhension du monde » : c’est ainsi que tu abordes le monde spontanément, même quand rien ne t’est demandé. C’est souvent ce que les autres remarquent en premier.
+682	Ton défi. C’est la fonction qui te coûte le plus (« Harmonie sociale »). Elle surgit surtout sous stress ou fatigue, parfois de façon maladroite ou excessive. L’apprivoiser est un travail au long cours.
+683	(({0})ensation Introverti) et
+684	Retrouver mes rituels, mes repères, des souvenirs qui reviennent
+685	Je m’appuie sur ce que j’ai déjà vécu et qui a marché
+686	Me souvenir précisément de comment les choses se sont passées
+687	Ce qui était, mémoire historique · prise d’information (perception)
+688	Ton « enfant ». « Ce qui peut être », mais de façon plus ludique et moins sûre : tu y vas pour te détendre ou créer, sans toujours la maîtriser ; elle mûrit souvent avec les années.
+689	Fiable, attaché à ses repères et à ses souvenirs
+690	J’aimais mes habitudes, mes objets, les jeux que je connaissais
+691	(({0})ensation Extraverti) et
+692	Sortir, bouger, goûter, être pleinement dans le moment
+693	Je me lance et je réagis à ce qui se présente
+694	Repérer tout de suite ce qui se passe autour de moi
+695	Déploiement des sens, sens observation · prise d’information (perception)
+696	Ton terrain naturel, ton « héros ». « Déploiement des sens, sens observation » : c’est ainsi que tu abordes le monde spontanément, même quand rien ne t’est demandé. C’est souvent ce que les autres remarquent en premier.
+697	Ton défi. C’est la fonction qui te coûte le plus (« Ce qui est et sera »). Elle surgit surtout sous stress ou fatigue, parfois de façon maladroite ou excessive. L’apprivoiser est un travail au long cours.
+698	Ton « enfant ». « Ce qui est et sera », mais de façon plus ludique et moins sûre : tu y vas pour te détendre ou créer, sans toujours la maîtriser ; elle mûrit souvent avec les années.
+699	Ton terrain naturel, ton « héros ». « Ce qui est et sera » : c’est ainsi que tu abordes le monde spontanément, même quand rien ne t’est demandé. C’est souvent ce que les autres remarquent en premier.
+700	Ton « parent », qui complète la primaire. Ta primaire recueille ({0}), ta secondaire tranche et passe à l’action ({1}). Elle prend l’attitude inverse : extravertie, tournée vers l’extérieur.
+701	Ton « enfant ». « Compréhension du monde », mais de façon plus ludique et moins sûre : tu y vas pour te détendre ou créer, sans toujours la maîtriser ; elle mûrit souvent avec les années.
+702	Ton défi. C’est la fonction qui te coûte le plus (« Déploiement des sens, sens observation »). Elle surgit surtout sous stress ou fatigue, parfois de façon maladroite ou excessive. L’apprivoiser est un travail au long cours.
+703	· Une discussion stimulante
+704	· Un choix qui engage
+705	· Un brainstorming
+706	· Un projet à long terme
+707	· Un livre qui te marque
+708	Plein d’idées, toujours à explorer une nouvelle piste
+709	Fidèle à ses valeurs, profondément authentique
+710	J’avais un monde intérieur sensible, l’injustice me touchait profondément
+711	J’inventais sans cesse de nouveaux jeux, je voulais tout essayer
+712	Ton « enfant ». « Harmonie interne », mais de façon plus ludique et moins sûre : tu y vas pour te détendre ou créer, sans toujours la maîtriser ; elle mûrit souvent avec les années.
+713	· Une affirmation douteuse
+714	undefined
+715	Je démontais les objets pour comprendre comment ils marchaient
+716	Ton terrain naturel, ton « héros ». « Ce qui était, mémoire historique » : c’est ainsi que tu abordes le monde spontanément, même quand rien ne t’est demandé. C’est souvent ce que les autres remarquent en premier.
+717	Ton défi. C’est la fonction qui te coûte le plus (« Ce qui peut être »). Elle surgit surtout sous stress ou fatigue, parfois de façon maladroite ou excessive. L’apprivoiser est un travail au long cours.
+718	· En voyage
+719	· Une tâche manuelle
+720	· Un repas entre amis
+721	· Une urgence
+722	Toujours dans l’action, à l’aise dans l’instant
+723	J’étais toujours en mouvement, à explorer, à toucher à tout
+724	Où on en est
+725	Pas encore de conclusion
+726	Plutôt que d’inventer un résultat, voici ce qui reste ouvert.
+727	On cherche tes deux préférences · tranché à {0} réponses avec {1} d’avance
+728	Jouer une autre scène
+729	Revoir mes réponses
+730	Les huit positions d’une pile
+731	Chaque type range les huit fonctions dans un ordre. Les quatre premières sont la « lumière », les quatre suivantes l’« ombre ». Touche une position pour son rôle. Pour voir ta propre pile, joue « Trouver mon type ».
+732	Une pile n’est pas une liste au hasard : chaque fonction répond à une autre. Voici la règle générale, illustrée avec un exemple : {0}.
+733	C’est là qu’on puise son énergie : le réflexe premier, ce qu’on fait sans effort. Dans l’exemple {0},
+734	Elle contrebalance la primaire. {0} la première est une prise d’information, la seconde est une prise de décision, et inversement ; son attitude est aussi inversée. Dans l’exemple {1},
+735	Elle répond à la deuxième : même famille qu’elle, mais l’autre fonction et l’autre attitude. Dans l’exemple {0},
+736	Elle est le miroir de la primaire : même famille, fonction opposée, attitude opposée. Dans l’exemple {0},
+737	Revenir à l’exemple
+738	C’est là qu’on puise son énergie : le réflexe premier, ce qu’on fait sans effort. Dans cet exemple ({0} puis {1}),
+739	Elle contrebalance la primaire. {0} la première est une prise d’information, la seconde est une prise de décision, et inversement ; son attitude est aussi inversée. Dans cet exemple ({1} puis {2}),
+740	Elle répond à la deuxième : même famille qu’elle, mais l’autre fonction et l’autre attitude. Dans cet exemple ({0} puis {1}),
+741	Elle est le miroir de la primaire : même famille, fonction opposée, attitude opposée. Dans cet exemple ({0} puis {1}),
+742	← Retour aux {0} fonctions
+743	S’entraîner
+744	Exercice {0} / {1}
+745	Quelle fonction est à l’œuvre ?
+746	En réunion, Yanis lance idée sur idée, souvent avant d’avoir fini la précédente.
+747	Ta réponse
+748	Choisis une fonction…
+749	{0} · Sensation extravertie
+750	{0} · Sensation introvertie
+751	{0} · iNtuition extravertie
+752	{0} · iNtuition introvertie
+753	{0} · Feeling extraverti
+754	{0} · Feeling introverti
+755	{0} · Thinking extraverti
+756	{0} · Thinking introverti
+757	Vérifier
+758	Pas tout à fait.
+759	Bonne famille, mais pas le bon mode : {0} ou {1} ? Essaie encore.
+760	Voir la réponse
+761	Indice : il s’agit plutôt d’une prise d’information (perception). Essaie encore.
+762	Bonne fonction de base, mais regarde l’attitude : tournée vers l’extérieur ({0}) ou vers l’intérieur ({1}) ? Essaie encore.
+763	Oui, c’est {0} · iNtuition extravertie.
+764	Rebondir sur ce qui se présente pour ouvrir de nouvelles pistes.
+765	Exercice suivant
+766	Oui, c’est bien {0} · iNtuition extravertie.
+767	C’était {0} · iNtuition extravertie.
+768	En vacances, Inès veut tout essayer, et tout de suite : la plongée, la cuisine de rue, le parapente.
+769	Oui, c’est {0} · Sensation extravertie.
+770	L’attrait pour les expériences nouvelles et intenses, le contact direct avec le monde.
+771	Oui, c’est bien {0} · Sensation extravertie.
+772	C’était {0} · Sensation extravertie.
+773	Élise refuse une promotion bien payée parce que le poste irait contre ce en quoi elle croit.
+774	Indice : il s’agit plutôt d’une prise de décision (jugement). Essaie encore.
+775	Oui, c’est {0} · Feeling introverti.
+776	Juger selon une échelle de valeurs personnelle et intime.
+777	Oui, c’est bien {0} · Feeling introverti.
+778	C’était {0} · Feeling introverti.
+779	Après des jours à y penser vaguement, la solution apparaît d’un coup à Mehdi, entière, sous la douche.
+780	Oui, c’est {0} · iNtuition introvertie.
+781	Des indices épars qui convergent soudain vers une seule lecture.
+782	Oui, c’est bien {0} · iNtuition introvertie.
+783	C’était {0} · iNtuition introvertie.
+784	Sophie sent qu’elle couve un rhume bien avant les premiers symptômes : elle connaît par cœur les signaux de son corps.
+785	Oui, c’est {0} · Sensation introvertie.
+786	Une attention fine aux sensations intérieures, au corps.
+787	Oui, c’est bien {0} · Sensation introvertie.
+788	C’était {0} · Sensation introvertie.
+789	Dans une discussion, Alice relève une contradiction que personne n’avait vue : le raisonnement ne tenait pas.
+790	Oui, c’est {0} · Thinking introverti.
+791	Repérer les erreurs et les incohérences de raisonnement.
+792	Oui, c’est bien {0} · Thinking introverti.
+793	C’était {0} · Thinking introverti.
+794	Quand un verre tombe de la table, Karim le rattrape au vol avant que quiconque ait eu le temps de réagir.
+795	Réagir vite et concrètement à ce qui se passe, ici et maintenant.
+796	Nora relie sans cesse des sujets qui n’ont rien à voir, et ses associations font souvent rire tout le monde.
+797	Relier des idées éloignées, explorer les liens inattendus.
+798	Avant d’appliquer une nouvelle règle, Simon veut comprendre pourquoi elle existe et si elle est cohérente.
+799	Chercher un sens logique, construire sa propre compréhension.
+800	En goûtant un vin, Claire dit aussitôt : « Il a exactement le goût de celui de notre mariage. »
+801	Comparer le présent à une impression vécue et gardée en soi.
+802	Pour un anniversaire, Lucas veille à ce que chacun soit invité et que personne ne se sente mis de côté.
+803	Oui, c’est {0} · Feeling extraverti.
+804	Décider en tenant compte du groupe et des valeurs partagées.
+805	Oui, c’est bien {0} · Feeling extraverti.
+806	C’était {0} · Feeling extraverti.
+807	Devant un débat qui tourne en rond, Olivier coupe : « On vote et on avance. »
+808	Oui, c’est {0} · Thinking extraverti.
+809	Viser l’efficacité et une décision concrète.
+810	Oui, c’est bien {0} · Thinking extraverti.
+811	C’était {0} · Thinking extraverti.
+812	En entrant dans une pièce, Thomas remarque aussitôt qu’un tableau a été décroché et qu’il fait plus chaud que d’habitude.
+813	Une attention immédiate à ce qui est là, dans l’environnement extérieur.
+814	Quand une méthode ne donne pas de résultats, Chloé la remplace sans état d’âme par une plus efficace.
+815	Le pragmatisme : ce qui compte, c’est ce qui marche.
+816	Avant chaque voyage, Marc reprend sa liste habituelle, celle qui ne l’a jamais trahi.
+817	Faire confiance à ce qui a fait ses preuves, à l’expérience accumulée.
+818	Pour choisir une voiture, Léo compare prix, consommation et fiabilité dans un tableau chiffré.
+819	Décider à partir de faits et de critères vérifiables.
+820	Chaque dimanche, Paul prépare le même gâteau que sa grand-mère, en suivant exactement sa recette.
+821	S’appuyer sur des repères vécus, des rituels qui ont du sens.
+822	Camille sent qu’un projet va mal tourner des semaines avant que ça arrive, sans pouvoir vraiment expliquer pourquoi.
+823	Pressentir où les choses mènent, sans toujours pouvoir le nommer.
+824	Julie change de ton selon qu’elle parle à son patron, à sa nièce ou à un ami en deuil.
+825	Ajuster sa façon d’être à l’effet sur les autres.
+826	Amandine prend le temps de définir précisément chaque mot qu’elle emploie, pour que tout soit exact.
+827	La précision des définitions, un cadre logique personnel.
+828	Après avoir écouté tout le monde en silence, Julien dit : « Je crois que le vrai problème, c’est autre chose. » Et il a raison.
+829	Aller à l’essence des choses, distinguer l’important du superflu.
+830	Raphaël s’habille d’une façon très personnelle, même si ce n’est pas à la mode : c’est lui, tout simplement.
+831	Rester fidèle à soi, quelles que soient les attentes extérieures.
+832	En parlant des vacances, Hugo passe en dix minutes de l’Islande à l’idée d’ouvrir un café-librairie avec des amis.
+833	Les possibles s’enchaînent : une idée en appelle une autre.
+834	Quand le ton monte à table, Antoine glisse une blague pour détendre l’atmosphère.
+835	Préserver l’harmonie du groupe, que le lien tienne.
+836	Victor démonte son grille-pain pour comprendre comment il fonctionne, sans aucune intention de le réparer.
+837	Le plaisir de comprendre comment les choses marchent, pour soi.
+838	Devant une vieille chaise cassée, Emma imagine aussitôt cinq façons de la transformer.
+839	Voir ce qui pourrait être à partir de ce qui est.
+840	En arrivant à une fête, Sarah repère tout de suite la personne seule dans son coin et va lui parler.
+841	Sentir les dynamiques de groupe et les besoins de chacun.
+842	Dès le début d’un projet, Nadia fait un tableau : qui fait quoi, pour quand, avec quels indicateurs.
+843	Organiser le monde extérieur selon des critères objectifs et mesurables.
+844	Devant un film, Laure devine la fin dès le premier quart d’heure en reliant de petits détails.
+845	Une lecture d’ensemble qui se forme en reliant des indices.
+846	Face à une injustice, Bastien ne dit pas grand-chose, mais il sait exactement ce qu’il en pense, et n’en démordra pas.
+847	Savoir très vite si quelque chose est juste pour soi, même sans le dire.
+848	Au concert, Léa est collée à la scène : elle sent les basses dans sa poitrine et danse sans se poser de questions.
+849	Être pleinement dans ses sens, dans l’intensité du moment présent.
+850	Avant chaque choix important, Manon se demande : « Est-ce que ça me ressemble vraiment ? »
+851	Chercher l’accord entre ce qu’on ressent et ce qu’on fait : l’authenticité.
+852	Voir mon résultat
+853	Exercices terminés
+854	{0} / {1} du premier coup
+855	Très bel œil : tu reconnais les fonctions dans la vie de tous les jours.
+856	Une nouvelle série, dans un autre ordre
+857	Revenir aux {0} fonctions
+858	Bonne base. Les attitudes ({0} ou {1}) sont souvent ce qui se travaille le plus.
+859	Un bon début : refais une série, les images vont s’installer.

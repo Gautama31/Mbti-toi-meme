@@ -1,0 +1,215 @@
+215	Which comes first
+216	: two combinations are possible; a little game decides between them. That one will be your primary, the other your secondary.
+217	How it works
+218	A warm-up of eight sentences, then scenes, one per screen. At the top, the boxes fill in as you go: tap them to see the clues. Your notebook keeps your answers, which you can change at any time. At the end: your four “light” functions and what each one means in its place.
+219	Each question is settled as soon as one side has {0} answers with a lead of {1}, or {2} answers. If you’re sure of yourself, it’s quick: about fifteen scenes. If you hesitate, we take the time to ask more scenes, up to {5} per question.
+220	Start the warm-up
+221	Part {0}
+222	· Warm-up {0} / {1}
+223	Skip
+224	Is that you?
+225	Answer quickly. Swipe right for yes, left for no.
+226	THAT’S ME
+227	NOT ME
+228	I notice right away when something has been moved.
+229	It depends
+230	Not me
+231	That’s me
+232	Start over
+233	When I talk about a film, I mostly talk about what it meant.
+234	Back to the previous card
+235	Before deciding, I wonder how others will feel.
+236	An inconsistent explanation annoys me, even if it works.
+237	I prefer a proven method to a brand-new idea.
+238	I often see where a situation is heading before others do.
+239	Deep down, I decide according to what matters to me.
+240	I decide using criteria, even if people don’t like it.
+241	Part {0} · The maze
+242	First clues collected
+243	These quick answers count for little: they steer the first scenes, but are never enough to conclude.
+244	In the maze, one scene per screen. You can choose several answers, say “it depends” or answer in your own words. At the top, the banner shows what we think, and why.
+245	Enter the maze
+246	Redo the warm-up
+247	What we think so far
+248	Looking for your two preferences
+249	· settled at {0} answers with a lead of {1}
+250	Step {0} / {1} · Your two preferences: {2} or {3}, {4} or {5}
+251	Scene {0} · Everyday life
+252	The thrift shop
+253	You wander through a thrift shop without looking for anything in particular. How do you end up choosing?
+254	I let myself be caught by what’s there: a texture, a colour, the way it hangs
+255	I compare with what I know: it reminds me of a familiar feeling
+256	You can choose several.
+257	None
+258	Say it differently
+259	Confirm
+260	Answers
+261	My notebook
+262	Several answers: each one counts a little.
+263	What does it depend on? What changes from one situation to another? (optional)
+264	Your answer is kept in your notebook. For now it doesn’t change the calculation.
+265	In your own words:
+266	Scene {0} · Free time
+267	Travelling
+268	When you travel, what you really prefer…
+269	Finding familiar landmarks, going back to places you love, keeping precise memories
+270	Diving into the moment: tasting, moving, seizing what comes up
+271	Scene {0} · Alone
+272	An open question
+273	Alone with a question on your mind, the leads…
+274	multiply: one idea leads to another, in every direction
+275	converge: clues come together into a single reading
+276	Scene {0} · Other people
+277	A stimulating discussion
+278	In a conversation that excites you…
+279	I listen, and end up seeing where it’s all heading
+280	I bounce off every idea and throw in new ones
+281	Disagreement at dinner
+282	At dinner, two friends clash over a topic that matters to you. What guides you…
+283	The harmony of the group: that everyone feels respected
+284	What I feel is right, even if I keep quiet
+285	A choice that commits you
+286	You have to make an important life decision. What matters first…
+287	That it stays true to my values, to who I am
+288	What it will do to the people who matter to me
+289	Scene {0} · Work
+290	The messy file
+291	You’re handed a badly organised file. Your first reflex…
+292	Organise: goals, steps, measurable results
+293	Understand: build in my head the model that explains everything
+294	A doubtful claim
+295	Someone says something that seems wrong to you. You…
+296	check whether the reasoning holds up, whether it’s consistent with itself
+297	ask for proof: facts, what has been verified
+298	Childhood memory · optional
+299	Scene {0} · Childhood
+300	As a child, when you played…
+301	No need for a precise memory: whatever comes to mind first is enough.
+302	I was outside, climbing, touching everything
+303	I loved my own games and things, playing them again and again
+304	I don’t remember
+305	No problem: it doesn’t count against you, we’ll check another way.
+306	I was in my own world, making up stories that lasted for days
+307	I switched games as soon as a new idea came up, I wanted to try everything
+308	As a child, with others…
+309	I had a sensitive inner world; injustice outraged me in silence
+310	I made sure everyone got along, I comforted others
+311	I took things apart to understand how they worked
+312	I organised the games, I set the rules so things moved forward
+313	A new file
+314	You’re handed a subject you know nothing about. You start by…
+315	looking for the central idea, what it all means
+316	gathering the facts, the figures, what already exists
+317	Telling about your holidays
+318	Back from a trip, you talk about…
+319	what we did, saw and tasted: the concrete details
+320	the atmosphere, what it inspired in me, what I take away from it
+321	A first meeting
+322	You’ve just met someone. The next day, what stays with you is mostly…
+323	an overall impression: what they give off, what they might become in my life
+324	precise details: their voice, their clothes, sentences word for word
+325	A difficult team decision
+326	A decision has to be made and someone will be disappointed. What you look at first…
+327	the arguments, the criteria, what is most consistent
+328	what the decision will do to the people involved
+329	A flawed project
+330	A friend shows you a project close to their heart, but it has flaws. Spontaneously…
+331	I point out the flaws: it’s the best favour I can do them
+332	I start with what’s good, paying attention to how they feel
+333	Two offers
+334	You’re torn between two proposals. You tend to choose…
+335	the one that fits what matters to me and to my loved ones
+336	the one that wins on objective criteria
+337	The meeting that drags on
+338	A kick-off meeting has been going on for an hour. What occupies your mind most…
+339	The concrete: who does what, the figures, what has already worked
+340	What this project could become, its links with other things
+341	Scene {0} · Learning
+342	An unknown field
+343	You’re discovering a completely new subject. What helps you most at first…
+344	Concrete examples, trying right away, step by step
+345	The big picture first, the details later
+346	A friend tells you about a hard day
+347	While they talk, your mind…
+348	analyses the situation to see what could be fixed
+349	feels what they’re going through and looks for how to soothe them
+350	Visiting a flat
+351	You’re visiting a flat. What weighs most in your decision…
+352	The criteria: price, size, commute, and how they all compare
+353	How I feel there, whether it suits who I am
+354	A free Sunday
+355	No one is waiting for you. What tempts you first…
+356	Going out, moving, enjoying whatever comes along
+357	Getting back to my little rituals, my places, my habits
+358	An hour of daydreaming
+359	You have an hour ahead of you, nothing to do. In your head…
+360	An overall picture takes shape, I sense where things are going
+361	One idea leads to ten others, I open lots of leads
+362	A colleague in difficulty
+363	A colleague is going through a rough patch. Spontaneously…
+364	I rally the team around them, I look after the atmosphere
+365	I talk to them one to one, with what I sincerely feel
+366	New software
+367	You have to learn a new tool.
+368	I want to understand its logic before using it
+369	I learn what I need to produce a result quickly
+370	At the museum
+371	In front of a work you like…
+372	I look for what the artist meant, what it evokes
+373	I look closely: the materials, the colours, the technique
+374	In the kitchen
+375	You’re making a dish.
+376	I start from an idea and mix inspirations
+377	I taste, I measure, I adjust every concrete detail
+378	Two friends in conflict
+379	Two friends are arguing and ask you to take sides.
+380	I try to work out who is right on the substance
+381	I try to make sure each one feels understood
+382	An absurd rule
+383	A new rule seems bad to you. What makes you react…
+384	It’s neither logical nor efficient
+385	What it puts people through
+386	A meal with friends
+387	What you enjoy most…
+388	Tasting new things, the intensity of the moment
+389	Finding the dishes and rituals I love
+390	An emergency
+391	Something unexpected happens, you have to act.
+392	I rely on the procedure, on what worked last time
+393	I react quickly and make do with what’s there
+394	A long-term project
+395	You have to imagine what comes next for a project.
+396	I quite quickly see the one path that seems right
+397	I imagine several scenarios and keep options open
+398	A book that stays with you
+399	What it leaves you with…
+400	A hidden meaning, an idea that lingers for a long time
+401	The urge to explore ten other subjects
+402	Your emotions
+403	When something touches you…
+404	I keep it to myself, it’s private
+405	I share it fairly easily, it creates a bond
+406	A group decision
+407	In a group, when it’s time to decide…
+408	I defend what seems right to me, even alone against everyone
+409	I make sure everyone agrees and feels comfortable
+410	A meeting that goes off the rails
+411	The discussion is scattering.
+412	I refocus: goal, agenda, decisions
+413	I point out the contradictions in what’s being said
+414	Explaining something
+415	When you explain a subject to someone…
+416	I go straight to the result and the useful steps
+417	I start from the principles so everything follows logically
+418	A hands-on task
+419	You have to assemble or repair something concrete.
+420	I do it the way I learned, with my tried-and-tested method
+421	I jump in and adjust as I go, by feel
+422	A brainstorming session
+423	A session where you look for ideas…
+424	I love it: ideas fly, I keep adding more
+425	I let things come, then one idea stands out as obvious
+426	Choosing a gift
+427	You’re choosing a gift for someone. What guides you…
+428	What will please them and also touch the people around them
+429	Something meaningful to me, that reflects me as much as them

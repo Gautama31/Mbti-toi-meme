@@ -1,0 +1,86 @@
+1450	Essa presença no real é guiada por uma lógica prática. Ele entende como as coisas funcionam e busca a solução mais eficiente no momento ({0}).
+1451	: a secundária equilibra a primária. {0} uma é uma coleta de informação, a outra é uma tomada de decisão; se uma é introvertida, a outra é extrovertida.
+1452	Suas respostas não desempatam claramente {0} e {1}. Não é um fracasso: a inferior é a função que menos conseguimos observar em nós. Sua escolha continua sendo {2}.
+1453	Função Criança, ela está ligada à criatividade e à expressão de si. Muitas vezes pode parecer imatura e ser menos desenvolvida do que as duas primeiras funções.
+1454	Essas respostas rápidas contam pouco: quando são unânimes, dão um ponto de vantagem a uma questão, nunca mais. Sempre são precisas cenas para concluir.
+1455	Por que esta cena: Contraprova: sob estresse, muitas vezes é a função inferior que toma a frente. {0} sua hipótese estiver certa, a sua deveria ser {1}.
+1456	Ele também pode gostar de organizar, executar e fazer seus projetos avançarem, muitas vezes em ondas de energia. Essa capacidade de estruturar se fortalece com o tempo ({0}).
+1457	O {0} vive primeiro no momento presente. Percebe os climas, as sensações e as oportunidades, e gosta de agir, compartilhar e aproveitar o que aparece ({1}).
+1458	Essa busca de coerência é alimentada por uma curiosidade que explora as possibilidades. Ele gosta de fazer ligações, imaginar hipóteses e abrir novas pistas ({0}).
+1459	O espelho da sua terciária ({0}). Astuta e rebelde, ela se rebela, pode armar ciladas ou ridicularizar as coisas. Ela protege sua « criança » quando se sente atacada.
+1460	Para recolher, o viajante tinha duas lanternas. Para escolher, duas balanças. Toque em cada ferramenta para abrir a descrição e ver como ele a usa na pousada.
+1461	O {0} se apoia primeiro na experiência. Guarda uma memória precisa do que foi feito, compara com o que conhece e dá grande valor à confiabilidade ({1}).
+1462	O espelho da sua secundária ({0}). Ela julga e critica, às vezes com severidade, voltada contra você ou projetada nos outros. Sob pressão, pode ficar cortante.
+1463	Essa análise se apoia numa percepção aguda do concreto. Ele observa, reage rápido e age com eficiência no instante, muitas vezes com habilidade manual ou física ({0}).
+1464	Essa atenção aos outros se apoia na experiência e nas referências. Ele se lembra do que já funcionou, dos hábitos e dos detalhes que importam para cada um ({0}).
+1465	Ela contrabalança a primária. {0} a primeira é uma coleta de informação, a segunda é uma tomada de decisão, e vice-versa; sua atitude também é invertida. Em você,
+1466	O {0} vive primeiro a partir dos seus valores internos. Muitas vezes sabe com precisão o que soa justo ou falso para ele, e procura continuar fiel ao que é ({1}).
+1467	O {0} vive primeiro a partir do que sente como justo. Seus valores são íntimos, precisos, e ele os expressa mais pelos atos do que por grandes discursos ({1}).
+1468	O {0} percebe primeiro as possibilidades e os ângulos inesperados. Liga as ideias, explora as hipóteses e vê com facilidade várias maneiras de abordar um problema ({1}).
+1469	Ele também pode se apoiar em referências estáveis, hábitos e uma memória precisa do que estudou ou viveu. Essa relação com a experiência se fortalece com o tempo ({0}).
+1470	Ele também pode gostar de explorar novas ideias e imaginar outras possibilidades, sobretudo quando servem às relações. Essa abertura se fortalece com o tempo ({0}).
+1471	Sua função primária é a que volta mesmo quando nada te é pedido, a que não te custa nada, muitas vezes já presente quando você era criança. Algumas cenas para desempatar.
+1472	O que você descreve lembra um {0} inferior. Isso não derruba a hipótese, mas a ordem das suas duas funções merece ser olhada de perto: {1} poderia vir primeiro.
+1473	Essa exploração é alimentada por uma necessidade de entender e verificar a coerência. Ele desmonta os raciocínios, procura as falhas e constrói seus próprios modelos ({0}).
+1474	No labirinto, uma cena por tela. Você pode escolher várias respostas, dizer « depende » ou responder com suas palavras. No alto, a faixa mostra o que pensamos, e por quê.
+1475	A ordem das suas duas funções do coração está apertada. Compare as duas pilhas e seus registros nas posições {0} e {1}, depois escolha aquela em que você se reconhece: quem decide é você.
+1476	Função Pai, ela é complementar à função Herói e ajuda a atingir os objetivos. Muitas vezes é desenvolvida e pode parecer quase tão forte quanto a função Herói.
+1477	Essa bússola interna se abre ao mundo pela curiosidade. Ele explora as possibilidades, as ideias e as pessoas, e vê com facilidade o que uma situação poderia se tornar ({0}).
+1478	Essa sensibilidade se abre ao mundo através do concreto e do presente. Ele nota as cores, as texturas, os gestos, e gosta de agir, criar ou sentir no instante ({0}).
+1479	Ele também pode gostar de organizar, fazer as coisas avançarem e atingir objetivos concretos, sobretudo quando têm sentido para ele. Essa capacidade se fortalece com o tempo ({0}).
+1483	Ele também pode se ancorar nas suas lembranças, nos seus hábitos e no que tem sentido na sua história. Essa relação com o vivido muitas vezes se fortalece com a idade e lhe dá estabilidade ({0}).
+1484	Ele também pode gostar da ação concreta, das experiências vividas e do prazer do momento, sobretudo quando são compartilhados. Esse lado mais espontâneo muitas vezes se desenvolve com o tempo ({0}).
+1486	Ele também pode desenvolver uma intuição mais profunda sobre o que as coisas significam e sobre a orientação da sua vida. Essa dimensão mais reflexiva muitas vezes amadurece com o tempo ({0}).
+1487	Ele também pode ter prazer em explorar novas ideias ou imaginar outras maneiras de fazer, muitas vezes de um jeito mais lúdico. Essa abertura se desenvolve com o tempo ({0}).
+1488	Todo mundo usa as quatro. O MBTI descreve preferências, não capacidades. O Feeling ({0}) não é « ter emoções », o Thinking ({1}) não é « não tê-las ».
+1489	Ela contrabalança a primária. {0} a primeira é uma coleta de informação, a segunda é uma tomada de decisão, e vice-versa; sua atitude também é invertida. No exemplo {1},
+1490	Suas respostas lembram mais a inferior de um {0} ({1}). Isso sozinho não muda seu tipo. Releia a ordem das suas duas funções do coração: qual vem realmente primeiro?
+1492	O {0} percebe primeiro as possibilidades. Uma ideia puxa outra, um encontro abre uma pista; ele vê espontaneamente o que as pessoas e as situações poderiam se tornar ({1}).
+1493	Ela contrabalança a primária. {0} a primeira é uma coleta de informação, a segunda é uma tomada de decisão, e vice-versa; sua atitude também é invertida. Neste exemplo ({1}),
+1494	Essa energia de ação é guiada por uma intuição que antecipa. Ele pressente aonde leva uma estratégia, liga os elementos numa visão de conjunto e ajusta sua direção de acordo ({0}).
+1495	Seu « pai », que completa a primária. Sua primária recolhe ({0}), sua secundária decide e parte para a ação ({1}). Ela assume a atitude inversa: introvertida, voltada para dentro.
+1496	Seu « pai », que completa a primária. Sua primária recolhe ({0}), sua secundária decide e parte para a ação ({1}). Ela assume a atitude inversa: extrovertida, voltada para fora.
+1497	de linha. {0} a primária é uma coleta de informação, a secundária é uma tomada de decisão, e vice-versa; se a primária é introvertida, a secundária é extrovertida, e vice-versa.
+1498	O labirinto só propõe as funções úteis para desempatar: as que não apareceram não são contadas. Esses números descrevem suas respostas, não uma medida das suas funções.
+1499	Por que esta cena: Entre {0} e {1}, qual vem primeiro? Por enquanto {2} {3} – {4} {5}. Decidido com {6} respostas e {7} de vantagem, ou {8} respostas: será sua função primária.
+1500	O {0} percebe primeiro as pessoas e as ligações entre elas. Sente o estado de espírito de um grupo, o que cada um atravessa, e leva isso em conta no jeito de agir e de se comunicar ({1}).
+1501	Seu « pai », que completa a primária. Sua primária decide ({0}), sua secundária alimenta suas escolhas recolhendo ({1}). Ela assume a atitude inversa: introvertida, voltada para dentro.
+1502	Seu « pai », que completa a primária. Sua primária decide ({0}), sua secundária alimenta suas escolhas recolhendo ({1}). Ela assume a atitude inversa: extrovertida, voltada para fora.
+1503	Organizar, planejar ou decidir de forma impessoal lhe custa mais. Sob pressão, pode ficar duro ou apressado; amadurecendo, aprende a estruturar o que importa para ele ({0}).
+1509	Ela contrabalança a primária. {0} a primeira é uma coleta de informação, a segunda é uma tomada de decisão, e vice-versa; sua atitude também é invertida. Neste exemplo ({1} depois {2}),
+1510	Função Herói, ela corresponde ao jeito como uma pessoa trata as informações e toma decisões. Muitas vezes é a mais visível para os outros e representa a força mais usada.
+1511	Suas respostas apontam {0} como sua função inferior, a que a hipótese {1} prevê: o terreno que te custa, que se abre tarde e que transborda sob estresse. Sua hipótese se reforça.
+1513	Função Inferior ou Enfermeira, às vezes chamada de anima/animus, ela muitas vezes é menos visível e menos desenvolvida do que as outras funções. Pode emergir em situações de estresse ou de crise.
+1519	O {0} muitas vezes vê a direção antes do caminho. As pistas se juntam nele até formar uma visão de conjunto, às vezes difícil de explicar, do que uma situação está se tornando ({1}).
+1520	{0}: a inferior de um {1}. {2}: a de um {3}, o tipo que inverte suas duas funções do coração. As respostas neutras não contam. A contravalidação alerta, ela nunca muda seu tipo sozinha.
+1522	O espelho da sua função inferior ({0}). É a mais estranha: raramente consciente, pode se mostrar destrutiva nas grandes crises. Domada, ela se torna uma fonte de transformação.
+1523	Os eixos não desempatam a ordem das suas duas funções do coração: um {0} e um {1} vivem nos mesmos eixos. Eles verificam a coerência da sua percepção e da sua decisão, diante de um tipo vizinho como {2}.
+1524	Depois de encontradas a primária e a secundária, as duas seguintes decorrem delas. O que importa é o lugar de cada função: ela não se expressa do mesmo jeito em primeira ou em quarta posição.
+1526	Ele também pode ser sensível ao clima e ao efeito que produz nos outros, e leva isso em conta, às vezes com muita desenvoltura social. Essa dimensão muitas vezes se desenvolve com a experiência ({0}).
+1528	Essa atenção aos outros se apoia numa intuição que busca o sentido e a direção. Ele pressente o que as pessoas ou as situações podem se tornar, e essa visão muitas vezes orienta seu engajamento ({0}).
+1530	No labirinto, uma cena por tela. Você pode escolher várias respostas, dizer « depende » ou responder com suas palavras. No alto, uma constelação se acende conforme suas respostas: toque nela para ver por quê.
+1531	Função Crítica, ela se opõe à função Herói e pode ser usada para oferecer uma perspectiva diferente. Muitas vezes é mais desenvolvida nos indivíduos introvertidos do que nos extrovertidos.
+1532	Cada tipo organiza as oito funções numa ordem. As quatro primeiras são a « luz », as quatro seguintes a « sombra ». Toque numa posição para ver seu papel. Para ver sua própria pilha, jogue « Descobrir meu tipo ».
+1533	. É possível se apropriar dela, mas na maioria das vezes ela fica ali na defensiva: estressa mais do que entusiasma (coisas demais ao mesmo tempo, uma impressão de perder o chão). Nada a ver com a desenvoltura que ela tem num
+1535	Ele também sente a necessidade de questionar suas intuições, entender seus mecanismos e verificar sua coerência lógica. Pode ter muito prazer em modelar o que percebe intuitivamente ({0}).
+1537	Suas duas funções tinham a mesma atitude; no modelo, elas são sempre opostas. A leitura mais coerente com o conjunto das suas respostas: {0} em vez de {1}. Você pode rever suas respostas no caderno.
+1538	Por que esta cena: Contraprova: a contravalidação não deu sinal claro. Estas cenas verificam seus eixos ({0} diante de um vizinho como {1}); elas não desempatam a ordem das suas duas funções do coração.
+1539	Agora saímos da pousada para a verdadeira descrição das funções. Aqui estão elas, duas a duas, sem o nome. Para cada descrição, escolha a função: dizemos se está certo depois que as duas respostas forem dadas.
+1541	As projeções distantes e as interpretações abstratas lhe custam mais. Sob pressão, pode ser invadido por pressentimentos sombrios; com o tempo, aprende a refletir sobre a direção da sua vida ({0}).
+1542	O imprevisto, as possibilidades múltiplas e as mudanças repentinas lhe custam mais. Sob pressão, pode imaginar cenários catastróficos; amadurecendo, aprende a se abrir a novas possibilidades ({0}).
+1543	A expressão emocional e as expectativas nas relações lhe custam mais. Sob pressão, pode ser tomado pelas emoções ou se sentir rejeitado; amadurecendo, aprende a reconhecer a importância dos laços ({0}).
+1544	As emoções íntimas e as questões de valores pessoais lhe custam mais. Sob pressão, pode se sentir incompreendido ou magoado; amadurecendo, aprende a reconhecer o que importa profundamente para ele ({0}).
+1545	O espelho da sua primária ({0}), com a atitude invertida. Você tem acesso a ela quase com a mesma facilidade, mas na defensiva: ela aparece quando te contradizem ou te pressionam, muitas vezes para se opor, às vezes com teimosia.
+1546	Cada estrela é uma função. Ela se acende quando suas respostas a apontam. Uma questão é decidida assim que um lado tem {0} respostas com {1} de vantagem, ou {2} respostas. {3} você hesitar, propomos mais cenas, até {4}.
+1548	Eis exatamente o que é enviado: seu tipo, alguns números e um identificador de viajante sorteado ao acaso. Nenhuma das suas respostas ao questionário. {0} você enviar por e-mail, o autor verá, por outro lado, seu endereço de remetente.
+1549	O imprevisto e as possibilidades múltiplas lhe custam mais. Sob pressão, pode imaginar o pior ou se sentir sobrecarregado pela incerteza; amadurecendo, aprende a acolher a mudança com mais flexibilidade ({0}).
+1550	A análise impessoal e a crítica lógica lhe custam mais. Sob pressão, pode ficar severo ou duvidar da sua competência; amadurecendo, aprende a tomar distância para verificar a coerência das coisas ({0}).
+1551	Por trás dessa aparência racional existe um mundo de valores mais pessoal e muitas vezes discreto. Ele sabe o que importa para ele, mesmo que compartilhe pouco, e essa fidelidade interior pode se afirmar com os anos ({0}).
+1552	Função de criança rebelde que se opõe à eterna criança, ela muitas vezes é pouco desenvolvida e pouco visível. Pode ser útil para resolver problemas. Seu objetivo é proteger a eterna criança contra os ataques dos outros.
+1553	As emoções compartilhadas e as expectativas dos outros lhe custam mais. Sob pressão, pode se sentir submerso ou ferido por um olhar; com o tempo, aprende a expressar o que sente e a levar em conta os laços ({0}).
+1554	Suas duas funções tinham a mesma atitude, o que acontece quando uma função terciária se destaca muito. A leitura mais coerente com o conjunto das suas respostas: {0} em vez de {1}. Você pode rever suas respostas no caderno.
+1555	Essa visão procura então se traduzir em resultados. Ele define objetivos, estrutura, planeja e verifica se os meios servem de verdade ao objetivo; dá mais peso ao que funciona do que ao que gera consenso ({0}).
+1556	Ele também pode ser atento ao clima e gostar do jogo das trocas; leva os outros em conta, às vezes de um jeito mais desajeitado ou mais provocador do que gostaria. Essa dimensão relacional se refina com o tempo ({0}).
+1557	Seis cenas, cerca de dois minutos. Verificamos se sua função inferior se comporta como previsto para um {0} ({1}), diante da de um {2} ({3}): o que sempre te custou, o que se abriu tarde, o que transborda sob estresse.
+1558	A sombra de {0} é {1}: as mesmas funções, na mesma posição, com a atitude invertida. Seu inverso é {2}: exatamente as mesmas quatro funções de luz, mas na ordem inversa. A primária de um é a inferior do outro.
+1559	A projeção a longo prazo e a busca do sentido oculto lhe custam mais. Sob pressão, pode imaginar intenções ocultas ou um futuro sombrio; com o tempo, aprende a tomar distância sobre a direção da sua vida ({0}).

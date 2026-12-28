@@ -1,0 +1,40 @@
+K:Bienvenue, voyageur	مرحبًا أيها المسافر
+K:Ici, on découvre son type MBTI par les fonctions cognitives de Jung. Par quelle porte veux-tu entrer ?	هنا تكتشف نمطك في MBTI من خلال وظائف يونغ المعرفية. من أي باب تريد أن تدخل؟
+K:Découvrir d’abord	أكتشف أولًا
+K:Un conte illustré en six pages pour comprendre les huit fonctions, avec de petits jeux. Le test vient après.	حكاية مصوّرة في ست صفحات لفهم الوظائف الثماني، مع ألعاب صغيرة. الاختبار يأتي بعدها.
+K:⏱ environ {0} minutes, puis le test	⏱ حوالي {0} دقائق، ثم الاختبار
+K:Trouver mon type tout de suite	أجد نمطي الآن
+K:Un échauffement rapide, puis des scènes, une par écran. Le conte reste ouvert à tout moment.	تمرين سريع، ثم مشاهد، مشهد في كل شاشة. الحكاية تبقى متاحة في أي وقت.
+K:⏱ environ {0} minutes	⏱ حوالي {0} دقائق
+K:Les onglets en haut te laissent passer de l’un à l’autre quand tu veux.	الألواح في الأعلى تسمح لك بالانتقال بينهما متى شئت.
+K:Un échauffement de seize phrases, puis des scènes, une par écran. En haut, une constellation s’allume au fur et à mesure : touche-la pour voir les indices. Ton carnet garde tes réponses, modifiables à tout moment. À la fin : tes quatre fonctions de lumière et ce que chacune veut dire à sa place.	تمرين من ست عشرة جملة، ثم مشاهد، مشهد في كل شاشة. في الأعلى، كوكبة تضيء شيئًا فشيئًا: المسها لترى الدلائل. دفترك يحفظ إجاباتك، ويمكنك تعديلها في أي وقت. في النهاية: وظائفك الأربع المضيئة ومعنى كل واحدة في مكانها.
+K:{0} tu es sûr de toi, c’est rapide : une quinzaine de scènes. {1} tu hésites, on prend le temps de poser plus de scènes.	إذا كنت واثقًا من نفسك، فالأمر سريع: حوالي خمسة عشر مشهدًا. وإذا ترددت، نأخذ وقتنا ونعرض مشاهد أكثر.
+K:Dans le labyrinthe, une scène par écran. Tu peux choisir plusieurs réponses, dire « ça dépend » ou répondre avec tes mots. En haut, une constellation s’allume au fil de tes réponses : touche-la pour voir pourquoi.	في المتاهة، مشهد في كل شاشة. يمكنك اختيار أكثر من إجابة، أو قول «حسب الموقف»، أو الإجابة بكلماتك. في الأعلى، كوكبة تضيء مع إجاباتك: المسها لترى السبب.
+K:Touche la réponse qui te ressemble : la suite arrive toute seule. Tu peux en choisir plusieurs.	المس الإجابة التي تشبهك: المشهد التالي يأتي وحده. يمكنك اختيار أكثر من إجابة.
+K:La suite arrive toute seule. Une autre réponse te parle aussi ? Touche-la vite.	المشهد التالي يأتي وحده. هل تناسبك إجابة أخرى أيضًا؟ المسها بسرعة.
+K:Suivante	التالي
+K:Plusieurs réponses : chacune compte un peu. La suite arrive toute seule. Une autre réponse te parle aussi ? Touche-la vite.	أكثر من إجابة: كل واحدة تُحسب قليلًا. المشهد التالي يأتي وحده. هل تناسبك إجابة أخرى أيضًا؟ المسها بسرعة.
+K:Chaque étoile est une fonction. Elle s’allume quand tes réponses la désignent. Une question est tranchée dès qu’un côté a {0} réponses avec {1} d’avance, ou {2} réponses. {3} tu hésites, on pose plus de scènes, jusqu’à {4}.	كل نجمة وظيفة. تضيء عندما تشير إليها إجاباتك. يُحسم السؤال عندما يحصل أحد الجانبين على {0} إجابات بفارق {1}، أو على {2} إجابات. إذا ترددت، نعرض مشاهد أكثر، حتى {4}.
+K:Étape en cours	المرحلة الحالية
+K:· Tes deux préférences : {0} ou {1}, {2} ou {3}	· تفضيلاك: {0} أو {1}، {2} أو {3}
+K:· Leur attitude : {0} ou {1}	· اتجاههما: {0} أو {1}
+K:· Laquelle vient en premier ?	· أيهما يأتي أولًا؟
+K:Découvrir mon portrait complet	اكتشف صورتك الكاملة
+K:Partager ma carte	شارك بطاقتي
+K:Une hypothèse, pas une étiquette : tu gardes le dernier mot.	فرضية، لا تصنيف: الكلمة الأخيرة لك.
+K:Valider mon type avec une IA	تحقق من نمطي مع ذكاء اصطناعي
+K:un dossier complet à lui donner	ملف كامل تعطيه له
+K:Ma carte	بطاقتي
+K:Dossier pour une IA	ملف للذكاء الاصطناعي
+K:Télécharge ce fichier, ou copie-le, puis donne-le à l’assistant IA de ton choix (Claude, ChatGPT…). Il contient notre méthode, toutes tes réponses avec les questions posées, et ton hypothèse. L’IA pourra en discuter avec toi pour valider ou nuancer ton type.	نزّل هذا الملف أو انسخه، ثم أعطه للمساعد الذكي الذي تختاره (Claude، ChatGPT…). فيه طريقتنا، وكل إجاباتك مع الأسئلة، وفرضيتك. يمكن للذكاء الاصطناعي أن يناقشه معك ليؤكد نمطك أو يدقّقه.
+K:Copier	نسخ
+K:Télécharger	تنزيل
+K:Copié.	تم النسخ.
+K:MBTI Toi-même · les fonctions cognitives de Jung	MBTI بنفسك · وظائف يونغ المعرفية
+K:Appui long sur l’image pour l’enregistrer ou la partager.	اضغط مطولًا على الصورة لحفظها أو مشاركتها.
+K:Télécharger l’image	نزّل الصورة
+K:ou {0}, si {1} vient en premier	أو {0}، إذا جاءت {1} أولًا
+K:Fichier enregistré.	تم حفظ الملف.
+K:Ouvre la page dans un navigateur pour enregistrer le fichier.	افتح الصفحة في متصفح لحفظ الملف.
+K:Le téléchargement n’est pas disponible ici.	التنزيل غير متاح هنا.
+K:Pour la garder, fais une capture d’écran ou un appui long sur l’image.	لحفظها، التقط صورة للشاشة أو اضغط مطولًا على الصورة.

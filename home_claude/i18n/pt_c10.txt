@@ -1,0 +1,90 @@
+1560	Não exatamente: a descrição {0} é {1}, a descrição {2} é {3}. Mude suas escolhas para corrigir. A primeira se apoia em referências internas (introvertida); a segunda se volta para o que se apresenta lá fora (extrovertida).
+1561	Não exatamente: a descrição {0} é {1}, a descrição {2} é {3}. Mude suas escolhas para corrigir. A primeira se volta para o que se apresenta lá fora (extrovertida); a segunda se apoia em referências internas (introvertida).
+1562	Suas próprias emoções e seus valores íntimos muitas vezes ficam em segundo plano. Ele pode se sentir mal compreendido ou vulnerável quando eles surgem; com o tempo, aprende a abrir espaço para eles e a reconhecê-los como uma bússola ({0}).
+1563	A rotina, os detalhes e a regularidade lhe custam mais. Sob pressão, pode se fixar num sintoma, numa lembrança ou numa limitação material; amadurecendo, aprende a se apoiar em hábitos que o estabilizam ({0}).
+1564	Cada questão é decidida assim que um lado tem {0} respostas com {1} de vantagem, ou {2} respostas. {3} você tiver certeza, é rápido: umas quinze cenas. {4} você hesitar, levamos tempo para propor mais cenas, até {5} por questão.
+1565	Mais discreta, a análise lógica impessoal lhe custa mais. Sob pressão, pode ficar severo consigo mesmo ou duvidar da sua competência; amadurecendo, aprende a tomar distância para verificar a coerência das suas escolhas ({0}).
+1566	Nenhum cookie, nenhum rastreador, só um cartão-postal da sua viagem: seu tipo e dois ou três números, sem suas respostas. Cada cartão ajuda a redesenhar o labirinto para os próximos viajantes. (E o autor adora receber correspondência.)
+1567	A rotina, os detalhes repetitivos e a atenção ao corpo lhe custam mais. Sob pressão, pode se fechar em si mesmo ou remoer pequenas coisas; com o tempo, aprende a encontrar estabilidade em referências familiares ({0}).
+1568	A organização impessoal, os prazos e a lógica da eficiência lhe custam mais. Sob pressão, pode ficar de repente crítico ou querer resolver tudo de uma vez; amadurecendo, aprende a estruturar sem renegar o que importa para ele ({0}).
+1569	Essa compreensão intuitiva do mundo vem acompanhada de uma sensibilidade às dinâmicas humanas. Ele percebe o que vivem as pessoas ao seu redor e leva isso em conta no seu jeito de ser e de agir; gosta de acompanhar cada um na sua evolução ({0}).
+1570	Baixe este arquivo, ou copie-o, e entregue-o ao assistente de IA da sua escolha (Claude, ChatGPT…). Ele contém nosso método, todas as suas respostas com as perguntas feitas, e a sua hipótese. A IA poderá conversar com você sobre isso para validar ou matizar seu tipo.
+1571	Voltado para o futuro e para as ideias, ele pode perder o contato com o instante, com o corpo ou com os prazeres simples. Sob tensão, esse presente negligenciado pode voltar de forma brusca; com o tempo, a ação concreta e as sensações se tornam um recurso ({0}).
+1572	É matemático. A secundária sempre assume a atitude inversa da primária (se uma é introvertida, a outra é extrovertida) e a outra família (se uma é uma tomada de decisão, a outra é uma coleta de informação). Então só restam duas candidatas.
+1573	Comparar o presente com impressões vividas e guardadas dentro de si. Apoiar-se nas suas referências, no que já deu provas, na memória precisa das experiências; gostar de ancorar hábitos. Estar atento às sensações internas, ao corpo, e encontrar sentido no vivido.
+1574	Absorvido pelo seu mundo interior, ele às vezes pode negligenciar o presente, o corpo ou o ambiente imediato. Com o tempo, pode descobrir nas experiências sensoriais, no movimento e no contato com a natureza uma fonte de equilíbrio e realização ({0}).
+1575	Seu terreno natural, seu « herói ». « Harmonia interna »: é assim que você aborda o mundo espontaneamente, mesmo quando nada lhe é pedido. Voltada para dentro, ela não é necessariamente o que os outros notam primeiro: muitas vezes eles veem antes sua secundária.
+1576	Estar plenamente no presente e nos sentidos. Impregnar-se das sensações do ambiente, notar na hora o que acontece, reagir rápido e agir concretamente sobre a situação. Gostar da intensidade, das novas experiências e do contato direto com o mundo físico.
+1577	Decidir levando em conta a harmonia do grupo, os valores compartilhados e o efeito sobre os outros. Sentir as dinâmicas de grupo, as nuances emocionais e as necessidades de cada um, e ajustar o próprio jeito de ser para que o laço se mantenha. Expressar as emoções para fora.
+1578	Seu terreno natural, seu « herói ». « O que é e será »: é assim que você aborda o mundo espontaneamente, mesmo quando nada lhe é pedido. Voltada para dentro, ela não é necessariamente o que os outros notam primeiro: muitas vezes eles veem antes sua secundária.
+1579	Função de pai crítico, ela apoia a função Pai e pode ajudar a resolver problemas ou a atingir objetivos. Muitas vezes é menos desenvolvida do que a anterior. Pode se manifestar para dentro do ego, ou então ser projetada nos outros.
+1580	Seu terreno natural, seu « herói ». « Compreensão do mundo »: é assim que você aborda o mundo espontaneamente, mesmo quando nada lhe é pedido. Voltada para dentro, ela não é necessariamente o que os outros notam primeiro: muitas vezes eles veem antes sua secundária.
+1581	Ver o que poderia ser a partir do que é. Aproveitar o que aparece para abrir pistas, ligar ideias distantes, explorar o novo. As possibilidades se multiplicam no contato com o mundo. Ser imaginativo, curioso, e muitas vezes talentoso para encontrar soluções criativas.
+1582	Essa compreensão intuitiva do mundo vem acompanhada de uma sensibilidade às dinâmicas humanas. Ele procura naturalmente ajustar seu jeito de ser aos outros, preservar a harmonia e acompanhar as pessoas na sua evolução, às vezes em detrimento das próprias necessidades ({0}).
+1583	Função demônio oposta à inferior, ela é a menos desenvolvida de todas as funções e raramente é usada de forma consciente. Pode ser explorada e desenvolvida com a prática e o autoconhecimento, mas muitas vezes continua sendo a que nos parece mais estranha.
+1584	Seu terreno natural, seu « herói ». « O que era, memória histórica »: é assim que você aborda o mundo espontaneamente, mesmo quando nada lhe é pedido. Voltada para dentro, ela não é necessariamente o que os outros notam primeiro: muitas vezes eles veem antes sua secundária.
+1585	Um aquecimento de oito frases, depois cenas, uma por tela. No alto, as casas vão se preenchendo: toque nelas para ver as pistas. Seu caderno guarda suas respostas, que podem ser alteradas a qualquer momento. No fim: suas quatro funções de luz e o que cada uma quer dizer no seu lugar.
+1586	Um aquecimento de dezesseis frases, depois cenas, uma por tela. No alto, as casas vão se preenchendo: toque nelas para ver as pistas. Seu caderno guarda suas respostas, que podem ser alteradas a qualquer momento. No fim: suas quatro funções de luz e o que cada uma quer dizer no seu lugar.
+1587	Um aquecimento de dezesseis frases, depois cenas, uma por tela. No alto, uma constelação vai se acendendo: toque nela para ver as pistas. Seu caderno guarda suas respostas, que podem ser alteradas a qualquer momento. No fim: suas quatro funções de luz e o que cada uma quer dizer no seu lugar.
+1588	Racionalizar os dados do mundo externo num modelo lógico apoiado em fatos, com uma eficiência demonstrada por ações. Organizar o mundo externo segundo critérios objetivos e mensuráveis. Precisar de provas tangíveis, ser pragmático na execução e buscar soluções concretas.
+1589	Estar à vontade com a natureza das coisas sem sempre conseguir nomeá-las, entender com facilidade o que é e o que será, os prós e os contras. As pistas se juntam numa única leitura, às vezes de repente. Ir à essência das coisas, distinguir o importante do supérfluo e pressentir aonde elas levam.
+1590	Julgar segundo uma escala de valores pessoal e íntima. Buscar o acordo entre o que se sente, pensa e faz: a autenticidade acima de tudo, em busca de harmonia interior e de evolução. Saber muito rápido se algo é justo para si, mesmo sem conseguir explicar, e considerar os próprios valores antes de decidir.
+1591	O {0} olha naturalmente além do que é visível. Procura entender a natureza profunda das coisas, ligar elementos aparentemente independentes e pressentir para onde uma situação evolui. Essa capacidade de ler nas entrelinhas pode lhe dar um lado um tanto misterioso, até místico ({1}).
+1592	Buscar um sentido lógico para as coisas. Criar um quadro interno para entender o modo como o mundo funciona, pela experiência e pela interiorização. Prezar a precisão das definições e a coerência de um quadro lógico pessoal, que não precisa de validação externa. Identificar os erros e as incoerências de raciocínio.
+1593	Costuma-se atribuir a ela um sentido de comportamento (organizado, que antecipa, ou ao contrário espontâneo): é ambíguo. {0} e {1} são funções voltadas para a ação: elas necessariamente antecipam, mas muitas vezes em tempo real, no decorrer da ação. Isso nem sempre se vê como uma atitude, e alguém J pode parecer muito despreocupado.
+1594	As quatro seguintes formam a sombra. Elas funcionam em espelho: cada uma retoma uma função de luz, na mesma posição, com a atitude invertida. Em você, {0} responde a {1}, {2} a {3}, {4} a {5} e {6} a {7}. Elas são menos conscientes, mas são acessadas na mesma ordem: o anti-herói é a mais próxima, o demônio a mais distante.
+1595	Uma função pode assumir todas essas cores, qualquer que seja seu lugar. O que o lugar muda é a probabilidade: o registro que ela assume com mais frequência, sua « configuração padrão ». Em {0} e em {1}, o registro mais frequente é o impulso; em {2} e em {3}, é mais a vigilância. E quanto mais se desce na pilha, menos natural é a função: ela pede mais esforço e se expressa de forma mais desajeitada. É o ditado dos defeitos das nossas qualidades. Mas o que varia é a frequência, não a possibilidade.
+1596	Uma mesma função não se expressa exatamente do mesmo jeito conforme seu lugar. São tendências que se somam, mais do que caixas: em {0} (o herói) e em {1} (a criança), ela pende para o impulso, confiante, voltada para o que pode dar certo; em {2} (o pai) e em {3} (a inferior), ela pende para a vigilância, antecipa o que pode dar errado, se sente responsável ou ameaçada. E uma função colocada mais abaixo pode ter grandes momentos de verdade, fluidos e sem esforço, que lembram os de uma primária. Uma pista de leitura entre outras, não uma regra.
+1597	Uma função pode assumir todas essas cores, qualquer que seja seu lugar. O que o lugar muda é a probabilidade: o registro que ela assume com mais frequência, sua « configuração padrão ». Em {0} e em {1}, o registro mais frequente é o impulso; em {2} e em {3}, é mais a vigilância. E quanto mais se desce na pilha, menos natural é a função: ela pede mais esforço e se expressa de forma mais desajeitada. É o ditado dos defeitos das nossas qualidades. Mas o que varia é a frequência, não a possibilidade. Na sombra (posições {4} a {5}), é o inverso do impulso: é possível se apropriar da função, mas ela é vivida mais na defensiva, e estressa mais do que entusiasma.
+1598	📲 Instalar o app
+1599	Um ícone no seu celular ou computador, e funciona até sem conexão.
+1600	Instalar o app
+1601	No iPhone ou iPad, abra esta página no Safari, toque no botão Compartilhar (o quadrado com uma seta para cima) e depois em « Adicionar à Tela de Início ».
+1602	Abra o menu do seu navegador (⋮ ou ⋯) e escolha « Instalar aplicativo » ou « Adicionar à tela inicial ».
+1603	No computador, o Chrome e o Edge também mostram um pequeno ícone de instalação no fim da barra de endereço.
+1604	O que me parece justo aqui é o que permite que cada um mantenha seu lugar: procuro o terreno comum
+1605	O que me parece justo aqui é o que eu mesmo penso do assunto, mesmo que não diga
+1606	Que ela preserve meus laços com as pessoas que importam, e que elas possam entendê-la
+1607	Que eu possa encará-la de frente, mesmo que as pessoas que importam não a entendam
+1608	O que vai agradá-la, pelo que percebo dos gostos dela e do que se costuma fazer na ocasião
+1609	O que tem a ver com ela, pela imagem pessoal que tenho dela, mesmo que seja inesperado
+1610	Ajudo do meu jeito: o que me parece sincero e justo para ele, mesmo que seja discreto
+1611	Ajudo como se ajuda nesses momentos: fico disponível, mobilizo a equipe se for preciso
+1612	A boa decisão é aquela que o grupo pode adotar como sua: procuro o que une
+1613	A boa decisão é aquela que respeita o que me parece essencial, mesmo que eu precise defendê-la sozinho
+1614	Quando o clima ficava tenso entre os outros, eu sentia rápido e procurava acalmar
+1615	Quando eram injustos com alguém, eu sentia muito forte, e isso me revoltava, mesmo em silêncio
+1616	olho primeiro se o projeto se sustenta, para ajudá-lo a torná-lo sólido: sua lógica, seus pontos fracos
+1617	aquela que corresponde melhor ao que importa para mim e para os meus
+1618	aquela que me parece a melhor depois de tudo bem pesado, vantagens e desvantagens
+1619	O que precisa se sustentar para o plano funcionar: sua lógica, seus pontos fracos
+1620	encontrar a saída que será justa para as pessoas envolvidas
+1621	a impressão de conjunto que guardo, o que aquilo me deu vontade de imaginar
+1622	o que vimos, provamos, vivemos: cenas que me voltam como se eu estivesse lá
+1623	procura o que há por trás, o que aquilo diz da situação dele
+1624	Penso de novo no que importa para mim
+1625	Desmonto uma questão até entendê-la
+1626	Organizar para que sirva: objetivos, etapas, resultados mensuráveis
+1627	Entender: construir na cabeça um modelo que explica como tudo se articula
+1628	Procuro a solução mais eficiente: manual, tutorial, ou um profissional se for mais rápido
+1629	Aprendo usando num caso real, para obter um resultado
+1630	Minha mente liga situações entre si e sente para onde elas evoluem
+1631	Minha mente volta ao que sinto, e ao que importa para mim no que estou vivendo
+1632	Sentir o que está em jogo por trás de uma situação, e para onde ela evolui
+1633	Pressentir para onde as coisas vão
+1634	Sentir o que soa justo ou falso, e se manter nisso
+1635	Minha leitura do que está em jogo por trás da situação
+1636	Uma escuta do que importa para ela, sem dizer o que ela deve pensar
+1637	Apoio, e um olhar sobre o que vivem as pessoas ao redor dela
+1638	Sente para onde as coisas evoluem
+1639	Guiado pelos seus valores, sabe o que importa para ele
+1640	Eles compartilham meu tipo
+1641	Atores, artistas, atletas, heróis de filmes ou séries… quem funciona como você?
+1642	No Personality Database, milhares de celebridades e personagens são tipados, votados e comentados pelos internautas: o bastante para você se reconhecer em figuras que conhece. No {0}Personalities, você encontra o retrato do tipo e seus representantes famosos.
+1643	Ver no Personality Database ↗
+1644	Ver no {0}Personalities ↗
+1645	Essas tipagens são feitas por internautas ou por testes on-line: para ver com curiosidade e distanciamento.
+1646	No Personality Database, milhares de celebridades e personagens são tipados, votados e comentados pelos internautas: o bastante para você se reconhecer em figuras que conhece. No 16Personalities, você encontra o retrato do tipo e seus representantes famosos.
+1647	Ver no 16Personalities ↗
+1648	No Personality Database, milhares de celebridades e personagens são tipados, votados e comentados pelos internautas: o bastante para você se reconhecer em figuras que conhece. No {0}6Personalities, você encontra o retrato do tipo e seus representantes famosos.
+1649	Ver no {0}6Personalities ↗

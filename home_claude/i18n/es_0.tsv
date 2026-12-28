@@ -1,0 +1,215 @@
+0	El cuento
+1	Encontrar mi tipo
+2	Las {0} funciones
+3	Parte {0} · El cuento
+4	Prólogo
+5	Familias
+6	{0} funciones
+7	Actitudes
+8	Epílogo
+9	El viajero de las ocho herramientas
+10	Érase una vez un viajero. Cada día, en el camino, hacía dos gestos tan naturales que nunca pensaba en ellos.
+11	Primero,
+12	recogía
+13	: lo que veía, sentía, intuía. Luego
+14	elegía
+15	: por dónde ir, en quién confiar, qué hacer.
+16	Captación de información
+17	(percepción)
+18	Recoger. Jung habla de funciones de percepción.
+19	Toma de decisiones
+20	(juicio)
+21	Elegir. Jung habla de funciones de juicio.
+22	Son las dos grandes familias del MBTI. El cuento las sigue de principio a fin.
+23	Pasar la página
+24	Partes
+25	Capítulos del cuento
+26	Página {0}: Prólogo
+27	Página {0}: Familias
+28	Página {0}: {1} funciones
+29	Página {0}: Actitudes
+30	Página {0}: Epílogo
+31	Capítulo {0} · Las dos familias: percepción y juicio
+32	Una noche, una posada
+33	Esa noche, empuja la puerta de una posada desconocida. Por su cabeza pasan cuatro pensamientos.
+34	Te toca
+35	Adivina, para cada pensamiento, si se trata de
+36	captación de información
+37	(percepción) o de
+38	toma de decisiones
+39	(juicio).
+40	«La luz es suave junto a la ventana.»
+41	«Me quedo con esta mesa: aquí estaremos tranquilos.»
+42	«Pido la sopa, es lo más sensato esta noche.»
+43	«Esta sala me recuerda a la posada de mi pueblo.»
+44	Página anterior
+45	Sí: llega una información, todavía no se ha decidido nada. Es percepción.
+46	No del todo: aquí decide (juicio). Toca la otra respuesta para corregir.
+47	Percepción y juicio: dos gestos, a menudo en el mismo minuto.
+48	No del todo: aquí solo recoge (percepción). Toca la otra respuesta para corregir.
+49	Sí: se apoya en algo para decidir. Es juicio.
+50	Capítulo {0} · Las cuatro funciones básicas: {1}, {2}, {3}, {4}
+51	Dos faroles, dos balanzas
+52	Para recoger, el viajero tenía dos faroles. Para elegir, dos balanzas. Toca cada herramienta para abrir su descripción y ver cómo la usa en la posada.
+53	Dos faroles
+54	Sensación
+55	El farol de los sentidos
+56	Abrir
+57	iNtuición
+58	El farol de lo posible
+59	Dos balanzas
+60	Sentimiento (Feeling)
+61	La balanza del corazón
+62	Pensamiento (Thinking)
+63	La balanza de la razón
+64	Te toca
+65	¿Qué función usa el viajero en cada uno de estos pensamientos?
+66	«El suelo cruje junto al mostrador, y el mantel tiene una mancha de vino.»
+67	{0} · iNtuición
+68	{0} · Sensación
+69	«Esta posada debió de ser una casa de postas, hace tiempo.»
+70	«Le dejo el sitio junto al fuego al posadero agotado: es lo justo.»
+71	{0} · Sentimiento
+72	{0} · Pensamiento
+73	«Cojo la habitación por semanas: sale más barato en total.»
+74	Todos usamos las cuatro. El MBTI describe preferencias, no capacidades. El Sentimiento ({0}) no es «tener emociones», ni el Pensamiento ({1}) es «no tenerlas».
+75	Cerrar
+76	Ilumina lo que está ahí: los hechos, los detalles, lo que se toca.
+77	Se fija en la madera encerada de las mesas, el olor a pan, el escalón gastado junto a la puerta.
+78	Ilumina lo que aún no se ve: los vínculos, el sentido, lo que podría ser.
+79	Intuye que esta posada conoció tiempos mejores e imagina lo que podría volver a ser.
+80	Pesa lo que importa: los valores, lo que eso provoca en las personas.
+81	Se sienta junto a la anciana que está sola, porque ahí es donde se siente bien.
+82	Pesa con criterios: la coherencia, las causas y los efectos.
+83	Elige la mesa junto al fuego: la más cálida, la más cercana al mostrador. Es lógico.
+84	Más bien {0} · Sensación: un hecho concreto, percibido por los sentidos: Sensación. Toca la respuesta correcta para corregir.
+85	Más bien {0} · iNtuición: un vínculo, una hipótesis sobre lo que no se ve: iNtuición. Toca la respuesta correcta para corregir.
+86	Sí: pesa lo que importa a las personas: Sentimiento.
+87	Sí: aplica un criterio lógico: Pensamiento.
+88	Bien visto. Guarda estas imágenes en mente, volverán en el laberinto.
+89	Sí: un hecho concreto, percibido por los sentidos: Sensación.
+90	Sí: un vínculo, una hipótesis sobre lo que no se ve: iNtuición.
+91	Más bien {0} · Sentimiento: pesa lo que importa a las personas: Sentimiento. Toca la respuesta correcta para corregir.
+92	Más bien {0} · Pensamiento: aplica un criterio lógico: Pensamiento. Toca la respuesta correcta para corregir.
+93	Capítulo {0} · Las dos actitudes: extraversión e introversión
+94	El camino y la casa
+95	Cada una de las cuatro funciones podía orientarse de dos maneras. Hacia
+96	el camino
+97	: lo que se presenta, lo que se comprueba fuera. O hacia
+98	la casa interior
+99	: sus referencias, sus impresiones, sus criterios.
+100	Extravertida
+101	orientada hacia el camino
+102	Introvertida
+103	orientada hacia la casa
+104	Jung habla de la actitud de una función. En el MBTI, la letrita {0} o {1} se añade a la función: {2}, {3}, {4}, {5}…
+105	Extravertida ({0})
+106	Introvertida ({0})
+107	la casa
+108	{0}
+109	Saborea el vino de la posada tal como es, aquí, esta noche.
+110	· Sensación extravertida
+111	Ve diez proyectos posibles para esta vieja posada.
+112	· iNtuición extravertida
+113	Siente el ambiente de la sala y hace que todos estén a gusto.
+114	· Sentimiento extravertido
+115	Organiza el servicio para que toda la mesa coma a su hora.
+116	· Pensamiento extravertido
+117	Para cada uno: ¿la función es extravertida (el camino) o introvertida (la casa)?
+118	«Este fuego le recuerda las veladas en casa de su abuela.»
+119	{0} · extravertida
+120	{0} · introvertida
+121	«Disfruta del calor del fuego que crepita, aquí, ahora.»
+122	«Propone un juego a la mesa para relajar el ambiente.»
+123	«Sabe lo que es justo para él, sin necesidad de decirlo.»
+124	Son imágenes, no reglas. La introversión y la extraversión en el sentido de Jung no tienen nada que ver con ser tímido o sociable.
+125	Lo compara con el vino de su pueblo, que recuerda perfectamente.
+126	· Sensación introvertida
+127	Se impone una sola imagen: sabe en qué se convertirá esta posada.
+128	· iNtuición introvertida
+129	Se mantiene fiel a lo que siente como justo, incluso en silencio.
+130	· Sentimiento introvertido
+131	Intenta entender por qué la chimenea tira tan mal.
+132	· Pensamiento introvertido
+133	Más bien {0} · introvertida: la Sensación que se apoya en sus referencias interiores: {1}. Toca la respuesta correcta para corregir.
+134	Sí: la Sensación orientada a lo que se presenta: {0}.
+135	Sí: el Sentimiento orientado al grupo: {0}.
+136	Más bien {0} · introvertida: el Sentimiento ajustado a sus valores interiores: {1}. Toca la respuesta correcta para corregir.
+137	Sí: la Sensación que se apoya en sus referencias interiores: {0}.
+138	Más bien {0} · extravertida: la Sensación orientada a lo que se presenta: {1}. Toca la respuesta correcta para corregir.
+139	Más bien {0} · extravertida: el Sentimiento orientado al grupo: {1}. Toca la respuesta correcta para corregir.
+140	Sí: el Sentimiento ajustado a sus valores interiores: {0}.
+141	Capítulo {0} · Las ocho funciones cognitivas
+142	Cuatro funciones, dos actitudes
+143	Cuatro funciones, cada una extravertida o introvertida: eso da ocho herramientas. El MBTI las llama
+144	funciones cognitivas
+145	Dejamos ahora la posada para la verdadera descripción de las funciones. Aquí están de dos en dos, sin su nombre. Para cada descripción, elige su función: te diremos si aciertas cuando hayas dado las dos respuestas.
+146	Sensación ({0})
+147	¿{0} o {1}?
+148	Descripción {0}
+149	Comparar el presente con impresiones vividas y guardadas dentro. Apoyarse en sus referencias, en lo que ha dado buen resultado, en el recuerdo preciso de las experiencias; gustar de asentar hábitos. Estar atento a las sensaciones interiores, al cuerpo, y encontrar sentido en lo vivido.
+150	· introvertida
+151	· extravertida
+152	Estar plenamente en el presente y en los sentidos. Empaparse de las sensaciones del entorno, notar enseguida lo que pasa, reaccionar rápido y actuar de forma concreta sobre la situación. Amar la intensidad, las experiencias nuevas y el contacto directo con el mundo físico.
+153	Responde para las dos descripciones.
+154	iNtuición ({0})
+155	Ver lo que podría ser a partir de lo que es. Rebotar en lo que surge para abrir caminos, conectar ideas lejanas, explorar lo nuevo. Las posibilidades se multiplican al contacto con el mundo. Ser imaginativo, curioso y a menudo hábil para encontrar soluciones creativas.
+156	Sentirse cómodo con la naturaleza de las cosas sin poder siempre nombrarlas, comprender fácilmente lo que es y lo que será, el fondo y las consecuencias. Los indicios se unen en una sola lectura, a veces de golpe. Ir a la esencia de las cosas, distinguir lo importante de lo superfluo y presentir adónde llevan.
+157	Sentimiento ({0})
+158	Decidir teniendo en cuenta la armonía del grupo, los valores compartidos y el efecto en los demás. Percibir las dinámicas de grupo, los matices emocionales y las necesidades de cada uno, y ajustar la propia manera de ser para que el vínculo se mantenga. Expresar las emociones hacia fuera.
+159	Juzgar según una escala de valores personal e íntima. Buscar el acuerdo entre lo que se siente, se piensa y se hace: la autenticidad ante todo, en busca de armonía interior y de evolución. Saber muy rápido si algo es justo para uno, incluso sin poder explicarlo, y tener en cuenta los propios valores antes de decidir.
+160	Pensamiento ({0})
+161	Buscar un sentido lógico a las cosas. Crear un marco interior para entender cómo funciona el mundo, mediante la experiencia y la interiorización. Cuidar la precisión de las definiciones y la coherencia de un marco lógico personal, que no necesita validación externa. Detectar los errores y las incoherencias de razonamiento.
+162	Racionalizar los datos del mundo exterior en un modelo lógico respaldado por hechos, con una eficacia demostrada en acciones. Organizar el mundo exterior según criterios objetivos y medibles. Necesitar pruebas tangibles, ser pragmático en la ejecución y buscar soluciones concretas.
+163	No hace falta memorizarlas: las encontrarás al final, con las tuyas.
+164	Función de la descripción {0}
+165	Las dos descripciones no pueden tener la misma función: una es extravertida y la otra introvertida.
+166	iNtuición extravertida
+167	Lo que puede ser
+168	iNtuición introvertida
+169	Lo que es y será
+170	Sensación extravertida
+171	Despliegue de los sentidos, observación
+172	Sensación introvertida
+173	Lo que fue, memoria histórica
+174	Sentimiento extravertido
+175	Armonía social
+176	Sentimiento introvertido
+177	Armonía interna
+178	Pensamiento extravertido
+179	Productividad/eficacia/lógica
+180	Pensamiento introvertido
+181	Comprensión del mundo
+182	Descripción {0} ·
+183	· Sensación introvertida · Lo que fue, memoria histórica
+184	· Sensación extravertida · Despliegue de los sentidos, observación
+185	No del todo: la descripción {0} es {1} y la descripción {2} es {3}. Cambia tus elecciones para corregir. La primera se apoya en referencias interiores (introvertida); la segunda se orienta a lo que se presenta fuera (extravertida).
+186	· iNtuición extravertida · Lo que puede ser
+187	· iNtuición introvertida · Lo que es y será
+188	Sí, las dos son correctas. La primera se orienta a lo que se presenta fuera (extravertida); la segunda se apoya en referencias interiores (introvertida).
+189	· Sentimiento extravertido · Armonía social
+190	· Sentimiento introvertido · Armonía interna
+191	· Pensamiento introvertido · Comprensión del mundo
+192	· Pensamiento extravertido · Productividad/eficacia/lógica
+193	Sí, las dos son correctas. La primera se apoya en referencias interiores (introvertida); la segunda se orienta a lo que se presenta fuera (extravertida).
+194	No del todo: la descripción {0} es {1} y la descripción {2} es {3}. Cambia tus elecciones para corregir. La primera se orienta a lo que se presenta fuera (extravertida); la segunda se apoya en referencias interiores (introvertida).
+195	Epílogo · Dominante y auxiliar
+196	Las dos herramientas que llegan primero
+197	El viajero llevaba las ocho herramientas. Pero dos le venían a la mano antes que todas las demás, sin pensarlo: su herramienta del corazón y la que la acompañaba.
+198	Función dominante
+199	la primaria, la herramienta del corazón
+200	Función auxiliar
+201	la secundaria, que la acompaña
+202	Juntas dan tu tipo MBTI en cuatro letras. Tú también tienes las tuyas. Vamos a buscarlas, escena tras escena.
+203	Parte {0} · Encontrar mi tipo
+204	Antes de empezar
+205	Todos usamos las ocho funciones. Aquí nada es binario: no se trata de decir sí o no, ni de meterte en una casilla. Buscamos tu
+206	primer reflejo
+207	, aquello hacia lo que vas de forma espontánea. Son tendencias y preferencias, nunca capacidades.
+208	Ahora el viajero eres tú. Buscamos tus dos herramientas del corazón: tu función primaria y tu función secundaria.
+209	Información (percepción)
+210	Decisión (juicio)
+211	Tus dos preferencias
+212	: {0} o {1} para la captación de información (percepción), {2} o {3} para la toma de decisiones (juicio).
+213	Su actitud
+214	: para cada una, ¿introvertida ({0}) o extravertida ({1})? Las preguntas se adaptan a tus dos funciones.

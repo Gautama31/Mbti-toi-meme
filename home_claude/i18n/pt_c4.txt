@@ -1,0 +1,160 @@
+740	Adoro: as ideias pipocam, eu acrescento sem parar
+741	É o Feeling. A função extrovertida é então
+742	{0} · Pai crítico · o reflexo da secundária
+743	A precisão, a confiabilidade, a memória dos detalhes
+744	Criar laços, fazer o grupo funcionar bem
+745	Ele sempre quer entender o porquê do como
+746	identificar o fato que deixamos passar, o detalhe que não se encaixa
+747	A harmonia do grupo: que cada um se sinta respeitado
+748	Organizar: objetivos, etapas, resultados mensuráveis
+749	o que fizemos, vimos e provamos: os detalhes concretos
+750	Você precisa montar ou consertar algo concreto.
+751	Suas duas funções mais presentes parecem ser
+752	O que pode ser · coleta de informação (percepção)
+753	Arrumar, planejar, avançar nos meus projetos concretos
+754	Perceber na hora o que acontece ao meu redor
+755	Preservar a harmonia do grupo, que o laço se mantenha.
+756	Para sair disso, apoie-se no seu {0} secundário:
+757	Falar com alguém de confiança, reencontrar laços.
+758	É a iNtuição. A função extrovertida é então
+759	É o Thinking. A função extrovertida é então
+760	O que as quatro letras dizem (e não dizem)
+761	Uma referência técnica, mais do que um traço de caráter.
+762	Provo, sinto, ajusto conforme o que percebo
+763	Reajo rápido ao que vejo, com o que está ali
+764	Analisar um raciocínio em detalhe, ponto por ponto
+765	Sim: ele pesa o que importa para as pessoas: Feeling.
+766	Sozinho com uma questão que te inquieta, as pistas…
+767	Rebato cada ideia, lanço outras novas
+768	o que a decisão vai causar às pessoas envolvidas
+769	Desmontar uma questão até entendê-la de verdade
+770	O pragmatismo: o que importa é o que funciona.
+771	Abrir possibilidades, falar de ideias, mudar de ares.
+772	É a Sensação. A função extrovertida é então
+773	Seu jeito de desmoronar não se parece com o previsto.
+774	Em cor: as quatro funções de luz de {0}.
+775	O clima e o que os outros vivem ao meu redor
+776	As falhas do plano, o que não se sustenta logicamente
+777	guarda com precisão o que aconteceu, na ordem
+778	« Esta sala me lembra a pousada da minha aldeia. »
+779	O que eu sinto como justo, mesmo que me cale
+780	Aprendo o que me serve para produzir rápido um resultado
+781	Vejo bem rápido o único caminho que me parece justo
+782	Faço de novo como aprendi, com meu método comprovado
+783	Você escolhe um presente para alguém. O que te guia…
+784	O que é e será · coleta de informação (percepção)
+785	Compreensão do mundo · tomada de decisão (julgamento)
+786	Me apoio no que já vivi e que funcionou
+787	Cheio de ideias, sempre explorando uma nova pista
+788	Decidir a partir de fatos e de critérios verificáveis.
+789	Os eixos: você se reconhece em {0}-{1}, como previsto.
+790	Hipótese que você escolheu · o motor propunha {0}
+791	Continuar justo e autêntico, sentir o que soa verdadeiro
+792	Constante, confiável, apegado ao que já deu provas
+793	Sim: um fato concreto, percebido pelos sentidos: Sensação.
+794	Ele sente o clima da sala e deixa cada um à vontade.
+795	Responda rápido. Deslize para a direita se sim, para a esquerda se não.
+796	pede provas: fatos, o que foi verificado
+797	reunir os fatos, os números, o que já existe
+798	o clima, o que aquilo me inspirou, o que guardo
+799	Você hesita entre duas propostas. Você escolhe mais…
+800	Reencontrar meus pequenos rituais, meus lugares, meus hábitos
+801	Um colega passa por uma fase ruim. Espontaneamente…
+802	Deixo vir, e então uma ideia se impõe como evidente
+803	Sair, se mexer, provar, estar plenamente no momento
+804	Os eixos: eles pendem para {0} ({1}-{2} e {3}-{4}).
+805	Retomar contato com o que importa para você, escrever.
+806	Entender o que aconteceu, recolocar lógica.
+807	Uma escuta sincera do que realmente importa para ela
+808	Seguir uma rotina precisa e repetida, dia após dia
+809	Desmonto uma questão até entendê-la de verdade
+810	: o que se apresenta, o que se verifica lá fora. Ou para
+811	Prefiro um método comprovado a uma ideia novinha.
+812	Te passam um dossiê malfeito. Seu primeiro reflexo…
+813	Alguém afirma algo que te parece falso. Você…
+814	Eu gostava dos meus jogos, dos meus objetos, de repeti-los
+815	Exemplos concretos, experimentar na hora, passo a passo
+816	Você tem uma hora livre, nada para fazer. Na sua cabeça…
+817	Uma ideia puxa outras dez, abro muitas pistas
+818	O que vai agradá-la e também tocar as pessoas próximas
+819	A última palavra é sua: mude de ideia quando quiser.
+820	Deixar as ideias se encadearem, explorar muitas pistas
+821	Saber para que serve para as pessoas, por que importa
+822	os detalhes, a memória dos dossiês, o que foi feito
+823	« Este fogo lembra a ele as noites na casa da avó. »
+824	Sem problema: isso não penaliza nada, verificamos de outro jeito.
+825	os argumentos, os critérios, o que é mais coerente
+826	analisa a situação para ver o que poderia ser resolvido
+827	Defendo o que me parece justo, mesmo sozinho contra todos
+828	(({0})eeling Extrovertido). O modelo permite duas ordens:
+829	Sentir o clima de um grupo e o de que cada um precisa
+830	(({0})eeling Introvertido). O modelo permite duas ordens:
+831	Uma atenção fina às sensações internas, ao corpo.
+832	Identificar os erros e as incoerências de raciocínio.
+833	o medo de não ser amado, ou de ter magoado alguém
+834	a impressão de uma ameaça difusa, de um futuro já decidido
+835	Encontrar ideias, ligações, possibilidades novas
+836	Muitas pistas em que a pessoa não tinha pensado
+837	Apoio, e atenção ao que os outros vivem
+838	Vê o fundo das coisas e sente para onde elas evoluem
+839	Ele repassa o que falta fazer, as prioridades de amanhã
+840	Capítulo {0} · As duas famílias: percepção e julgamento
+841	« Vou pedir a sopa, é mais sensato esta noite. »
+842	Ele prova o vinho da pousada tal como é, aqui, esta noite.
+843	Ele vê dez projetos possíveis para essa velha pousada.
+844	Ele procura entender por que a lareira puxa tão mal.
+845	Sim: a Sensação voltada para o que se apresenta: {0}.
+846	Sim: o Feeling regulado pelos seus valores internos: {0}.
+847	Uma explicação incoerente me irrita, mesmo que funcione.
+848	Uma imagem de conjunto se forma, sinto para onde as coisas vão
+849	Quem te conhece bem diria de você, primeiro…
+850	(({0})hinking Extrovertido). O modelo permite duas ordens:
+851	(({0})hinking Introvertido). O modelo permite duas ordens:
+852	Julgar segundo uma escala de valores pessoal e íntima.
+853	A precisão das definições, um quadro lógico pessoal.
+854	Sentir as dinâmicas de grupo e as necessidades de cada um.
+855	Toque e segure a imagem para salvá-la ou compartilhá-la.
+856	As pistas convergem. Você pode ir ver a conclusão.
+857	Reencontrar suas referências, suas rotinas, lugares familiares.
+858	Reencontrar um prazer familiar, um ritual que tem a ver comigo
+859	O que vi e toquei: a luz, o estado, os barulhos
+860	« Esta pousada deve ter sido uma estação de muda, antigamente. »
+861	O que ela vai provocar nas pessoas que importam para mim
+862	Eu cuidava para que todos se entendessem, eu consolava
+863	Procuro o que o artista quis dizer, o que aquilo evoca
+864	Cuido para que todos estejam de acordo e à vontade
+865	Parto dos princípios para que tudo se encadeie logicamente
+866	: o espelho (mesma família, função e atitude opostas).
+867	Ligar ideias distantes, explorar as ligações inesperadas.
+868	Eu sentia rápido o humor dos outros, e levava em conta
+869	Curioso, cheio de ideias, sempre pronto para explorar uma pista
+870	· ({0})hinking Extrovertido · Produtividade/eficácia/lógica
+871	Muitas vezes vejo aonde uma situação vai levar antes dos outros.
+872	Entender: construir na cabeça o modelo que explica tudo
+873	: a resposta (mesma família, função e atitude opostas).
+874	Eu estava sempre em movimento, explorando, mexendo em tudo
+875	As possibilidades se encadeiam: uma ideia puxa outra.
+876	Uma leitura de conjunto que se forma ligando pistas.
+877	O que sinto como justo, no fundo de mim, sobre esse assunto
+878	Esclarecer o que sinto e o que importa para mim
+879	convergente: pistas se juntam rumo a uma única leitura
+880	começo pelo que é bonito, atento ao que ele sente
+881	Mobilizo a equipe para apoiá-lo, cuido do clima
+882	Falo com ele a sós, com o que sinto sinceramente
+883	Ver ligações e ideias onde os outros não veem
+884	Comparar o presente com uma impressão vivida e guardada dentro de si.
+885	Decidir levando em conta o grupo e os valores compartilhados.
+886	Uma hipótese, não um rótulo: a última palavra é sua.
+887	Verifico se tem mesmo a ver comigo e se é eficaz.
+888	Ela não se sustenta: não é nem lógica nem eficiente
+889	Presente, reativo, à vontade no concreto e no instante
+890	Eu era apegado aos meus hábitos, aos meus objetos, às minhas referências
+891	« Ele saboreia o calor do fogo que crepita, ali, agora. »
+892	« Ele propõe um jogo à mesa para descontrair o ambiente. »
+893	· ({0})ensação Introvertida · O que era, memória histórica
+894	Olho de perto: os materiais, as cores, a técnica
+895	Uma nova regra te parece ruim. O que te faz reagir…
+896	Eu vivia no meu mundo, mergulhado nas minhas histórias interiores
+897	Lembrar com precisão como as coisas aconteceram
+898	Em vez de inventar um resultado, eis o que continua em aberto.
+899	Buscar um sentido lógico, construir a própria compreensão.

@@ -1,0 +1,180 @@
+560	Nunca propostas nas suas cenas:
+561	Responda para as duas descrições.
+562	Um amigo conta seu dia difícil
+563	Procuro quem tem razão no fundo
+564	Sinto primeiro aonde tudo isso vai levar
+565	{0} · Função primária (dominante)
+566	⏱ cerca de {0} minutos, depois o teste
+567	a decisão ({0}) é extrovertida:
+568	uma coleta de informação introvertida
+569	uma coleta de informação extrovertida
+570	Uma análise lógica da situação
+571	Sem sinal claro entre {0} e {1}.
+572	As duas ferramentas que vêm primeiro
+573	Numa conversa que te empolga…
+574	A vontade de explorar dez outros assuntos
+575	Um aparelho quebra na sua casa.
+576	Era {0} · iNtuição extrovertida.
+577	Era {0} · Sensação extrovertida.
+578	Sim, é {0} · Feeling introvertido.
+579	Era {0} · iNtuição introvertida.
+580	Era {0} · Sensação introvertida.
+581	Sim, é {0} · Feeling extrovertido.
+582	Sob estresse, você reage como um {0}.
+583	Minhas funções primária e secundária
+584	, então a decisão é introvertida:
+585	Uma sessão em que se buscam ideias…
+586	· Um amigo conta seu dia difícil
+587	No MBTI, essa pilha se escreve {0}.
+588	Sim, é {0} · Thinking introvertido.
+589	Sim, é {0} · Thinking extrovertido.
+590	nada de especial, eu aguento firme
+591	✉ Envie um cartão-postal ao autor
+592	a percepção ({0}) é extrovertida:
+593	O funcionamento geral de um {0}
+594	Desdobramento dos sentidos, sentido de observação
+595	Você precisa imaginar a continuação de um projeto.
+596	{0} · Função secundária (auxiliar)
+597	Diante de um assunto que você não conhece…
+598	Continuar minha exploração com uma IA
+599	Supondo que {0} venha primeiro.
+600	, então a percepção é introvertida:
+601	Não se aplica: cedo demais para dizer
+602	Um amigo te conta seu dia difícil
+603	Em viagem, o que você realmente prefere…
+604	Como me sinto ali, se tem a ver comigo
+605	· buscamos a atitude delas: {0} ou {1}
+606	Treinar para reconhecer as funções
+607	Sim, é {0} · iNtuição extrovertida.
+608	Sim, é {0} · Sensação extrovertida.
+609	Sim, é {0} · iNtuição introvertida.
+610	Sim, é {0} · Sensação introvertida.
+611	Uma nova série, em outra ordem
+612	No fundo do cansaço, o que te obceca…
+613	{0} · Demônio · o reflexo da inferior
+614	Eficiente, sabe fazer as coisas avançarem
+615	Quando você explica um assunto a alguém…
+616	A contraprova fez rever a ordem.
+617	Um plano claro, etapas, prioridades
+618	Uma ideia logo me dá outras dez.
+619	Por que dois tipos têm a mesma dominante
+620	É por isso que {0} dá {1} depois {2}.
+621	Atento a todos, ele cria laços
+622	Sim, é mesmo {0} · Feeling introvertido.
+623	Sim, é mesmo {0} · Feeling extrovertido.
+624	O grupo não consegue se entender. Você…
+625	Seu {0} inferior pode tomar a frente.
+626	Jogar de novo duas cenas para decidir a ordem
+627	· decidido em {0} respostas com {1} de vantagem
+628	Sim, é mesmo {0} · Thinking introvertido.
+629	Sim, é mesmo {0} · Thinking extrovertido.
+630	Toque em uma linha para ler a descrição.
+631	ver de repente a ligação que torna tudo evidente
+632	as ideias, as novas pistas, a visão
+633	: por onde passar, em quem confiar, o que fazer.
+634	· ({0})eeling Extrovertido · Harmonia social
+635	· ({0})eeling Introvertido · Harmonia interna
+636	Várias respostas: cada uma conta um pouco.
+637	Procuro fazer com que cada um se sinta compreendido
+638	Um sentido oculto, uma ideia que fica por muito tempo
+639	Pressentir como uma situação vai evoluir
+640	O download não está disponível aqui.
+641	Sob estresse, você reage mais como um {0}.
+642	Te oferecem outro cargo. Para decidir…
+643	{0} · Anti-herói · o reflexo da primária
+644	Reagir rápido, no concreto, no momento certo
+645	Ver para onde as coisas vão, captar o essencial
+646	Analisar, entender, identificar o que não se encaixa
+647	Atento aos outros, sente o que cada um vive
+648	« A luz é suave perto da janela. »
+649	Capítulo {0} · As oito funções cognitivas
+650	Primeiro a ideia geral, depois os detalhes
+651	Reajo rápido e me viro com o que está ali
+652	Etapa {0} / {1} · A atitude delas: {2} ou {3}
+653	: tomada de decisão (julgamento), extrovertida.
+654	: tomada de decisão (julgamento), introvertida.
+655	Organizar as coisas e torná-las eficientes
+656	Identificar uma incoerência num raciocínio
+657	Sim, é mesmo {0} · iNtuição extrovertida.
+658	Sim, é mesmo {0} · Sensação extrovertida.
+659	Sim, é mesmo {0} · iNtuição introvertida.
+660	Sim, é mesmo {0} · Sensação introvertida.
+661	Buscar eficiência e uma decisão concreta.
+662	O que você traz primeiro, espontaneamente…
+663	Organizar, planejar e conduzir sem parar
+664	Penso de novo no que realmente importa para mim
+665	: o que via, sentia, adivinhava. Depois ele
+666	Escolher. Jung fala de funções de julgamento.
+667	Adivinhe, para cada pensamento, se se trata de uma
+668	: suas referências, suas impressões, seus critérios.
+669	Sim: o Feeling voltado para o grupo: {0}.
+670	Reencontrar os pratos e os rituais de que gosto
+671	Eu me lanço e ajusto na hora, pelo tato
+672	Etapa {0} / {1} · Qual vem primeiro?
+673	A outra combinação, se {0} viesse primeiro
+674	Nada francamente contrário por enquanto.
+675	o teste das funções cognitivas de Sakinorva
+676	Eu me lanço e reajo ao que aparece
+677	Os eixos: eles não desempatam {0} e {1}.
+678	{0} › {1} › {2} › {3} › {4} › {5} › {6} › {7}
+679	Uma leitura de fundo: o que realmente está em jogo
+680	Eu escuto, e acabo vendo aonde tudo isso leva
+681	a que vence por critérios objetivos
+682	Ninguém está te esperando. O que te atrai primeiro…
+683	Sair, se mexer, aproveitar o que aparece
+684	Vou direto ao resultado e às etapas úteis
+685	Sua função primária e sua função secundária
+686	Organizado, eficiente, ele faz as coisas avançarem
+687	Fiel aos seus valores, profundamente autêntico
+688	O que funcionou em situações parecidas
+689	Preciso, quer entender o porquê do como
+690	tornar a explicação coerente do começo ao fim
+691	a análise: estruturar, decidir, deixar claro
+692	· {0}({1})tuição Extrovertida · O que pode ser
+693	Eu ficava lá fora, escalava, mexia em tudo
+694	Dois amigos brigam e te chamam de testemunha.
+695	Compartilho com bastante facilidade, isso cria laços
+696	Eu reenquadro: objetivo, pauta, decisões
+697	Aponto as contradições no que é dito
+698	Harmonia social · tomada de decisão (julgamento)
+699	As quatro letras não listam as funções
+700	Verifico se está de acordo com meus valores
+701	Harmonia interna · tomada de decisão (julgamento)
+702	Sempre em ação, à vontade no momento
+703	· Suas duas preferências: {0} ou {1}, {2} ou {3}
+704	Escolha uma ou várias respostas e confirme.
+705	. Na maioria das vezes, ela assume ali seu registro de
+706	: o reflexo (mesma função, atitude invertida).
+707	Uma solução prática, aplicável na hora
+708	Sim: ele aplica um critério lógico: Thinking.
+709	No fundo, decido segundo o que importa para mim.
+710	Que ela seja fiel aos meus valores, a quem eu sou
+711	: coleta de informação (percepção), introvertida.
+712	: o contrapeso (família e atitude opostas).
+713	Abro todas as possibilidades antes de escolher
+714	: coleta de informação (percepção), extrovertida.
+715	Defino o objetivo, as etapas, e me organizo
+716	Confiável, apegado às suas referências e às suas lembranças
+717	MBTI Toi-même · as funções cognitivas de Jung
+718	Uma viagem se aproxima. O que mais tem a ver com você…
+719	a ideia de que ninguém vê de verdade quem eu sou
+720	{0} · Criança rebelde · o reflexo da terciária
+721	Examinar longamente meus sentimentos e meus valores
+722	· {0}({1})tuição Introvertida · O que é e será
+723	Decido com critérios, mesmo que desagrade.
+724	sente o que ele está vivendo e procura como acalmá-lo
+725	Parto de uma ideia e misturo inspirações
+726	Provo, dosejo, ajusto cada detalhe concreto
+727	Ordem: {0} ou {1} primeiro? {2} {3} – {4} {5}
+728	Ele vê longe, sente as coisas antes dos outros
+729	Procuro primeiro entender como funciona
+730	Ajustar o próprio jeito de ser ao efeito sobre os outros.
+731	Ver o que poderia ser a partir do que é.
+732	procura o que há por trás, o sentido de tudo isso
+733	Entender por que funciona, a lógica interna
+734	Recolher. Jung fala de funções de percepção.
+735	« Fico com esta mesa: aqui vamos ficar tranquilos. »
+736	· ({0})hinking Introvertido · Compreensão do mundo
+737	buscar a ideia central, o que tudo isso quer dizer
+738	Quero entender a lógica antes de usar
+739	Provar coisas novas, a intensidade do momento

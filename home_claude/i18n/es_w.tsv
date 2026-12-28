@@ -1,0 +1,25 @@
+K:contrepoids	contrapeso
+K:réponse	respuesta
+K:LUMIÈRE	LUZ
+K:OMBRE	SOMBRA
+K:{0} ↔ {1} · contrepoids	{0} ↔ {1} · contrapeso
+K:: la secondaire équilibre la primaire. {0} l’une est une prise d’information, l’autre est une prise de décision ; si l’une est introvertie, l’autre est extravertie.	: la secundaria equilibra la primaria. Si una es captación de información, la otra es toma de decisiones; si una es introvertida, la otra es extravertida.
+K:{0} ↔ {1} · réponse	{0} ↔ {1} · respuesta
+K:: la tertiaire répond à la secondaire. Même famille, l’autre fonction, l’autre attitude.	: la terciaria responde a la secundaria. Misma familia, la otra función, la otra actitud.
+K:: l’inférieure reflète la primaire. Même famille, la fonction opposée, l’attitude opposée.	: la inferior refleja la primaria. Misma familia, la función opuesta, la actitud opuesta.
+K:Lumière ↕ ombre · reflet	Luz ↕ sombra · reflejo
+K:: chaque fonction d’ombre reprend celle d’en face, avec l’attitude inversée. L’ombre a donc la même structure que la lumière, comme un reflet dans l’eau.	: cada función de sombra retoma la de enfrente, con la actitud invertida. La sombra tiene así la misma estructura que la luz, como un reflejo en el agua.
+K:{0} · Anti-héros · le reflet de la primaire	{0} · Antihéroe · el reflejo de la primaria
+K:Même fonction que la primaire, attitude inversée. On y accède presque aussi facilement, mais sur la défensive : elle sort quand on se sent contredit ou poussé.	Misma función que la primaria, actitud invertida. Se accede a ella casi con la misma facilidad, pero a la defensiva: sale cuando uno se siente contradicho o presionado.
+K:Chez toi	En tu caso
+K:reflète	refleja
+K:{0} · Parent critique · le reflet de la secondaire	{0} · Padre crítico · el reflejo de la secundaria
+K:Même fonction que la secondaire, attitude inversée. Elle juge et critique, tournée contre soi ou projetée sur les autres.	Misma función que la secundaria, actitud invertida. Juzga y critica, vuelta contra uno mismo o proyectada sobre los demás.
+K:{0} · Enfant rebelle · le reflet de la tertiaire	{0} · Niño rebelde · el reflejo de la terciaria
+K:Même fonction que la tertiaire, attitude inversée. Rusée et frondeuse, elle protège l’« enfant » quand il se sent attaqué.	Misma función que la terciaria, actitud invertida. Astuta y rebelde, protege al «niño» cuando se siente atacado.
+K:{0} · Démon · le reflet de l’inférieure	{0} · Demonio · el reflejo de la inferior
+K:Même fonction que l’inférieure, attitude inversée. La plus étrangère : destructrice dans les grandes crises, source de transformation une fois apprivoisée.	Misma función que la inferior, actitud invertida. La más ajena: destructiva en las grandes crisis, fuente de transformación una vez domada.
+K:: le reflet (même fonction, attitude inversée).	: el reflejo (misma función, actitud invertida).
+K:Schéma de la pile {0} {1} {2} {3}	Esquema de la pila {0} {1} {2} {3}
+K:Dans l’exemple {0}	En el ejemplo {0}
+K:Dans cet exemple ({0} puis {1})	En este ejemplo ({0} y luego {1})

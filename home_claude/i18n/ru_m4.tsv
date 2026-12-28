@@ -1,0 +1,58 @@
+K:Suite auto	Автопереход
+K:Choisis une ou plusieurs réponses, puis valide.	Выбери один или несколько ответов, затем подтверди.
+K:Pourquoi cette scène : Contre-épreuve : sous stress, tu réagis plutôt comme si {0} venait en premier. Deux scènes de plus pour trancher l’ordre.	Почему эта сцена: Контрольная проверка: под стрессом ты реагируешь так, будто первой идёт {0}. Ещё две сцены, чтобы решить порядок.
+K:Ton portrait	Твой портрет
+K:Sommaire	Содержание
+K:Mon hypothèse de type	Моя гипотеза типа
+K:Mes fonctions primaire et secondaire	Мои ведущая и вспомогательная функции
+K:L’hypothèse alternative	Альтернативная гипотеза
+K:Mes quatre fonctions de lumière	Мои четыре светлые функции
+K:Mes quatre fonctions d’ombre	Мои четыре теневые функции
+K:Mon fonctionnement sous stress	Как я действую под стрессом
+K:Mes réponses en chiffres	Мои ответы в цифрах
+K:La contre-validation de mon type	Контрольная проверка моего типа
+K:Poursuivre mon exploration avec une IA	Продолжить с ИИ
+K:{0} en premier, {1} en second.	{0} первой, {1} второй.
+K:‹ Précédent	‹ Назад
+K:Sommaire ↑	Содержание ↑
+K:Suivant ›	Далее ›
+K:Ce que tu décris ressemble à un {0} inférieur. Deux scènes de plus ont pourtant confirmé {1} en premier : les deux lectures restent plausibles.	То, что ты описываешь, похоже на подчинённую {0}. Но ещё две сцены подтвердили, что первой идёт {1}: обе версии остаются возможными.
+K:Les axes : tu te reconnais dans {0}-{1}, comme prévu.	Оси: ты узнаёшь себя в {0}-{1}, как и ожидалось.
+K:Pourquoi cette scène : Contre-épreuve : ta réponse sur les axes ne colle pas à l’hypothèse. Deux scènes de plus pour vérifier.	Почему эта сцена: Контрольная проверка: твой ответ об осях не совпадает с гипотезой. Ещё две сцены для проверки.
+K:· La visite d’un appartement	· Осмотр квартиры
+K:· Un projet qui a des failles	· Проект с изъянами
+K:Les axes : tu te reconnais plutôt dans {0}-{1} que dans {2}-{3}. On a rejoué des scènes pour vérifier ta perception.	Оси: ты скорее узнаёшь себя в {0}-{1}, чем в {2}-{3}. Мы повторили сцены, чтобы проверить твоё восприятие.
+K:Les axes : tu te reconnais plutôt dans {0}-{1} que dans {2}-{3}. On a rejoué des scènes pour vérifier ta prise de décision.	Оси: ты скорее узнаёшь себя в {0}-{1}, чем в {2}-{3}. Мы повторили сцены, чтобы проверить твой способ принимать решения.
+K:· Deux offres	· Два предложения
+K:Ta façon de craquer ne ressemble pas à celle prévue.	То, как ты ломаешься, не похоже на ожидаемое.
+K:L’hypothèse attendait un {0} inférieur. Ce n’est pas forcément un problème : on ne craque pas tous de la même façon, ni au même âge.	Гипотеза предполагала подчинённую {0}. Это не обязательно проблема: все ломаются по-разному и в разном возрасте.
+K:Tes deux fonctions avaient la même attitude ; dans le modèle, elles sont toujours opposées. La lecture la plus cohérente avec l’ensemble de tes réponses : {0} plutôt que {1}. Tu peux revoir tes réponses dans le carnet.	У твоих двух функций была одна установка; в модели они всегда противоположны. Прочтение, наиболее согласное со всеми ответами: {0}, а не {1}. Ответы можно пересмотреть в блокноте.
+K:· Enfant, déjà…	· Уже в детстве…
+K:· Ton point fort	· Твоя сильная сторона
+K:Tes fonctions {0} et {1} se dégagent, mais leur ordre reste indécis.	Твои функции {0} и {1} выделяются, но их порядок пока не определён.
+K:Les deux lectures sont possibles :	Возможны оба прочтения:
+K:En supposant que {0} vient en premier.	Если первой идёт {0}.
+K:· Fatigué, sans être à bout	· Устал, но не на пределе
+K:· Une ville inconnue	· Незнакомый город
+K:✉ Envoie une carte postale à l’auteur	✉ Отправь автору открытку
+K:Pas de cookie, pas de traqueur, juste une carte postale de ton voyage : ton type et deux ou trois chiffres, sans tes réponses. Chaque carte aide à redessiner le labyrinthe pour les prochains voyageurs. (Et l’auteur adore recevoir du courrier.)	Никаких cookie и трекеров, только открытка из твоего путешествия: твой тип и пара цифр, без твоих ответов. Каждая открытка помогает перерисовать лабиринт для следующих путников. (А автор обожает получать письма.)
+K:Écrire ma carte postale	Написать открытку
+K:Ta carte postale	Твоя открытка
+K:Voici exactement ce qui part : ton type, quelques chiffres et un identifiant de voyageur tiré au hasard. Ni ton nom, ni tes réponses.	Вот что именно будет отправлено: твой тип, несколько цифр и случайный идентификатор путника. Ни имени, ни ответов.
+K:Envoyer par mail	Отправить по почте
+K:Copier le texte	Скопировать текст
+K:{0} ton application mail ne s’ouvre pas, copie le texte et envoie-le à	Если почтовое приложение не открывается, скопируй текст и отправь его на
+K:Carte postale	Открытка
+K:Rejouer deux scènes pour trancher l’ordre	Сыграть ещё две сцены, чтобы решить порядок
+K:Je préfère les explications pratiques, avec des exemples concrets.	Я предпочитаю практические объяснения с конкретными примерами.
+K:Les idées et les concepts m’intéressent plus que les détails concrets.	Идеи и концепции интересуют меня больше, чем конкретные детали.
+K:Pour décider, je pèse ce que la décision fera vivre aux personnes concernées, moi compris.	Принимая решение, я взвешиваю, что оно принесёт людям, которых касается, включая меня самого.
+K:Une décision juste doit d’abord être humaine, même si elle est moins logique.	Справедливое решение прежде всего должно быть человечным, даже если оно менее логично.
+K:Je préfère une décision logique à une décision qui fait plaisir.	Я предпочитаю логичное решение решению, которое всем понравится.
+K:ressent ce qu’il vit et en tient compte dans sa façon de l’écouter	чувствует, что он переживает, и учитывает это, когда слушает
+K:peser ce que chaque issue fera vivre aux personnes concernées	взвесить, что каждый выход принесёт людям, которых это касается
+K:l’humain : ce que vit chacun, et ce que ça change pour l’équipe	человеческим: что переживает каждый и что это меняет для команды
+K:Je sentais vite l’humeur des autres, et j’en tenais compte	Я быстро чувствовал настроение других и учитывал его
+K:Je pèse ce que chaque option fera vivre au groupe, et je cherche une décision qu’il pourra porter	Я взвешиваю, что каждый вариант принесёт группе, и ищу решение, которое она сможет поддержать
+K:Je sens tout de suite l’ambiance d’un groupe, et j’en tiens compte dans ce que je dis ou fais.	Я сразу чувствую атмосферу в группе и учитываю её в том, что говорю или делаю.
+K:Sentir ce que vit un groupe, et en tenir compte pour le faire avancer	Чувствовать, что переживает группа, и учитывать это, чтобы двигать её вперёд

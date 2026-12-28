@@ -1,0 +1,4 @@
+K:Une fonction ne se vit pas de la même façon selon sa place dans la pile : en {0} et en {1}, elle est plutôt dans l’élan ; en {2} et en {3}, plutôt dans la vigilance. Et plus elle est bas dans la pile, plus elle demande d’effort.	同一个功能在功能栈中的位置不同，体验也不同：在第{0}位和第{1}位，它更偏向冲劲；在第{2}位和第{3}位，更偏向警觉。而且它在栈中越靠下，就越费力。
+K:Ci-dessous, l’exemple de	下面是这个例子：
+K:. Touche une autre fonction pour voir ses quatre états, et chez quels types elle occupe chaque place.	。点击另一个功能，看看它的四种状态，以及它在哪些类型中占据每个位置。
+K:C’est sa place chez	占据这个位置的类型：

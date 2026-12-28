@@ -1,0 +1,40 @@
+K:Bienvenue, voyageur	欢迎你，旅人
+K:Ici, on découvre son type MBTI par les fonctions cognitives de Jung. Par quelle porte veux-tu entrer ?	在这里，你将通过荣格的认知功能发现自己的MBTI类型。你想从哪扇门进入？
+K:Découvrir d’abord	先了解
+K:Un conte illustré en six pages pour comprendre les huit fonctions, avec de petits jeux. Le test vient après.	一个六页的图文故事，带小游戏，帮你理解八种功能。之后再做测试。
+K:⏱ environ {0} minutes, puis le test	⏱ 约{0}分钟，然后测试
+K:Trouver mon type tout de suite	直接找到我的类型
+K:Un échauffement rapide, puis des scènes, une par écran. Le conte reste ouvert à tout moment.	快速热身，然后是场景，每屏一个。故事随时可以打开。
+K:⏱ environ {0} minutes	⏱ 约{0}分钟
+K:Les onglets en haut te laissent passer de l’un à l’autre quand tu veux.	你可以随时用顶部的标签在两者之间切换。
+K:Un échauffement de seize phrases, puis des scènes, une par écran. En haut, une constellation s’allume au fur et à mesure : touche-la pour voir les indices. Ton carnet garde tes réponses, modifiables à tout moment. À la fin : tes quatre fonctions de lumière et ce que chacune veut dire à sa place.	先是十六句热身，然后是场景，每屏一个。顶部的星座会逐渐点亮：点一下即可查看线索。你的笔记本会保存你的回答，随时可以修改。最后：你的四种光明功能，以及每种功能在其位置上的含义。
+K:{0} tu es sûr de toi, c’est rapide : une quinzaine de scènes. {1} tu hésites, on prend le temps de poser plus de scènes.	如果你很确定，会很快：大约十五个场景。如果你犹豫，我们会花时间多问一些场景。
+K:Dans le labyrinthe, une scène par écran. Tu peux choisir plusieurs réponses, dire « ça dépend » ou répondre avec tes mots. En haut, une constellation s’allume au fil de tes réponses : touche-la pour voir pourquoi.	在迷宫里，每屏一个场景。你可以选择多个回答，说“看情况”，或用自己的话回答。顶部的星座会随着你的回答点亮：点一下看看原因。
+K:Touche la réponse qui te ressemble : la suite arrive toute seule. Tu peux en choisir plusieurs.	点选像你的回答：下一个会自动出现。你可以选择多个。
+K:La suite arrive toute seule. Une autre réponse te parle aussi ? Touche-la vite.	下一个会自动出现。另一个回答也说中了你？快点选它。
+K:Suivante	下一个
+K:Plusieurs réponses : chacune compte un peu. La suite arrive toute seule. Une autre réponse te parle aussi ? Touche-la vite.	多个回答：每个都算一点。下一个会自动出现。另一个回答也说中了你？快点选它。
+K:Chaque étoile est une fonction. Elle s’allume quand tes réponses la désignent. Une question est tranchée dès qu’un côté a {0} réponses avec {1} d’avance, ou {2} réponses. {3} tu hésites, on pose plus de scènes, jusqu’à {4}.	每颗星都是一种功能。当你的回答指向它时，它就会亮起。只要一方有{0}个回答并领先{1}个，或达到{2}个回答，问题就有了结论。如果你犹豫，我们会多问一些场景，最多{4}个。
+K:Étape en cours	当前阶段
+K:· Tes deux préférences : {0} ou {1}, {2} ou {3}	· 你的两个偏好：{0}或{1}，{2}或{3}
+K:· Leur attitude : {0} ou {1}	· 它们的态度：{0}或{1}
+K:· Laquelle vient en premier ?	· 哪一个在前？
+K:Découvrir mon portrait complet	查看我的完整画像
+K:Partager ma carte	分享我的卡片
+K:Une hypothèse, pas une étiquette : tu gardes le dernier mot.	是假设，不是标签：最后由你决定。
+K:Valider mon type avec une IA	用AI确认我的类型
+K:un dossier complet à lui donner	一份可以交给它的完整档案
+K:Ma carte	我的卡片
+K:Dossier pour une IA	给AI的档案
+K:Télécharge ce fichier, ou copie-le, puis donne-le à l’assistant IA de ton choix (Claude, ChatGPT…). Il contient notre méthode, toutes tes réponses avec les questions posées, et ton hypothèse. L’IA pourra en discuter avec toi pour valider ou nuancer ton type.	下载或复制这个文件，然后交给你选择的AI助手（Claude、ChatGPT…）。里面有我们的方法、你所有的回答及对应的问题，以及你的假设。AI可以和你讨论，帮你确认或细化你的类型。
+K:Copier	复制
+K:Télécharger	下载
+K:Copié.	已复制。
+K:MBTI Toi-même · les fonctions cognitives de Jung	MBTI 认识自己 · 荣格的认知功能
+K:Appui long sur l’image pour l’enregistrer ou la partager.	长按图片即可保存或分享。
+K:Télécharger l’image	下载图片
+K:ou {0}, si {1} vient en premier	或{0}，如果{1}在前
+K:Fichier enregistré.	文件已保存。
+K:Ouvre la page dans un navigateur pour enregistrer le fichier.	请在浏览器中打开此页面以保存文件。
+K:Le téléchargement n’est pas disponible ici.	此处无法下载。
+K:Pour la garder, fais une capture d’écran ou un appui long sur l’image.	想保存的话，可以截屏或长按图片。

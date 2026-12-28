@@ -1,0 +1,25 @@
+K:contrepoids	противовес
+K:réponse	ответ
+K:LUMIÈRE	СВЕТ
+K:OMBRE	ТЕНЬ
+K:{0} ↔ {1} · contrepoids	{0} ↔ {1} · противовес
+K:: la secondaire équilibre la primaire. {0} l’une est une prise d’information, l’autre est une prise de décision ; si l’une est introvertie, l’autre est extravertie.	: вторичная уравновешивает первичную. Если одна — получение информации, то другая — принятие решений; если одна интровертная, другая экстравертная.
+K:{0} ↔ {1} · réponse	{0} ↔ {1} · ответ
+K:: la tertiaire répond à la secondaire. Même famille, l’autre fonction, l’autre attitude.	: третичная отвечает вторичной. То же семейство, другая функция, другая установка.
+K:: l’inférieure reflète la primaire. Même famille, la fonction opposée, l’attitude opposée.	: низшая отражает первичную. То же семейство, противоположная функция, противоположная установка.
+K:Lumière ↕ ombre · reflet	Свет ↕ тень · отражение
+K:: chaque fonction d’ombre reprend celle d’en face, avec l’attitude inversée. L’ombre a donc la même structure que la lumière, comme un reflet dans l’eau.	: каждая функция тени повторяет функцию напротив, но с обратной установкой. Поэтому у тени та же структура, что и у света, — как отражение в воде.
+K:{0} · Anti-héros · le reflet de la primaire	{0} · Антигерой · отражение первичной
+K:Même fonction que la primaire, attitude inversée. On y accède presque aussi facilement, mais sur la défensive : elle sort quand on se sent contredit ou poussé.	Та же функция, что и первичная, с обратной установкой. Доступна почти так же легко, но в оборонительном режиме: проявляется, когда чувствуешь, что тебе противоречат или давят.
+K:Chez toi	У тебя
+K:reflète	отражает
+K:{0} · Parent critique · le reflet de la secondaire	{0} · Критический родитель · отражение вторичной
+K:Même fonction que la secondaire, attitude inversée. Elle juge et critique, tournée contre soi ou projetée sur les autres.	Та же функция, что и вторичная, с обратной установкой. Она судит и критикует — себя или, через проекцию, других.
+K:{0} · Enfant rebelle · le reflet de la tertiaire	{0} · Бунтующий ребёнок · отражение третичной
+K:Même fonction que la tertiaire, attitude inversée. Rusée et frondeuse, elle protège l’« enfant » quand il se sent attaqué.	Та же функция, что и третичная, с обратной установкой. Хитрая и строптивая, она защищает «ребёнка», когда он чувствует угрозу.
+K:{0} · Démon · le reflet de l’inférieure	{0} · Демон · отражение низшей
+K:Même fonction que l’inférieure, attitude inversée. La plus étrangère : destructrice dans les grandes crises, source de transformation une fois apprivoisée.	Та же функция, что и низшая, с обратной установкой. Самая чуждая: разрушительна в серьёзных кризисах, источник преображения, когда приручена.
+K:: le reflet (même fonction, attitude inversée).	: отражение (та же функция, обратная установка).
+K:Schéma de la pile {0} {1} {2} {3}	Схема стека {0} {1} {2} {3}
+K:Dans l’exemple {0}	В примере {0}
+K:Dans cet exemple ({0} puis {1})	В этом примере ({0}, затем {1})

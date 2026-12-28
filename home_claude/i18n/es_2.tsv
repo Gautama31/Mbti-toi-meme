@@ -1,0 +1,215 @@
+430	Escena {0} · Un problema
+431	Un aparato averiado
+432	Un aparato se estropea en casa.
+433	Quiero entender de dónde viene la avería, aunque lleve más tiempo
+434	Busco la solución más rápida: manual, tutorial, técnico
+435	Por qué esta escena: captación de información (percepción): ¿{0} o {1}? Por ahora {2} {3} – {4} {5}. Se decide con {6} respuestas y {7} de ventaja, o con {8} respuestas.
+436	Una pregunta se decide en cuanto un lado tiene {0} respuestas con {1} de ventaja, o {2} respuestas. Si dudas, planteamos más escenas, hasta {4}.
+437	{0} o {1} (percepción)
+438	{0} o {1} (juicio)
+439	Cómo va la pista
+440	Lo que aún falta
+441	Una pregunta se decide con {0} respuestas y {1} de ventaja, o con {2} respuestas ({3} escenas como máximo): {4} o {5}, luego {6} o {7}.
+442	Mis respuestas ({0})
+443	Volver al juego
+444	Por qué esta escena: toma de decisiones (juicio): ¿{0} o {1}? Por ahora {2} {3} – {4} {5}. Se decide con {6} respuestas y {7} de ventaja, o con {8} respuestas.
+445	Tus últimas respuestas
+446	· La reunión interminable
+447	· Un amigo te cuenta su día difícil
+448	· Un nuevo expediente
+449	· Una decisión de equipo difícil
+450	{0} encontrada
+451	· buscamos la otra preferencia
+452	Una pregunta se decide con {0} respuestas y {1} de ventaja, o con {2} respuestas ({3} escenas como máximo): {4} o {5}.
+453	{0} y {1}
+454	· buscamos su actitud: {0} o {1}
+455	Etapa {0} / {1} · Su actitud: {2} o {3}
+456	Por qué esta escena: {0}: ¿introvertida ({1}) o extravertida ({2})? Por ahora {3} {4} – {5} {6}. Se decide con {7} respuestas y {8} de ventaja, o con {9} respuestas.
+457	Actitud de {0}
+458	{0} {1} – {2} {3}
+459	Misma regla para la actitud: {0} o {1}, luego {2} o {3}. En el modelo, tus dos funciones tienen actitudes opuestas.
+460	¿{0}?
+461	· Una hora soñando despierto
+462	· El desacuerdo en la cena
+463	· Una pregunta abierta
+464	· Un compañero en apuros
+465	· {0} {1} – {2} {3}
+466	Misma regla para la actitud: {0} o {1}. En el modelo, tus dos funciones tienen actitudes opuestas.
+467	Orden: ¿{0} o {1} primero? {2} {3} – {4} {5}
+468	· ¿cuál va primero?
+469	Etapa {0} / {1} · ¿Cuál va primero?
+470	Dos combinaciones posibles
+471	Tus dos funciones más presentes parecen ser
+472	(iNtuición introvertida) y
+473	(Sentimiento extravertido). El modelo permite dos órdenes:
+474	{0} {1} va primero
+475	Primaria
+476	Secundaria
+477	Las cuatro funciones de luz:
+478	{0} · {1} · {2} · {3}
+479	En el MBTI, esta pila se escribe {0}.
+480	Tu función primaria es la que vuelve aunque nadie te pida nada, la que no te cuesta nada, a menudo ya presente cuando eras niño. Unas escenas para decidir.
+481	Jugar para decidir
+482	Cuál primero
+483	Cuál de {0} o {1} va primero: será tu función primaria. El primero que llegue a {2}.
+484	Nadie te espera
+485	Un día entero sin obligaciones, nada que lograr ni explicar. Lo que vuelve primero, por sí solo…
+486	Dejar madurar una intuición hasta que se forme una imagen clara
+487	Pensar en los demás, preguntar cómo están, organizar un momento juntos
+488	Por qué esta escena: entre {0} y {1}, ¿cuál va primero? Por ahora {2} {3} – {4} {5}. Se decide con {6} respuestas y {7} de ventaja, o con {8} respuestas: será tu función primaria.
+489	Al empezar
+490	Cuando empiezas algo nuevo, tu primerísimo reflejo…
+491	Primero intuyo adónde va a llevar todo esto
+492	Miro a quién afecta y cómo implicar a todos
+493	· Nadie te espera
+494	Lo que no te cuesta nada
+495	Lo que haces sin esfuerzo, hasta el punto de ni darte cuenta…
+496	Presentir cómo va a evolucionar una situación
+497	Sentir el ambiente de un grupo y lo que cada uno necesita
+498	· Al empezar
+499	Tu hipótesis, hoy
+500	Tu función primaria y tu función secundaria
+501	{0} · Función primaria (dominante)
+502	Armonía social · toma de decisiones (juicio)
+503	{0} · Función secundaria (auxiliar)
+504	Lo que es y será · captación de información (percepción)
+505	La otra combinación, si {0} fuera primero
+506	Lo que más se repite
+507	Lo que podría cambiar la lectura
+508	Nada claramente contrario por ahora.
+509	Tus cuatro funciones de luz
+510	Una vez halladas la primaria y la secundaria, las dos siguientes se derivan de ellas. Lo que cuenta es el lugar de cada función: no se expresa igual en primera que en cuarta posición.
+511	{0} · Primaria (dominante)
+512	Tu terreno natural, tu «héroe». «Armonía social»: así abordas el mundo de forma espontánea, incluso cuando nadie te pide nada. A menudo es lo que los demás notan primero.
+513	{0} · Secundaria (auxiliar)
+514	Tu «padre», que completa la primaria. Tu primaria decide ({0}), tu secundaria alimenta tus elecciones recogiendo ({1}). Adopta la actitud inversa: introvertida, vuelta hacia dentro.
+515	{0} · Terciaria
+516	Tu «niño». «Despliegue de los sentidos, observación», pero de forma más lúdica y menos segura: vas ahí para relajarte o crear, sin dominarla siempre; a menudo madura con los años.
+517	{0} · Inferior
+518	Tu desafío. Es la función que más te cuesta («Comprensión del mundo»). Surge sobre todo con estrés o cansancio, a veces de forma torpe o excesiva. Domarla es un trabajo de largo plazo.
+519	Me quedo con {0} y luego {1}
+520	Más bien {0} y luego {1}
+521	Me quedo con las dos
+522	Revisar una respuesta
+523	Comprender las {0} funciones
+524	y cómo se construye un tipo
+525	Te quedas con {0} y luego {1}.
+526	Tienes la última palabra: cambia de opinión cuando quieras.
+527	Te quedas con las dos combinaciones: {0} y luego {1}, o {2} y luego {3}.
+528	{0} y luego {1}
+529	· primaria y secundaria encontradas
+530	Tu cuaderno
+531	Cambia una respuesta cuando quieras: sustituye a la anterior y todo se recalcula.
+532	Calentamiento
+533	{0} «soy yo» de {1}
+534	Yo
+535	Pista: {0}
+536	Modificar
+537	Pista: {0} primero
+538	Volver a empezar
+539	¿Empezar de cero?
+540	Se borrarán todas tus respuestas del laberinto: el calentamiento, las escenas y tu cuaderno. El cuento no se toca.
+541	Cancelar
+542	Sí, empezar de cero
+543	¿Seguro?
+544	Última confirmación. Las {0} respuestas de tu cuaderno se borrarán definitivamente.
+545	No, lo conservo todo
+546	Borrarlo todo
+547	← Volver a mi conclusión
+548	Cuatro modos, cada uno orientado hacia dentro ({0}) o hacia fuera ({1}): eso hace ocho funciones. Toca una para ver su descripción.
+549	Captación de información (percepción)
+550	tu auxiliar
+551	Toma de decisiones (juicio)
+552	tu dominante
+553	Tu pila: {0}
+554	Cada tipo ordena las ocho funciones. Las cuatro primeras son la «luz», las cuatro siguientes la «sombra». Toca una posición para ver su papel.
+555	Funciones de luz
+556	· Dominante
+557	· Auxiliar
+558	· Terciaria
+559	· Inferior
+560	Funciones de sombra
+561	· Antihéroe
+562	· Padre crítico
+563	· Niño rebelde
+564	· Demonio
+565	Cómo se construye una pila
+566	Una pila no es una lista al azar: cada función responde a otra. Esta es la regla general, ilustrada con la tuya.
+567	Terciaria
+568	Inferior
+569	{0} → {1} · contrapeso
+570	: cambiamos de columna
+571	y
+572	de fila. Si la primaria es captación de información, la secundaria es toma de decisiones, y al revés; si la primaria es introvertida, la secundaria es extravertida, y al revés.
+573	{0} → {1} · respuesta
+574	: nos quedamos en la columna de la secundaria y cambiamos de fila: misma familia, la otra función, la otra actitud.
+575	{0} ↔ {1} · espejo
+576	: nos quedamos en la columna de la primaria y cambiamos de fila: la función opuesta, con la actitud opuesta.
+577	Resultado: las cuatro funciones de luz ocupan siempre las cuatro casillas. La {0} y la {1} comparten la misma actitud, la {2} y la {3} la otra.
+578	Prueba con otra primaria
+579	y su secundaria
+580	{0} · Primaria · el héroe
+581	Ahí es donde sacas tu energía: el primer reflejo, lo que haces sin esfuerzo. En tu caso,
+582	: toma de decisiones (juicio), extravertida.
+583	{0} · Secundaria · el padre
+584	Equilibra la primaria. Si la primera es captación de información, la segunda es toma de decisiones, y al revés; su actitud también se invierte. En tu caso,
+585	equilibra
+586	: captación de información (percepción), introvertida.
+587	{0} · Terciaria · el niño
+588	Responde a la segunda: misma familia que ella, pero la otra función y la otra actitud. En tu caso,
+589	responde a
+590	. Más lúdica, menos dominada.
+591	{0} · Inferior · el espejo
+592	Es el espejo de la primaria: misma familia, función opuesta, actitud opuesta. En tu caso,
+593	frente a
+594	. Es el dicho de los defectos de nuestras virtudes: cuanto más fuerte es la primaria, más cuesta esta, sobre todo con estrés.
+595	En resumen
+596	: el contrapeso (familia y actitud opuestas).
+597	: la respuesta (misma familia, función y actitud opuestas).
+598	: el espejo (misma familia, función y actitud opuestas).
+599	Las funciones de sombra, de {0} a {1}, retoman las cuatro primeras con la actitud invertida: {2} · {3} · {4} · {5}.
+600	Por qué dos tipos tienen la misma dominante
+601	{0} y {1} empiezan ambos por {2}. Lo que cambia es la función que la acompaña: {3} en {4}, {5} en {6}. Todo el resto de la pila se deriva de ello.
+602	Posición
+603	Dominante
+604	Auxiliar
+605	Antihéroe
+606	Padre crítico
+607	Niño rebelde
+608	Demonio
+609	Las cuatro letras no enumeran las funciones
+610	: la forma de decidir ({0}) está vuelta hacia fuera: {1}. La forma de percibir es, por tanto, interior: {2}.
+611	: la dominante es la función exterior: {0}. La otra pasa a ser la auxiliar.
+612	Por eso {0} da {1} y luego {2}.
+613	{0} pequeñas escenas de la vida cotidiana, desordenadas. En cada una, encuentra la función en acción.
+614	Practicar a reconocer las funciones
+615	Para ir más allá:
+616	el test de funciones cognitivas de Sakinorva
+617	, que mide el nivel de cada una de tus {0} funciones ({1} preguntas, en varios idiomas).
+618	Este resultado describe una hipótesis dentro del marco MBTI, y cómo te reconoces en ella hoy. No es un diagnóstico.
+619	Función Héroe: corresponde a la forma en que una persona procesa la información y toma decisiones. Suele ser la más visible para los demás y representa la fortaleza más utilizada.
+620	Función Padre: complementa la función Héroe y ayuda a alcanzar los objetivos. Suele estar desarrollada y puede parecer casi tan fuerte como la función Héroe.
+621	Función Niño: está ligada a la creatividad y a la expresión de uno mismo. A menudo puede parecer inmadura y está menos desarrollada que las dos primeras.
+622	Función Inferior o Enfermera, a veces llamada anima/animus: suele ser menos visible y menos desarrollada que las demás. Puede surgir en situaciones de estrés o de crisis.
+623	Función Crítica: se opone a la función Héroe y puede usarse para aportar una perspectiva diferente. Suele estar más desarrollada en las personas introvertidas que en las extravertidas.
+624	Función de padre crítico: apoya a la función Padre y puede ayudar a resolver problemas o alcanzar objetivos. Suele estar menos desarrollada que la anterior. Puede manifestarse hacia el interior del ego o proyectarse sobre los demás.
+625	Función de niño rebelde, que se opone al niño eterno: suele estar poco desarrollada y ser poco visible. Puede ser útil para resolver problemas. Su objetivo es proteger al niño eterno de los ataques ajenos.
+626	Función demonio, opuesta a la inferior: es la menos desarrollada de todas y rara vez se usa de forma consciente. Puede explorarse y desarrollarse con la práctica y el conocimiento de uno mismo, pero a menudo sigue siendo la que nos parece más ajena.
+627	· Un campo desconocido
+628	· Contar tus vacaciones
+629	· Un encuentro
+630	· En el museo
+631	· Un domingo libre
+632	· La tienda de segunda mano
+633	Tus dos funciones tenían la misma actitud, lo que ocurre cuando una función terciaria destaca con fuerza. La lectura más coherente con el conjunto de tus respuestas: {0} en lugar de {1}. Puedes revisar tus respuestas en el cuaderno.
+634	Lo que dirían tus allegados
+635	Quienes te conocen bien dirían de ti, ante todo…
+636	Ve lejos, siente las cosas antes que los demás
+637	Atento a todos, crea vínculos
+638	· Lo que no te cuesta nada
+639	De niño, ya…
+640	Lo que tus allegados notaban en ti cuando eras pequeño…
+641	Estaba en mi mundo, inmerso en mis historias interiores
+642	· Lo que dirían tus allegados
+643	(iNtuición extravertida) y
+644	(Sentimiento introvertido). El modelo permite dos órdenes:

@@ -1,0 +1,190 @@
+170	{0} · Sensação
+171	Sensação ({0})
+172	Descrição {0}
+173	iNtuição ({0})
+174	primeiro reflexo
+175	Começar do zero
+176	Com suas palavras:
+177	Atitude de {0}
+178	{0} · Terciária
+179	Pai crítico
+180	· Um encontro
+181	Ver a resposta
+182	· Já na infância…
+183	Copiar o texto
+184	está na posição
+185	nunca proposta
+186	{0} · {1} · {2}
+187	Nenhuma das duas
+188	Descobrir meu tipo
+189	O que pode ser
+190	Harmonia social
+191	Harmonia interna
+192	Cena {0} · Sozinho
+193	Um brainstorming
+194	{0} · Inferior
+195	· Criança rebelde
+196	e sua secundária
+197	Não exatamente.
+198	Próximo exercício
+199	· Seu ponto forte
+200	Seu cartão-postal
+201	Enviar por e-mail
+202	Na maioria das vezes…
+203	{0} vezes em {1}
+204	{0} · Anti-herói
+205	Cena anterior
+206	As {0} funções
+207	Tomada de decisão
+208	tomada de decisão
+209	Extrovertida ({0})
+210	Introvertida ({0})
+211	{0} · extrovertida
+212	{0} · introvertida
+213	Descrição {0} ·
+214	Isso tem a ver com você?
+215	Dizer de outro jeito
+216	Um domingo livre
+217	Uma regra absurda
+218	{0} {1} – {2} {3}
+219	Fico com as duas
+220	Começar do zero?
+221	Funções de sombra
+222	· Pai crítico
+223	Ver meu resultado
+224	Descobrir primeiro
+225	Compartilhar meu cartão
+226	Caso resolvido:
+227	A mais reveladora.
+228	Talvez seja mais…
+229	Só para você
+230	Contravalidação
+231	Sem sinal claro
+232	Capítulos do conto
+233	A balança do coração
+234	O que é e será
+235	Função dominante
+236	Antes de começar
+237	Um novo dossiê
+238	Uma área desconhecida
+239	Uma tarefa manual
+240	Onde está a pista
+241	Minhas respostas ({0})
+242	Rever uma resposta
+243	Não, fico com tudo
+244	{0} ↔ {1} · espelho
+245	· Um brainstorming
+246	Exercício {0} / {1}
+247	Exercícios concluídos
+248	Como se lê {0}
+249	No exemplo {0}
+250	sua criança rebelde
+251	Uma cidade desconhecida
+252	Ficar muito tempo nisso
+253	Quando tudo transborda
+254	Coleta de informação
+255	Página {0}: Prólogo
+256	Página {0}: Famílias
+257	Página {0}: Epílogo
+258	coleta de informação
+259	Função auxiliar
+260	Decisão (julgamento)
+261	Como funciona
+262	Uma escolha que compromete
+263	Um novo software
+264	Um jantar entre amigos
+265	O que ele te deixa…
+266	Um presente para escolher
+267	· {0} {1} – {2} {3}
+268	Qual vem primeiro
+269	Mais {0} depois {1}
+270	{0} → {1} · resposta
+271	· Um domingo livre
+272	Rever minhas respostas
+273	Voltar ao exemplo
+274	Bem-vindo, viajante
+275	Dossiê para uma IA
+276	Baixar a imagem
+277	Arquivo salvo.
+278	{0} ↔ {1} · resposta
+279	seu pai crítico
+280	Uma atração ambígua
+281	{0} em {1} (impulso):
+282	Página {0}: Atitudes
+283	Uma noite, uma estalagem
+284	A lanterna dos sentidos
+285	a casa interior
+286	· Feeling extrovertido
+287	· Feeling introvertido
+288	funções cognitivas
+289	Suas duas preferências
+290	Uma pergunta em aberto
+291	Uma hora devaneando
+292	Você está preparando um prato.
+293	Dois amigos em conflito
+294	Um aparelho quebrado
+295	O que ainda falta
+296	· Um novo dossiê
+297	Ninguém está te esperando
+298	Sim, começar do zero
+299	Funções de luz
+300	· Uma área desconhecida
+301	· Uma tarefa manual
+302	· Uma cidade desconhecida
+303	· cerca de {0} minuto
+304	{0} · Criança rebelde
+305	Parte {0} · O conto
+306	(percepção) ou de uma
+307	A estrada e a casa
+308	voltada para a estrada
+309	· Thinking extrovertido
+310	· Thinking introvertido
+311	O desacordo no jantar
+312	Cena {0} · A infância
+313	Contar as férias
+314	Cena {0} · Aprender
+315	{0} ou {1} (julgamento)
+316	{0} · {1} · {2} · {3}
+317	Jogar para desempatar
+318	· Um novo software
+319	· Uma escolha que compromete
+320	· Um jantar entre amigos
+321	Jogar outra cena
+322	Escolha uma função…
+323	⏱ cerca de {0} minutos
+324	Minha hipótese de tipo
+325	Ainda não sei
+326	· cerca de {0} minutos
+327	Poderia ser mais…
+328	{0} · Pai crítico
+329	Rever minhas duas pilhas
+330	voltada para a casa
+331	({0})eeling Extrovertido
+332	({0})eeling Introvertido
+333	Compreensão do mundo
+334	Primeiras pistas lançadas
+335	Refazer o aquecimento
+336	Cena {0} · Os outros
+337	Cena {0} · O trabalho
+338	O dossiê bagunçado
+339	Um projeto de longo prazo
+340	Um livro que te marca
+341	Suas últimas respostas
+342	· Uma hora devaneando
+343	· Uma pergunta em aberto
+344	· Ninguém está te esperando
+345	O que mais aparece
+346	: mudamos de coluna
+347	Para ir mais longe:
+348	Neste exemplo ({0})
+349	sua função inferior
+350	Uma descoberta tardia
+351	A relação de sempre
+352	Voltar à minha conclusão
+353	Uma tensão a observar
+354	A balança da razão
+355	· Sensação extrovertida
+356	· iNtuição extrovertida
+357	· Sensação introvertida
+358	· iNtuição introvertida
+359	({0})hinking Extrovertido

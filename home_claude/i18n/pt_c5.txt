@@ -1,0 +1,160 @@
+900	Apoiar-se em referências vividas, rituais que têm sentido.
+901	Um bom começo: faça outra série, as imagens vão se fixar.
+902	Abra a página em um navegador para salvar o arquivo.
+903	procurar um sentido oculto em tudo, com maus pressentimentos
+904	Retomar um plano de ação simples, avançar um passo mensurável.
+905	pesar o que cada saída vai fazer as pessoas envolvidas viverem
+906	Em que medida você se reconhece no resultado proposto?
+907	O impulso do presente: a gente vai com tudo, prova, agarra a oportunidade.
+908	Procuro o que a obra quer dizer, o que ela evoca em mim
+909	Uma ideia de fundo que continua amadurecendo em mim muito tempo depois
+910	Para decidir, me apoio primeiro em critérios objetivos.
+911	Ele vira um problema de todos os lados para entendê-lo
+912	O que eu mesmo sinto e o que realmente importa para mim
+913	A organização concreta: os objetivos, os prazos, o acompanhamento
+914	A coerência de fundo: verificar se tudo se sustenta logicamente
+915	Eu desmontava as coisas para entender como funcionam
+916	Eu organizava as brincadeiras, definia as regras para que andasse
+917	aponto as falhas: é o melhor favor que posso fazer
+918	O concreto: quem faz o quê, os números, o que já funcionou
+919	Imagino vários cenários e mantenho opções em aberto
+920	Vejo quem está envolvido e como trazer todo mundo junto
+921	O que as pessoas próximas notavam em você quando era pequeno…
+922	Voltar ao que importa para mim, ao que sinto de verdade
+923	Produtividade/eficácia/lógica · tomada de decisão (julgamento)
+924	Eu desmontava os objetos para entender como funcionavam
+925	Tomar distância sozinho, deixar uma visão de conjunto se refazer.
+926	Se mexer, fazer algo concreto com as mãos, sair.
+927	As duas funções da dupla sempre têm atitudes opostas.
+928	A inferior é a oposta da primária, com atitude invertida:
+929	Parto de uma ideia de prato e deixo as associações virem
+930	Deixar uma ideia amadurecer até ganhar todo o seu sentido
+931	Explorar sem parar novas pistas, sem conseguir concluir
+932	Reencontro meus pequenos hábitos, lembranças voltam
+933	Ela pesa o que importa: os valores, o que aquilo causa às pessoas.
+934	Sim: a Sensação que bebe nas suas referências internas: {0}.
+935	Etapa {0} / {1} · Suas duas preferências: {2} ou {3}, {4} ou {5}
+936	Quero entender de onde vem o defeito, mesmo que demore mais
+937	Saber na hora se algo é justo ou não para mim
+938	Eu gostava dos meus hábitos, dos meus objetos, das brincadeiras que eu conhecia
+939	O prazer de entender como as coisas funcionam, para si.
+940	A outra função da dupla é o Feeling, necessariamente introvertido:
+941	o humano: o que cada um vive, e o que isso muda para a equipe
+942	Por que, entre os {0} tipos, dois tipos têm a mesma dominante
+943	Uma visão confiante do que vai acontecer, quase profética.
+944	Uma sensibilidade que se expressa em brincadeira, em arte, em paixões repentinas.
+945	Reencontrar meus pequenos rituais, o que costuma me fazer bem
+946	Entender um assunto a fundo, pelo prazer de que tudo fique claro
+947	Capítulo {0} · As quatro funções de base: {1}, {2}, {3}, {4}
+948	Capítulo {0} · As duas atitudes: extroversão e introversão
+949	Ele organiza o serviço para que toda a mesa coma na hora.
+950	Ele continua fiel ao que sente como justo, mesmo em silêncio.
+951	Percebo na hora quando algo mudou de lugar.
+952	detalhes precisos: a voz, a roupa, frases palavra por palavra
+953	Você visita um apartamento. O que mais pesa na sua decisão…
+954	Você fica com as duas combinações: {0} depois {1}, ou {2} depois {3}.
+955	Reencontrar meus rituais, minhas referências, lembranças que voltam
+956	Eu inventava sem parar novas brincadeiras, queria experimentar tudo
+957	Aproveitar o que aparece para abrir novas pistas.
+958	Pistas dispersas que de repente convergem para uma única leitura.
+959	me sentir profundamente incompreendido, remoer sozinho o que sinto
+960	A outra função da dupla é a iNtuição, necessariamente introvertida:
+961	A outra função da dupla é o Thinking, necessariamente introvertido:
+962	Prefiro uma decisão lógica a uma decisão que agrada.
+963	Vivo intensamente o momento presente: sensações, movimento, ação.
+964	o que é mais justo à luz dos critérios e dos argumentos
+965	Eu sentia muito forte o que era justo ou injusto, do meu jeito
+966	Ficar atento o tempo todo ao clima e às necessidades de cada um
+967	Antes de decidir, me pergunto o que os outros vão sentir.
+968	aquela que corresponde ao que importa para mim e para os meus
+969	O que esse projeto poderia se tornar, suas ligações com outras coisas
+970	Os critérios: preço, área, trajeto, e a relação entre tudo isso
+971	Família certa, mas não o modo certo: {0} ou {1}? Tente de novo.
+972	Reagir rápido e de forma concreta ao que acontece, aqui e agora.
+973	Pressentir aonde as coisas levam, sem sempre conseguir nomear.
+974	Ir à essência das coisas, distinguir o importante do supérfluo.
+975	Continuar fiel a si, quaisquer que sejam as expectativas externas.
+976	eu ficava ríspido, gelado, desmontando o raciocínio dos outros
+977	A outra função da dupla é a Sensação, necessariamente introvertida:
+978	O prazer de desmontar, de brincar com as ideias e os paradoxos.
+979	Eu gostava de organizar as brincadeiras, definir as regras e ver o resultado
+980	Percepção e julgamento: dois gestos, muitas vezes no mesmo minuto.
+981	« Fico com o quarto por semana: sai mais barato no total. »
+982	Sim: uma ligação, uma hipótese sobre o que não se vê: iNtuição.
+983	Uma só imagem se impõe: ele sabe o que essa pousada vai se tornar.
+984	Mergulhar no instante: provar, se mexer, agarrar o que aparece
+985	se multiplicam: uma ideia puxa outra, em todas as direções
+986	verifica se o raciocínio se sustenta, se é coerente consigo mesmo
+987	Me apoio no procedimento, no que funcionou da última vez
+988	Estar plenamente nos sentidos, na intensidade do momento presente.
+989	eu ficava vulnerável, magoado, muito longe da minha eficiência habitual
+990	As quatro funções de sombra são as mesmas, com atitudes invertidas:
+991	Prefiro explicações práticas, com exemplos concretos.
+992	sente o que ele vive e leva isso em conta no jeito de escutá-lo
+993	Gosto de definir objetivos, organizar e fazer as coisas avançarem.
+994	detalhes precisos: a voz, o jeito, frases palavra por palavra
+995	Ela não leva em conta o que as pessoas envolvidas vivem
+996	Eu me interesso primeiro pelo que é concreto, pelo que constato.
+997	Explorar um assunto novo seguindo minha curiosidade aonde ela me leva
+998	Eu tinha um senso muito claro do que era justo ou injusto para mim
+999	A distância: aonde tudo isso leva, o que significa a longo prazo
+1000	· ({0})ensação Extrovertida · Desdobramento dos sentidos, sentido de observação
+1001	Quando conto um filme, conto sobretudo o que ele queria dizer.
+1002	Deixar uma intuição amadurecer até que uma imagem clara se forme
+1003	O que era, memória histórica · coleta de informação (percepção)
+1004	Procuro o princípio que explica tudo, depois testo na prática.
+1005	Tendências, não certezas: reconheça-se onde ressoar.
+1006	Vontade de pistas novas, de outros assuntos para ligar a este
+1007	Avançar num projeto pessoal e ver concretamente o resultado
+1008	Identificar o que não se sustenta num raciocínio ou numa explicação
+1009	Faço consertos, cozinho, saio para caminhar: absorvido pelo que está ali
+1010	Cada uma das quatro funções podia se voltar de duas maneiras. Para
+1011	« Ele sabe o que é justo para ele, sem precisar dizer. »
+1012	Procuro a solução mais rápida: manual, tutorial, técnico
+1013	Sei o que aceito ou não, e quero uma solução que funcione.
+1014	Peso o efeito sobre as pessoas ao meu redor e a coerência da escolha.
+1015	Suas funções {0} e {1} se destacam, mas a ordem delas continua indefinida.
+1016	convergente: as pistas se juntam pouco a pouco numa única leitura
+1017	As ideias se reúnem em mim até que uma direção se imponha
+1018	Uma direção se desenha pouco a pouco e acaba me parecendo evidente
+1019	Identifico o que não se sustenta no que é dito, as contradições
+1020	Ele repassa o dia, compara com o habitual, reencontra suas referências
+1021	Ele continua associando ideias, pulando de um pensamento a outro
+1022	Refletir sobre minhas relações e sobre o que as tornaria mais harmoniosas
+1023	Ele volta ao que senti, ao que me tocou ou me feriu
+1024	Me projetar longe no futuro e buscar o sentido de tudo isso
+1025	Depois de dias de sobrecarga, sem perceber, você começa a…
+1026	Sim: ele se apoia em algo para decidir. É julgamento.
+1027	Ela ilumina o que está ali: os fatos, os detalhes, o que se toca.
+1028	Ela pesa com critérios: a coerência, as causas e os efeitos.
+1029	É preciso decidir, e alguém vai ficar decepcionado. O que você olha primeiro…
+1030	{0} seu aplicativo de e-mail não abrir, copie o texto e envie para
+1031	Sentir o que um grupo vive, e levar isso em conta para fazê-lo avançar
+1032	o que vimos, provamos, vivemos: as cenas e os detalhes que ficam comigo
+1033	Procuro como trazer a conversa de volta ao objetivo e às decisões
+1034	Explorar pistas inéditas: isso me atrai, e me desestabiliza rápido
+1035	Organizar, otimizar, fazer listas: tomo gosto por isso aos surtos
+1036	Que função o viajante usa para cada um desses pensamentos?
+1037	Ele compara com o vinho da sua aldeia, de que se lembra perfeitamente.
+1038	Não precisa de uma lembrança precisa: o que vier primeiro basta.
+1039	Te passam um assunto que você não conhece nada. Você começa por…
+1040	Você acabou de conhecer alguém. No dia seguinte, o que mais fica…
+1041	Pensar nos outros, pedir notícias, organizar um momento juntos
+1042	Quando você começa algo novo, seu primeiríssimo reflexo…
+1043	Confiar no que já deu provas, na experiência acumulada.
+1044	Para guardá-la, tire um print ou toque e segure a imagem.
+1045	Depois, alguém próximo te diz: você não era você mesmo. O que ele viu…
+1046	eu ficava sombrio, convencido de que os outros tinham intenções ocultas
+1047	As ideias e os conceitos me interessam mais do que os detalhes concretos.
+1048	Entender com júbilo: um sistema claro, uma lógica que liberta.
+1049	uma impressão de conjunto: o que ela transmite, o que adivinho dela
+1050	se abrem: cada ideia puxa outras, em várias direções
+1051	Cada ideia trocada me abre outras novas, em outras direções
+1052	Vários cenários me vêm, e gosto de manter opções em aberto
+1053	Penso muitas vezes no que as coisas significam ou poderiam se tornar.
+1054	« Deixo o lugar perto do fogo para o dono da pousada exausto: é justo. »
+1055	Comparo com o que conheço: isso me lembra uma sensação familiar
+1056	Algo que tem sentido para mim, que tem a ver comigo tanto quanto com ela
+1057	O que você faz sem esforço, a ponto de nem perceber…
+1058	As abas no alto te deixam passar de uma a outra quando quiser.
+1059	imaginar todos os cenários em que dá errado, depois inventar outros

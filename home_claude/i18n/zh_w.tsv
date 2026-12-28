@@ -1,0 +1,25 @@
+K:contrepoids	平衡
+K:réponse	回应
+K:LUMIÈRE	光明
+K:OMBRE	阴影
+K:{0} ↔ {1} · contrepoids	{0} ↔ {1} · 平衡
+K:: la secondaire équilibre la primaire. {0} l’une est une prise d’information, l’autre est une prise de décision ; si l’une est introvertie, l’autre est extravertie.	：第二功能平衡第一功能。如果一个是信息获取，另一个就是做出决定；如果一个是内倾，另一个就是外倾。
+K:{0} ↔ {1} · réponse	{0} ↔ {1} · 回应
+K:: la tertiaire répond à la secondaire. Même famille, l’autre fonction, l’autre attitude.	：第三功能回应第二功能。同一家族，另一个功能，另一种态度。
+K:: l’inférieure reflète la primaire. Même famille, la fonction opposée, l’attitude opposée.	：劣势功能映照第一功能。同一家族，相反的功能，相反的态度。
+K:Lumière ↕ ombre · reflet	光明 ↕ 阴影 · 倒影
+K:: chaque fonction d’ombre reprend celle d’en face, avec l’attitude inversée. L’ombre a donc la même structure que la lumière, comme un reflet dans l’eau.	：每个阴影功能都重复对面的那个功能，但态度相反。因此阴影与光明结构相同，就像水中的倒影。
+K:{0} · Anti-héros · le reflet de la primaire	{0} · 反英雄 · 第一功能的倒影
+K:Même fonction que la primaire, attitude inversée. On y accède presque aussi facilement, mais sur la défensive : elle sort quand on se sent contredit ou poussé.	与第一功能相同的功能，态度相反。几乎同样容易用到，但带着防御：当人感到被反驳或被逼迫时它就会出现。
+K:Chez toi	对你来说
+K:reflète	映照
+K:{0} · Parent critique · le reflet de la secondaire	{0} · 批判的父母 · 第二功能的倒影
+K:Même fonction que la secondaire, attitude inversée. Elle juge et critique, tournée contre soi ou projetée sur les autres.	与第二功能相同的功能，态度相反。它评判、批评，或针对自己，或投射到别人身上。
+K:{0} · Enfant rebelle · le reflet de la tertiaire	{0} · 叛逆的孩子 · 第三功能的倒影
+K:Même fonction que la tertiaire, attitude inversée. Rusée et frondeuse, elle protège l’« enfant » quand il se sent attaqué.	与第三功能相同的功能，态度相反。狡黠又叛逆，当“孩子”感到受攻击时保护它。
+K:{0} · Démon · le reflet de l’inférieure	{0} · 恶魔 · 劣势功能的倒影
+K:Même fonction que l’inférieure, attitude inversée. La plus étrangère : destructrice dans les grandes crises, source de transformation une fois apprivoisée.	与劣势功能相同的功能，态度相反。最陌生的一个：在重大危机中具有破坏性，一旦被驯服便成为转变的源泉。
+K:: le reflet (même fonction, attitude inversée).	：倒影（相同的功能，相反的态度）。
+K:Schéma de la pile {0} {1} {2} {3}	功能栈示意图 {0} {1} {2} {3}
+K:Dans l’exemple {0}	在 {0} 的例子中
+K:Dans cet exemple ({0} puis {1})	在这个例子中（{0} 然后 {1}）

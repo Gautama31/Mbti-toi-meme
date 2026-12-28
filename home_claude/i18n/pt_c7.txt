@@ -1,0 +1,130 @@
+1200	A atração pelas experiências novas e intensas, o contato direto com o mundo.
+1201	Julie muda de tom conforme fala com o chefe, com a sobrinha ou com um amigo de luto.
+1202	Diante de uma velha cadeira quebrada, Emma imagina na hora cinco maneiras de transformá-la.
+1203	criticar tudo friamente, achar falhas em todo lugar, nos outros e em mim
+1204	querer reorganizar tudo de uma vez, fazer listas, resolver os problemas de forma brusca
+1205	A memória que protege: lembra-se do que deu errado para não viver aquilo de novo.
+1206	A dúvida que corrói: sob estresse, sentir-se burro ou demolir os próprios raciocínios.
+1207	Sinto na hora o clima de um grupo, e quero que cada um se sinta bem ali.
+1208	O sentido e a visão: o simbólico, a espiritualidade, uma reflexão sobre para onde vai minha vida.
+1209	Expressar meu afeto ou minha gratidão: tenho vontade, e faço isso aos solavancos
+1210	Eu ficava sombrio, convencido de que ia acabar mal, vendo intenções ocultas em tudo.
+1211	Eu ficava ríspido, gelado, desmontando o raciocínio dos outros ou duvidando de tudo.
+1212	{0} {1} – {2} {3} · a contravalidação alerta, ela nunca muda seu tipo sozinha.
+1213	Uma reunião de lançamento já dura uma hora. O que mais ocupa sua cabeça?
+1214	Para cada uma: a função é extrovertida (a estrada) ou introvertida (a casa)?
+1215	Ideias que pipocam por prazer, em brincadeira ou piada, sem sempre ir até o fim.
+1216	O prazer dos sentidos como recreio: uma boa refeição, um esporte, um passeio que recarrega.
+1217	Para cada função: quantas vezes você a escolheu quando uma cena a propunha.
+1218	Eu ficava impulsivo, engolido pelos prazeres imediatos ou obcecado por um detalhe material.
+1219	eu ficava à flor da pele, ofendido por qualquer coisa, preocupado com o que os outros pensavam de mim
+1220	: a terciária responde à secundária. Mesma família, a outra função, a outra atitude.
+1221	Querer reorganizar tudo de uma vez: listas, controle, resolver os problemas de forma brusca.
+1222	Imagino dez programas possíveis, e gosto de reencontrar lugares que já conheço.
+1223	A fúria de organizar: acusações de incompetência, decisões apressadas e cortantes.
+1224	ficar submerso em emoções, buscar conforto, às vezes chorar sem entender por quê
+1225	Minha mente pula de uma ideia para outra e abre pistas, « e se » que se encadeiam
+1226	Antes de cada escolha importante, Manon se pergunta: « Isso tem mesmo a ver comigo? »
+1227	Recolhimento no corpo e no passado: pequenos males aumentados, remoer, rigidez incomum.
+1228	A imaginação dispara no escuro: cenários catastróficos, tudo o que poderia dar errado.
+1229	Para decidir, peso o que a decisão vai fazer as pessoas envolvidas viverem, eu incluído.
+1230	: a inferior reflete a primária. Mesma família, a função oposta, a atitude oposta.
+1231	Olho o que está ali, concretamente, e começo a fazer para ver como reage
+1232	A exploração: mudar de ambiente, tentar outra coisa, me deixar surpreender pelo desconhecido.
+1233	A eficiência concreta: conduzir um projeto, administrar um orçamento, obter resultados tangíveis.
+1234	Sentir-me traído no mais fundo: julgar com dureza, me fechar, me sentir incompreendido por todos.
+1235	Eu ficava recolhido, preocupado com a saúde, travado em detalhes ou no que tinha acontecido.
+1236	{0} você for jovem, ou se nada disso se abriu com a idade, escolha « Não se aplica ».
+1237	Naquela noite, ele empurra a porta de uma pousada desconhecida. Na sua cabeça passam quatro pensamentos.
+1238	É ali que se busca energia: o primeiro reflexo, o que se faz sem esforço. Em você,
+1239	Possibilidades a perder de vista: cada ideia abre uma porta, o futuro é um parque de diversões.
+1240	O que vivem as pessoas presentes, e o que permitiria a cada uma se sentir respeitada
+1241	Um problema resiste a você há dias. O que você realmente gosta nesse momento é…
+1242	Ele escolhe a mesa perto do fogo: a mais quente, a mais próxima do balcão. É lógico.
+1243	Élise recusa uma promoção bem paga porque o cargo iria contra aquilo em que ela acredita.
+1244	Um aquecimento rápido, depois cenas, uma por tela. O conto continua aberto a qualquer momento.
+1245	Possibilidades que inquietam: sob estresse, imagina-se tudo de pior que poderia acontecer.
+1246	O medo da rejeição: sob estresse, sentir-se excluído ou incompreendido, reagir forte demais ao clima.
+1247	Vivo aquilo primeiro por dentro, e levo tempo para saber o que significa para mim
+1248	Minha mente volta a uma questão para entendê-la a fundo, até que tudo se encaixe
+1249	Eu construía longas histórias interiores, que seguiam um mesmo fio por dias
+1250	Minha mente volta ao que há para fazer: o que avança, o que trava, como me organizar
+1251	A lógica dos sistemas: entender com precisão como uma coisa funciona, para mim mesmo.
+1252	Para escolher um carro, Léo compara preço, consumo e confiabilidade numa tabela com números.
+1253	Num filme, Laure adivinha o final logo nos primeiros quinze minutos ligando pequenos detalhes.
+1254	Sinto na hora o clima de um grupo, e levo isso em conta no que digo ou faço.
+1255	Uma presença concreta e responsável: estar ali, reagir rápido quando é preciso, pelos outros.
+1256	Lembrar como as coisas aconteceram, e sentir quando algo sai do habitual
+1257	Minhas rotinas e referências: repetir os mesmos gestos, guardar um registro do que aconteceu
+1258	Me jogar nas sensações: comer demais, comprar demais, emendar telas ou saídas.
+1259	Eu via perigos em todo lugar, partia para hipóteses sombrias, sem nenhuma referência.
+1260	Ela é o espelho da primária: mesma família, função oposta, atitude oposta. Em você,
+1261	Ao provar um vinho, Claire diz na hora: « Tem exatamente o gosto daquele do nosso casamento. »
+1262	Toque na resposta que tem a ver com você: a seguinte vem sozinha. Você pode escolher várias.
+1263	eu ficava rígido, agarrado a detalhes e rotinas, eu que costumo ser aberto a tudo
+1264	um detalhe concreto que não se encaixa: um barulho, uma bagunça, uma mancha, que não consigo mais ignorar
+1265	Olho primeiro o que cada um vive nesse conflito: o que o fere, o que importa para ele
+1266	Sentir-me burro ou incompetente: demolir meus próprios raciocínios, achar falhas em todo lugar.
+1267	O retrato segue a hipótese que você escolheu. Você pode voltar à do motor a qualquer momento.
+1268	Organizar com confiança: a eficiência como motor, objetivos que parecem alcançáveis.
+1269	olho primeiro o que esse projeto representa para ele: o que ele coloca ali, o que importa para ele
+1270	Não exatamente: aqui, ele só recolhe (percepção). Toque na outra resposta para corrigir.
+1271	Todo domingo, Paul prepara o mesmo bolo da avó, seguindo exatamente a receita dela.
+1272	As emoções íntimas tomam a frente: sensação de ser incompreendido, vulnerabilidade incomum.
+1273	Peso o que cada opção vai fazer o grupo viver, e procuro uma decisão que ele possa sustentar
+1274	No fim do dia, você está cansado mas não estressado. O que sua mente continua fazendo sozinha…
+1275	A interioridade: meus valores pessoais, o que me toca, a autenticidade mais do que a eficiência.
+1276	Ele adivinha que essa pousada já viu dias melhores, e imagina o que ela poderia voltar a ser.
+1277	Procuro o que pode deixar todo mundo de acordo, verificando ao mesmo tempo se o raciocínio se sustenta.
+1278	O transbordamento emocional: hipersensibilidade ao olhar dos outros, impressão de não ser amado.
+1279	Imaginar o pior: os cenários catastróficos se encadeiam, cada possibilidade vira uma ameaça.
+1280	, aquilo para onde você vai espontaneamente. São tendências e preferências, nunca capacidades.
+1281	Pressentimentos sombrios, a impressão de que um sentido oculto e ameaçador se esconde por trás das coisas.
+1282	Uma harmonia responsável e cheia de nuances: cuidar para que ninguém se magoe, nem que seja se apagando.
+1283	Procuro a decisão que continua fiel ao que me parece justo, mesmo que gere menos consenso
+1284	Minha mente volta ao que sinto de verdade, e ao que importa para mim no que estou vivendo
+1285	As raízes e os rituais: a história familiar, os hábitos que ancoram, o cuidado com o corpo.
+1286	Ter pressentimentos sombrios: a impressão de que uma desgraça se aproxima, procurar sinais em todo lugar.
+1287	Nas férias, Inès quer experimentar tudo, e já: mergulho, comida de rua, parapente.
+1288	Amandine leva tempo para definir com precisão cada palavra que usa, para que tudo seja exato.
+1289	Ao chegar numa festa, Sarah identifica na hora a pessoa sozinha no canto e vai falar com ela.
+1290	Logo no começo de um projeto, Nadia faz uma tabela: quem faz o quê, para quando, com quais indicadores.
+1291	O medo da incompetência: sob estresse, querer controlar tudo ou se sentir sobrecarregado pelo concreto.
+1292	Quatro funções, cada uma extrovertida ou introvertida: isso dá oito ferramentas. O MBTI as chama de
+1293	É ali que se busca energia: o primeiro reflexo, o que se faz sem esforço. No exemplo {0},
+1294	Quando um método não dá resultado, Chloé o troca sem remorso por outro mais eficiente.
+1295	As quatro letras são um código, não uma lista de funções. E nem todas têm o mesmo peso.
+1296	Você fica com as duas hipóteses: {0} e {1}. O retrato apresenta {2}, a que o motor calculou.
+1297	Minha atenção vai para o que me cerca: o que vejo, ouço, sinto, e a vontade de participar
+1298	Penso primeiro nas pessoas envolvidas: o que isso vai mudar para elas, o que esperam disso
+1299	O que acontece ao meu redor e no meu corpo: comer na hora, me mexer, notar o ambiente
+1300	Eu ficava magoado, rancoroso, intransigente em questões de princípio, emocionado sem conseguir explicar.
+1301	Ela responde à segunda: mesma família que ela, mas a outra função e a outra atitude. Em você,
+1302	Depois de dias pensando vagamente nisso, a solução aparece de repente para Mehdi, inteira, no chuveiro.
+1303	Aqui, você descobre seu tipo MBTI pelas funções cognitivas de Jung. Por qual porta quer entrar?
+1304	Não é decoreba: quatro pistas e três regras bastam para reencontrar as oito funções.
+1305	Minha mente volta a momentos vividos, sensações familiares, o que me faz sentir em casa
+1306	Me recolher no corpo e no passado: uma pequena dor me preocupa, remoo o que deu errado.
+1307	: {0} ou {1} para a coleta de informação (percepção), {2} ou {3} para a tomada de decisão (julgamento).
+1308	Mesma regra para a atitude: {0} ou {1}. No modelo, suas duas funções têm atitudes opostas.
+1309	Num aniversário, Lucas cuida para que todos sejam convidados e ninguém se sinta deixado de lado.
+1310	O que está concretamente na mesa: os elementos apresentados, os fatos, o que acontece na sala
+1311	Minha mente volta a situações para tirar delas o sentido, as ligações e para onde evoluem
+1312	Com os anos, muitas vezes depois dos {0}-{1} anos, você descobriu um gosto novo, quase inesperado, por…
+1313	: para cada uma: introvertida ({0}) ou extrovertida ({1})? As perguntas se adaptam às suas duas funções.
+1314	Procuro primeiro o que esses elementos significam, as ligações entre eles e o que poderiam implicar
+1315	olho primeiro se o projeto se sustenta: sua lógica, seus pontos fracos, o que poderia fazê-lo fracassar
+1316	Mais {0} · Thinking: ele aplica um critério lógico: Thinking. Toque na resposta certa para corrigir.
+1317	Mais {0} · extrovertida: o Feeling voltado para o grupo: {1}. Toque na resposta certa para corrigir.
+1318	As duas descrições não podem ter a mesma função: uma é extrovertida, a outra introvertida.
+1319	Essas respostas rápidas contam pouco: elas orientam as primeiras cenas, sem nunca bastar para concluir.
+1320	Ela é o espelho da primária: mesma família, função oposta, atitude oposta. No exemplo {0},
+1321	Quando um copo cai da mesa, Karim o pega no ar antes que alguém tenha tempo de reagir.
+1322	Valores que protegem: defender o que é justo, às vezes com rigor, para si e para os outros.
+1323	É ali que se busca energia: o primeiro reflexo, o que se faz sem esforço. Neste exemplo ({0}),
+1324	Antes de aplicar uma nova regra, Simon quer entender por que ela existe e se é coerente.
+1325	Victor desmonta sua torradeira para entender como funciona, sem nenhuma intenção de consertá-la.
+1326	procuro primeiro entender as causas do problema, o que não se encaixa e o que permitiria resolvê-lo
+1327	Um dia inteiro sem obrigação, nada para conquistar nem explicar. O que vem primeiro, por si só…
+1328	Mais {0} · Feeling: ele pesa o que importa para as pessoas: Feeling. Toque na resposta certa para corrigir.
+1329	: duas combinações são possíveis: um joguinho as desempata. Será sua primária, a outra sua secundária.

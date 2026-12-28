@@ -1,0 +1,5 @@
+K:Ton type, son ombre et son inverse	Твой тип, его тень и его инверсия
+K:L’ombre de {0} est {1} : les mêmes fonctions, au même rang, avec l’attitude inversée. Son inverse est {2} : exactement les mêmes quatre fonctions de lumière, mais dans l’ordre inverse. La primaire de l’un est l’inférieure de l’autre.	Тень {0} — это {1}: те же функции на тех же местах, но с обратной установкой. Его инверсия — {2}: те же четыре функции света, но в обратном порядке. Первичная одного — низшая другого.
+K:ombre	тень
+K:inverse	инверсия
+K:En couleur : les quatre fonctions de lumière de {0}.	Цветом выделены четыре функции света {0}.

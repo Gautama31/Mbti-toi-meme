@@ -1,0 +1,15 @@
+K:Pourquoi, parmi les {0} types, deux types ont la même dominante	Почему среди {0} типов у двух типов одна и та же доминантная
+K:C’est mathématique. La secondaire prend toujours l’attitude inverse de la primaire (si l’une est introvertie, l’autre est extravertie) et l’autre famille (si l’une est une prise de décision, l’autre est une prise d’information). Il ne reste donc que deux candidates.	Это чистая математика. Вторичная всегда принимает установку, противоположную первичной (если одна интровертная, другая экстравертная), и другое семейство (если одна — принятие решений, другая — получение информации). Поэтому остаётся только два кандидата.
+K:Avec	Если
+K:en primaire	— первичная
+K:(prise de décision, extravertie)	(принятие решений, экстравертная)
+K:, la secondaire est forcément	, то вторичная обязательно —
+K:une prise d’information introvertie	интровертное получение информации
+K:ou	или
+K:{0} fonctions possibles en primaire × {1} secondaires possibles = {2} types.	{0} возможных первичных функций × {1} возможные вторичные = {2} типов.
+K:(prise d’information, extravertie)	(получение информации, экстравертная)
+K:une prise de décision introvertie	интровертное принятие решений
+K:(prise de décision, introvertie)	(принятие решений, интровертная)
+K:une prise d’information extravertie	экстравертное получение информации
+K:(prise d’information, introvertie)	(получение информации, интровертная)
+K:une prise de décision extravertie	экстравертное принятие решений

@@ -1,0 +1,31 @@
+K:Un échauffement de seize phrases, puis des scènes, une par écran. En haut, les cases se remplissent au fur et à mesure : touche-les pour voir les indices. Ton carnet garde tes réponses, modifiables à tout moment. À la fin : tes quatre fonctions de lumière et ce que chacune veut dire à sa place.	Un calentamiento de dieciséis frases, luego escenas, una por pantalla. Arriba, las casillas se van llenando: tócalas para ver las pistas. Tu cuaderno guarda tus respuestas, que puedes cambiar en cualquier momento. Al final: tus cuatro funciones de luz y lo que significa cada una en su lugar.
+K:Une idée m’en donne aussitôt dix autres.	Una idea me da enseguida otras diez.
+K:Je retrouve facilement comment les choses se sont passées, jusque dans les détails.	Recuerdo fácilmente cómo pasaron las cosas, hasta en los detalles.
+K:Je sais au fond de moi ce qui est juste pour moi, même sans savoir l’expliquer.	En el fondo sé lo que es justo para mí, aunque no sepa explicarlo.
+K:J’aime fixer des objectifs, organiser et faire avancer les choses.	Me gusta fijar objetivos, organizar y hacer avanzar las cosas.
+K:Une image d’ensemble se forme souvent en moi, sans que je sache d’où elle vient.	A menudo se forma en mí una imagen de conjunto, sin que sepa de dónde viene.
+K:Je vis à fond l’instant présent : sensations, mouvement, action.	Vivo a fondo el momento presente: sensaciones, movimiento, acción.
+K:J’ai besoin de comprendre comment une chose fonctionne avant de l’accepter.	Necesito entender cómo funciona algo antes de aceptarlo.
+K:Je sens tout de suite l’ambiance d’un groupe, et j’ai envie que chacun s’y sente bien.	Percibo enseguida el ambiente de un grupo, y quiero que todos se sientan bien en él.
+K:Ces réponses rapides comptent peu : quand elles sont unanimes, elles donnent un point d’avance à une question, jamais plus. Il faut toujours des scènes pour conclure.	Estas respuestas rápidas cuentan poco: cuando son unánimes, dan un punto de ventaja a una pregunta, nunca más. Siempre hacen falta escenas para concluir.
+K:Tes quatre fonctions d’ombre	Tus cuatro funciones de sombra
+K:Les quatre suivantes forment l’ombre. Elles fonctionnent en miroir : chacune reprend une fonction de lumière, au même rang, avec l’attitude inversée. Chez toi, {0} répond à {1}, {2} à {3}, {4} à {5} et {6} à {7}. Elles sont moins conscientes, mais on y accède dans le même ordre : l’anti-héros est la plus proche, le démon la plus lointaine.	Las cuatro siguientes forman la sombra. Funcionan como espejo: cada una retoma una función de luz, en el mismo rango, con la actitud invertida. En tu caso, {0} responde a {1}, {2} a {3}, {4} a {5} y {6} a {7}. Son menos conscientes, pero se accede a ellas en el mismo orden: el antihéroe es la más cercana, el demonio la más lejana.
+K:{0} · Anti-héros	{0} · Antihéroe
+K:Le miroir de ta primaire ({0}), avec l’attitude inversée. Tu y as accès presque aussi facilement, mais sur la défensive : elle sort quand on te contredit ou qu’on te pousse, souvent pour t’opposer, parfois avec entêtement.	El espejo de tu primaria ({0}), con la actitud invertida. Accedes a ella casi con la misma facilidad, pero a la defensiva: sale cuando te contradicen o te presionan, a menudo para oponerte, a veces con terquedad.
+K:{0} · Parent critique	{0} · Padre crítico
+K:Le miroir de ta secondaire ({0}). Elle juge et critique, parfois sévèrement, tournée contre toi-même ou projetée sur les autres. Sous pression, elle peut devenir cinglante.	El espejo de tu secundaria ({0}). Juzga y critica, a veces con dureza, vuelta contra ti mismo o proyectada sobre los demás. Bajo presión, puede volverse mordaz.
+K:{0} · Enfant rebelle	{0} · Niño rebelde
+K:Le miroir de ta tertiaire ({0}). Rusée et frondeuse, elle se rebiffe, peut piéger ou tourner les choses en dérision. Elle protège ton « enfant » quand il se sent attaqué.	El espejo de tu terciaria ({0}). Astuta y rebelde, se resiste, puede tender trampas o ridiculizar las cosas. Protege a tu «niño» cuando se siente atacado.
+K:{0} · Démon	{0} · Demonio
+K:Le miroir de ta fonction inférieure ({0}). C’est la plus étrangère : rarement consciente, elle peut se montrer destructrice dans les grandes crises. Apprivoisée, elle devient une source de transformation.	El espejo de tu función inferior ({0}). Es la más ajena: rara vez consciente, puede volverse destructiva en las grandes crisis. Domada, se convierte en una fuente de transformación.
+K:Ton type ombre	Tu tipo sombra
+K:Il commence par {0} puis {1}, les miroirs de tes deux premières fonctions. C’est pour cela qu’on dit que l’ombre de l’{2} est l’{3}.	Empieza por {0} y luego {1}, los espejos de tus dos primeras funciones. Por eso se dice que la sombra del {2} es el {3}.
+K:ton parent critique	tu padre crítico
+K:ta tertiaire	tu terciaria
+K:ton enfant rebelle	tu niño rebelde
+K:ton anti-héros	tu antihéroe
+K:ton démon	tu demonio
+K:ta fonction inférieure	tu función inferior
+K:{0} · {1} · {2}	{0} · {1} · {2}
+K:{0} · {1}	{0} · {1}
+K:{0}	{0}

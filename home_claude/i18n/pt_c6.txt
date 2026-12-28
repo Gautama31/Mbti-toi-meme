@@ -1,0 +1,140 @@
+1060	aquela que vence quando comparo as vantagens e as desvantagens
+1061	Um pensamento puxa outros, novas associações aparecem
+1062	« O assoalho range perto do balcão, e a toalha tem uma mancha de vinho. »
+1063	Muito bem. Guarde essas imagens na cabeça, elas vão voltar no labirinto.
+1064	Eu vivia no meu mundo, inventava histórias que duravam dias
+1065	Eu tinha um mundo interior sensível, a injustiça me revoltava em silêncio
+1066	Uma atenção imediata ao que está ali, no ambiente externo.
+1067	Organizar o mundo externo segundo critérios objetivos e mensuráveis.
+1068	Saber muito rápido se algo é justo para si, mesmo sem dizer.
+1069	Olho excelente: você reconhece as funções na vida de todos os dias.
+1070	todos os « e se… »: as possibilidades sombrias que se encadeiam sem fim
+1071	Olho de perto: os materiais, as cores, os gestos do artista
+1072	Olho primeiro os fatos e os argumentos: quem tem razão no fundo
+1073	Tensão: suas respostas lembram mais a inferior de um {0} ({1}).
+1074	Você visita um apartamento. O que mais pesa na sua decisão?
+1075	Não precisa decorá-las: vamos reencontrá-las no fim, junto com as suas.
+1076	Você descobre um assunto totalmente novo. O que mais te ajuda no começo…
+1077	Desdobramento dos sentidos, sentido de observação · coleta de informação (percepção)
+1078	Eu tinha um mundo interior sensível, a injustiça me tocava profundamente
+1079	Intuições brincalhonas, « estou com um bom pressentimento » que às vezes se empolgam.
+1080	Eu me lanço e ajusto na hora, conforme o que vejo e o que sinto
+1081	Viver plenamente uma experiência dos sentidos: um lugar, um sabor, um movimento
+1082	Eu inventava sem parar: cada objeto virava o ponto de partida de uma nova brincadeira
+1083	Ele continua ligando o que aconteceu, até que um sentido apareça
+1084	São as duas grandes famílias do MBTI. O conto as acompanha do começo ao fim.
+1085	Buscamos suas duas preferências · decidido em {0} respostas com {1} de vantagem
+1086	Faz dias que tudo transborda. Sem perceber, você começa a…
+1087	a ideia de que sou incompetente, de que nada do que faço se sustenta
+1088	{0} esse lugar corresponde ao que importa para mim e para quem vai morar ali
+1089	Procuro aonde tudo isso vai levar, a ideia que dá direção ao conjunto
+1090	Sentir o estado de espírito das pessoas presentes e do que cada uma precisa
+1091	Eu queria entender como as coisas funcionavam, nem que fosse desmontando
+1092	Uma rotina que me faz bem: sigo por períodos, depois afrouxa
+1093	Reencontrar referências, voltar aos lugares amados, guardar lembranças precisas
+1094	No jantar, dois amigos discordam sobre um assunto que te toca. O que te guia…
+1095	Você precisa tomar uma decisão importante para a sua vida. O que importa primeiro…
+1096	Buscar o acordo entre o que se sente e o que se faz: a autenticidade.
+1097	Criar laços com calor, carregar o grupo, acreditar na harmonia possível.
+1098	Uma organização a serviço dos outros: enquadrar, dar segurança, evitar o fracasso.
+1099	Preciso entender como uma coisa funciona antes de aceitá-la.
+1100	Você chega numa cidade onde nunca esteve. O que te chama a atenção primeiro…
+1101	A atmosfera de conjunto, o que ela me diz da vida aqui e da sua história
+1102	Cada ideia proposta me sugere outras, ligo pistas diferentes
+1103	Eu partia rápido para a ação, atraído por tudo o que se via e se tocava
+1104	Procuro o que aquilo me lembra de já vivido, e o que funcionou na época
+1105	Sua hipótese se reforça: {0} se comporta como sua função inferior.
+1106	Deixo-me capturar pelo que está ali: uma textura, uma cor, um caimento
+1107	Pista: trata-se mais de uma tomada de decisão (julgamento). Tente de novo.
+1108	me trancar, remoer velhas lembranças, vigiar cada sinal do meu corpo
+1109	{0} funções possíveis como primária × {1} secundárias possíveis = {2} tipos.
+1110	Uma antecipação prudente: vê-se o problema chegando para poder proteger.
+1111	A força do vivido: apoia-se com confiança no que já deu provas.
+1112	Uma lógica vigilante: identificar a falha antes que ela cause estragos.
+1113	Meus pensamentos se organizam pouco a pouco em torno de uma mesma imagem, de um sentido global
+1114	Desmontar um raciocínio a fundo: isso me apaixona em alguns momentos, depois duvido
+1115	O clima: quem está à vontade, quem se cala, o que isso vai mudar para cada um
+1116	Diante de um debate que anda em círculos, Olivier corta: « Vamos votar e seguir em frente. »
+1117	A terciária é a oposta da secundária, com a atitude da primária:
+1118	Uma decisão justa deve ser primeiro humana, mesmo que seja menos lógica.
+1119	o que é mais justo em relação às pessoas e ao que elas vão viver
+1120	Me apoio no que funcionou da última vez numa situação parecida
+1121	Exploro as possibilidades que isso abre, antes de me comprometer com uma delas
+1122	Ver ligações e possibilidades onde outros só veem um caminho
+1123	Verifico primeiro o que penso no fundo de mim, se faz sentido para mim
+1124	Eu trocava de brincadeira assim que surgia uma nova ideia, queria experimentar tudo
+1125	Uma reunião de lançamento já dura uma hora. O que mais ocupa sua cabeça…
+1126	: a dominante é a função externa: {0}. A outra se torna a auxiliar.
+1127	: a dominante é a função interna: {0}. A outra se torna a auxiliar.
+1128	uma sensação física, um sintoma, ou um erro passado que fica girando na cabeça
+1129	Faço ligações em todas as direções, me apoiando no que já vivi.
+1130	Valores vividos como uma bússola luminosa, uma autenticidade que inspira.
+1131	Me apoio no jeito como já fiz antes, reencontrando os gestos certos
+1132	Deixar-me levar pelo que aparece, pelo que atrai meus sentidos no momento
+1133	Quando sua atenção está em outro lugar, o que você negligencia com mais facilidade…
+1134	Sim: uma informação chega, nada está decidido ainda. É percepção.
+1135	O seguinte vem sozinho. Outra resposta também fala com você? Toque nela rápido.
+1136	comer demais, comprar demais, emendar telas, buscar sensações fortes
+1137	eu reagia a tudo o que se mexia ao meu redor, de forma brusca, impulsiva
+1138	A nostalgia feliz: lembranças, rituais, pequenos hábitos que reconfortam.
+1139	Uma ferida íntima: sob estresse, sentir-se traído, julgar com dureza, se fechar.
+1140	O prazer de otimizar como um jogo: uma planilha, uma lista, um desafio.
+1141	Sei no fundo de mim o que é justo para mim, mesmo sem saber explicar.
+1142	{0} esse lugar vence pelos critérios: preço, área, trajeto, e a relação entre eles
+1143	As ideias trocadas se juntam pouco a pouco numa visão de conjunto cada vez mais nítida
+1144	Notar na hora o que acontece ao meu redor, e reagir no momento
+1145	Ele continua captando o que o cerca: os barulhos, as luzes, o que se mexe
+1146	Sentir o que realmente está em jogo por trás de uma situação, e para onde ela evolui
+1147	Ver como organizar as coisas para que avancem e deem resultado
+1148	Na reunião, Yanis lança ideia atrás de ideia, muitas vezes antes de terminar a anterior.
+1149	Pista: trata-se mais de uma coleta de informação (percepção). Tente de novo.
+1150	Boa base. As atitudes ({0} ou {1}) costumam ser o que mais se trabalha.
+1151	a sensação de que nada funciona, de que tudo está malfeito e precisa ser corrigido
+1152	Pressentimentos sombrios, uma impressão de catástrofe iminente sob estresse.
+1153	Uma imagem de conjunto muitas vezes se forma em mim, sem que eu saiba de onde vem.
+1154	Eu tinha intuições sobre as pessoas e as situações, sem saber explicar
+1155	Saber se algo é justo ou não para mim, mesmo sem conseguir explicar
+1156	O que você sabe fazer, mas que te cansa rápido quando precisa ficar nisso muito tempo…
+1157	As sensações e o corpo: esporte, natureza, cozinha, música vivida fisicamente.
+1158	Deixar-me tocar por uma emoção íntima: me faz bem, e me perturba
+1159	Do que depende? O que muda de uma situação para outra? (opcional)
+1160	Quando o tom sobe à mesa, Antoine solta uma piada para descontrair o ambiente.
+1161	Eu inventava sem parar: cada objeto ou ideia virava o ponto de partida de uma nova brincadeira
+1162	Procuro primeiro o objetivo a atingir, as etapas e o que é preciso para chegar lá
+1163	As outras possibilidades: fico num caminho sem explorar as alternativas
+1164	Buscar uma visão de conjunto, um sentido: isso me nutre, e logo me sinto vago
+1165	Mude uma resposta quando quiser: ela substitui a anterior e tudo é recalculado.
+1166	eu via catástrofes em todo lugar e tomava decisões por impulso
+1167	O passado que pesa: remoer, se agarrar aos detalhes, temer que nada mude.
+1168	Uma sociabilidade brincalhona: fazer rir, animar o ambiente, sem carregar o peso disso.
+1169	o que aquilo me fez entender ou imaginar: a impressão de conjunto que guardo
+1170	Eu ficava à flor da pele, ofendido por qualquer coisa, convencido de que os outros estavam contra mim.
+1171	Eu ficava duro, acusava os outros de incompetência, decidia sem nuance.
+1172	Uma só resposta. As respostas neutras não contam nem para uma nem para outra.
+1173	Não exatamente: aqui, ele decide (julgamento). Toque na outra resposta para corrigir.
+1174	Ele se senta perto da senhora sozinha, porque é ali que se sente justo.
+1175	Sua resposta fica guardada no seu caderno. Por enquanto ela não muda o cálculo.
+1176	eu ficava duro, acusava os outros de incompetência e decidia sem nuance
+1177	A área em que te acham naturalmente talentoso, sem que você tenha precisado treinar…
+1178	Lembro com facilidade como as coisas aconteceram, até nos detalhes.
+1179	O que vai agradar a ela, pelo que percebo dos gostos e da vida dela
+1180	Ele pensa de novo nas pessoas que cruzou, no que viviam, no clima entre elas
+1181	Ela ilumina o que ainda não se vê: as ligações, o sentido, o que poderia ser.
+1182	, que mede o nível de cada uma das suas {0} funções ({1} perguntas, em francês).
+1183	O que esse projeto significa, suas ligações com outras coisas, o que ele poderia se tornar
+1184	Algo que tem sentido para mim e que diz de verdade o que sinto por ela
+1185	Procuro primeiro entender como funciona, a lógica que existe por trás
+1186	Ficar plenamente na ação concreta e no momento presente, sem tomar distância
+1187	As experiências dos sentidos: mergulho nelas em ondas, depois as esqueço por semanas
+1188	Sentir-me rejeitado ou incompreendido: reagir forte demais a um comentário, transbordar de emoção.
+1189	Última confirmação. As {0} respostas do seu caderno serão apagadas definitivamente.
+1190	Antes de cada viagem, Marc retoma sua lista de sempre, aquela que nunca o traiu.
+1191	Já sei o que quero viver lá, e no local fico totalmente no instante.
+1192	A crítica fria: julgamentos lógicos cortantes, e uma sensação de incompetência.
+1193	O que está ali, na minha frente: as fachadas, os barulhos, os cheiros, as pessoas que passam
+1194	aquela que corresponde melhor ao que importa para mim e para quem me é querido
+1195	Ele repara na madeira encerada das mesas, no cheiro do pão, no degrau gasto perto da porta.
+1196	Você passeia por um brechó sem procurar nada específico. Como sua escolha acontece?
+1197	uma impressão de conjunto: o que ela transmite, o que ela poderia se tornar na minha vida
+1198	Um amigo te mostra um projeto que lhe é caro, mas que tem falhas. Espontaneamente…
+1199	Qual de {0} ou {1} vem primeiro: será sua função primária. Primeiro a {2}.

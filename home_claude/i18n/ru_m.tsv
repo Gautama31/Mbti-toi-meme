@@ -1,0 +1,40 @@
+K:Bienvenue, voyageur	Добро пожаловать, путник
+K:Ici, on découvre son type MBTI par les fonctions cognitives de Jung. Par quelle porte veux-tu entrer ?	Здесь ты узнаешь свой тип MBTI через когнитивные функции Юнга. Через какую дверь хочешь войти?
+K:Découvrir d’abord	Сначала узнать
+K:Un conte illustré en six pages pour comprendre les huit fonctions, avec de petits jeux. Le test vient après.	Иллюстрированная сказка на шести страницах, чтобы понять восемь функций, с небольшими играми. Тест — потом.
+K:⏱ environ {0} minutes, puis le test	⏱ около {0} минут, потом тест
+K:Trouver mon type tout de suite	Сразу найти свой тип
+K:Un échauffement rapide, puis des scènes, une par écran. Le conte reste ouvert à tout moment.	Быстрая разминка, затем сцены, по одной на экран. Сказка всегда открыта.
+K:⏱ environ {0} minutes	⏱ около {0} минут
+K:Les onglets en haut te laissent passer de l’un à l’autre quand tu veux.	Вкладки вверху позволяют переходить от одного к другому, когда захочешь.
+K:Un échauffement de seize phrases, puis des scènes, une par écran. En haut, une constellation s’allume au fur et à mesure : touche-la pour voir les indices. Ton carnet garde tes réponses, modifiables à tout moment. À la fin : tes quatre fonctions de lumière et ce que chacune veut dire à sa place.	Разминка из шестнадцати фраз, затем сцены, по одной на экран. Вверху постепенно зажигается созвездие: нажми на него, чтобы увидеть подсказки. Твой блокнот хранит ответы, их можно изменить в любой момент. В конце: твои четыре светлые функции и что значит каждая на своём месте.
+K:{0} tu es sûr de toi, c’est rapide : une quinzaine de scènes. {1} tu hésites, on prend le temps de poser plus de scènes.	Если ты уверен в себе, это быстро: около пятнадцати сцен. Если сомневаешься, мы не спешим и задаём больше сцен.
+K:Dans le labyrinthe, une scène par écran. Tu peux choisir plusieurs réponses, dire « ça dépend » ou répondre avec tes mots. En haut, une constellation s’allume au fil de tes réponses : touche-la pour voir pourquoi.	В лабиринте — одна сцена на экран. Можно выбрать несколько ответов, сказать «зависит» или ответить своими словами. Вверху созвездие зажигается по мере твоих ответов: нажми, чтобы увидеть почему.
+K:Touche la réponse qui te ressemble : la suite arrive toute seule. Tu peux en choisir plusieurs.	Нажми на ответ, который на тебя похож: следующая сцена появится сама. Можно выбрать несколько.
+K:La suite arrive toute seule. Une autre réponse te parle aussi ? Touche-la vite.	Следующая сцена появится сама. Тебе близок ещё один ответ? Нажми его быстрее.
+K:Suivante	Далее
+K:Plusieurs réponses : chacune compte un peu. La suite arrive toute seule. Une autre réponse te parle aussi ? Touche-la vite.	Несколько ответов: каждый немного учитывается. Следующая сцена появится сама. Тебе близок ещё один ответ? Нажми его быстрее.
+K:Chaque étoile est une fonction. Elle s’allume quand tes réponses la désignent. Une question est tranchée dès qu’un côté a {0} réponses avec {1} d’avance, ou {2} réponses. {3} tu hésites, on pose plus de scènes, jusqu’à {4}.	Каждая звезда — это функция. Она зажигается, когда твои ответы указывают на неё. Вопрос решён, как только у одной стороны {0} ответа с перевесом в {1}, или {2} ответа. Если сомневаешься, мы задаём больше сцен, до {4}.
+K:Étape en cours	Текущий этап
+K:· Tes deux préférences : {0} ou {1}, {2} ou {3}	· Твои два предпочтения: {0} или {1}, {2} или {3}
+K:· Leur attitude : {0} ou {1}	· Их установка: {0} или {1}
+K:· Laquelle vient en premier ?	· Какая идёт первой?
+K:Découvrir mon portrait complet	Открыть мой полный портрет
+K:Partager ma carte	Поделиться карточкой
+K:Une hypothèse, pas une étiquette : tu gardes le dernier mot.	Гипотеза, а не ярлык: последнее слово за тобой.
+K:Valider mon type avec une IA	Проверить свой тип с ИИ
+K:un dossier complet à lui donner	полное досье для него
+K:Ma carte	Моя карточка
+K:Dossier pour une IA	Досье для ИИ
+K:Télécharge ce fichier, ou copie-le, puis donne-le à l’assistant IA de ton choix (Claude, ChatGPT…). Il contient notre méthode, toutes tes réponses avec les questions posées, et ton hypothèse. L’IA pourra en discuter avec toi pour valider ou nuancer ton type.	Скачай этот файл или скопируй его, а затем передай ИИ-ассистенту на твой выбор (Claude, ChatGPT…). В нём наш метод, все твои ответы вместе с заданными вопросами и твоя гипотеза. ИИ сможет обсудить его с тобой, чтобы подтвердить или уточнить твой тип.
+K:Copier	Копировать
+K:Télécharger	Скачать
+K:Copié.	Скопировано.
+K:MBTI Toi-même · les fonctions cognitives de Jung	MBTI: узнай себя · когнитивные функции Юнга
+K:Appui long sur l’image pour l’enregistrer ou la partager.	Нажми и удерживай изображение, чтобы сохранить его или поделиться.
+K:Télécharger l’image	Скачать изображение
+K:ou {0}, si {1} vient en premier	или {0}, если первой идёт {1}
+K:Fichier enregistré.	Файл сохранён.
+K:Ouvre la page dans un navigateur pour enregistrer le fichier.	Открой страницу в браузере, чтобы сохранить файл.
+K:Le téléchargement n’est pas disponible ici.	Скачивание здесь недоступно.
+K:Pour la garder, fais une capture d’écran ou un appui long sur l’image.	Чтобы сохранить её, сделай скриншот или нажми и удерживай изображение.

@@ -1,0 +1,25 @@
+K:contrepoids	الثقل الموازن
+K:réponse	الاستجابة
+K:LUMIÈRE	الضوء
+K:OMBRE	الظل
+K:{0} ↔ {1} · contrepoids	{0} ↔ {1} · الثقل الموازن
+K:: la secondaire équilibre la primaire. {0} l’une est une prise d’information, l’autre est une prise de décision ; si l’une est introvertie, l’autre est extravertie.	: الثانية توازن الأولى. إذا كانت إحداهما تلقّيًا للمعلومات، فالأخرى اتخاذ للقرار؛ وإذا كانت إحداهما منطوية، فالأخرى منبسطة.
+K:{0} ↔ {1} · réponse	{0} ↔ {1} · الاستجابة
+K:: la tertiaire répond à la secondaire. Même famille, l’autre fonction, l’autre attitude.	: الثالثة تستجيب للثانية. العائلة نفسها، الوظيفة الأخرى، التوجّه الآخر.
+K:: l’inférieure reflète la primaire. Même famille, la fonction opposée, l’attitude opposée.	: الدنيا تعكس الأولى. العائلة نفسها، الوظيفة المقابلة، التوجّه المقابل.
+K:Lumière ↕ ombre · reflet	الضوء ↕ الظل · الانعكاس
+K:: chaque fonction d’ombre reprend celle d’en face, avec l’attitude inversée. L’ombre a donc la même structure que la lumière, comme un reflet dans l’eau.	: كل وظيفة ظل تعيد الوظيفة المقابلة لها، بتوجّه معكوس. للظل إذن البنية نفسها التي للضوء، كانعكاس في الماء.
+K:{0} · Anti-héros · le reflet de la primaire	{0} · البطل المضاد · انعكاس الأولى
+K:Même fonction que la primaire, attitude inversée. On y accède presque aussi facilement, mais sur la défensive : elle sort quand on se sent contredit ou poussé.	الوظيفة نفسها التي للأولى، بتوجّه معكوس. نصل إليها بسهولة تكاد تكون مماثلة، لكن في وضع دفاعي: تظهر حين نشعر بالمعارضة أو الضغط.
+K:Chez toi	لديك
+K:reflète	تعكس
+K:{0} · Parent critique · le reflet de la secondaire	{0} · الوالد الناقد · انعكاس الثانية
+K:Même fonction que la secondaire, attitude inversée. Elle juge et critique, tournée contre soi ou projetée sur les autres.	الوظيفة نفسها التي للثانية، بتوجّه معكوس. تحكم وتنتقد، موجّهة ضد الذات أو مُسقَطة على الآخرين.
+K:{0} · Enfant rebelle · le reflet de la tertiaire	{0} · الطفل المتمرّد · انعكاس الثالثة
+K:Même fonction que la tertiaire, attitude inversée. Rusée et frondeuse, elle protège l’« enfant » quand il se sent attaqué.	الوظيفة نفسها التي للثالثة، بتوجّه معكوس. ماكرة ومشاكسة، تحمي «الطفل» حين يشعر بالهجوم.
+K:{0} · Démon · le reflet de l’inférieure	{0} · الشيطان · انعكاس الدنيا
+K:Même fonction que l’inférieure, attitude inversée. La plus étrangère : destructrice dans les grandes crises, source de transformation une fois apprivoisée.	الوظيفة نفسها التي للدنيا، بتوجّه معكوس. الأكثر غرابة: مدمّرة في الأزمات الكبرى، ومصدر للتحوّل حين تُروَّض.
+K:: le reflet (même fonction, attitude inversée).	: الانعكاس (الوظيفة نفسها، توجّه معكوس).
+K:Schéma de la pile {0} {1} {2} {3}	مخطط ترتيب الوظائف {0} {1} {2} {3}
+K:Dans l’exemple {0}	في مثال {0}
+K:Dans cet exemple ({0} puis {1})	في هذا المثال ({0} ثم {1})
