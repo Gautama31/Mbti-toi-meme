@@ -21,10 +21,11 @@ if(mv){
   mv.innerHTML='<div id="mv-type"></div><div id="mv-reste" class="pilev"></div>';
   const reste=$('#mv-reste');
   const vue=()=>{
-    const s=lire(),j=lireJeu('debutant'),mj=j&&Number.isInteger(j.meilleur)?j.meilleur:0,t=lireTest();
+    const s=lire(),j=lireJeu('debutant'),t=lireTest();
     let h='<div class="card"><div class="ligne"><b>Types observés au laboratoire</b><b>'+s.vus.length+' / 16</b></div><div class="jauge" role="img" aria-label="'+s.vus.length+' types observés sur 16"><i style="width:'+s.vus.length/16*100+'%"></i></div>'+(s.vus.length?'<p class="small">'+s.vus.join(' · ')+'</p>':'')+'<a class="sec" href="'+mv.dataset.lab+'">Ouvrir le laboratoire</a></div>';
-    h+='<div class="card"><div class="ligne"><b>Jeu débutant</b><b>'+(j&&j.fini?mj+' / 16':j?'Commencé':'À découvrir')+'</b></div><a class="sec" href="'+mv.dataset.jeu+'">'+(j&&j.fini?'Rejouer':j?'Continuer':'Jouer')+'</a></div>';
-    if(s.type||s.vus.length||j||t)h+='<button class="link" data-a="effacer">Effacer mon voyage</button>';
+    const j2=lireJeu('intermediaire'),j3=lireJeu('confirme'),nb=x=>Number.isInteger(x)?x:0;
+    h+='<div class="card"><h2>Mes jeux</h2>'+[['Débutant',j?j.fini?nb(j.meilleur)+' / '+(nb(j.sur)||16):'Commencé':'À découvrir'],['Intermédiaire',j2?j2.fini?nb(j2.meilleur)+' / 32':'Commencé':'À découvrir'],['Confirmé',j3&&Array.isArray(j3.trouves)?j3.trouves.length+' types sur 16':'À découvrir']].map(([n,x])=>'<div class="ligne"><span>'+n+'</span><b>'+x+'</b></div>').join('')+'<a class="sec" href="'+mv.dataset.jeu+'">Jouer</a></div>';
+    if(s.type||s.vus.length||j||j2||j3||t)h+='<button class="link" data-a="effacer">Effacer mon voyage</button>';
     reste.innerHTML=h;
   };
   const monter=()=>monterChoix($('#mv-type'),vue);

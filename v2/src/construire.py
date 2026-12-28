@@ -74,9 +74,9 @@ i_labo = ('Le laboratoire','Construis un type, observe comment il est fait et co
 i_fct = ('Les 8 fonctions','Leur définition, une par une.',FCT)
 i_types = ('Les 16 types','Choisis un type et ouvre-le au laboratoire.',LABO+'?par=type')
 i_test = ('Trouver mon type','Un échauffement, puis des scènes de la vie, une par écran.','se-decouvrir/test/')
-i_sms = ('Devine le type','Des conversations SMS drôles et caricaturales.',None)
-i_deb = ('Jeu débutant : les outils du voyageur','16 questions pour poser les bases.','jouer/debutant/')
-i_scenes = ('Reconnais la fonction','32 petites scènes de tous les jours.',None)
+i_sms = ('Devine le type','Des conversations SMS drôles et caricaturales.','jouer/confirme/')
+i_deb = ('Jeu débutant : les outils du voyageur','30 questions pour poser les bases.','jouer/debutant/')
+i_scenes = ('Reconnais la fonction','32 petites scènes de tous les jours.','jouer/intermediaire/')
 
 page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi, évolue.', tete('road',
  '<h1>Bienvenue, voyageur</h1><p class="slogan">Joue, comprends, découvre-toi, évolue.</p>'
@@ -92,15 +92,15 @@ page('voyage/','Le voyage · MBTI Toi-même V2','Un parcours conseillé en cinq 
   ('La dynamique','Voir ce que la place change : héros, parent, enfant, inférieure.',[i_labo]),
   ('Les seize types','Construire les piles, puis comparer les types voisins.',[i_types,i_sms]),
   ('L’évolution','L’équilibre, l’excès, le stress et l’ombre.',[('Voir un type réagir','Au naturel, en excès, sous stress, et dans son ombre.',LABO)])],1))+'</ol>')
-NIV = [('Débutant','Les outils du voyageur','Les jeux du conte à la suite. Deux choix à chaque question, toujours expliqués.','jouer/debutant/'),
- ('Intermédiaire','Reconnais la fonction','32 petites scènes de tous les jours. À toi de trouver laquelle des 8 fonctions est à l’œuvre.',None),
- ('Confirmé','Devine le type','Des conversations SMS drôles et caricaturales. À toi de démasquer le type du personnage.',None),
+NIV = [('Débutant','Les outils du voyageur','30 questions dans l’ambiance du conte. Deux choix à chaque fois, toujours expliqués.','jouer/debutant/'),
+ ('Intermédiaire','Reconnais la fonction','32 petites scènes de tous les jours. À toi de trouver laquelle des 8 fonctions est à l’œuvre.','jouer/intermediaire/'),
+ ('Confirmé','Devine le type','Des conversations SMS drôles et caricaturales. À toi de démasquer le type du personnage.','jouer/confirme/'),
  ('Expert','Les échanges nuancés','Des personnages plus mûrs, des indices ambigus, et parfois plusieurs réponses défendables.',None)]
 def niveaux():
     o = ''
     for i,(n,t,d,l) in enumerate(NIV,1):
         dedans = f'<span class="niv">Niveau {i} · {n}</span><b>{t}</b><span class="d">{d}</span>'
-        o += f'<li class="ouvert"><a href="{B}{l}">{dedans}<span class="cta">Commencer ici</span></a></li>' if l else f'<li><div>{dedans}<em>En préparation</em></div></li>'
+        o += f'<li class="{"ouvert" if i==1 else "joue"}"><a href="{B}{l}">{dedans}<span class="{"cta" if i==1 else "sec"}">{"Commencer ici" if i==1 else "Jouer"}</span></a></li>' if l else f'<li><div>{dedans}<em>En préparation</em></div></li>'
     return '<ol class="niveaux">'+o+'</ol>'
 def univers(k, img, intro, items):
     n = dict((u[0],u[1]) for u in UNIVERS)[k]
@@ -113,7 +113,7 @@ DEC = 'se-decouvrir/'
 page(DEC,'Se découvrir · MBTI Toi-même V2','Choisis ton type ou trouve-le avec le test.',tete('eight','<h1>Se découvrir</h1><p class="lead">Une hypothèse à explorer, pas une case. Tu choisis, tu testes, tu changes d’avis : c’est toi qui tranches.</p>')+
  '<div id="mon-type"></div><ul class="liste">'+carte('Trouver mon type','Un échauffement, puis le labyrinthe.',DEC+'test/','test')+carte('Mon portrait','Ton type en détail, section par section.',DEC+'portrait/','portrait')+carte('La contre-validation','Six questions pour mettre ton type à l’épreuve.',DEC+'contre-validation/','contre')+'</ul>','se-decouvrir')
 univers('se-developper','dawn','Des pistes de réflexion, jamais des consignes.',[('Quand la lumière en fait trop, le stress, l’ombre','Observe-les type par type au laboratoire.',LABO),('Mes ressources naturelles','Ce qui te vient sans effort.',None),('Apprivoiser les fonctions qui coûtent','Des pistes pour avancer à ton rythme.',None)])
-page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jouer/debutant/"></div>','mon-voyage')
+page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jouer/"></div>','mon-voyage')
 fam = lambda f: 'p' if f[0] in 'SN' else 'j'
 def fiche(f):
     x = R['fonctions'][f]
@@ -124,10 +124,15 @@ js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',',':')).replace('
 page(LABO,'Le laboratoire · MBTI Toi-même V2','Construis un type et observe comment il réagit.','<h1>Le laboratoire</h1><p class="lead">Assemble deux fonctions ou choisis un type : le reste de la pile en découle.</p><div id="labo"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
  f'<script type="application/json" id="referentiel">{js(dict({k:R[k] for k in ("fonctions","positions","apprivoiser")}, types={t:{k:v for k,v in x.items() if k!="toi"} for t,x in R["types"].items()}))}</script><script type="application/json" id="signes">{js(SIG)}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
 
-jeu = dict(R['jeux']['debutant'], definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jouer/'})
-page('jouer/debutant/','Jeu débutant · MBTI Toi-même V2','Les bases des fonctions cognitives en 16 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'
+jeu = dict(R['jeux']['debutant'], definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jouer/','suite':B+'jouer/intermediaire/'})
+page('jouer/debutant/','Jeu débutant · MBTI Toi-même V2','Les bases des fonctions cognitives en 30 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'
  f'<script type="application/json" id="jeu">{js(jeu)}</script>','jouer',[('Jouer','jouer/')],['debutant.js'])
 
+lj = {'fonctions':B+FCT,'jouer':B+'jouer/','labo':B+LABO}
+def jeu_page(ch, niv, titre, desc, donnees, script):
+    page('jouer/'+ch,f'{titre} · MBTI Toi-même V2',desc,f'<p class="niv">{niv}</p><h1>{titre}</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div><script type="application/json" id="jeu">{js(donnees)}</script>','jouer',[('Jouer','jouer/')],[script])
+jeu_page('intermediaire/','Niveau 2 · Intermédiaire','Reconnais la fonction','32 scènes de tous les jours.',{'scenes':R['jeux']['intermediaire'],'signes':SIG,'noms':{k:v['nom'] for k,v in R['fonctions'].items()},'definitions':{k:v['definition'] for k,v in R['fonctions'].items()},'liens':dict(lj,debutant=B+'jouer/debutant/',suite=B+'jouer/confirme/')},'intermediaire.js')
+jeu_page('confirme/','Niveau 3 · Confirmé','Devine le type','Des conversations SMS à décoder.',dict(R['jeux']['confirme'],positions=[p['nom'] for p in R['positions'][:4]],liens=lj),'confirme.js')
 fd = [('Se découvrir',DEC)]
 page(DEC+'test/','Trouver mon type · MBTI Toi-même V2','Un échauffement, puis le labyrinthe.',f'<div id="test" class="pilev etroit" data-base="{B}{DEC}"><noscript>Le test a besoin de JavaScript.</noscript></div>','se-decouvrir',fd,['test.js'])
 page(DEC+'contre-validation/','La contre-validation · MBTI Toi-même V2','Mettre ton type à l’épreuve en six questions.',f'<h1>La contre-validation</h1><div id="contre" class="pilev etroit" data-base="{B}{DEC}"></div>','se-decouvrir',fd,['contre.js'])

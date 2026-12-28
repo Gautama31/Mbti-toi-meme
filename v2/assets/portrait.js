@@ -1,8 +1,8 @@
 // Le portrait suit toujours le type retenu : choisi par la personne ou proposé par le test.
-import * as M from './moteur.js?v=f8cbc7db63';
-import * as L from './labyrinthe.js?v=f8cbc7db63';
-import {pile,famille,typesAvec} from './regles.js?v=f8cbc7db63';
-import {lire,retenir} from './voyage.js?v=f8cbc7db63';
+import * as M from './moteur.js?v=34230199cb';
+import * as L from './labyrinthe.js?v=34230199cb';
+import {pile,famille,typesAvec} from './regles.js?v=34230199cb';
+import {lire,retenir} from './voyage.js?v=34230199cb';
 import {monterChoix} from './choix-type.js';
 const R=JSON.parse(document.getElementById('referentiel').textContent),el=document.getElementById('portrait'),B=el.dataset.base,LAB=el.dataset.lab;
 const ins=x=>x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'),p=x=>'<p>'+ins(x)+'</p>',maj=x=>x[0].toUpperCase()+x.slice(1),F=f=>'<b class="'+famille(f)+'">'+f+'</b>';

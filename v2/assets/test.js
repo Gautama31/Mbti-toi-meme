@@ -1,8 +1,8 @@
 // Page « Trouver mon type » : échauffement, labyrinthe, résultat, réponses modifiables.
-import * as M from './moteur.js?v=f8cbc7db63';
-import * as L from './labyrinthe.js?v=f8cbc7db63';
-import {pile,famille,estType} from './regles.js?v=f8cbc7db63';
-import {lire,retenir} from './voyage.js?v=f8cbc7db63';
+import * as M from './moteur.js?v=34230199cb';
+import * as L from './labyrinthe.js?v=34230199cb';
+import {pile,famille,estType} from './regles.js?v=34230199cb';
+import {lire,retenir} from './voyage.js?v=34230199cb';
 const el=document.getElementById('test'),B=el.dataset.base;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const ins=x=>esc(x).replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');

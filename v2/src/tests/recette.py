@@ -95,21 +95,61 @@ with sync_playwright() as p:
         g.goto(U+DE); g.click('[data-c=ouvrir]'); g.click(f'[data-c=prendre][data-v={t}]'); g.goto(U+DE+'portrait/'); g.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); x=g.inner_text('#portrait'); ok('portrait '+t,('’'+t in x) and len(x)>5000 and 'undefined' not in x)
     g.evaluate('localStorage.clear()'); g.goto(U+DE+'test/'); g.click('[data-a=jouer]'); ok('type direct',jouer('ISTP') and ty()=='ISTP'); g.click('[data-a=raz]'); g.click('[data-a=raz]'); ok('recommencer garde le type',ty()=='ISTP' and g.locator('.niveaux').count()==1)
     g.evaluate('localStorage.clear()')
-    # Jeu débutant : 16 questions, une erreur volontaire, reprise, révision
+    # Jeu débutant : 30 questions, une erreur volontaire, reprise, révision
     J=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']['debutant']; it=[x for m in J['manches'] for x in m['items']]; D='/v2/jouer/debutant/'
-    g.goto(U+'/v2/jouer/'); ok('4 niveaux',g.locator('.niveaux li').count()==4 and g.locator('.niveaux a').count()==1); g.click('.niveaux a'); g.click('[data-a=neuf]')
+    g.goto(U+'/v2/jouer/'); ok('4 niveaux',g.locator('.niveaux li').count()==4 and g.locator('.niveaux a').count()==3); g.click('.niveaux a >> nth=0'); g.click('[data-a=neuf]')
     for k,x in enumerate(it):
-        ok(f'question {k+1}',g.locator('.contexte').count()==1 and g.locator('.choixr').count()==2 and f'{k+1} / 16' in g.inner_text('.avance'))
-        if CAP and k in(0,6,8,12): g.screenshot(path=str(CAP/f'q{k}.png'))
+        ok(f'question {k+1}',g.locator('.contexte').count()==1 and g.locator('.choixr').count()==2 and f'{k+1} / 30' in g.inner_text('.avance'))
+        if CAP and k in(0,6,8,29): g.screenshot(path=str(CAP/f'q{k}.png'))
         v=x['a'] if k!=5 else [o for o in x['o'] if o!=x['a']][0]
         g.click(f'.choixr[data-v={v}]'); ok(f'retour {k+1}',('Oui' if k!=5 else 'Pas tout') in g.inner_text('.retour') and g.locator('.choixr.juste').get_attribute('data-v')==x['a'])
-        if CAP and k in(5,12): g.screenshot(path=str(CAP/f'r{k}.png'))
-        if k==8: g.reload(); ok('reprise du jeu','9 / 16' in g.inner_text('.avance') and g.is_visible('.retour'))
+        if CAP and k in(5,29): g.screenshot(path=str(CAP/f'r{k}.png'))
+        if k==8: g.reload(); ok('reprise du jeu','9 / 30' in g.inner_text('.avance') and g.is_visible('.retour'))
         ok(f'largeur {k+1}',g.evaluate('document.documentElement.scrollWidth<=innerWidth')); g.click('#suite')
-    ok('score','15 sur 16' in g.inner_text('#partie'))
+    ok('score','29 sur 30' in g.inner_text('#partie'))
     if CAP: g.screenshot(path=str(CAP/'fin.png'),full_page=True)
     g.click('[data-a=erreurs]'); ok('révision','1 / 1' in g.inner_text('.avance')); g.click(f".choixr[data-v={it[5]['a']}]"); g.click('#suite'); ok('fin révision','1 sur 1' in g.inner_text('#partie'))
-    g.goto(U+'/v2/mon-voyage/'); ok('score au voyage','15 / 16' in g.inner_text('#mon-voyage'))
+    g.goto(U+'/v2/mon-voyage/'); ok('score au voyage','29 / 30' in g.inner_text('#mon-voyage'))
+    # Intermédiaire : 32 scènes, indices, pauses
+    Z=json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']; sol={x['t']:x['f'] for x in Z['intermediaire']}; norm=lambda s:s.replace('\u00a0',' ')
+    g.goto(U+'/v2/jouer/intermediaire/'); g.click('[data-a=neuf]'); opp={'S':'F','N':'T','F':'S','T':'N'}
+    for k in range(32):
+        f=sol[norm(g.inner_text('blockquote'))]; ok(f'largeur inter {k}',g.evaluate('document.documentElement.scrollWidth<=innerWidth'))
+        if k in(0,3):
+            g.click(f'[data-a=rep][data-v={opp[f[0]]}e]'); ok('indice famille','perception' in g.inner_text('.retour') or 'jugement' in g.inner_text('.retour'))
+            g.click(f"[data-a=rep][data-v={f[0]+('i' if f[1]=='e' else 'e')}]"); ok('indice attitude','attitude' in g.inner_text('.retour'))
+            if CAP and k==0: g.screenshot(path=str(CAP/'i0.png'))
+        if k==5: g.click(f"[data-a=rep][data-v={opp[f[0]]}i]"); g.click('[data-a=voir]')
+        else: g.click(f'[data-a=rep][data-v={f}]')
+        ok(f'réponse inter {k}',f in g.inner_text('.retour'))
+        if CAP and k==1: g.screenshot(path=str(CAP/'i1.png'))
+        if k==10: g.reload(); ok('reprise inter',g.is_visible('#suite'))
+        g.click('#suite')
+        if k in(7,15,23): ok('pause','terminée' in g.inner_text('#partie')); g.click('[data-a=reprendre]')
+    ok('score inter','29 sur 32' in g.inner_text('#partie'))
+    # Confirmé : toutes les conversations, indices, élisions, score, vitesse
+    g.goto(U+'/v2/jouer/confirme/'); CO={norm(c['title']):c for c in Z['confirme']['conversations']}; vus=set()
+    if CAP: g.screenshot(path=str(CAP/'s0.png'),full_page=True)
+    g.click('[data-a=porte][data-v="0"]')
+    for k in range(16):
+        c=CO[norm(g.inner_text('.telh b'))]; vus.add(c['id']); ok('personnage nommé',c['name'] in g.inner_text('.contexte'))
+        if k==0:
+            g.wait_for_function("document.querySelectorAll('.bulle').length>=1"); g.click('[data-a=pause]'); nb=g.locator('.bulle').count(); g.wait_for_timeout(3500); ok('pause sms',g.locator('.bulle').count()==nb); g.click('[data-a=pause]'); g.click('[data-a=vitesse]'); ok('vitesse','Rapide' in g.inner_text('[data-a=vitesse]')); g.wait_for_function(f"document.querySelectorAll('.bulle').length>={nb+2}",timeout=9000)
+            if CAP: g.screenshot(path=str(CAP/'s1.png'))
+        g.click('[data-a=tout]'); q=g.inner_text('#deviner h2'); ok('élision '+c['name'],('d’'+c['name'] in q)==(c['name'] in('Adrien','Inès')))
+        if k in(1,2):
+            faux=[t for t in piles if t!=c['type']][:3]
+            for t in faux: g.click(f'[data-a=type][data-v={t}]'); ok('indice sms',g.is_visible('.retour') and c['type'] not in g.inner_text('.retour'))
+            if CAP and k==1: g.wait_for_timeout(500); g.screenshot(path=str(CAP/'s2.png'))
+        if k==3: t=[t for t in piles if t!=c['type']][0]; g.click(f'[data-a=type][data-v={t}]'); g.click('[data-a=voir]')
+        else: g.click(f"[data-a=type][data-v={c['type']}]")
+        ok('révélé '+c['type'],g.locator('.note').count()==sum(len(m[2].split('+')) for m in c['msgs'] if len(m)>2) and c['type'] in g.inner_text('#resultat') and g.locator('.cari').count()==1); ok('largeur sms',g.evaluate('document.documentElement.scrollWidth<=innerWidth'))
+        if CAP and k==0: g.wait_for_timeout(500); g.screenshot(path=str(CAP/'s3.png'),full_page=True)
+        g.click('[data-a=encore]')
+    ok('16 conversations sans répétition',len(vus)==16); g.click('[data-a=portes]'); ok('score sms','13 trouvés du premier coup sur 16' in g.inner_text('#partie'))
+    g.click('summary'); g.click('[data-a=lire][data-v=ISTP]'); ok('lecture',g.locator('.note').count()>=7); g.click('[data-a=portes]'); ok('hors score','sur 16 ·' in g.inner_text('#partie'))
+    g.goto(U+'/v2/mon-voyage/'); ok('jeux au voyage','29 / 32' in g.inner_text('#mon-voyage') and '13 types' in g.inner_text('#mon-voyage'))
+    g.evaluate('localStorage.clear()')
     # Isolation : la clé V1 est lue sur demande et reste identique
     g.evaluate("v=>localStorage.setItem('mbti-toi-meme-v1',v)",V1); g.goto(U+L); ok('V1 proposée, pas imposée',T()=='ENFP'); g.click('[data-a=v1]'); g.goto(U+L); ok('résultat V1 repris',T()=='INFJ')
     ok('clé V1 intacte',g.evaluate("localStorage.getItem('mbti-toi-meme-v1')")==V1); ok('clés',set(g.evaluate('Object.keys(localStorage)'))<={'mbti-toi-meme-v1','mtm-v2-voyage','mtm-v2-jeux','mtm-v2-test'})
