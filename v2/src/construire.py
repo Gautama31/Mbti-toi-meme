@@ -61,8 +61,8 @@ def page(chemin, titre, desc, corps, univers=None, fil=(), scripts=()):
 </head>
 <body>
 <a class="saut" href="#contenu">Aller au contenu</a>
-<header class="haut"><div class="marque"><a href="{B}">MBTI Toi-même</a><button id="installer" aria-expanded="false" aria-controls="aide-installer"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span>Télécharger <span class="lg">l’application</span></span></button></div><p id="aide-installer" role="status" hidden></p>
-<div class="lchips" role="group" aria-label="Langue">{lang}</div><p id="note-langue" role="status" hidden></p></header>
+<header class="haut"><div class="lchips" role="group" aria-label="Langue">{lang}</div><p id="note-langue" role="status" hidden></p>
+<div class="marque"><a href="{B}">MBTI Toi-même</a><button id="installer" aria-expanded="false" aria-controls="aide-installer"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span>Télécharger <span class="lg">l’application</span></span></button></div><p id="aide-installer" role="status" hidden></p></header>
 <nav class="nav" aria-label="Navigation principale"><ul>{nav}</ul></nav>
 <main id="contenu">{f}{corps}</main>
 {js}
@@ -87,7 +87,7 @@ i_scenes = ('Reconnais la fonction','32 petites scènes de tous les jours.','jeu
 
 # Dans la page, juste après le bouton : son texte est bon dès l'affichage, sans changer sous les yeux.
 DEBUT = '''<script>try{const n=(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{}').lus||[]).length,b=document.getElementById('debut'),t=document.getElementById('debut-note');if(n){b.textContent=n<6?'Reprendre le conte':'Relire le conte';t.textContent=n<6?n+(n>1?' chapitres lus':' chapitre lu')+' sur 6. Il explique les bases des fonctions cognitives.':'Les bases des fonctions cognitives, en six courts chapitres.'}}catch(e){}</script>'''
-page('', 'MBTI Toi-même · V2', 'Joue, comprends, découvre-toi et les autres.', tete('road',
+page('', 'MBTI Toi-même', 'Joue, comprends, découvre-toi et les autres.', tete('road',
  '<h1>Bienvenue, voyageur</h1><p class="slogan">Joue, comprends, découvre-toi et les autres.</p>'
  '<p class="lead">Explore les fonctions cognitives de Jung, pour mieux comprendre ton fonctionnement et celui des autres.</p>'
  f'<div class="actions"><a class="cta" id="debut" href="{B}{CONTE}">Commencer par le conte</a><p class="small" id="debut-note">Six courts chapitres, environ 10 minutes, pour comprendre les bases des fonctions cognitives.</p>'+DEBUT+f'<a class="sec" id="reprise" href="{B}{LABO}" data-test="{B}se-decouvrir/test/" data-portrait="{B}se-decouvrir/portrait/" hidden></a></div>')+
@@ -108,40 +108,40 @@ def niveaux():
     return '<ol class="niveaux">'+o+'</ol>'
 def univers(k, img, intro, items):
     n = dict((u[0],u[1]) for u in UNIVERS)[k]
-    page(k+'/', f'{n} · MBTI Toi-même V2', intro, tete(img,f'<h1>{n}</h1><p class="lead">{intro}</p>')+liste(items), k)
-page('jeu/','Jouer · MBTI Toi-même V2','Quatre niveaux, du débutant à l’expert.',tete('inn','<h1>Jouer</h1><p class="lead">Quatre niveaux, chacun s’appuie sur le précédent. Si tu débutes, commence par le premier.</p>')+niveaux(),'jeu')
+    page(k+'/', f'{n} · MBTI Toi-même', intro, tete(img,f'<h1>{n}</h1><p class="lead">{intro}</p>')+liste(items), k)
+page('jeu/','Jouer · MBTI Toi-même','Quatre niveaux, du débutant à l’expert.',tete('inn','<h1>Jouer</h1><p class="lead">Quatre niveaux, chacun s’appuie sur le précédent. Si tu débutes, commence par le premier.</p>')+niveaux(),'jeu')
 univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_conte,('Les fondamentaux','Perception et jugement, avec les mots de Jung.','comprendre/fondamentaux/'),i_fct,('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.','comprendre/quatre-lettres/'),('Les 8 positions','Du héros au démon.','comprendre/positions/'),i_labo,i_types,('Nos inspirations','De Jung à Beebe : qui a apporté quoi.',INSP)])
 def carte(titre, texte, lien, etat):
     return f'<li><a href="{B}{lien}"><span class="tx"><b>{titre}</b><span>{texte}</span><strong data-etat="{etat}"></strong></span><span class="fl" aria-hidden="true">→</span></a></li>'
 DEC = 'se-decouvrir/'
-page(DEC,'Se découvrir · MBTI Toi-même V2','Choisis ton type ou trouve-le avec le test.',tete('eight','<h1>Se découvrir</h1><p class="lead">Une hypothèse à explorer, pas une case. Tu choisis, tu testes, tu changes d’avis : c’est toi qui tranches.</p>')+
+page(DEC,'Se découvrir · MBTI Toi-même','Choisis ton type ou trouve-le avec le test.',tete('eight','<h1>Se découvrir</h1><p class="lead">Une hypothèse à explorer, pas une case. Tu choisis, tu testes, tu changes d’avis : c’est toi qui tranches.</p>')+
  '<div id="mon-type"></div><ul class="liste">'+carte('Trouver mon type','Un échauffement, puis le labyrinthe.',DEC+'test/','test')+carte('Mon portrait','Ton type en détail, section par section.',DEC+'portrait/','portrait')+carte('La contre-validation','Six questions pour mettre ton type à l’épreuve.',DEC+'contre-validation/','contre')+'</ul>','se-decouvrir')
 if SE_DEVELOPPER: univers('se-developper','dawn','Des pistes de réflexion, jamais des consignes.',[('Quand la lumière en fait trop, le stress, l’ombre','Observe-les type par type au laboratoire.',LABO),('Mes ressources naturelles','Ce qui te vient sans effort.',None),('Apprivoiser les fonctions qui coûtent','Des pistes pour avancer à ton rythme.',None)])
 DOSSIER = '''<section class="card" id="dossier"><h2>Mon dossier pour une IA</h2><p>Un seul fichier avec tout ton parcours : tes réponses au test, ton type, ta contre-validation, tes jeux, et la méthode du site. Donne-le à Claude, ChatGPT ou une autre IA pour en discuter vraiment.</p><p class="small" id="dos-etat"></p><div class="actions"><button class="cta" id="dos-dl" disabled>Télécharger mon dossier</button><button class="sec" id="dos-cp" disabled>Copier le texte</button></div><p class="small" id="dos-msg" role="status"></p><details class="indices"><summary>Lire ce qu’il contient</summary><textarea id="dos-txt" readonly aria-label="Contenu du dossier"></textarea></details><p class="small">Le fichier est créé sur ton appareil. Rien n’est envoyé : c’est toi qui choisis à qui le donner. Il contient aussi ce que tu as écrit avec tes mots.</p></section>'''
-page('mon-voyage/','Mon voyage · MBTI Toi-même V2','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jeu/" data-conte="{B}{CONTE}"></div>'+DOSSIER,'mon-voyage',(),['dossier-page.js'])
+page('mon-voyage/','Mon voyage · MBTI Toi-même','Ton type et ta progression, sur cet appareil.', tete('house','<h1>Mon voyage</h1><p class="lead">Tout reste sur cet appareil. Rien n’est envoyé.</p>')+f'<div id="mon-voyage" data-lab="{B}{LABO}" data-jeu="{B}jeu/" data-conte="{B}{CONTE}"></div>'+DOSSIER,'mon-voyage',(),['dossier-page.js'])
 fam = lambda f: 'p' if f[0] in 'SN' else 'j'
 def fiche(f):
     x = R['fonctions'][f]
     return f'<details id="{f}"><summary><span class="s {fam(f)}"><svg class="sg" viewBox="0 0 48 48" width="24" height="24" aria-hidden="true">{SIG[f]}</svg>{f}</span><span><b>{x["nom"]}</b><span>{E(x["essence"])}</span></span><i class="v"></i></summary><div class="c"><p>{E(x["definition"])}</p><a class="sec" href="{B}{LABO}?f={f}">Voir {f} en héros au laboratoire</a></div></details>'
-page(FCT,'Les 8 fonctions · MBTI Toi-même V2','Quatre modes, deux attitudes : huit fonctions.','<h1>Les 8 fonctions</h1><p class="lead">Quatre modes, chacun tourné vers l’intérieur (i) ou l’extérieur (e). Touche une fonction pour lire sa définition.</p>'
+page(FCT,'Les 8 fonctions · MBTI Toi-même','Quatre modes, deux attitudes : huit fonctions.','<h1>Les 8 fonctions</h1><p class="lead">Quatre modes, chacun tourné vers l’intérieur (i) ou l’extérieur (e). Touche une fonction pour lire sa définition.</p>'
  '<h2>Prise d’information (perception)</h2><div class="fonctions">'+''.join(map(fiche,['Ne','Ni','Se','Si']))+'</div><h2>Prise de décision (jugement)</h2><div class="fonctions">'+''.join(map(fiche,['Fe','Fi','Te','Ti']))+'</div>','comprendre',[('Comprendre','comprendre/')])
 js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',',':')).replace('</','<\\/')
-page(LABO,'Le laboratoire · MBTI Toi-même V2','Construis un type et observe comment il réagit.','<h1>Le laboratoire</h1><p class="lead">Assemble deux fonctions ou choisis un type : le reste de la pile en découle.</p><div id="labo"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
+page(LABO,'Le laboratoire · MBTI Toi-même','Construis un type et observe comment il réagit.','<h1>Le laboratoire</h1><p class="lead">Assemble deux fonctions ou choisis un type : le reste de la pile en découle.</p><div id="labo"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
  f'<script type="application/json" id="referentiel">{js(dict({k:R[k] for k in ("fonctions","positions","apprivoiser")}, types={t:{k:v for k,v in x.items() if k!="toi"} for t,x in R["types"].items()}))}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
 
 jeu = dict(R['jeux']['debutant'], noms={k:v['nom'] for k,v in R['fonctions'].items()}, definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jeu/','conte':B+CONTE,'suite':B+'jeu/intermediaire/'})
-page('jeu/debutant/','Jeu débutant · MBTI Toi-même V2','Les bases des fonctions cognitives en 20 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'
+page('jeu/debutant/','Jeu débutant · MBTI Toi-même','Les bases des fonctions cognitives en 20 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'
  f'<script type="application/json" id="jeu">{js(jeu)}</script>','jeu',[('Jouer','jeu/')],['debutant.js'])
 
 lj = {'fonctions':B+FCT,'jouer':B+'jeu/','labo':B+LABO}
 def jeu_page(ch, niv, titre, desc, donnees, script):
-    page('jeu/'+ch,f'{titre} · MBTI Toi-même V2',desc,f'<p class="niv">{niv}</p><h1>{titre}</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div><script type="application/json" id="jeu">{js(donnees)}</script>','jeu',[('Jouer','jeu/')],[script])
+    page('jeu/'+ch,f'{titre} · MBTI Toi-même',desc,f'<p class="niv">{niv}</p><h1>{titre}</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div><script type="application/json" id="jeu">{js(donnees)}</script>','jeu',[('Jouer','jeu/')],[script])
 jeu_page('intermediaire/','Niveau 2 · Intermédiaire','Reconnais la fonction','32 scènes de tous les jours.',{'scenes':R['jeux']['intermediaire'],'noms':{k:v['nom'] for k,v in R['fonctions'].items()},'definitions':{k:v['definition'] for k,v in R['fonctions'].items()},'liens':dict(lj,debutant=B+'jeu/debutant/',suite=B+'jeu/confirme/')},'intermediaire.js')
 jeu_page('confirme/','Niveau 3 · Confirmé','Devine le type','Des conversations SMS à décoder.',dict(R['jeux']['confirme'],positions=[p['nom'] for p in R['positions'][:4]],liens=lj),'confirme.js')
 fd = [('Se découvrir',DEC)]
-page(DEC+'test/','Trouver mon type · MBTI Toi-même V2','Un échauffement, puis le labyrinthe.',f'<div id="test" class="pilev etroit" data-base="{B}{DEC}"><noscript>Le test a besoin de JavaScript.</noscript></div>','se-decouvrir',fd,['test.js'])
-page(DEC+'contre-validation/','La contre-validation · MBTI Toi-même V2','Mettre ton type à l’épreuve en six questions.',f'<h1>La contre-validation</h1><div id="contre" class="pilev etroit" data-base="{B}{DEC}"></div>','se-decouvrir',fd,['contre.js'])
-page(DEC+'portrait/','Mon portrait · MBTI Toi-même V2','Ton type en détail.',f'<div id="portrait" data-voyage="{B}mon-voyage/" class="pilev etroit" data-base="{B}{DEC}" data-lab="{B}{LABO}"></div>'
+page(DEC+'test/','Trouver mon type · MBTI Toi-même','Un échauffement, puis le labyrinthe.',f'<div id="test" class="pilev etroit" data-base="{B}{DEC}"><noscript>Le test a besoin de JavaScript.</noscript></div>','se-decouvrir',fd,['test.js'])
+page(DEC+'contre-validation/','La contre-validation · MBTI Toi-même','Mettre ton type à l’épreuve en six questions.',f'<h1>La contre-validation</h1><div id="contre" class="pilev etroit" data-base="{B}{DEC}"></div>','se-decouvrir',fd,['contre.js'])
+page(DEC+'portrait/','Mon portrait · MBTI Toi-même','Ton type en détail.',f'<div id="portrait" data-voyage="{B}mon-voyage/" class="pilev etroit" data-base="{B}{DEC}" data-lab="{B}{LABO}"></div>'
  f'<script type="application/json" id="referentiel">{js({k:R[k] for k in ("fonctions","positions","types","apprivoiser","portrait")})}</script>','se-decouvrir',fd,['portrait.js'])
 
 # ---------- Le conte ----------
@@ -189,17 +189,17 @@ for i,(k,court,titre,img,sur,corps) in enumerate(CHAP):
     nav = '<nav class="cps" aria-label="Chapitres du conte">'+''.join(f'<a href="{B}{url(c[0])}" data-c="{c[0]}"{" aria-current=page" if c[0]==k else ""}><i></i>{c[1]}</a>' for c in CHAP)+'</nav>'
     fin = f'<a class="cta" href="{B}{url(CHAP[i+1][0])}">Tourner la page</a>' if i<5 else f'<a class="cta" href="{B}{DEC}test/">Trouver mon type</a><a class="sec" href="{B}jeu/debutant/">Jouer avec ce que j’ai appris</a><a class="sec" href="{B}{LABO}">Voir comment un type se construit</a>'
     if i: fin += f'<a class="link" href="{B}{url(CHAP[i-1][0])}">← Page précédente</a>'
-    page(url(k),f'{titre} · Le conte · MBTI Toi-même V2','Le voyageur aux huit outils.',f'<article class="pilev etroit conte" data-chapitre="{k}">{nav}<p class="niv">{sur}</p><h1>{titre}</h1>{image(img)}{corps}<div class="pilev">{fin}</div></article>','comprendre',[('Comprendre','comprendre/')]+([('Le conte',CONTE)] if i else []),['conte.js'])
+    page(url(k),f'{titre} · Le conte · MBTI Toi-même','Le voyageur aux huit outils.',f'<article class="pilev etroit conte" data-chapitre="{k}">{nav}<p class="niv">{sur}</p><h1>{titre}</h1>{image(img)}{corps}<div class="pilev">{fin}</div></article>','comprendre',[('Comprendre','comprendre/')]+([('Le conte',CONTE)] if i else []),['conte.js'])
 
 # ---------- Inspirations ----------
 NT, NE = R['noms_types'], R['noms_types_en']
 TEMP = [('Les idéalistes (NF)',['INFJ','INFP','ENFJ','ENFP']),('Les rationnels (NT)',['INTJ','INTP','ENTJ','ENTP']),('Les gardiens (SJ)',['ISFJ','ISTJ','ESFJ','ESTJ']),('Les artisans (SP)',['ISFP','ISTP','ESFP','ESTP'])]
 import comprendre_pages as CP
 TY = list(R['noms_types']); NOMS = f'<script type="application/json" id="noms">{js({k:v["nom"] for k,v in R["fonctions"].items()})}</script>'; FILC = [('Comprendre','comprendre/')]
-page('comprendre/fondamentaux/','Les fondamentaux · MBTI Toi-même V2','La perception et le jugement, avec les mots de Jung.',CP.fondamentaux(B),'comprendre',FILC)
-page('comprendre/positions/','Les 8 positions · MBTI Toi-même V2','Du héros au démon : ce que la place change.',CP.positions(B,R['positions'],TY,R['apprivoiser'])+NOMS+f'<script type="application/json" id="places">{js({k:[p["manifestation"] for p in v["places"]] for k,v in R["fonctions"].items()})}</script>','comprendre',FILC,['exemple.js'])
-page('comprendre/quatre-lettres/','Les quatre lettres · MBTI Toi-même V2','Ce qu’elles disent, et ce qu’elles ne disent pas.',CP.lettres(B,TY)+NOMS,'comprendre',FILC,['exemple.js'])
-page(INSP,'Nos inspirations · MBTI Toi-même V2','Qui a apporté quoi au modèle.','<article class="pilev etroit"><h1>Nos inspirations</h1><p class="lead">Le modèle utilisé ici s’est construit en plusieurs couches. Voici qui a apporté quoi.</p>'
+page('comprendre/fondamentaux/','Les fondamentaux · MBTI Toi-même','La perception et le jugement, avec les mots de Jung.',CP.fondamentaux(B),'comprendre',FILC)
+page('comprendre/positions/','Les 8 positions · MBTI Toi-même','Du héros au démon : ce que la place change.',CP.positions(B,R['positions'],TY,R['apprivoiser'])+NOMS+f'<script type="application/json" id="places">{js({k:[p["manifestation"] for p in v["places"]] for k,v in R["fonctions"].items()})}</script>','comprendre',FILC,['exemple.js'])
+page('comprendre/quatre-lettres/','Les quatre lettres · MBTI Toi-même','Ce qu’elles disent, et ce qu’elles ne disent pas.',CP.lettres(B,TY)+NOMS,'comprendre',FILC,['exemple.js'])
+page(INSP,'Nos inspirations · MBTI Toi-même','Qui a apporté quoi au modèle.','<article class="pilev etroit"><h1>Nos inspirations</h1><p class="lead">Le modèle utilisé ici s’est construit en plusieurs couches. Voici qui a apporté quoi.</p>'
  '<div class="card"><h2>Carl Gustav Jung</h2><p>Les fonctions : percevoir par la sensation ou l’intuition, juger par la pensée ou le sentiment, chacune tournée vers le dehors ou vers le dedans. Il distingue aussi la fonction qui mène, celle qui l’aide, et l’inférieure.</p><p class="small">« Types psychologiques », 1921.</p><a class="lien" href="'+B+'comprendre/fondamentaux/">Ses mots, dans les fondamentaux</a></div>'
  '<div class="card"><h2>Isabel Briggs Myers et Katharine Briggs</h2><p>Les seize types et leurs quatre lettres, à partir des idées de Jung. On leur doit la dernière, J ou P. La fondation qui prolonge leur travail décrit aussi un développement des fonctions tout au long de la vie.</p><a class="lien" href="'+B+'comprendre/quatre-lettres/">Les quatre lettres</a></div>'
  '<div class="card"><h2>Harold Grant</h2><p>Les âges. Il a proposé un calendrier : la première fonction s’affirme dans l’enfance, puis les autres arrivent chacune à leur tour. On s’en sert comme repère, pas comme une règle.</p></div>'
@@ -211,7 +211,7 @@ page(INSP,'Nos inspirations · MBTI Toi-même V2','Qui a apporté quoi au modèl
 
 A = V2/'assets'; A.mkdir(exist_ok=True)
 # Application installable, distincte de la V1 (identité et portée limitées à la V2). Pas de service worker : pas de mode hors connexion.
-(V2/'manifest.webmanifest').write_text(json.dumps({'id':B,'name':'MBTI Toi-même V2','short_name':'MBTI V2','description':'Joue, comprends, découvre-toi et les autres.','start_url':B,'scope':B,'display':'standalone','background_color':'#F5EFE4','theme_color':'#F5EFE4','lang':'fr','icons':[{'src':f'/icons/icon-{n}.png','sizes':f'{n}x{n}','type':'image/png','purpose':u} for n,u in ((192,'any'),(512,'any'),(512,'maskable'))]},ensure_ascii=False,indent=1),'utf-8')
+(V2/'manifest.webmanifest').write_text(json.dumps({'id':B,'name':'MBTI Toi-même','short_name':'MBTI Toi-même','description':'Joue, comprends, découvre-toi et les autres.','start_url':B,'scope':B,'display':'standalone','background_color':'#F5EFE4','theme_color':'#F5EFE4','lang':'fr','icons':[{'src':f'/icons/icon-{n}.png','sizes':f'{n}x{n}','type':'image/png','purpose':u} for n,u in ((192,'any'),(512,'any'),(512,'maskable'))]},ensure_ascii=False,indent=1),'utf-8')
 (A/'style.css').write_text((SRC/'css/style.css').read_text('utf-8'),'utf-8')
 for p in (SRC/'js').glob('*.js'):
     (A/p.name).write_text(re.sub(r"from '(\./[\w-]+\.js)'", rf"from '\1?v={version}'", p.read_text('utf-8')),'utf-8')

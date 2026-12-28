@@ -1,5 +1,5 @@
 // Le conte : chapitres lus et petits jeux, gardés sur cet appareil.
-import {lireConte,lireJeu,ecrireConte,moment,consigner} from './voyage.js?v=db1e118632';
+import {lireConte,lireJeu,ecrireConte,moment,consigner} from './voyage.js?v=d8003186b0';
 const D=lireConte(),ch=document.querySelector('[data-chapitre]').dataset.chapitre;
 if(!D.lus.includes(ch)){D.lus.push(ch);D.le=moment();consigner('Conte : « '+document.querySelector('h1').textContent+' » ouvert')}ecrireConte(D);
 document.querySelectorAll('.cps a').forEach(a=>{if(D.lus.includes(a.dataset.c))a.classList.add('lu')});

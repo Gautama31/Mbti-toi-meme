@@ -58,7 +58,7 @@ function monType(){
   const m=lire().type,v1=typeV1();
   if(m===T)return '<p class="mien">C’est ton type. Le laboratoire s’ouvrira toujours dessus.</p>';
   if(m)return '<div class="deux"><button class="sec" data-a="type" data-v="'+m+'">Revenir à mon type, '+m+'</button><button class="link" data-a="mien">Mon type, c’est plutôt '+T+'</button></div>';
-  if(v1)return '<div class="invite"><p>Tu as trouvé <b>'+v1+'</b> sur la version actuelle du site.</p><button class="sec" data-a="v1" data-v="'+v1+'">En faire mon type ici</button></div>';
+  if(v1)return '<div class="invite"><p>Tu as trouvé <b>'+v1+'</b> lors d’un test précédent.</p><button class="sec" data-a="v1" data-v="'+v1+'">En faire mon type ici</button></div>';
   return '<button class="link" data-a="mien">'+T+', c’est mon type</button>';
 }
 function rendre(foc){

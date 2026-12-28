@@ -1,10 +1,10 @@
 // Dossier pour une IA : repris de la V1 (sections 0 à 11), complété avec tout le parcours V2 (8.4 à 8.6, 10.8).
-import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=db1e118632';
-import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=db1e118632';
-import {NOMS} from './noms.js?v=db1e118632';
+import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=d8003186b0';
+import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=d8003186b0';
+import {NOMS} from './noms.js?v=d8003186b0';
 const PILES=Object.fromEntries(TYPES.map(t=>[t,pile(t)]));
 const DOSV={format:'3.1',referentiel:'1.2',questionnaire:'1.3',moteur:'1.1'};
-const ORIG={choisi:'choisi par la personne',test:'proposé par le test',v1:'repris de son résultat sur la V1 du site'};
+const ORIG={choisi:'choisi par la personne',test:'proposé par le test',v1:'repris de son résultat à un test précédent'};
 const VISRULE="Une fonction peut prendre toutes ces couleurs, quelle que soit sa place. Ce que la place change, c’est la probabilité : le registre qu’elle prend le plus souvent, son « réglage par défaut ». En 1 et en 3, le registre le plus fréquent est l’élan ; en 2 et en 4, c’est plutôt la vigilance. Et plus on descend dans la pile, moins la fonction est naturelle : elle demande plus d’effort et s’exprime plus maladroitement. C’est l’adage des défauts de nos qualités. Mais ce qui varie, c’est la fréquence, pas la possibilité. Dans l’ombre (positions 5 à 8), c’est l’inverse de l’élan : on peut s’approprier la fonction, mais elle se vit plutôt sur la défensive, et elle stresse plus qu’elle n’exalte.";
 function fnv(x){let h=2166136261;for(const ch of String(x)){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return (h>>>0).toString(16).padStart(8,'0')}
 export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
@@ -37,7 +37,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  ln('_Généré le '+new Date().toLocaleDateString('sv')+' par l’app « MBTI Toi-même ». Langue de la personne : '+lang+'._');ln('');
  ln('| Repère | Valeur |');ln('|---|---|');
  ln('| Identifiant du parcours | '+pid+' |');
- ln('| Version de l\u2019application | V2, en test |');
+
  ln('| Format du dossier | '+DOSV.format+' |');
  ln('| Référentiel théorique | '+DOSV.referentiel+' (sections 3 à 7) |');
  ln('| Questionnaire | '+DOSV.questionnaire+' : '+SW.length+' phrases d’échauffement, '+nScenes+' scènes de typage, '+CVS.length+' scènes de contre-validation |');

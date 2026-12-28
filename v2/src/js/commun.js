@@ -5,7 +5,7 @@ const $=s=>document.querySelector(s);
 const note=$('#note-langue');let t;
 document.querySelectorAll('.lch[data-l]').forEach(b=>b.addEventListener('click',()=>{
   if(b.dataset.l==='fr')return;
-  note.textContent='La V2 commence en français. '+b.dataset.n+' arrivera plus tard.';note.hidden=false;
+  note.textContent='Pour l’instant, le site est en français. '+b.dataset.n+' arrive bientôt.';note.hidden=false;
   clearTimeout(t);t=setTimeout(()=>{note.hidden=true},3500);
 }));
 const lusC=lireConte().lus.length,rep=$('#reprise');
@@ -32,13 +32,13 @@ if(mv){
     let h='<div class="card"><div class="ligne"><b>Types observés au laboratoire</b><b>'+s.vus.length+' / 16</b></div><div class="jauge" role="img" aria-label="'+s.vus.length+' types observés sur 16"><i style="width:'+s.vus.length/16*100+'%"></i></div>'+(s.vus.length?'<p class="small">'+s.vus.join(' · ')+'</p>':'')+'<a class="sec" href="'+mv.dataset.lab+'">Ouvrir le laboratoire</a></div>';
     const j2=lireJeu('intermediaire'),j3=lireJeu('confirme'),nb=x=>Number.isInteger(x)?x:0,best=[j&&j.meilleur?'débutant '+nb(j.meilleur)+' / 20':'',j2&&j2.meilleur?'intermédiaire '+nb(j2.meilleur)+' / 32':'',j3&&nb(j3.ok)?'confirmé '+j3.ok+' / '+j3.n:''].filter(Boolean);
     const lus=lireConte().lus.length;h+='<div class="card"><div class="ligne"><b>Le conte</b><b>'+lus+' / 6</b></div><a class="sec" href="'+mv.dataset.conte+'">'+(lus&&lus<6?'Reprendre le conte':'Lire le conte')+'</a></div>';
-    h+='<div class="card"><h2>Mes jeux</h2>'+[['Débutant',av.debutant],['Intermédiaire',av.intermediaire],['Confirmé',av.confirme]].map(([n,x])=>[n,x.commence?x.n+' / '+x.sur:'À découvrir']).concat([]).map(([n,x])=>'<div class="ligne"><span>'+n+'</span><b>'+x+'</b></div>').join('')+(best.length?'<p class="small">Du premier coup : '+best.join(', ')+'.</p>':'')+'<a class="sec" href="'+mv.dataset.jeu+'">Jouer</a></div>';
+    h+='<div class="card"><h2>Mes jeux</h2>'+[['Débutant',av.debutant],['Intermédiaire',av.intermediaire],['Confirmé',av.confirme]].map(([n,x])=>[n,x.commence?x.n+' / '+x.sur:'À découvrir']).concat([]).map(([n,x])=>'<div class="ligne"><span>'+n+'</span><b>'+x+'</b></div>').join('')+(best.length?'<p class="small">Du premier coup : '+best.map(x=>'<span class="nw">'+x+'</span>').join(', ')+'.</p>':'')+'<a class="sec" href="'+mv.dataset.jeu+'">Jouer</a></div>';
     if(s.type||s.vus.length||j||j2||j3||t||lus)h+='<button class="link" data-a="effacer">Effacer mon voyage</button>';
     reste.innerHTML=h;
   };
   const monter=()=>monterChoix($('#mv-type'),vue);
   reste.addEventListener('click',e=>{const b=e.target.closest('[data-a=effacer]');if(!b)return;
-    if(!b.dataset.sur){b.dataset.sur=1;b.textContent='Toucher encore pour tout effacer (V2 seulement)';return}
+    if(!b.dataset.sur){b.dataset.sur=1;b.textContent='Toucher encore pour tout effacer';return}
     effacer();location.reload()});
   monter();vue();
   const dos=$('#dossier');if(dos){$('#mv-type').after(dos);if(location.hash==='#dossier')dos.scrollIntoView()}

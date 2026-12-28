@@ -1,10 +1,10 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=db1e118632';
-import {etiquette,nom} from './types-ui.js?v=db1e118632';
-import {F,sig,signer,titreF} from './signes-ui.js?v=db1e118632';
-import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=db1e118632';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=d8003186b0';
+import {etiquette,nom} from './types-ui.js?v=d8003186b0';
+import {F,sig,signer,titreF} from './signes-ui.js?v=d8003186b0';
+import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=d8003186b0';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
-import {SIGNES as SIG} from './signes.js?v=db1e118632';
+import {SIGNES as SIG} from './signes.js?v=d8003186b0';
 const el=document.getElementById('labo');
 const q=new URLSearchParams(location.search),s0=lire();
 const demande=(q.get('type')||'').toUpperCase();
@@ -58,7 +58,7 @@ function monType(){
   const m=lire().type,v1=typeV1();
   if(m===T)return '<p class="mien">C’est ton type. Le laboratoire s’ouvrira toujours dessus.</p>';
   if(m)return '<div class="deux"><button class="sec" data-a="type" data-v="'+m+'">Revenir à mon type, '+m+'</button><button class="link" data-a="mien">Mon type, c’est plutôt '+T+'</button></div>';
-  if(v1)return '<div class="invite"><p>Tu as trouvé <b>'+v1+'</b> sur la version actuelle du site.</p><button class="sec" data-a="v1" data-v="'+v1+'">En faire mon type ici</button></div>';
+  if(v1)return '<div class="invite"><p>Tu as trouvé <b>'+v1+'</b> lors d’un test précédent.</p><button class="sec" data-a="v1" data-v="'+v1+'">En faire mon type ici</button></div>';
   return '<button class="link" data-a="mien">'+T+', c’est mon type</button>';
 }
 function rendre(foc){

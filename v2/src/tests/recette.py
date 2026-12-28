@@ -191,8 +191,14 @@ with sync_playwright() as p:
     ok('exemple sans effet sur le type',g.evaluate("JSON.parse(localStorage.getItem('mtm-v2-voyage')||'{}').type||null") is None)
     # Installation de l'application, sources
     M=json.loads((V2/'manifest.webmanifest').read_text()); ok('fiche de l’application',M['scope']=='/v2/'==M['start_url']==M['id'] and all((RACINE/i['src'].strip('/')).exists() for i in M['icons']))
-    g.set_viewport_size({'width':367,'height':844}); g.goto(U+'/v2/comprendre/'); ok('bouton télécharger partout','Télécharger l’application' in g.inner_text('#installer') and 'V2 en test' not in g.inner_text('header') and g.get_attribute('link[rel=manifest]','href')=='/v2/manifest.webmanifest')
-    for w in (320,350,360,367,390,420,1280): g.set_viewport_size({'width':w,'height':844}); ok(f'en-tête sur une ligne {w}',g.evaluate("(()=>{const a=document.querySelector('.marque a').getBoundingClientRect(),b=document.querySelector('#installer'),r=b.getBoundingClientRect(),m=document.querySelector('.marque').getBoundingClientRect();return a.height<=46&&document.querySelector('.marque a').scrollHeight<=46&&a.right<=r.left-4&&r.right<=m.right+1&&b.scrollWidth<=b.clientWidth&&r.height<=40})()"))
+    g.set_viewport_size({'width':367,'height':844}); g.goto(U+'/v2/comprendre/'); ok('bouton télécharger partout','Télécharger l’application' in g.inner_text('#installer') and g.locator('header #installer').count()==1 and g.get_attribute('link[rel=manifest]','href')=='/v2/manifest.webmanifest')
+    for z in ('','comprendre/','comprendre/positions/','comprendre/conte/familles/','jeu/debutant/'):
+        g.goto(U+'/v2/'+z)
+        for w in (320,350,367,390,1280):
+            g.set_viewport_size({'width':w,'height':844}); r9=g.evaluate("(()=>{const R=e=>{const r=document.createRange();r.selectNodeContents(e);return r.getBoundingClientRect()},T=R(document.querySelector('.marque a')),B=document.querySelector('#installer').getBoundingClientRect(),L=document.querySelector('.lch').getBoundingClientRect(),f=document.querySelector('.fil a'),n=innerWidth>=880?document.querySelector('.nav').getBoundingClientRect().top+6:f?R(f).top:document.querySelector('main>*').getBoundingClientRect().top,m=document.querySelector('.marque').getBoundingClientRect();return {haut:T.top-L.bottom,bas:n-T.bottom,ligne:T.height<30&&T.right<B.left-6&&B.right<=m.right+1&&Math.abs((T.top+T.bottom)/2-(B.top+B.bottom)/2)<1.5&&document.documentElement.scrollWidth<=innerWidth}})()")
+            ok(f'en-tête centré {z} {w} {r9}',r9['ligne'] and abs(r9['haut']-r9['bas'])<=3)
+        if CAP: g.set_viewport_size({'width':367,'height':844}); g.screenshot(path=str(CAP/f"b-{z.replace('/','_')}.png"))
+    g.goto(U+'/v2/comprendre/')
     g.set_viewport_size({'width':367,'height':844})
     g.click('#installer'); ok('aide sans invite','internet' in g.inner_text('#aide-installer'))
     if CAP: g.screenshot(path=str(CAP/'inst.png'))
@@ -201,6 +207,15 @@ with sync_playwright() as p:
     g.evaluate("dispatchEvent(new Event('appinstalled'))"); ok('bouton retiré une fois installée',not g.is_visible('#installer')); ok('aucun service worker ajouté',not any('serviceWorker' in q.read_text() for q in (V2/'assets').glob('*.js')))
     g.goto(U+'/v2/comprendre/inspirations/'); x=g.inner_text('main'); ok('toutes les sources citées',all(n in x for n in ('Jung','Myers','Harold Grant','John Beebe','Naomi Quenk','David Keirsey')))
     if CAP: g.screenshot(path=str(CAP/'insp.png'),full_page=True)
+    # Aucune mention de version, nulle part sauf dans l'adresse
+    ver=re.compile(r'\bV ?[12]\b|version actuelle du site|en test\b')
+    for p9 in sorted(V2.rglob('*.html')):
+        if '/src/' in str(p9): continue
+        h9=re.sub(r'(?s)<script(?! type="application/json").*?</script>|<svg.*?</svg>','',p9.read_text()); h9=re.sub(r'(?:href|src|data-[a-z]+)="[^"]*"|url=[^"]*','',h9); ok('sans version '+str(p9.relative_to(V2)),not ver.search(h9))
+    ok('fiche sans version',not re.search('V2',(V2/'manifest.webmanifest').read_text()))
+    for p9 in (V2/'assets').glob('*.js'):
+        c9=re.sub(r'(?s)/\*.*?\*/|(?m:^\s*//.*$)','',p9.read_text()); ok('textes sans version '+p9.name,not re.search(r'\bV[12]\b|version actuelle du site',c9))
+    g.goto(U+'/v2/mon-voyage/'); g.wait_for_selector('#dos-dl:not([disabled])'); ok('dossier sans version du site',not re.search(r'\bV[12]\b',g.input_value('#dos-txt')))
     # Parties commencées quand le jeu avait 30 questions
     ok('4 questions par famille',all(len(m['items'])==4 for m in J['manches']) and len(it)==20)
     ids30=[m['id']+str(k) for m in J['manches'] for k in range(6)]; bon={m['id']+str(k):x['a'] for m in J['manches'] for k,x in enumerate(m['items'])}; bon.update(lanternes2='S',lanternes3='S',lanternes4='N')

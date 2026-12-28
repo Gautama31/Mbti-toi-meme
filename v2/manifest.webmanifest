@@ -1,7 +1,7 @@
 {
  "id": "/v2/",
- "name": "MBTI Toi-même V2",
- "short_name": "MBTI V2",
+ "name": "MBTI Toi-même",
+ "short_name": "MBTI Toi-même",
  "description": "Joue, comprends, découvre-toi et les autres.",
  "start_url": "/v2/",
  "scope": "/v2/",
