@@ -1,9 +1,9 @@
 // Niveau confirmé : « Devine le type », les conversations SMS de la V1.
 // En plus : tout afficher, pause, vitesse, indices gradués, élisions.
-import {TYPES,pile,famille} from './regles.js?v=f5b8920334';
-import {F,sig,signer,titreF} from './signes-ui.js?v=f5b8920334';
-import {etiquette,nom} from './types-ui.js?v=f5b8920334';
-import {lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=f5b8920334';
+import {TYPES,pile,famille} from './regles.js?v=02c847736f';
+import {F,sig,signer,titreF} from './signes-ui.js?v=02c847736f';
+import {etiquette,nom} from './types-ui.js?v=02c847736f';
+import {lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=02c847736f';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie'),CV=D.conversations,B=D.liens;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const ins=x=>esc(x).replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');

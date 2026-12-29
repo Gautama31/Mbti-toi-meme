@@ -1,7 +1,7 @@
 // Dossier pour une IA : repris de la V1 (sections 0 à 11), complété avec tout le parcours V2 (8.4 à 8.6, 10.8).
-import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=f5b8920334';
-import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=f5b8920334';
-import {NOMS} from './noms.js?v=f5b8920334';
+import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=02c847736f';
+import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=02c847736f';
+import {NOMS} from './noms.js?v=02c847736f';
 const PILES=Object.fromEntries(TYPES.map(t=>[t,pile(t)]));
 const DOSV={format:'3.2',referentiel:'1.3',questionnaire:'1.3',moteur:'1.1'};
 const ORIG={choisi:'choisi par la personne',test:'proposé par le test',v1:'repris de son résultat à un test précédent'};
@@ -88,11 +88,11 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
   '- **Niveau 2, ordre** : contraire à l’ordre supposé des deux fonctions de cœur. Elle ouvre surtout l’hypothèse du type voisin.',
   '- **Niveau 3, incompatibilité** : difficile à concilier avec le fonctionnement envisagé, une fois le contexte connu. Aucun calcul ne peut l’établir : c’est à toi de l’examiner avec la personne.']);
  ln('');ln('Une réponse minoritaire isolée ne remet pas le type en question. Plusieurs réponses minoritaires qui vont dans le même sens, éclairées par des exemples vécus, peuvent révéler une autre hypothèse. La section 10.5 classe les réponses aux niveaux 1 et 2, et signale celles qui méritent un examen de niveau 3.');
- ln('');ln('### 1.6 Trois modes de continuation');ln('');
+ ln('');ln('### 1.6 Deux modes de continuation');ln('');
  ln('Au début, demande à la personne quel mode elle choisit. Elle peut en changer en cours de route.');ln('');
  all(['1. **Contre-validation** : vérifier l’hypothèse de type. Confronte-la aux hypothèses alternatives, cherche les réponses qui la contredisent, puis pose des questions ciblées sur les points fragiles (ordre primaire/secondaire, attitude i/e, fonction inférieure).',
-  '2. **Exploration** : comprendre comment les fonctions cognitives s’expriment chez elle. Pour chaque position de la pile retenue, cherche des exemples vécus : quand la fonction l’aide, quand elle lui coûte, comment elle a évolué avec l’âge.',
-  '3. **Développement personnel** : explorer ses automatismes, ses déséquilibres (une fonction trop sollicitée, une boucle entre la primaire et la tertiaire, l’inférieure sous stress) et ses axes de développement concrets. Reste prudent : tu n’es pas thérapeute, et suggère un professionnel si la personne évoque une souffrance importante.']);
+  '2. **Exploration** : comprendre comment les fonctions cognitives s’expriment chez elle. Pour chaque position de la pile retenue, cherche des exemples vécus : quand la fonction l’aide, quand elle lui coûte, comment elle a évolué avec l’âge.']);
+ ln('');ln('Dans les deux cas, reste prudent : tu n’es pas thérapeute, et suggère un professionnel si la personne évoque une souffrance importante.');
  ln('');ln('### 1.7 Ce que tu peux écrire dans ce dossier');ln('');
  all(['- Ne modifie jamais les sections 0 à 10 : ce sont les données d’origine du parcours (consigne, référentiel, réponses, calculs).',
   '- Ajoute ce que tu apprends dans la section 11, en suivant le modèle d’entrée. Si tu ne peux pas modifier le fichier, donne à la fin de l’échange l’entrée complète, prête à coller.']);
@@ -349,7 +349,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  ln('');ln('## 11. Journal d’exploration');ln('');
  ln('Cette section est ouverte : les IA, ou la personne, y ajoutent les nouvelles questions, les réponses libres, les observations et les hypothèses révisées, sans jamais modifier les sections 0 à 10. Chaque entrée s’ajoute à la suite des précédentes ; une hypothèse révisée ne supprime pas l’ancienne, elle la complète.');
  ln('');ln('### Modèle d’entrée');ln('');
- all(['```markdown','### Entrée J01 · AAAA-MM-JJ · IA utilisée · Mode : contre-validation | exploration | développement personnel',
+ all(['```markdown','### Entrée J01 · AAAA-MM-JJ · IA utilisée · Mode : contre-validation | exploration',
   '- Questions posées : J01-Q1 « … » ; J01-Q2 « … »','- Réponses, mot pour mot : J01-Q1 → « … » ; J01-Q2 → « … »',
   '- Observations : … (en citant les identifiants : W05, Q07.a, cv.c1.b, J01-Q2…)','- Hypothèse révisée : … ou « inchangée », avec ce qui la soutient et ce qui la fragilise',
   '- Pistes pour la suite : …','```']);

@@ -315,6 +315,7 @@ with sync_playwright() as p:
             for k9,v9 in o.items(): yield from textes(v9,ch+'/'+k9)
         elif isinstance(o,list):
             for v9 in o: yield from textes(v9,ch)
+    ok('dossier sans développement personnel',not re.search('développement personnel|se développer »|trois modes',tout9,re.I) and 'Deux modes de continuation' in tout9 and 'tu n’es pas thérapeute' in tout9)
     for ch,x9 in [y for k9 in ('fonctions','types','jeux','conte','positions') for y in textes(F9[k9],k9)]:
         if len(x9)<35 or '/toi' in ch: continue
         if plat(x9).rstrip('.') not in tout9: manque.append((ch,x9))

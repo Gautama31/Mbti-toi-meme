@@ -18,7 +18,7 @@ ICO = {
  'se-developper':'<path d="M12 21v-9M12 14c0-4 2.500-6.500 8-6.500 0 4.500-3 6.500-8 6.500zM12 11.500C12 8 9.500 5 4 5c0 4.500 3 6.500 8 6.500zM7.500 21h9"/>',
  'mon-voyage':'<path d="M9 4L3 6.500v13.500l6-2.500 6 2.500 6-2.500V4l-6 2.500zM9 4v13.500M15 6.500V20"/>'}
 ico = lambda k: f'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">{ICO[k]}</svg>'
-# Mettre True pour rallumer l’univers « Se développer » (menu, accueil et page). Désactivé tant qu’il n’a pas de contenu propre.
+# Mettre True pour rallumer l’univers « Se développer » (menu, accueil et page). Au rallumage, remettre aussi le 3e mode, « Développement personnel », en 1.6 et dans le modèle d’entrée de js/dossier.js. Désactivé tant qu’il n’a pas de contenu propre.
 SE_DEVELOPPER = False
 UNIVERS = [('jeu','Jouer','Observer et deviner','j'),('comprendre','Comprendre','Explorer le modèle','p'),('se-decouvrir','Se découvrir','Chercher son type','p'),('se-developper','Se développer','Trouver son équilibre','j')]
 if not SE_DEVELOPPER: UNIVERS = [u for u in UNIVERS if u[0] != 'se-developper']
