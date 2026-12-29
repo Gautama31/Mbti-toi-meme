@@ -769,3 +769,12 @@ P654|Sim.
 911|retomar contato com o que importa para você, escrever
 912|retomar um plano de ação simples, avançar um passo mensurável
 913|entender o que aconteceu, recolocar um pouco de lógica
+914|Ponto de parada
+915|Suas duas primeiras funções estão tomando forma
+916|Encontrar as duas
+917|Ver qual passa na frente
+918|Agora o objetivo muda. Procuramos a que vem primeiro, mesmo quando nada lhe é pedido.
+919|Talvez as duas respostas se pareçam com você. É normal: escolha a que vem antes da outra.
+920|Desempatar
+921|Ver quais são
+922|<x1/> e <x2/>. Conhecê-las pode influenciar suas respostas.

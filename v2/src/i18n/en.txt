@@ -761,3 +761,12 @@ P654|Yes.
 911|get back in touch with what matters to you, write
 912|set up a simple action plan again, take one measurable step
 913|understand what happened, bring some logic back
+914|Checkpoint
+915|Your first two functions are taking shape
+916|Find the two
+917|See which one comes first
+918|Now the goal changes. We are looking for the one that comes first, even when nothing is asked of you.
+919|Both answers may sound like you. That’s normal: choose the one that comes before the other.
+920|Decide between them
+921|See which ones
+922|<x1/> and <x2/>. Knowing them may influence your answers.

@@ -51,6 +51,7 @@ with sync_playwright() as p:
             for z in ('comprendre/positions/','comprendre/quatre-lettres/'): va(z); g.select_option('#ex-type',t); g.wait_for_timeout(10); bilan(z+t)
         va(''); bilan('accueil type')
         # Test au hasard, plusieurs fois, puis contre-validation
+        pauses=0
         for tour in range(5):
             va('se-decouvrir/test/')
             if tour:
@@ -60,6 +61,7 @@ with sync_playwright() as p:
             for k in range(16): g.click(f"[data-a=rsw][data-v={'ynd'[(k*7+tour)%3]}]")
             bilan('intro'); g.click('[data-a=jouer]')
             for k in range(70):
+                if g.locator('[data-a=halte]').count(): g.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); bilan('pause'); pauses+=1; ok(f'{l} pause largeur',g.evaluate('document.documentElement.scrollWidth<=innerWidth')); cap('pause'); g.click('[data-a=halte]')
                 if not g.locator('[data-a=pick]').count(): break
                 m=g.locator('[data-a=pick]').count(); r=(k*13+tour*5)%17; bilan('scène'); 
                 if k==0: cap('scene')
@@ -83,6 +85,7 @@ with sync_playwright() as p:
             if tour==1: cap('contre')
             va('se-decouvrir/portrait/'); g.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); g.wait_for_timeout(20); bilan('portrait après test'); va('se-decouvrir/'); bilan('se découvrir')
             va('se-decouvrir/test/'); bilan('intro après')
+        ok(f'{l} pause vue ({pauses})',pauses>0)
         # Changer de langue garde la page, le type et les réponses
         va('se-decouvrir/portrait/'); av=g.evaluate("JSON.stringify([localStorage['mtm-v2-voyage'],Object.keys(localStorage).sort()])"); aut='es' if l!='es' else 'it'; g.click(f'.lch[data-l={aut}]'); g.wait_for_timeout(50); ok(f'{l} change de langue',g.url.endswith(f'/v2/{aut}/se-decouvrir/portrait/') and g.evaluate("JSON.stringify([localStorage['mtm-v2-voyage'],Object.keys(localStorage).sort()])")==av); g.click('.lch[data-l=fr]'); ok(f'{l} retour au français',g.url.endswith('/v2/se-decouvrir/portrait/') and 'Mon portrait' in g.inner_text('h1'))
         for w in (320,367):

@@ -95,10 +95,16 @@ with sync_playwright() as p:
     g.click('[data-c=prendre][data-v=INTP]'); ok('type choisi',ty()=='INTP' and 'INTP' in g.inner_text('[data-etat=portrait]'))
     if CAP: g.screenshot(path=str(CAP/'dec1.png'),full_page=True)
     g.goto(U+DE+'portrait/'); ok('portrait du type choisi','L’INTP' in g.inner_text('#portrait') and g.locator('.pli').count()==11)
+    vues=[]
     def jouer(cible):
         pl=piles[cible]
         for _ in range(40):
             if g.locator('.revele').count(): return True
+            if g.locator('[data-a=halte]').count():
+                vues.append(cible); g.reload(); ok('pause gardée au rechargement',g.locator('[data-a=halte]').count()==1 and g.locator('[data-a=pick]').count()==0)
+                g.click('[data-a=prec]'); g.click('[data-a=valid]'); ok('pause après correction',g.locator('[data-a=halte]').count()==1)
+                if CAP: g.screenshot(path=str(CAP/'pause.png'),full_page=True)
+                g.click('[data-a=halte]'); ok('scène après la pause',g.is_visible('.scene'))
             v=g.evaluate("""async pl=>{const L=await import(document.querySelector('script[src*="test.js"]').src.replace('test.js','labyrinthe.js'));const s=L.scene();const n=k=>k===pl[0]?5:k===pl[1]?3:k===pl[0][0]?4:k===pl[1][0]?2:0;return s.ch.map((c,i)=>[n(c.k),i]).sort((a,b)=>b[0]-a[0])[0][1]}""",pl)
             g.click(f'[data-a=pick][data-v="{v}"]'); g.click('[data-a=valid]')
         return False
@@ -125,7 +131,7 @@ with sync_playwright() as p:
     for k in range(6): g.click('.choixr[data-v=A]')
     ok('tension sans changer le type','Une tension' in g.inner_text('#contre') and ty()=='INFJ')
     if CAP: g.screenshot(path=str(CAP/'cv.png'),full_page=True)
-    ok('scènes proposées',g.locator('a[href$="#scenes"]').count()==1); g.click('a[href$="#scenes"]'); g.wait_for_selector('.scene'); ok('INFJ rejoué',jouer('ENFJ')); ok('nouvel ordre',ty()=='ENFJ' and g.inner_text('.revele strong')=='ENFJ')
+    ok('scènes proposées',g.locator('a[href$="#scenes"]').count()==1); g.click('a[href$="#scenes"]'); g.wait_for_selector('.scene'); ok('INFJ rejoué',jouer('ENFJ')); ok('une seule pause',vues==['INFJ']); ok('nouvel ordre',ty()=='ENFJ' and g.inner_text('.revele strong')=='ENFJ')
     for _ in range(3): g.reload(); ok('résultat stable',ty()=='ENFJ')
     g.click('[data-a=cn]'); ok('réponses',g.locator('.liste-rep .card').count()>=15); g.click('[data-a=edit] >> nth=0'); g.click('[data-a=pick] >> nth=0'); g.click('[data-a=valid]'); ok('modifier',g.is_visible('.liste-rep'))
     for t in piles:
@@ -157,6 +163,7 @@ with sync_playwright() as p:
             m.locator(f'[data-v={f}]').click(); ok('conte erreur','Pas tout' in m.inner_text()); m.locator(f'[data-v={r}]').click(); ok('conte juste','Oui.' in m.inner_text())
         if CAP: g.evaluate("document.querySelectorAll('.outil').forEach(d=>d.open=true)"); g.screenshot(path=str(CAP/f'c{k}.png'),full_page=True)
         if k==1: g.reload(); ok('conte repris',g.locator('.mini .juste').count()==4)
+        g.wait_for_function(f"(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{{}}').lus||[]).length==={k+1}",timeout=5000) # la page a fini de se charger
         if k<5: g.click('text=Tourner la page')
     ok('16 questions du conte',q==16); g.wait_for_function("JSON.parse(localStorage.getItem('mtm-v2-conte')).lus.length===6",timeout=5000); g.goto(U+'/v2/mon-voyage/'); ok('conte au voyage','6 / 6' in g.inner_text('#mon-voyage'))
     g.goto(U+'/v2/se-decouvrir/'); x=g.inner_text('#mon-type'); ok('noms des types',all(v in x for v in ty.values())); g.click('.lien'); ok('inspirations','David Keirsey' in g.inner_text('main') and 'John Beebe' in g.inner_text('main'))

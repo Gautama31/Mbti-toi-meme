@@ -1,10 +1,10 @@
 // Page « Trouver mon type » : échauffement, labyrinthe, résultat, réponses modifiables.
-import * as M from './moteur.js?v=c0e15650cd';
-import * as L from './labyrinthe.js?v=c0e15650cd';
-import {pile,famille,estType} from './regles.js?v=c0e15650cd';
-import {sig,mot} from './signes-ui.js?v=c0e15650cd';
-import {nom} from './types-ui.js?v=c0e15650cd';
-import {moment,consigner,lire,retenir} from './voyage.js?v=c0e15650cd';
+import * as M from './moteur.js?v=f033524b39';
+import * as L from './labyrinthe.js?v=f033524b39';
+import {pile,famille,estType} from './regles.js?v=f033524b39';
+import {sig,mot,F} from './signes-ui.js?v=f033524b39';
+import {nom} from './types-ui.js?v=f033524b39';
+import {moment,consigner,lire,retenir} from './voyage.js?v=f033524b39';
 const el=document.getElementById('test'),B=el.dataset.base;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const ins=x=>esc(x).replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
@@ -34,6 +34,13 @@ function vSw(){
   '<p class="small centre">Tu peux aussi glisser la carte : à droite pour oui, à gauche pour non.</p><div class="ligne">'+(i?'<button class="link" data-a="swprec">← Phrase précédente</button>':'<span></span>')+'<button class="link" data-a="swpasse">Passer l’échauffement</button></div>';
 }
 const ETAPE={1:'Tes deux préférences',2:'Leur attitude',3:'Laquelle vient en premier',4:'Dernières vérifications'};
+/** Une seule fois par test : les deux premières fonctions sont trouvées, on va chercher laquelle vient en premier. */
+const pause=()=>{if(st.v!=='sc'||st.edit||st.halte||!st.order.length)return null;const h=M.compute();
+  return h.step===3&&h.pair&&!st.order.some(id=>{const c=M.getScene(id,st.ans[id].pair);return c&&c.st==='ord'})?h.pair:null};
+const vPause=([a,b])=>'<div class="card halte"><p class="niv">Point d’étape</p><h1 class="moyen" id="q" tabindex="-1">Tes deux premières fonctions se dessinent</h1><ul><li>Trouver les deux</li><li aria-current="step">Voir laquelle passe devant</li></ul>'+
+  '<p>Maintenant, le but change. On cherche celle qui vient en premier, même quand rien ne t’est demandé.</p><p>Les deux réponses vont peut-être te ressembler. C’est normal : choisis celle qui vient avant l’autre.</p>'+
+  '<button class="cta" data-a="halte">Départager</button><details class="indices"><summary>Voir lesquelles</summary><p class="small">'+F(a)+' et '+F(b)+'. Les connaître peut influencer tes réponses.</p></details></div>'+
+  '<div class="ligne"><button class="link" data-a="prec">← Changer ma dernière réponse</button></div>';
 function vSc(){
   const d=st.draft||{sel:[],chip:null,text:''},s=L.scene(),h=M.compute(),n=st.edit?st.order.indexOf(s.id)+1:st.order.length+1,au=auto(d);
   const ordre=M.perm(s.ch.length,s.id+(s.st==='ord'?s.ch.map(c=>c.k).join(''):'v1')),can=d.sel.length||d.chip==='none'||d.chip==='dep'||(d.chip&&d.text.trim());
@@ -68,7 +75,7 @@ function vCn(){
 const suite=()=>!!L.suivant(M.compute());
 function rendre(haut){
   clearTimeout(mt);L.garder();
-  el.innerHTML=({intro:vIntro,sw:vSw,sc:vSc,fin:vFin,cn:vCn}[st.v]||vIntro)();
+  const pa=pause();el.innerHTML=pa?vPause(pa):({intro:vIntro,sw:vSw,sc:vSc,fin:vFin,cn:vCn}[st.v]||vIntro)();
   document.body.classList.toggle('enjeu',st.v==='sw'||st.v==='sc');
   if(haut)scrollTo(0,0);
   if(auto(st.draft)){const id=st.cur;mt=setTimeout(()=>{if(st.v==='sc'&&st.cur===id&&auto(st.draft)){L.valider();rendre(true)}},1800)}
@@ -83,6 +90,7 @@ function agir(a,v,b){
   else if(a==='jouer'){if(st.si<NSW)st.si=NSW;const x=lire();if(!st.order.length)consigner('Labyrinthe : première scène');if(!st.order.length)st.pre=x.type&&x.origine!=='test'?x.type:null;L.avancer()}
   else if(a==='pick'){const i=+v,d=st.draft||(st.draft=L.brouillon());d.sel=d.sel.includes(i)?d.sel.filter(x=>x!==i):d.sel.concat(i);if(d.sel.length&&d.chip==='none')d.chip=null;haut=false}
   else if(a==='chip'){const d=st.draft||(st.draft=L.brouillon());d.chip=d.chip===v?null:v;if(d.chip==='none')d.sel=[];haut=false}
+  else if(a==='halte')st.halte=true;
   else if(a==='valid')L.valider();
   else if(a==='prec'){const id=st.order[st.order.length-1];st.cur=id;st.edit=true;st.draft=JSON.parse(JSON.stringify(st.ans[id]));st.retour=1}
   else if(a==='edit'){st.cur=v;st.edit=true;st.draft=JSON.parse(JSON.stringify(st.ans[v]));st.v='sc'}

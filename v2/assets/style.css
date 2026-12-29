@@ -185,3 +185,5 @@ button.cta{border:none}.cta:disabled{opacity:.4;cursor:default}.cta.auto{positio
 :lang(ru) .ty small,:lang(ru) .grille .ty small{font-size:9.5px}
 @media (max-width:400px){:is(:lang(es),:lang(it),:lang(pt),:lang(ru)) .cps a{font-size:10px;letter-spacing:-.02em}:lang(ru) .portes b{font-size:16px}}
 @media (max-width:350px){:is(:lang(es),:lang(it),:lang(pt),:lang(ru)) .cps a{font-size:8.5px}:lang(ru) .nav a{font-size:10px}:lang(ru) :is(td,th,.portes b){overflow-wrap:anywhere}:lang(ru) .eq strong{font-size:24px}:lang(ru) .grille{gap:3px}:lang(ru) [data-a=etat]{font-size:12px;padding-inline:0}:lang(ru) .opt small{font-size:9px}}
+/* Pause du test, avant de départager les deux premières fonctions */
+.halte{gap:14px}.halte ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.halte li{display:flex;align-items:center;gap:10px;color:var(--mu)}.halte li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--acs);color:var(--ac);font-size:14px;font-weight:800}.halte li[aria-current]{color:var(--ink);font-weight:700}.halte li[aria-current]::before{content:"2";background:var(--ac);color:var(--bg)}
