@@ -1294,44 +1294,44 @@ In the lab, you combine two functions or choose a type, then observe the stack, 
 - Te : 1. sets the course and organizes ; 2. organizes to stay safe ; 3. organizing as a game ; 4. organizing and numbers, with effort
 - Ti : 1. looks for the logic in everything ; 2. checks that it all holds ; 3. plays with logic ; 4. fine logic, with effort
 
-#### Une même fonction, encore jeune ou mûrie, selon sa place
+#### The same function, still young or matured, depending on its position
 
-_Idée inspirée du « Type Grid Companion » de C.S. Joseph (2022), textes du site. « Jeune » et « mûrie » parlent de la fonction, pas de l’âge de la personne._
+_Idea inspired by C.S. Joseph’s “Type Grid Companion” (2022), texts by the site. “Young” and “matured” refer to the function, not to the person’s age._
 
-- Se, place 1. Encore jeune : You charge ahead, and discover the consequences afterwards. Mûrie : You savour the moment, and you also know how to wait for the right one.
-- Se, place 2. Encore jeune : You react to everything at once, even when nothing is urgent. Mûrie : You act at the right time, and others can count on it.
-- Se, place 3. Encore jeune : You look for strong sensations, and take it badly if nobody follows. Mûrie : You simply enjoy things, and make others want to enjoy them too.
-- Se, place 4. Encore jeune : You avoid the unexpected, or other people’s eyes on what you do. Mûrie : You dare, clumsily at times, and you get a taste for it.
-- Si, place 1. Encore jeune : You hold on to your way of doing things, because it has always worked. Mûrie : You pass on your experience, without making it a rule for everyone.
-- Si, place 2. Encore jeune : You keep bringing up what went wrong, and wear yourself out trying to foresee everything. Mûrie : You watch over things steadily, and accept that a new way can work too.
-- Si, place 3. Encore jeune : You sulk when someone disturbs your habits or your comfort. Mûrie : You share your memories and rituals with tenderness.
-- Si, place 4. Encore jeune : You run from routine, or forget to listen to your body. Mûrie : You give yourself a few bearings, and find that they are restful.
-- Ne, place 1. Encore jeune : You open lots of paths, and always believe the latest is the best. Mûrie : You choose the paths that matter, and welcome other people’s too.
-- Ne, place 2. Encore jeune : You switch projects along the way, and others get lost. Mûrie : You open useful options, and help to choose one.
-- Ne, place 3. Encore jeune : You take it badly when your ideas are not taken seriously. Mûrie : You play with ideas, your own as well as other people’s.
-- Ne, place 4. Encore jeune : You refuse what is new, for fear of what it might lead to. Mûrie : You try something unknown, and see that it goes rather well.
-- Ni, place 1. Encore jeune : You are sure of your vision, and annoyed that others do not see it. Mûrie : You offer your vision, and accept that it may be wrong.
-- Ni, place 2. Encore jeune : You follow your hunch, without explaining it to anyone. Mûrie : You say where you think you are heading, and adjust along the way.
-- Ni, place 3. Encore jeune : You dig in your heels when you feel you no longer choose your path. Mûrie : You follow your intuitions lightly, and smile when they miss.
-- Ni, place 4. Encore jeune : You avoid thinking about the future, or see it as bleak. Mûrie : You dare to imagine where you want to go, one step at a time.
-- Fe, place 1. Encore jeune : You do a lot for others, and wait for them to notice. Mûrie : You care for the bond without keeping score, and you also accept receiving.
-- Fe, place 2. Encore jeune : You carry everyone’s emotions, or help when nobody asked. Mûrie : You support people, and leave each one their share.
-- Fe, place 3. Encore jeune : You look for the group’s attention, and feel hurt when you do not get it. Mûrie : You spread warmth around you, for the pleasure of it.
-- Fe, place 4. Encore jeune : You fear not being accepted, so you keep your distance. Mûrie : You dare to show that you care about others, even clumsily.
-- Fi, place 1. Encore jeune : You believe your values should be obvious to everyone. Mûrie : You stay true to your values, and let others have theirs.
-- Fi, place 2. Encore jeune : You defend your principles rigidly, and condemn quickly. Mûrie : You defend what is right with tact, starting with yourself.
-- Fi, place 3. Encore jeune : You feel hurt when what you love leaves others indifferent. Mûrie : You show what touches you, simply.
-- Fi, place 4. Encore jeune : You doubt your worth, and hide it behind what you do. Mûrie : You dare to say what you feel, and to ask for what matters to you.
-- Te, place 1. Encore jeune : You think the most efficient way is bound to be yours. Mûrie : You aim for the result, and listen to those who would do it differently.
-- Te, place 2. Encore jeune : You want to structure everything, even what already worked. Mûrie : You organise just enough to keep things moving.
-- Te, place 3. Encore jeune : You take it badly when someone questions your efficiency. Mûrie : You take on concrete challenges for fun, and learn from those who know.
-- Te, place 4. Encore jeune : You fear looking incompetent, so you put things off, or control everything. Mûrie : You start something concrete, and see it through.
-- Ti, place 1. Encore jeune : You correct the slightest inconsistency, and believe you have covered the question. Mûrie : You seek to understand, and you readily say: “I don’t know.”
-- Ti, place 2. Encore jeune : You criticise quickly, without always checking your own reasoning. Mûrie : You check, then explain in simple words.
-- Ti, place 3. Encore jeune : You take it badly when others do not follow your reasoning. Mûrie : You enjoy taking an idea apart, even your own.
-- Ti, place 4. Encore jeune : You are afraid of looking stupid, so you avoid the debate. Mûrie : You ask your questions without shame, and learn gladly.
+- Se, position 1. Still young: You charge ahead, and discover the consequences afterwards. Matured: You savour the moment, and you also know how to wait for the right one.
+- Se, position 2. Still young: You react to everything at once, even when nothing is urgent. Matured: You act at the right time, and others can count on it.
+- Se, position 3. Still young: You look for strong sensations, and take it badly if nobody follows. Matured: You simply enjoy things, and make others want to enjoy them too.
+- Se, position 4. Still young: You avoid the unexpected, or other people’s eyes on what you do. Matured: You dare, clumsily at times, and you get a taste for it.
+- Si, position 1. Still young: You hold on to your way of doing things, because it has always worked. Matured: You pass on your experience, without making it a rule for everyone.
+- Si, position 2. Still young: You keep bringing up what went wrong, and wear yourself out trying to foresee everything. Matured: You watch over things steadily, and accept that a new way can work too.
+- Si, position 3. Still young: You sulk when someone disturbs your habits or your comfort. Matured: You share your memories and rituals with tenderness.
+- Si, position 4. Still young: You run from routine, or forget to listen to your body. Matured: You give yourself a few bearings, and find that they are restful.
+- Ne, position 1. Still young: You open lots of paths, and always believe the latest is the best. Matured: You choose the paths that matter, and welcome other people’s too.
+- Ne, position 2. Still young: You switch projects along the way, and others get lost. Matured: You open useful options, and help to choose one.
+- Ne, position 3. Still young: You take it badly when your ideas are not taken seriously. Matured: You play with ideas, your own as well as other people’s.
+- Ne, position 4. Still young: You refuse what is new, for fear of what it might lead to. Matured: You try something unknown, and see that it goes rather well.
+- Ni, position 1. Still young: You are sure of your vision, and annoyed that others do not see it. Matured: You offer your vision, and accept that it may be wrong.
+- Ni, position 2. Still young: You follow your hunch, without explaining it to anyone. Matured: You say where you think you are heading, and adjust along the way.
+- Ni, position 3. Still young: You dig in your heels when you feel you no longer choose your path. Matured: You follow your intuitions lightly, and smile when they miss.
+- Ni, position 4. Still young: You avoid thinking about the future, or see it as bleak. Matured: You dare to imagine where you want to go, one step at a time.
+- Fe, position 1. Still young: You do a lot for others, and wait for them to notice. Matured: You care for the bond without keeping score, and you also accept receiving.
+- Fe, position 2. Still young: You carry everyone’s emotions, or help when nobody asked. Matured: You support people, and leave each one their share.
+- Fe, position 3. Still young: You look for the group’s attention, and feel hurt when you do not get it. Matured: You spread warmth around you, for the pleasure of it.
+- Fe, position 4. Still young: You fear not being accepted, so you keep your distance. Matured: You dare to show that you care about others, even clumsily.
+- Fi, position 1. Still young: You believe your values should be obvious to everyone. Matured: You stay true to your values, and let others have theirs.
+- Fi, position 2. Still young: You defend your principles rigidly, and condemn quickly. Matured: You defend what is right with tact, starting with yourself.
+- Fi, position 3. Still young: You feel hurt when what you love leaves others indifferent. Matured: You show what touches you, simply.
+- Fi, position 4. Still young: You doubt your worth, and hide it behind what you do. Matured: You dare to say what you feel, and to ask for what matters to you.
+- Te, position 1. Still young: You think the most efficient way is bound to be yours. Matured: You aim for the result, and listen to those who would do it differently.
+- Te, position 2. Still young: You want to structure everything, even what already worked. Matured: You organise just enough to keep things moving.
+- Te, position 3. Still young: You take it badly when someone questions your efficiency. Matured: You take on concrete challenges for fun, and learn from those who know.
+- Te, position 4. Still young: You fear looking incompetent, so you put things off, or control everything. Matured: You start something concrete, and see it through.
+- Ti, position 1. Still young: You correct the slightest inconsistency, and believe you have covered the question. Matured: You seek to understand, and you readily say: “I don’t know.”
+- Ti, position 2. Still young: You criticise quickly, without always checking your own reasoning. Matured: You check, then explain in simple words.
+- Ti, position 3. Still young: You take it badly when others do not follow your reasoning. Matured: You enjoy taking an idea apart, even your own.
+- Ti, position 4. Still young: You are afraid of looking stupid, so you avoid the debate. Matured: You ask your questions without shame, and learn gladly.
 
-Le laboratoire montre aussi, pour chaque type, les trois autres types qui ont les mêmes quatre fonctions de lumière dans un autre ordre (ENFJ, ISTP et ESTP pour INFJ). Ce rapprochement ne remplace pas les familles SJ, SP, NF et NT.
+The lab also shows, for each type, the three other types that have the same four functions in the light in a different order (ENFJ, ISTP and ESTP for INFJ). This does not replace the SJ, SP, NF and NT families.
 
 #### The eight positions, in the lab
 

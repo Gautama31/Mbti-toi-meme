@@ -1294,44 +1294,44 @@ In the lab, you combine two functions or choose a type, then observe the stack, 
 - Te : 1. fissa la rotta e organizza ; 2. organizza per mettere al sicuro ; 3. organizzare come un gioco ; 4. organizzare e far di conto, con fatica
 - Ti : 1. cerca la logica di tutto ; 2. verifica che tutto regga ; 3. gioca con la logica ; 4. la logica fine, con fatica
 
-#### Une même fonction, encore jeune ou mûrie, selon sa place
+#### The same function, still young or matured, depending on its position
 
-_Idée inspirée du « Type Grid Companion » de C.S. Joseph (2022), textes du site. « Jeune » et « mûrie » parlent de la fonction, pas de l’âge de la personne._
+_Idea inspired by C.S. Joseph’s “Type Grid Companion” (2022), texts by the site. “Young” and “matured” refer to the function, not to the person’s age._
 
-- Se, place 1. Encore jeune : Ti butti, e scopri le conseguenze dopo. Mûrie : Assapori il momento, e sai anche aspettare quello giusto.
-- Se, place 2. Encore jeune : Reagisci a tutto e subito, anche quando non c’è fretta. Mûrie : Agisci al momento giusto, e gli altri possono contarci.
-- Se, place 3. Encore jeune : Cerchi sensazioni forti, e te la prendi se nessuno ti segue. Mûrie : Ti godi le cose con semplicità, e fai venire voglia agli altri di goderne.
-- Se, place 4. Encore jeune : Eviti l’imprevisto, o lo sguardo degli altri su ciò che fai. Mûrie : Osi, a volte con goffaggine, e ci prendi gusto.
-- Si, place 1. Encore jeune : Tieni al tuo modo di fare, perché ha sempre funzionato. Mûrie : Trasmetti la tua esperienza, senza farne una regola per tutti.
-- Si, place 2. Encore jeune : Ricordi di continuo ciò che è andato storto, e ti sfinisci a prevedere tutto. Mûrie : Vegli con costanza, e accetti che anche un modo nuovo funzioni.
-- Si, place 3. Encore jeune : Metti il broncio quando qualcuno sconvolge le tue abitudini o la tua comodità. Mûrie : Condividi i tuoi ricordi e i tuoi rituali con tenerezza.
-- Si, place 4. Encore jeune : Fuggi la routine, o dimentichi di ascoltare il tuo corpo. Mûrie : Ti dai qualche punto fermo, e scopri che è riposante.
-- Ne, place 1. Encore jeune : Apri un sacco di piste, e credi che l’ultima sia sempre la migliore. Mûrie : Scegli le piste che contano, e accogli anche quelle degli altri.
-- Ne, place 2. Encore jeune : Cambi progetto per strada, e gli altri si perdono. Mûrie : Apri opzioni utili, e aiuti a sceglierne una.
-- Ne, place 3. Encore jeune : Te la prendi quando le tue idee non vengono prese sul serio. Mûrie : Ti diverti con le idee, le tue come quelle degli altri.
-- Ne, place 4. Encore jeune : Rifiuti la novità, per paura di ciò che potrebbe portare. Mûrie : Provi qualcosa di sconosciuto, e vedi che va piuttosto bene.
-- Ni, place 1. Encore jeune : Hai la certezza della tua visione, e ti irrita che gli altri non la vedano. Mûrie : Proponi la tua visione, e accetti che possa essere sbagliata.
-- Ni, place 2. Encore jeune : Segui il tuo presentimento, senza spiegarlo a nessuno. Mûrie : Dici dove pensi di andare, e aggiusti lungo il cammino.
-- Ni, place 3. Encore jeune : Ti irrigidisci quando senti di non scegliere più la tua strada. Mûrie : Segui le tue intuizioni con leggerezza, e sorridi quando sbagliano.
-- Ni, place 4. Encore jeune : Eviti di pensare al futuro, o lo vedi nero. Mûrie : Osi immaginare dove vuoi andare, un passo alla volta.
-- Fe, place 1. Encore jeune : Fai molto per gli altri, e aspetti che lo notino. Mûrie : Hai cura del legame senza tenere i conti, e accetti anche di ricevere.
-- Fe, place 2. Encore jeune : Porti le emozioni di tutti, o aiuti senza che nessuno l’abbia chiesto. Mûrie : Sostieni, lasciando a ciascuno la sua parte.
-- Fe, place 3. Encore jeune : Cerchi l’attenzione del gruppo, e ci resti male se non l’hai. Mûrie : Porti calore intorno a te, per il piacere di farlo.
-- Fe, place 4. Encore jeune : Temi di non essere accettato, e allora tieni le distanze. Mûrie : Osi mostrare che tieni agli altri, anche con goffaggine.
-- Fi, place 1. Encore jeune : Credi che i tuoi valori dovrebbero essere ovvi per tutti. Mûrie : Resti fedele ai tuoi valori, e lasci che gli altri abbiano i loro.
-- Fi, place 2. Encore jeune : Difendi i tuoi principi con rigidità, e condanni in fretta. Mûrie : Difendi ciò che è giusto con tatto, cominciando da te.
-- Fi, place 3. Encore jeune : Ci resti male quando ciò che ami lascia gli altri indifferenti. Mûrie : Mostri ciò che ti tocca, con semplicità.
-- Fi, place 4. Encore jeune : Dubiti del tuo valore, e lo nascondi dietro ciò che fai. Mûrie : Osi dire ciò che senti, e chiedere ciò che conta per te.
-- Te, place 1. Encore jeune : Pensi che il modo più efficace sia per forza il tuo. Mûrie : Punti al risultato, ascoltando chi farebbe diversamente.
-- Te, place 2. Encore jeune : Vuoi inquadrare tutto, anche ciò che già funzionava. Mûrie : Organizzi quanto basta perché le cose vadano avanti.
-- Te, place 3. Encore jeune : Prendi male che qualcuno metta in dubbio la tua efficienza. Mûrie : Affronti sfide concrete per piacere, e impari da chi sa.
-- Te, place 4. Encore jeune : Temi di sembrare incompetente, e allora rimandi, o controlli tutto. Mûrie : Ti lanci in una cosa concreta, e la porti a termine.
-- Ti, place 1. Encore jeune : Correggi la minima incoerenza, e credi di avere esaurito la questione. Mûrie : Cerchi di capire, e dici volentieri: «Non lo so».
-- Ti, place 2. Encore jeune : Critichi in fretta, senza sempre verificare il tuo ragionamento. Mûrie : Verifichi, poi spieghi con parole semplici.
-- Ti, place 3. Encore jeune : Te la prendi quando gli altri non seguono il tuo ragionamento. Mûrie : Ti diverti a smontare un’idea, anche la tua.
-- Ti, place 4. Encore jeune : Hai paura di passare per stupido, e allora eviti il dibattito. Mûrie : Fai le tue domande senza vergogna, e impari volentieri.
+- Se, position 1. Still young: Ti butti, e scopri le conseguenze dopo. Matured: Assapori il momento, e sai anche aspettare quello giusto.
+- Se, position 2. Still young: Reagisci a tutto e subito, anche quando non c’è fretta. Matured: Agisci al momento giusto, e gli altri possono contarci.
+- Se, position 3. Still young: Cerchi sensazioni forti, e te la prendi se nessuno ti segue. Matured: Ti godi le cose con semplicità, e fai venire voglia agli altri di goderne.
+- Se, position 4. Still young: Eviti l’imprevisto, o lo sguardo degli altri su ciò che fai. Matured: Osi, a volte con goffaggine, e ci prendi gusto.
+- Si, position 1. Still young: Tieni al tuo modo di fare, perché ha sempre funzionato. Matured: Trasmetti la tua esperienza, senza farne una regola per tutti.
+- Si, position 2. Still young: Ricordi di continuo ciò che è andato storto, e ti sfinisci a prevedere tutto. Matured: Vegli con costanza, e accetti che anche un modo nuovo funzioni.
+- Si, position 3. Still young: Metti il broncio quando qualcuno sconvolge le tue abitudini o la tua comodità. Matured: Condividi i tuoi ricordi e i tuoi rituali con tenerezza.
+- Si, position 4. Still young: Fuggi la routine, o dimentichi di ascoltare il tuo corpo. Matured: Ti dai qualche punto fermo, e scopri che è riposante.
+- Ne, position 1. Still young: Apri un sacco di piste, e credi che l’ultima sia sempre la migliore. Matured: Scegli le piste che contano, e accogli anche quelle degli altri.
+- Ne, position 2. Still young: Cambi progetto per strada, e gli altri si perdono. Matured: Apri opzioni utili, e aiuti a sceglierne una.
+- Ne, position 3. Still young: Te la prendi quando le tue idee non vengono prese sul serio. Matured: Ti diverti con le idee, le tue come quelle degli altri.
+- Ne, position 4. Still young: Rifiuti la novità, per paura di ciò che potrebbe portare. Matured: Provi qualcosa di sconosciuto, e vedi che va piuttosto bene.
+- Ni, position 1. Still young: Hai la certezza della tua visione, e ti irrita che gli altri non la vedano. Matured: Proponi la tua visione, e accetti che possa essere sbagliata.
+- Ni, position 2. Still young: Segui il tuo presentimento, senza spiegarlo a nessuno. Matured: Dici dove pensi di andare, e aggiusti lungo il cammino.
+- Ni, position 3. Still young: Ti irrigidisci quando senti di non scegliere più la tua strada. Matured: Segui le tue intuizioni con leggerezza, e sorridi quando sbagliano.
+- Ni, position 4. Still young: Eviti di pensare al futuro, o lo vedi nero. Matured: Osi immaginare dove vuoi andare, un passo alla volta.
+- Fe, position 1. Still young: Fai molto per gli altri, e aspetti che lo notino. Matured: Hai cura del legame senza tenere i conti, e accetti anche di ricevere.
+- Fe, position 2. Still young: Porti le emozioni di tutti, o aiuti senza che nessuno l’abbia chiesto. Matured: Sostieni, lasciando a ciascuno la sua parte.
+- Fe, position 3. Still young: Cerchi l’attenzione del gruppo, e ci resti male se non l’hai. Matured: Porti calore intorno a te, per il piacere di farlo.
+- Fe, position 4. Still young: Temi di non essere accettato, e allora tieni le distanze. Matured: Osi mostrare che tieni agli altri, anche con goffaggine.
+- Fi, position 1. Still young: Credi che i tuoi valori dovrebbero essere ovvi per tutti. Matured: Resti fedele ai tuoi valori, e lasci che gli altri abbiano i loro.
+- Fi, position 2. Still young: Difendi i tuoi principi con rigidità, e condanni in fretta. Matured: Difendi ciò che è giusto con tatto, cominciando da te.
+- Fi, position 3. Still young: Ci resti male quando ciò che ami lascia gli altri indifferenti. Matured: Mostri ciò che ti tocca, con semplicità.
+- Fi, position 4. Still young: Dubiti del tuo valore, e lo nascondi dietro ciò che fai. Matured: Osi dire ciò che senti, e chiedere ciò che conta per te.
+- Te, position 1. Still young: Pensi che il modo più efficace sia per forza il tuo. Matured: Punti al risultato, ascoltando chi farebbe diversamente.
+- Te, position 2. Still young: Vuoi inquadrare tutto, anche ciò che già funzionava. Matured: Organizzi quanto basta perché le cose vadano avanti.
+- Te, position 3. Still young: Prendi male che qualcuno metta in dubbio la tua efficienza. Matured: Affronti sfide concrete per piacere, e impari da chi sa.
+- Te, position 4. Still young: Temi di sembrare incompetente, e allora rimandi, o controlli tutto. Matured: Ti lanci in una cosa concreta, e la porti a termine.
+- Ti, position 1. Still young: Correggi la minima incoerenza, e credi di avere esaurito la questione. Matured: Cerchi di capire, e dici volentieri: «Non lo so».
+- Ti, position 2. Still young: Critichi in fretta, senza sempre verificare il tuo ragionamento. Matured: Verifichi, poi spieghi con parole semplici.
+- Ti, position 3. Still young: Te la prendi quando gli altri non seguono il tuo ragionamento. Matured: Ti diverti a smontare un’idea, anche la tua.
+- Ti, position 4. Still young: Hai paura di passare per stupido, e allora eviti il dibattito. Matured: Fai le tue domande senza vergogna, e impari volentieri.
 
-Le laboratoire montre aussi, pour chaque type, les trois autres types qui ont les mêmes quatre fonctions de lumière dans un autre ordre (ENFJ, ISTP et ESTP pour INFJ). Ce rapprochement ne remplace pas les familles SJ, SP, NF et NT.
+The lab also shows, for each type, the three other types that have the same four functions in the light in a different order (ENFJ, ISTP and ESTP for INFJ). This does not replace the SJ, SP, NF and NT families.
 
 #### The eight positions, in the lab
 
