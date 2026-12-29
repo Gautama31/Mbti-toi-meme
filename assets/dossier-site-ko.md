@@ -1285,6 +1285,12 @@ In the lab, you combine two functions or choose a type, then observe the stack, 
 
 #### One function, four positions, in a few words
 
+A function is not lived the same way depending on its position in the stack: in 1 and 3, it leans towards drive; in 2 and 4, towards vigilance. And the lower it sits in the stack, the more effort it takes.
+
+A function can take on all these colours, whatever its position. What the position changes is how often.
+
+_The module “One function in all its states” on the page The 8 functions shows it from position 1 to position 4._
+
 - Se : 1. 지금 이 순간에 몰입 ; 2. 빠르게 반응해요, 현장에서 ; 3. 쉬는 시간 같은 감각의 즐거움 ; 4. 감각은 조금씩만
 - Si : 1. 겪어 온 경험에 기대요 ; 2. 지키기 위해 기억해요 ; 3. 의식과 따뜻한 추억 ; 4. 루틴과 세부, 애써서
 - Ne : 1. 아이디어가 터져 나와요 ; 2. 막다른 길을 피하려고 탐색해요 ; 3. 재미로 떠오르는 아이디어 ; 4. 불안하게 하는 뜻밖의 일

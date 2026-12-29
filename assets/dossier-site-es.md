@@ -1285,6 +1285,12 @@ In the lab, you combine two functions or choose a type, then observe the stack, 
 
 #### One function, four positions, in a few words
 
+A function is not lived the same way depending on its position in the stack: in 1 and 3, it leans towards drive; in 2 and 4, towards vigilance. And the lower it sits in the stack, the more effort it takes.
+
+A function can take on all these colours, whatever its position. What the position changes is how often.
+
+_The module “One function in all its states” on the page The 8 functions shows it from position 1 to position 4._
+
 - Se : 1. a tope en el momento ; 2. reacciona rápido, sobre el terreno ; 3. placer de los sentidos, en el recreo ; 4. las sensaciones, en pequeñas dosis
 - Si : 1. se apoya en lo vivido ; 2. recuerda para proteger ; 3. rituales y recuerdos dulces ; 4. rutinas y detalles, con esfuerzo
 - Ne : 1. las ideas brotan ; 2. explora para evitar el callejón sin salida ; 3. ideas por puro placer ; 4. imprevistos que inquietan

@@ -1285,6 +1285,12 @@ Au laboratoire, on assemble deux fonctions ou on choisit un type, puis on observ
 
 #### Une fonction, quatre places, en quelques mots
 
+Une fonction ne se vit pas de la même façon selon sa place dans la pile : en 1 et en 3, elle est plutôt dans l’élan ; en 2 et en 4, plutôt dans la vigilance. Et plus elle est bas dans la pile, plus elle demande d’effort.
+
+Une fonction peut prendre toutes ces couleurs, quelle que soit sa place. Ce que la place change, c’est la fréquence.
+
+_Le module « Une fonction dans tous ses états » de la page Les 8 fonctions la montre de la place 1 à la place 4._
+
 - Se : 1. à fond dans l’instant ; 2. réagit vite, sur le terrain ; 3. le plaisir des sens, en récré ; 4. les sensations, à petite dose
 - Si : 1. s’appuie sur le vécu ; 2. se souvient pour protéger ; 3. rituels et souvenirs doux ; 4. routines et détails, avec effort
 - Ne : 1. les idées fusent ; 2. explore pour éviter l’impasse ; 3. des idées pour le plaisir ; 4. les imprévus qui inquiètent

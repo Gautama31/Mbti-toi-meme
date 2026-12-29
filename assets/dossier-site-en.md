@@ -1285,6 +1285,12 @@ In the lab, you combine two functions or choose a type, then observe the stack, 
 
 #### One function, four positions, in a few words
 
+A function is not lived the same way depending on its position in the stack: in 1 and 3, it leans towards drive; in 2 and 4, towards vigilance. And the lower it sits in the stack, the more effort it takes.
+
+A function can take on all these colours, whatever its position. What the position changes is how often.
+
+_The module “One function in all its states” on the page The 8 functions shows it from position 1 to position 4._
+
 - Se : 1. all in on the moment ; 2. reacts fast, hands-on ; 3. sensory pleasures, at recess ; 4. sensations, in small doses
 - Si : 1. leans on lived experience ; 2. remembers to protect ; 3. rituals and fond memories ; 4. routines and details, with effort
 - Ne : 1. ideas spark everywhere ; 2. explores to avoid dead ends ; 3. ideas just for fun ; 4. surprises that worry

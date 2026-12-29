@@ -1,7 +1,7 @@
 // État du test et enchaînement des scènes, autour du moteur de la V1 (moteur.js, inchangé).
-import * as M from './moteur.js?v=782adc7184';
-import {compter} from './compteur.js?v=782adc7184';
-import {moment,consigner,lire,ecrire,retenir,lireTest,ecrireTest} from './voyage.js?v=782adc7184';
+import * as M from './moteur.js?v=0a1e2d577a';
+import {compter} from './compteur.js?v=0a1e2d577a';
+import {moment,consigner,lire,ecrire,retenir,lireTest,ecrireTest} from './voyage.js?v=0a1e2d577a';
 export let st;
 export function charger(){st=Object.assign(M.neuf(),lireTest()||{});M.poser(st);return st}
 export function garder(){ecrireTest(st)}

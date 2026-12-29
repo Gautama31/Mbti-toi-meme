@@ -1285,6 +1285,12 @@ In the lab, you combine two functions or choose a type, then observe the stack, 
 
 #### One function, four positions, in a few words
 
+A function is not lived the same way depending on its position in the stack: in 1 and 3, it leans towards drive; in 2 and 4, towards vigilance. And the lower it sits in the stack, the more effort it takes.
+
+A function can take on all these colours, whatever its position. What the position changes is how often.
+
+_The module “One function in all its states” on the page The 8 functions shows it from position 1 to position 4._
+
 - Se : 1. 全情投入当下 ; 2. 反应快，脚踏实地 ; 3. 课间般的感官享受 ; 4. 感官刺激，适量就好
 - Si : 1. 依靠亲身经历 ; 2. 记住过去以保护 ; 3. 仪式感和温暖的回忆 ; 4. 日常和细节，需要费力
 - Ne : 1. 点子层出不穷 ; 2. 探索选项，避免走进死胡同 ; 3. 为了好玩而冒出的点子 ; 4. 让人不安的意外

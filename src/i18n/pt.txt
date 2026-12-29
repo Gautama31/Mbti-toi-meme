@@ -17,7 +17,7 @@
 16|Minha viagem
 17|Meu tipo e meu dossiê
 18|Atalhos
-19|A definição delas, uma a uma.
+19|A definição delas, e o que cada uma se torna conforme o seu lugar.
 20|Os {0} tipos
 21|Escolha um tipo e abra no laboratório.
 22|Um aquecimento, depois cenas da vida, uma por tela.
@@ -1050,3 +1050,8 @@ P654|Sim.
 1192|Tenho de lidar sem parar com o que sinto, ou falar disso?
 1193|Passo os dias correndo atrás de números?
 1194|Tenho de justificar tudo sem parar pela lógica?
+1195|Uma função em todos os seus estados
+1196|Escolha uma função
+1197|Uma função pode assumir todas essas cores, seja qual for o seu lugar. O que o lugar muda é a frequência.
+1198|Imagine-se na pele de um {0}.
+1199|A mesma profissão, do jeito dele

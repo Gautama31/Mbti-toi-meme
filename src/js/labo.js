@@ -1,6 +1,7 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
 import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js';
 import {etiquette,nom} from './types-ui.js';
+import {travail,ecouterTravail} from './travail.js';
 import {F,sig,signer,titreF,mot,motA} from './signes-ui.js';
 import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
@@ -74,6 +75,7 @@ function rendre(foc){
    monType()+'</div></div><div class="obs">'+
    '<section><h2>Comment '+T+' est fait</h2><div class="card" id="pile"><p class="consigne">Touche une fonction du schéma pour voir comment elle s’exprime à sa place.</p>'+schema(pl)+detail(pl)+'</div>'+meme()+'</section>'+
    '<section id="reactions"><h2>Comment '+T+' réagit</h2><p class="lead">Touche une situation pour voir ce qui change.</p><div class="colle"><div class="seg quatre" role="group" aria-label="Situation">'+ETATS.map(([k,n])=>'<button data-a="etat" data-v="'+k+'" aria-pressed="'+(etat===k)+'">'+n+'</button>').join('')+'</div></div><div class="card texte">'+reaction(pl)+'</div></section>'+
+   '<section id="travail"><h2>Et au travail ?</h2><div class="card texte">'+travail(R.travail,T,false,lire().type===T)+(lire().type===T?'<a class="sec" href="'+el.dataset.portrait+'#travail">Voir mon portrait : '+T+'</a>':'')+'</div></section>'+
    '<section><h2>Comparer '+T+' avec un autre</h2><div class="card texte">'+comparer(pl)+'</div></section>'+
    '<p class="small">Des tendances dans le cadre du modèle, pas des certitudes sur une personne.</p></div>';
   if(foc){const n=el.querySelector('[data-a="'+foc[0]+'"][data-v="'+foc[1]+'"]');if(n)n.focus({preventScroll:true})}
@@ -105,6 +107,7 @@ el.addEventListener('touchend',e=>{
   if(Math.abs(x)<60||Math.abs(x)<2*Math.abs(y))return;
   const n=el.querySelector((x<0)!==(document.documentElement.dir==='rtl')?'.suivante':'.precedente');if(n)agir('place',n.dataset.v,n);
 },{passive:true});
+ecouterTravail(el,R.travail);
 el.addEventListener('keydown',e=>{const n=e.target.closest('g[data-a]');if(n&&(e.key==='Enter'||e.key===' ')){e.preventDefault();agir(n.dataset.a,n.dataset.v,n)}});
 el.addEventListener('change',e=>{if(e.target.matches('select[data-a]'))agir('autre',e.target.value,e.target)});
 rendre();

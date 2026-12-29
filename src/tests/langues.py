@@ -36,6 +36,8 @@ with sync_playwright() as p:
             ok(f'{l} liens {z}',g.evaluate("l=>[...document.querySelectorAll('main a[href^=\"/\"],.nav a,.marque a')].every(a=>a.pathname.startsWith('/'+l+'/'))",l)); ok(f'{l} langue {z}',g.evaluate("[document.documentElement.lang,document.documentElement.dir||'ltr'].join()")==l+(',rtl' if l=='ar' else ',ltr'))
         g.set_viewport_size({'width':367,'height':844})
         for z,nom in (('','accueil'),('comprendre/','comprendre'),('comprendre/fondamentaux/','fond'),('comprendre/positions/','pos'),('comprendre/conte/familles/','conte'),('comprendre/quatre-lettres/','lettres')): va(z); cap(nom)
+        va('comprendre/fonctions/')
+        for z in ('Ne','Ni','Se','Si','Fe','Fi','Te','Ti'): g.click(f'#etats button[data-v={z}]'); g.wait_for_timeout(20); bilan('états '+z)
         # Tous les types : portrait, laboratoire, exemples
         for t in TY:
             va('se-decouvrir/'); g.click(f'[data-c=prendre][data-v={t}]') if g.locator(f'[data-c=prendre][data-v={t}]').count() else (g.click('[data-c=ouvrir]'),g.click(f'[data-c=prendre][data-v={t}]')); bilan('choix')

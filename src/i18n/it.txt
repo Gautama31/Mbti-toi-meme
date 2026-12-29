@@ -17,7 +17,7 @@
 16|Il mio viaggio
 17|Il mio tipo e il mio dossier
 18|Accessi rapidi
-19|La loro definizione, una per una.
+19|La loro definizione, e ciò che ognuna diventa secondo il suo posto.
 20|I {0} tipi
 21|Scegli un tipo e aprilo nel laboratorio.
 22|Un riscaldamento, poi scene di vita, una per schermata.
@@ -1051,3 +1051,8 @@ P654|Sì.
 1192|Devo gestire di continuo ciò che sento, o parlarne?
 1193|Passo le giornate a rincorrere numeri?
 1194|Devo giustificare di continuo tutto con la logica?
+1195|Una funzione in tutti i suoi stati
+1196|Scegli una funzione
+1197|Una funzione può prendere tutti questi colori, qualunque sia il suo posto. Ciò che il posto cambia è la frequenza.
+1198|Immaginati nei panni di un {0}.
+1199|Lo stesso mestiere, a modo suo

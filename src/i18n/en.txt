@@ -17,7 +17,7 @@
 16|My journey
 17|My type and my file
 18|Shortcuts
-19|Their definitions, one by one.
+19|Their definitions, and what each becomes depending on its position.
 20|The {0} types
 21|Pick a type and open it in the lab.
 22|A warm-up, then scenes from life, one per screen.
@@ -1042,3 +1042,8 @@ P654|Yes.
 1192|Do I constantly have to manage what I feel, or talk about it?
 1193|Do I spend my days chasing numbers?
 1194|Do I constantly have to justify everything with logic?
+1195|One function in all its states
+1196|Choose a function
+1197|A function can take on all these colours, whatever its position. What the position changes is how often.
+1198|Imagine yourself in the shoes of an {0}.
+1199|The same job, their way

@@ -87,7 +87,7 @@ CONTE = 'comprendre/conte/'
 INSP = 'comprendre/inspirations/'
 i_conte = ('Le conte','Les bases des fonctions cognitives, en six courts chapitres illustrés.',CONTE)
 i_labo = ('Le laboratoire des 16 types','Explore chaque type, et vois comment il est fait et comment il réagit.',LABO)
-i_fct = ('Les 8 fonctions','Leur définition, une par une.',FCT)
+i_fct = ('Les 8 fonctions','Leur définition, et ce que chacune devient selon sa place.',FCT)
 i_test = ('Trouver mon type','Un échauffement, puis des scènes de la vie, une par écran.','se-decouvrir/test/')
 i_sms = ('Devine le type','Des conversations SMS drôles et caricaturales.','jeu/confirme/')
 i_deb = ('Jeu débutant : les outils du voyageur','20 questions pour poser les bases.','jeu/debutant/')
@@ -132,10 +132,13 @@ def fiche(f):
     x = R['fonctions'][f]
     return f'<details id="{f}"><summary><span class="s {fam(f)}"><svg class="sg" viewBox="0 0 48 48" width="24" height="24" aria-hidden="true">{SIG[f]}</svg>{f}</span><span><b>{x["nom"]}</b><span>{E(x["essence"])}</span></span><i class="v"></i></summary><div class="c"><p>{E(x["definition"])}</p><a class="sec" href="{B}{LABO}?f={f}">Voir {f} en héros au laboratoire</a></div></details>'
 page(FCT,'Les 8 fonctions · MBTI Toi-même','Quatre modes, deux attitudes : huit fonctions.','<h1>Les 8 fonctions</h1><p class="lead">Quatre modes, chacun tourné vers l’intérieur (i) ou l’extérieur (e). Touche une fonction pour lire sa définition.</p>'
- '<h2>Prise d’information (perception)</h2><div class="fonctions">'+''.join(map(fiche,['Ne','Ni','Se','Si']))+'</div><h2>Prise de décision (jugement)</h2><div class="fonctions">'+''.join(map(fiche,['Fe','Fi','Te','Ti']))+'</div>','comprendre',[('Comprendre','comprendre/')])
+ '<h2>Prise d’information (perception)</h2><div class="fonctions">'+''.join(map(fiche,['Ne','Ni','Se','Si']))+'</div><h2>Prise de décision (jugement)</h2><div class="fonctions">'+''.join(map(fiche,['Fe','Fi','Te','Ti']))+'</div>'
+ '<h2>Une fonction dans tous ses états</h2><p>Une fonction ne se vit pas de la même façon selon sa place dans la pile : en 1 et en 3, elle est plutôt dans l’élan ; en 2 et en 4, plutôt dans la vigilance. Et plus elle est bas dans la pile, plus elle demande d’effort.</p><div id="etats" data-labo="'+B+LABO+'"></div><p class="small">Une fonction peut prendre toutes ces couleurs, quelle que soit sa place. Ce que la place change, c’est la fréquence.</p>'
+ '<script type="application/json" id="places">'+json.dumps({'noms':{k:v['nom'] for k,v in R['fonctions'].items()},'positions':[p['nom'] for p in R['positions'][:4]],'places':{k:[[p['court'],p['manifestation']] for p in v['places']] for k,v in R['fonctions'].items()}},ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+'</script>','comprendre',[('Comprendre','comprendre/')],['etats.js'])
 js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',',':')).replace('</','<\\/')
-page(LABO,'Le laboratoire des 16 types · MBTI Toi-même','Explore chaque type, et vois comment il est fait et comment il réagit.','<h1>Le laboratoire des 16 types</h1><p class="lead">Choisis un type pour l’explorer, ou assemble deux fonctions pour en construire un. Dans les deux cas, tu vois comment il est fait.</p><div id="labo" data-insp="'+B+INSP+'"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
- f'<script type="application/json" id="referentiel">{js(dict({k:R[k] for k in ("fonctions","positions","apprivoiser")}, types={t:{k:v for k,v in x.items() if k!="toi"} for t,x in R["types"].items()}))}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
+TVL = R['travail']
+page(LABO,'Le laboratoire des 16 types · MBTI Toi-même','Explore chaque type, et vois comment il est fait et comment il réagit.','<h1>Le laboratoire des 16 types</h1><p class="lead">Choisis un type pour l’explorer, ou assemble deux fonctions pour en construire un. Dans les deux cas, tu vois comment il est fait.</p><div id="labo" data-insp="'+B+INSP+'" data-portrait="'+B+'se-decouvrir/portrait/"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
+ f'<script type="application/json" id="referentiel">{js(dict({k:R[k] for k in ("fonctions","positions","apprivoiser")}, travail={k:TVL[k] if k!="types" else {t:{a:b for a,b in x.items() if a!="questions"} for t,x in TVL["types"].items()} for k in ("intro","note","exemple","types")}, types={t:{k:v for k,v in x.items() if k!="toi"} for t,x in R["types"].items()}))}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
 
 jeu = dict(R['jeux']['debutant'], noms={k:v['nom'] for k,v in R['fonctions'].items()}, definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jeu/','conte':B+CONTE,'suite':B+'jeu/intermediaire/'})
 page('jeu/debutant/','Jeu débutant · MBTI Toi-même','Les bases des fonctions cognitives en 20 questions.','<p class="niv">Niveau 1 · Débutant</p><h1>Les outils du voyageur</h1><div id="partie"><noscript>Le jeu a besoin de JavaScript.</noscript></div>'

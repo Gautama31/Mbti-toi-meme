@@ -17,7 +17,7 @@
 16|Mi viaje
 17|Mi tipo y mi dosier
 18|Accesos directos
-19|Su definición, una por una.
+19|Su definición, y en qué se convierte cada una según su lugar.
 20|Los {0} tipos
 21|Elige un tipo y ábrelo en el laboratorio.
 22|Un calentamiento y luego escenas de la vida, una por pantalla.
@@ -1050,3 +1050,8 @@ P654|Sí.
 1192|¿Tengo que gestionar sin parar lo que siento, o hablar de ello?
 1193|¿Paso los días corriendo detrás de cifras?
 1194|¿Tengo que justificarlo todo sin parar con la lógica?
+1195|Una función en todos sus estados
+1196|Elige una función
+1197|Una función puede tomar todos estos colores, sea cual sea su lugar. Lo que cambia el lugar es la frecuencia.
+1198|Imagínate en la piel de un {0}.
+1199|El mismo oficio, a su manera

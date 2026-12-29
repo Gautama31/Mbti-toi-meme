@@ -1285,6 +1285,12 @@ In the lab, you combine two functions or choose a type, then observe the stack, 
 
 #### One function, four positions, in a few words
 
+A function is not lived the same way depending on its position in the stack: in 1 and 3, it leans towards drive; in 2 and 4, towards vigilance. And the lower it sits in the stack, the more effort it takes.
+
+A function can take on all these colours, whatever its position. What the position changes is how often.
+
+_The module “One function in all its states” on the page The 8 functions shows it from position 1 to position 4._
+
 - Se : 1. целиком в моменте ; 2. быстро реагирует, на практике ; 3. удовольствие для чувств, как на перемене ; 4. ощущения, в малых дозах
 - Si : 1. опирается на опыт ; 2. помнит, чтобы защитить ; 3. ритуалы и тёплые воспоминания ; 4. рутина и детали, с усилием
 - Ne : 1. идеи бьют ключом ; 2. исследует, чтобы избежать тупика ; 3. идеи ради удовольствия ; 4. тревожащие неожиданности

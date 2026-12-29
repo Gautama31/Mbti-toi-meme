@@ -1285,6 +1285,12 @@ In the lab, you combine two functions or choose a type, then observe the stack, 
 
 #### One function, four positions, in a few words
 
+A function is not lived the same way depending on its position in the stack: in 1 and 3, it leans towards drive; in 2 and 4, towards vigilance. And the lower it sits in the stack, the more effort it takes.
+
+A function can take on all these colours, whatever its position. What the position changes is how often.
+
+_The module “One function in all its states” on the page The 8 functions shows it from position 1 to position 4._
+
 - Se : 1. منغمس تمامًا في اللحظة ; 2. يتفاعل بسرعة وعلى أرض الواقع ; 3. متعة الحواس في الاستراحة ; 4. الأحاسيس بجرعات صغيرة
 - Si : 1. يستند إلى ما عاشه ; 2. يتذكر ليحمي ; 3. طقوس وذكريات دافئة ; 4. الروتين والتفاصيل بجهد
 - Ne : 1. الأفكار تتدفق ; 2. يستكشف ليتجنب الطريق المسدود ; 3. أفكار للمتعة ; 4. مفاجآت مقلقة
