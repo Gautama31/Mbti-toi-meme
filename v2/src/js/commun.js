@@ -2,16 +2,12 @@
 import {avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte} from './voyage.js';
 import {monterChoix} from './choix-type.js';
 const $=s=>document.querySelector(s);
-const note=$('#note-langue');let t;
-document.querySelectorAll('.lch[data-l]').forEach(b=>b.addEventListener('click',()=>{
-  if(b.dataset.l==='fr')return;
-  note.textContent='Pour l’instant, le site est en français. '+b.dataset.n+' arrive bientôt.';note.hidden=false;
-  clearTimeout(t);t=setTimeout(()=>{note.hidden=true},3500);
-}));
+// Changer de langue garde la page, ce qu'elle montre (?type=…) et tout le voyage.
+document.querySelectorAll('.lch').forEach(b=>b.addEventListener('click',()=>{b.href=b.href.split(/[?#]/)[0]+location.search+location.hash}));
 const lusC=lireConte().lus.length,rep=$('#reprise');
 if(rep){const s=lire(),d=rep.dataset,x=s.type?['Voir mon portrait : '+s.type,d.portrait]:s.labo?['Reprendre au laboratoire : '+s.labo,rep.href+'?type='+s.labo]:lusC>=6?['Trouver mon type',d.test]:null;
   if(x){rep.hidden=false;rep.textContent=x[0];rep.href=x[1]}}
-if(/\/(fondamentaux|positions|quatre-lettres|inspirations|portrait)\/$/.test(location.pathname))consigner('Page « '+document.title.split(' · ')[0]+' » ouverte');
+if(/\/(fondamentaux|positions|quatre-lettres|inspirations|portrait)\/$/.test(location.pathname))consigner('Page « '+document.body.dataset.titre+' » ouverte');
 document.querySelectorAll('.fonctions details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)consigner('Fiche de fonction ouverte : '+d.id)}));
 // Le conte reste accessible au niveau débutant, même lu.
 document.querySelectorAll('[data-invite]').forEach(e=>{if(lusC>=6){e.querySelector('p').hidden=true;e.querySelector('a').textContent='Relire le conte'}else if(lusC)e.querySelector('a').textContent='Reprendre le conte, '+lusC+' / 6'});
@@ -33,7 +29,7 @@ if(mv){
     let h='<div class="card"><div class="ligne"><b>Types observés au laboratoire</b><b>'+s.vus.length+' / 16</b></div><div class="jauge" role="img" aria-label="'+s.vus.length+' types observés sur 16"><i style="width:'+s.vus.length/16*100+'%"></i></div>'+(s.vus.length?'<p class="small">'+s.vus.join(' · ')+'</p>':'')+'<a class="sec" href="'+mv.dataset.lab+'">Ouvrir le laboratoire</a></div>';
     const j2=lireJeu('intermediaire'),j3=lireJeu('confirme'),nb=x=>Number.isInteger(x)?x:0,best=[j&&j.meilleur?'débutant '+nb(j.meilleur)+' / 20':'',j2&&j2.meilleur?'intermédiaire '+nb(j2.meilleur)+' / 32':'',j3&&nb(j3.ok)?'confirmé '+j3.ok+' / '+j3.n:''].filter(Boolean);
     const lus=lireConte().lus.length;h+='<div class="card"><div class="ligne"><b>Le conte</b><b>'+lus+' / 6</b></div><a class="sec" href="'+mv.dataset.conte+'">'+(lus&&lus<6?'Reprendre le conte':'Lire le conte')+'</a></div>';
-    h+='<div class="card"><h2>Mes jeux</h2>'+[['Débutant',av.debutant],['Intermédiaire',av.intermediaire],['Confirmé',av.confirme]].map(([n,x])=>[n,x.commence?x.n+' / '+x.sur:'À découvrir']).concat([]).map(([n,x])=>'<div class="ligne"><span>'+n+'</span><b>'+x+'</b></div>').join('')+(best.length?'<p class="small">Du premier coup : '+best.map(x=>'<span class="nw">'+x+'</span>').join(', ')+'.</p>':'')+'<a class="sec" href="'+mv.dataset.jeu+'">Jouer</a></div>';
+    h+='<div class="card"><h2>Mes jeux</h2>'+[['Débutant',av.debutant],['Intermédiaire',av.intermediaire],['Confirmé',av.confirme]].map(([n,x])=>[n,x.commence?x.n+' / '+x.sur:'À découvrir']).concat([]).map(([n,x])=>'<div class="ligne"><span>'+n+'</span><b>'+x+'</b></div>').join('')+(best.length?'<p class="small">Du premier coup : '+best.map(x=>'<span class="nw" data-m>'+x+'</span>').join(', ')+'.</p>':'')+'<a class="sec" href="'+mv.dataset.jeu+'">Jouer</a></div>';
     if(s.type||s.vus.length||j||j2||j3||t||lus)h+='<button class="link" data-a="effacer">Effacer mon voyage</button>';
     reste.innerHTML=h;
   };

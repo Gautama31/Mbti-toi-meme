@@ -1,10 +1,10 @@
 // « Mon type » : la personne choisit, change ou oublie son type quand elle veut. Le test ne fait que proposer.
-import {TYPES,pile} from './regles.js?v=bc230b94f1';
-import {F} from './signes-ui.js?v=bc230b94f1';
-import {etiquette,nom} from './types-ui.js?v=bc230b94f1';
-import {lire,retenir,typeV1} from './voyage.js?v=bc230b94f1';
+import {TYPES,pile} from './regles.js?v=c0e15650cd';
+import {F} from './signes-ui.js?v=c0e15650cd';
+import {etiquette,nom} from './types-ui.js?v=c0e15650cd';
+import {lire,retenir,typeV1} from './voyage.js?v=c0e15650cd';
 const ORIGINE={choisi:'C’est toi qui l’as choisi.',test:'C’est le test qui te l’a proposé.',v1:'Repris de ton résultat à un test précédent.'};
-const ORIGINES_NOMS=new URL('../comprendre/inspirations/',import.meta.url).pathname;
+const ORIGINES_NOMS=(document.documentElement.dataset.base||'/v2/')+'comprendre/inspirations/';
 export function monterChoix(el,change){
   let ouvert=false;
   const grille=t=>'<div class="grille types">'+TYPES.map(x=>'<button data-c="prendre" data-v="'+x+'" aria-pressed="'+(x===t)+'">'+etiquette(x)+'</button>').join('')+'</div><a class="lien" href="'+ORIGINES_NOMS+'">D’où viennent ces noms ?</a>';

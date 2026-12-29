@@ -46,7 +46,7 @@ def annexe(R, V2, CHAP, url, NT, NE):
     bloc(5,'Page « Nos inspirations » : qui a apporté quoi',texte(lis('comprendre/inspirations')))
     ln('\n### A.6 Le conte : Le voyageur aux huit outils\n'); ln('_Les questions posées dans chaque chapitre sont celles du jeu débutant (A.7)._')
     for i,c in enumerate(CHAP):
-        h=lis(url(c[0])); t1=re.sub('<[^>]+>','',re.search(r'<h1>(.*?)</h1>',h,re.S)[1]); ln(f'\n#### {"Prologue" if i==0 else "Épilogue" if i==5 else "Chapitre "+str(i)} : {t1}\n'); ln(re.sub(r'(?m)^#### ','##### ',texte(h)))
+        h=lis(url(c[0])); t1=re.sub('<[^>]+>','',re.search(r'<h1[^>]*>(.*?)</h1>',h,re.S)[1]); ln(f'\n#### {"Prologue" if i==0 else "Épilogue" if i==5 else "Chapitre "+str(i)} : {t1}\n'); ln(re.sub(r'(?m)^#### ','##### ',texte(h)))
     ln('\nLes choix proposés dans le conte :\n'); [ln(f'- {v[0]} : {v[1]}' if not isinstance(v,str) else f'- {k} : {v}') for k,v in R['conte']['choix'].items()]
     D=J['debutant']; ln('\n### A.7 Jeu débutant : les outils du voyageur\n')
     ln('Les choix proposés, tels qu’ils sont expliqués :\n'); [ln(f'- {v[0]} : {v[1]}') for v in D['choix'].values()]

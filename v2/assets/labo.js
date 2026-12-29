@@ -1,10 +1,10 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=bc230b94f1';
-import {etiquette,nom} from './types-ui.js?v=bc230b94f1';
-import {F,sig,signer,titreF} from './signes-ui.js?v=bc230b94f1';
-import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=bc230b94f1';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=c0e15650cd';
+import {etiquette,nom} from './types-ui.js?v=c0e15650cd';
+import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=c0e15650cd';
+import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=c0e15650cd';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
-import {SIGNES as SIG} from './signes.js?v=bc230b94f1';
+import {SIGNES as SIG} from './signes.js?v=c0e15650cd';
 const el=document.getElementById('labo');
 const q=new URLSearchParams(location.search),s0=lire();
 const demande=(q.get('type')||'').toUpperCase();
@@ -19,7 +19,7 @@ const maj=x=>x[0].toUpperCase()+x.slice(1);
 function schema(pl){
   const X=[38,128,218,308],yL=104,yS=228,H=60,dy=(yL+yS)/2;
   const noeud=(f,i)=>{const sh=i>3,x=X[i%4],y=sh?yS:yL,c=famille(f),on=i===place;
-    return '<g class="noeud '+c+(sh?' om':'')+(on?' on':'')+'" role="button" tabindex="0" data-a="place" data-v="'+i+'" aria-pressed="'+on+'" aria-label="'+(i+1)+', '+R.positions[i].nom+' : '+f+'">'+
+    return '<g class="noeud '+c+(sh?' om':'')+(on?' on':'')+'" role="button" tabindex="0" data-a="place" data-v="'+i+'" aria-pressed="'+on+'" aria-label="'+(i+1)+', '+motA(R.positions[i].nom)+' : '+f+'">'+
     '<rect x="'+(x-39)+'" y="'+(y-32)+'" width="78" height="64" rx="15"/><text class="f" x="'+x+'" y="'+(y+3)+'">'+f+'</text><text class="r" x="'+x+'" y="'+(y+21)+'">'+R.positions[i].nom+'</text>'+
     '<g transform="translate('+(x+20)+' '+(y-28)+') scale(.27)">'+SIG[f]+'</g><circle cx="'+(x-32)+'" cy="'+(y-26)+'" r="8.5"/><text class="n" x="'+(x-32)+'" y="'+(y-22.6)+'">'+(i+1)+'</text></g>'};
   const t=(x,y,m,c='')=>'<text class="lb '+c+'" x="'+x+'" y="'+y+'">'+m+'</text>';
@@ -31,14 +31,14 @@ function schema(pl){
 }
 function detail(pl){
   const f=pl[place],P=R.positions[place],D=R.fonctions[f],c=famille(f),lum=place<4,ts=typesAvec(f,place).filter(t=>t!==T);
-  return '<div class="detail '+c+'" aria-live="polite"><p class="k">'+(place+1)+' · '+P.nom+' · '+P.repere+'</p><h3 class="'+c+'">'+sig(f,24)+' '+f+' <small>'+D.nom+'</small></h3><p class="ess">'+ins(D.essence)+'</p>'+
-   (lum?'<p class="court"><span class="small">À cette place :</span> '+ins(D.places[place].court)+'</p>'+p(D.places[place].manifestation)+'<p><span class="reg">'+(place%2?'Vigilance':'Élan')+'</span> <span class="small">: c’est le registre le plus fréquent à cette place</span></p>':'')+
+  return '<div class="detail '+c+'" aria-live="polite"><p class="k">'+(place+1)+' · '+mot(P.nom)+' · '+mot(P.repere)+'</p><h3 class="'+c+'">'+sig(f,24)+' '+f+' <small data-m>'+D.nom+'</small></h3><p class="ess">'+ins(D.essence)+'</p>'+
+   (lum?'<p class="court"><span class="small">À cette place :</span> '+mot(ins(D.places[place].court))+'</p>'+p(D.places[place].manifestation)+'<p><span class="reg">'+(place%2?'Vigilance':'Élan')+'</span> <span class="small">: c’est le registre le plus fréquent à cette place</span></p>':'')+
    p(P.texte)+(ts.length?'<p class="small">Même place chez '+ts.map(t=>'<button class="tlien" data-a="type" data-v="'+t+'">'+t+'</button>').join(', ')+'</p>':'')+'</div>';
 }
 const ETATS=[['naturel','Au naturel'],['exces','En excès'],['stress','Sous stress'],['ombre','Son ombre']];
 function reaction(pl){
   const X=R.types[T];
-  if(etat==='naturel')return '<p class="court">En une phrase : '+ins(X.phrase)+'</p>'+X.portrait.map(p).join('');
+  if(etat==='naturel')return '<p class="court">En une phrase : '+mot(ins(X.phrase))+'</p>'+X.portrait.map(p).join('');
   if(etat==='exces')return '<h3>Sa force, quand plus rien ne la tempère</h3>'+p(X.exces.force)+'<h3>La boucle</h3>'+p(X.exces.boucle)+'<h3>La sortie</h3>'+p(X.exces.sortie);
   if(etat==='stress'){const i=pl[3],a=pl[1];return '<h3>Sa fonction inférieure, '+F(i)+', peut prendre le dessus</h3>'+p(maj(R.fonctions[i].debordement))+'<h3>Pour en sortir, s’appuyer sur '+F(a)+'</h3>'+p(maj(R.fonctions[a].appui)+'.')+'<p class="small">Une piste de lecture, pas un diagnostic : le stress a bien d’autres causes que le type.</p>'}
   const n=pl[4],A=R.apprivoiser;return '<h3>'+A.avant+'</h3>'+p(X.ombre.surgit)+'<p class="court">'+ins(X.ombre.phrase)+'</p><h3>'+A.titre+'</h3>'+A.textes.map(p).join('')+'<p>'+ins(A.premiere)+' '+F(n)+'. '+ins(A.modeles)+' '+typesAvec(n,0).map(t=>'<button class="tlien" data-a="type" data-v="'+t+'">'+t+'</button>').join(' et ')+'. '+ins(A.regarde)+'</p><h3>'+A.apres+'</h3><ul>'+X.ombre.atouts.map(a=>'<li>'+ins(a)+'</li>').join('')+'</ul><p class="clin">'+ins(A.clin)+'</p>';
@@ -51,7 +51,7 @@ function comparer(pl){
   return '<div class="rel">'+rel.map(([k,t,n])=>'<button class="opt" data-a="autre" data-v="'+t+'" aria-pressed="'+(t===B)+'"><small>'+n+'</small><b>'+t+'</b><small>'+nom(t)+'</small></button>').join('')+'</div>'+
    '<label class="choix"><span>Ou un autre type</span><select data-a="autre">'+(r?'<option value="" selected>Choisir</option>':'')+TYPES.filter(t=>t!==T).map(t=>'<option'+(t===B&&!r?' selected':'')+'>'+t+'</option>').join('')+'</select></label>'+
    '<p>'+dit+'</p><table><thead><tr><th scope="col">Place</th><th scope="col">'+T+'</th><th scope="col">'+B+'</th></tr></thead><tbody>'+
-   pl.map((f,i)=>'<tr'+(i===4?' class="sep"':'')+'><th scope="row">'+(i+1)+' · '+R.positions[i].nom+'</th><td>'+F(f)+'</td><td'+(pb[i]===f?' class="egal"':'')+'>'+F(pb[i])+'</td></tr>').join('')+
+   pl.map((f,i)=>'<tr'+(i===4?' class="sep"':'')+'><th scope="row">'+(i+1)+' · '+mot(R.positions[i].nom)+'</th><td>'+F(f)+'</td><td'+(pb[i]===f?' class="egal"':'')+'>'+F(pb[i])+'</td></tr>').join('')+
    '</tbody></table><button class="sec" data-a="type" data-v="'+B+'">Observer '+B+' au laboratoire</button>';
 }
 function monType(){

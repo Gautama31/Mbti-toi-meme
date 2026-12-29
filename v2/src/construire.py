@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
 """Fabrique la V2. N'écrit QUE dans v2/ (jamais dans la racine, réservée à la V1).
 Usage : python3 v2/src/construire.py"""
-import json, re, hashlib, html
+import json, re, hashlib, html, os
 from pathlib import Path
 SRC = Path(__file__).resolve().parent
 V2 = SRC.parent
 assert V2.name == 'v2', 'Ce script ne doit écrire que dans v2/'
-B = '/v2/'
+# Langue fabriquée : LANGUE=en python3 construire.py. Sans rien : le français, puis traduire.py fabrique les autres.
+LG = os.environ.get('LANGUE','fr')
+A0 = '/v2/assets/'
+B = '/v2/' + ('' if LG=='fr' else LG+'/')
+SORTIE = V2 if LG=='fr' else V2/LG
 R = json.loads((SRC/'referentiel/fr.json').read_text('utf-8'))
 SIG = json.loads((SRC/'images/signes.json').read_text('utf-8'))
 E = html.escape
-LANGUES = [('fr','FR','Le français'),('en','EN','L’anglais'),('es','ES','L’espagnol'),('it','IT','L’italien'),('pt','PT','Le portugais'),('ru','RU','Le russe'),('zh','中文','Le chinois'),('ko','한국어','Le coréen'),('ar','عربي','L’arabe')]
+LANGUES = [('fr','FR','Français'),('en','EN','English'),('es','ES','Español'),('it','IT','Italiano'),('pt','PT','Português'),('ru','RU','Русский'),('zh','中文','中文'),('ko','한국어','한국어'),('ar','عربي','العربية')]
 ICO = {
  'jeu':'<path d="M4 9.5C4 7 6 5.500 8.500 5.500h7C18 5.500 20 7 20 9.500l1 6c.3 2.500-2.700 3.700-4.200 1.800L15.500 15.500h-7L7.200 17.300C5.700 19.200 2.700 18 3 15.500z"/><path d="M8.500 8.800v3.400M6.800 10.500h3.400M15.500 9.300v.01M17 11.700v.01"/>',
  'comprendre':'<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>',
@@ -41,11 +45,12 @@ def liste(items):
 
 def page(chemin, titre, desc, corps, univers=None, fil=(), scripts=()):
     nav = ''.join(f'<li><a href="{B}{k}/"{" aria-current=page" if chemin==k+"/" else " aria-current=true" if univers==k else ""}>{ico(k)}{n}</a></li>' for k,n,*_ in UNIVERS+[('mon-voyage','Mon voyage')])
-    lang = ''.join(f'<button class="lch" data-l="{k}" data-n="{n}" lang="{k}" aria-label="{n}"{" aria-current=true" if k=="fr" else ""}>{l}</button>' for k,l,n in LANGUES)
+    lang = ''.join(f'<a class="lch" data-tel data-l="{k}" href="/v2/{"" if k=="fr" else k+"/"}{chemin}" hreflang="{k}" lang="{k}" aria-label="{n}"{" aria-current=true" if k==LG else ""}>{l}</a>' for k,l,n in LANGUES)
     f = '<nav class="fil" aria-label="Fil d’Ariane">'+' <span aria-hidden="true">›</span> '.join([f'<a href="{B}">Accueil</a>']+[f'<a href="{B}{l}">{n}</a>' for n,l in fil])+'</nav>' if chemin else ''
-    js = ''.join(f'<script type="module" src="{B}assets/{s}?v={version}"></script>' for s in ('commun.js','installer.js')+tuple(scripts))
+    fr_titre = titre.split(' · ')[0]
+    js = ('' if LG=='fr' else f'<script type="module" src="{A0}langue-{LG}.js?v={version}"></script>')+''.join(f'<script type="module" src="{A0}{s}?v={version}"></script>' for s in ('commun.js','installer.js')+tuple(scripts))
     doc = f'''<!DOCTYPE html>
-<html lang="fr">
+<html lang="{LG}"{" dir=rtl" if LG=="ar" else ""} data-base="{B}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -57,11 +62,11 @@ def page(chemin, titre, desc, corps, univers=None, fil=(), scripts=()):
 <script>addEventListener('beforeinstallprompt',function(e){{e.preventDefault();window.invite=e}})</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="{B}assets/style.css?v={version}">
+<link rel="stylesheet" href="{A0}style.css?v={version}">
 </head>
-<body>
+<body data-titre="{fr_titre}">
 <a class="saut" href="#contenu">Aller au contenu</a>
-<header class="haut"><div class="lchips" role="group" aria-label="Langue">{lang}</div><p id="note-langue" role="status" hidden></p>
+<header class="haut"><div class="lchips" role="group" aria-label="Langue">{lang}</div>
 <div class="marque"><a href="{B}">MBTI Toi-même</a><button id="installer" aria-expanded="false" aria-controls="aide-installer"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg><span>Télécharger <span class="lg">l’application</span></span></button></div><p id="aide-installer" role="status" hidden></p></header>
 <nav class="nav" aria-label="Navigation principale"><ul>{nav}</ul></nav>
 <main id="contenu">{f}{corps}</main>
@@ -69,7 +74,7 @@ def page(chemin, titre, desc, corps, univers=None, fil=(), scripts=()):
 </body>
 </html>
 '''
-    d = V2/chemin; d.mkdir(parents=True, exist_ok=True)
+    d = SORTIE/chemin; d.mkdir(parents=True, exist_ok=True)
     (d/'index.html').write_text(doc, 'utf-8'); PAGES.append(chemin)
 PAGES = []
 LABO = 'comprendre/laboratoire/'
@@ -86,11 +91,11 @@ i_deb = ('Jeu débutant : les outils du voyageur','20 questions pour poser les b
 i_scenes = ('Reconnais la fonction','32 petites scènes de tous les jours.','jeu/intermediaire/')
 
 # Dans la page, juste après le bouton : son texte est bon dès l'affichage, sans changer sous les yeux.
-DEBUT = '''<script>try{const n=(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{}').lus||[]).length,b=document.getElementById('debut'),t=document.getElementById('debut-note');if(n){b.textContent=n<6?'Reprendre le conte':'Relire le conte';t.textContent=n<6?n+(n>1?' chapitres lus':' chapitre lu')+' sur 6. Il explique les bases des fonctions cognitives.':'Les bases des fonctions cognitives, en six courts chapitres.'}}catch(e){}</script>'''
+DEBUT = '''<script>try{const n=(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{}').lus||[]).length;if(n){const v=n<6?'1':'2';document.querySelectorAll('[data-lu]').forEach(e=>{e.hidden=e.dataset.lu!==v});document.getElementById('nlu').textContent=n}}catch(e){}</script>'''
 page('', 'MBTI Toi-même', 'Joue, comprends, découvre-toi et les autres.', tete('road',
  '<h1>Bienvenue, voyageur</h1><p class="slogan">Joue, comprends, découvre-toi et les autres.</p>'
  '<p class="lead">Explore les fonctions cognitives de Jung, pour mieux comprendre ton fonctionnement et celui des autres.</p>'
- f'<div class="actions"><a class="cta" id="debut" href="{B}{CONTE}">Commencer par le conte</a><p class="small" id="debut-note">Six courts chapitres, environ 10 minutes, pour comprendre les bases des fonctions cognitives.</p>'+DEBUT+f'<a class="sec" id="reprise" href="{B}{LABO}" data-test="{B}se-decouvrir/test/" data-portrait="{B}se-decouvrir/portrait/" hidden></a></div>')+
+ f'<div class="actions"><a class="cta" id="debut" href="{B}{CONTE}"><span data-lu="0">Commencer par le conte</span><span data-lu="1" hidden>Reprendre le conte</span><span data-lu="2" hidden>Relire le conte</span></a><p class="small" id="debut-note"><span data-lu="0">Six courts chapitres, environ 10 minutes, pour comprendre les bases des fonctions cognitives.</span><span data-lu="1" hidden>Chapitres lus : <b id="nlu">1</b> sur 6. Il explique les bases des fonctions cognitives.</span><span data-lu="2" hidden>Les bases des fonctions cognitives, en six courts chapitres.</span></p>'+DEBUT+f'<a class="sec" id="reprise" href="{B}{LABO}" data-test="{B}se-decouvrir/test/" data-portrait="{B}se-decouvrir/portrait/" hidden></a></div>')+
  '<h2>Ou choisis ta porte</h2><div class="univers">'+''.join(f'<a class="{c}" href="{B}{k}/">{ico(k)}<b>{n}</b><span>{t}</span></a>' for k,n,t,c in PORTES)+'</div>'
  '<h2>Accès directs</h2>'+liste([i_fct,i_types,i_test,i_sms]))
 NIV = [('Débutant','Les outils du voyageur','20 questions pour poser les bases : prise d’information ou de décision, puis les fonctions une à une.','jeu/debutant/'),
@@ -189,7 +194,7 @@ for i,(k,court,titre,img,sur,corps) in enumerate(CHAP):
     nav = '<nav class="cps" aria-label="Chapitres du conte">'+''.join(f'<a href="{B}{url(c[0])}" data-c="{c[0]}"{" aria-current=page" if c[0]==k else ""}><i></i>{c[1]}</a>' for c in CHAP)+'</nav>'
     fin = f'<a class="cta" href="{B}{url(CHAP[i+1][0])}">Tourner la page</a>' if i<5 else f'<a class="cta" href="{B}{DEC}test/">Trouver mon type</a><a class="sec" href="{B}jeu/debutant/">Jouer avec ce que j’ai appris</a><a class="sec" href="{B}{LABO}">Voir comment un type se construit</a>'
     if i: fin += f'<a class="link" href="{B}{url(CHAP[i-1][0])}">← Page précédente</a>'
-    page(url(k),f'{titre} · Le conte · MBTI Toi-même','Le voyageur aux huit outils.',f'<article class="pilev etroit conte" data-chapitre="{k}">{nav}<p class="niv">{sur}</p><h1>{titre}</h1>{image(img)}{corps}<div class="pilev">{fin}</div></article>','comprendre',[('Comprendre','comprendre/')]+([('Le conte',CONTE)] if i else []),['conte.js'])
+    page(url(k),f'{titre} · Le conte · MBTI Toi-même','Le voyageur aux huit outils.',f'<article class="pilev etroit conte" data-chapitre="{k}">{nav}<p class="niv">{sur}</p><h1 data-fr="{titre}">{titre}</h1>{image(img)}{corps}<div class="pilev">{fin}</div></article>','comprendre',[('Comprendre','comprendre/')]+([('Le conte',CONTE)] if i else []),['conte.js'])
 
 # ---------- Inspirations ----------
 NT, NE = R['noms_types'], R['noms_types_en']
@@ -209,6 +214,7 @@ page(INSP,'Nos inspirations · MBTI Toi-même','Qui a apporté quoi au modèle.'
  ''.join(f'<h3>{n}</h3><table><tbody>'+''.join(f'<tr><th scope="row"><a href="{B}{LABO}?type={t}">{t}</a></th><td>{NT[t]}</td><td class="small" lang="en">{NE[t]}</td></tr>' for t in l)+'</tbody></table>' for n,l in TEMP)+'<p class="small">Noms traduits par nos soins depuis l’anglais. D’autres sites emploient d’autres noms : 16Personalities, par exemple, appelle « Architecte » l’INTJ.</p></div>'
  '<div class="card"><h2>Et l’auteur de ce site</h2><p>Le conte, les jeux, le test, les conditions d’apparition des huit positions, la lecture en élan et en prudence, et la façon d’apprivoiser son ombre.</p></div><p class="small">Ces couches sont des grilles de lecture. Elles aident à réfléchir sur soi, elles ne forment pas une théorie validée d’un seul bloc.</p></article>','comprendre',[('Comprendre','comprendre/')])
 
+if LG != 'fr': print(LG,len(PAGES),'pages'); raise SystemExit
 A = V2/'assets'; A.mkdir(exist_ok=True)
 # Application installable, distincte de la V1 (identité et portée limitées à la V2). Pas de service worker : pas de mode hors connexion.
 (V2/'manifest.webmanifest').write_text(json.dumps({'id':B,'name':'MBTI Toi-même','short_name':'MBTI Toi-même','description':'Joue, comprends, découvre-toi et les autres.','start_url':B,'scope':B,'display':'standalone','background_color':'#F5EFE4','theme_color':'#F5EFE4','lang':'fr','icons':[{'src':f'/icons/icon-{n}.png','sizes':f'{n}x{n}','type':'image/png','purpose':u} for n,u in ((192,'any'),(512,'any'),(512,'maskable'))]},ensure_ascii=False,indent=1),'utf-8')
@@ -218,6 +224,7 @@ for p in (SRC/'js').glob('*.js'):
 dj = R['jeux']
 import dossier_site
 (A/'dossier-site.md').write_text(dossier_site.annexe(R,V2,CHAP,url,NT,NE),'utf-8')
+import tempfile; (Path(tempfile.gettempdir())/'mtm-annexe.json').write_text(json.dumps([R,CHAP,{c[0]:url(c[0]) for c in CHAP},NT,NE],ensure_ascii=False),'utf-8') # repris par traduire.py
 (A/'dossier-donnees.json').write_text(json.dumps({'conditions':[v[0] for v in CP.VIE],'fonctions':R['fonctions'],'debutant':[{'id':m['id'],'nom':m['nom'],'question':m.get('question'),'items':m['items']} for m in dj['debutant']['manches']],'choix':dj['debutant']['choix'],'conte_choix':CO['choix'],'conte_q':CO['questions_huit'],
  'conte':[{'id':c[0],'titre':c[2]} for c in CHAP],'scenes':dj['intermediaire'],'conversations':[{'id':c['id'],'type':c['type'],'name':c['name'],'title':c['title']} for c in dj['confirme']['conversations']]},ensure_ascii=False),'utf-8')
 (A/'signes.js').write_text('export const SIGNES='+json.dumps(SIG)+';\n','utf-8')

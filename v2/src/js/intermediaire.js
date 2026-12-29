@@ -1,6 +1,6 @@
 // Niveau intermédiaire : les 32 scènes de la V1, par séries de 8, avec des indices gradués.
 import {FONCTIONS,famille} from './regles.js';
-import {F,sig,signer,titreF} from './signes-ui.js';
+import {F,sig,signer,titreF,motA} from './signes-ui.js';
 import {lireJeu,ecrireJeu,moment,consigner} from './voyage.js';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie'),S=D.scenes,N=S.length,PAS=8;
 const ins=x=>x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
@@ -26,7 +26,7 @@ function vAccueil(){return '<div class="card"><h2>Quelle fonction est à l’œu
 function vScene(){
   const k=P.ordre[P.i],q=S[k],e=P.essais[k]||[],ok=e.includes(q.f),fin=ok||P.vu[k],der=e[e.length-1];
   return '<div class="avance"><div class="ligne"><b>Série '+(Math.floor(P.i/PAS)+1)+' sur '+N/PAS+'</b><span>'+(P.i%PAS+1)+' / '+PAS+'</span></div><div class="jauge"><i style="width:'+(P.i%PAS+(fin?1:0))/PAS*100+'%"></i></div></div>'+
-  '<blockquote id="q" tabindex="-1">'+ins(q.t)+'</blockquote>'+[['p','Prise d’information (perception)'],['j','Prise de décision (jugement)']].map(([c,n])=>'<p class="k">'+n+'</p><div class="grille">'+FONCTIONS.filter(f=>famille(f)===c).map(f=>'<button class="'+c+(fin&&f===q.f?' bon':e.includes(f)?' rate':'')+'" data-a="rep" data-v="'+f+'" aria-label="'+f+', '+D.noms[f]+'"'+(fin||e.includes(f)?' disabled':'')+'>'+sig(f,17)+' '+f+'</button>').join('')+'</div>').join('')+
+  '<blockquote id="q" tabindex="-1">'+ins(q.t)+'</blockquote>'+[['p','Prise d’information (perception)'],['j','Prise de décision (jugement)']].map(([c,n])=>'<p class="k">'+n+'</p><div class="grille">'+FONCTIONS.filter(f=>famille(f)===c).map(f=>'<button class="'+c+(fin&&f===q.f?' bon':e.includes(f)?' rate':'')+'" data-a="rep" data-v="'+f+'" aria-label="'+f+', '+motA(D.noms[f])+'"'+(fin||e.includes(f)?' disabled':'')+'>'+sig(f,17)+' '+f+'</button>').join('')+'</div>').join('')+
   '<div role="status">'+(fin?'<div class="retour"><b>'+(ok?e.length===1?'Oui, du premier coup !':'Oui, c’est ça.':'C’était celle-ci.')+'</b>'+titreF(q.f,D.noms[q.f])+'<p>'+ins(q.x)+'</p>'+(ok&&e.length===1?'':'<details class="indices"><summary>Relire la définition de '+F(q.f)+'</summary><p>'+ins(D.definitions[q.f])+'</p></details>')+'</div>':der?'<div class="retour"><b>Pas tout à fait.</b><p>'+indice(der,q.f,e.length)+'</p></div>':'')+'</div>'+
   (fin?'<button class="cta" id="suite" data-a="suite">Continuer</button>':der?'<button class="link" data-a="voir">Voir la réponse</button>':'')}
 function confusions(){const c={};P.ordre.slice(0,P.i).forEach(k=>{const e=P.essais[k];if(e&&e[0]!==S[k].f){const p=[S[k].f,e[0]].sort().join(' et ');c[p]=(c[p]||0)+1}});return Object.entries(c).sort((a,b)=>b[1]-a[1]).filter(x=>x[1]>1).slice(0,2)}

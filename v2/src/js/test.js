@@ -2,7 +2,7 @@
 import * as M from './moteur.js';
 import * as L from './labyrinthe.js';
 import {pile,famille,estType} from './regles.js';
-import {sig} from './signes-ui.js';
+import {sig,mot} from './signes-ui.js';
 import {nom} from './types-ui.js';
 import {moment,consigner,lire,retenir} from './voyage.js';
 const el=document.getElementById('test'),B=el.dataset.base;
@@ -37,15 +37,15 @@ const ETAPE={1:'Tes deux préférences',2:'Leur attitude',3:'Laquelle vient en p
 function vSc(){
   const d=st.draft||{sel:[],chip:null,text:''},s=L.scene(),h=M.compute(),n=st.edit?st.order.indexOf(s.id)+1:st.order.length+1,au=auto(d);
   const ordre=M.perm(s.ch.length,s.id+(s.st==='ord'?s.ch.map(c=>c.k).join(''):'v1')),can=d.sel.length||d.chip==='none'||d.chip==='dep'||(d.chip&&d.text.trim());
-  return (st.edit?'<p class="niv">Tu modifies ta réponse à la scène '+n+'</p>':barre('Étape '+h.step+' sur 4 · '+ETAPE[h.step],'Scène '+n,[0,8,38,66,92][h.step]))+
-  '<p class="k">'+M.CTX[s.ctx]+(s.st==='axis'||s.st==='grip'?' · Vérification':'')+'</p><h1 class="moyen" id="q" tabindex="-1">'+ins(s.title)+'</h1><p class="scene">'+ins(s.text)+'</p>'+
+  return (st.edit?'<p class="niv">Tu modifies ta réponse à la scène '+n+'</p>':barre('Étape '+h.step+' sur 4 · '+mot(ETAPE[h.step]),'Scène '+n,[0,8,38,66,92][h.step]))+
+  '<p class="k">'+mot(M.CTX[s.ctx])+(s.st==='axis'||s.st==='grip'?' · '+mot('Vérification'):'')+'</p><h1 class="moyen" id="q" tabindex="-1">'+ins(s.title)+'</h1><p class="scene">'+ins(s.text)+'</p>'+
   '<div class="rep" role="group" aria-label="Réponses">'+ordre.map(i=>'<button class="choixr n" data-a="pick" data-v="'+i+'" aria-pressed="'+d.sel.includes(i)+'"><span>'+ins(s.ch[i].t)+'</span></button>').join('')+'</div>'+
   '<p class="small">'+(au?(d.sel.length>1?'Plusieurs réponses : chacune compte un peu. ':'')+'La suite arrive toute seule. Une autre réponse te parle aussi ? Touche-la vite.':d.sel.length>1?'Plusieurs réponses : chacune compte un peu.':'D’habitude, le plus souvent. Pas la dernière fois, ni l’idéal. Tu peux en choisir plusieurs.')+'</p>'+
   '<div class="chips">'+[['dep','Ça dépend'],['none','Aucune'],['free','Le dire autrement']].map(([v,t])=>'<button class="chip" data-a="chip" data-v="'+v+'" aria-pressed="'+(d.chip===v)+'">'+t+'</button>').join('')+'</div>'+
   (d.chip==='dep'||d.chip==='free'?'<label class="libre"><span>'+(d.chip==='dep'?'De quoi ça dépend ? (facultatif)':'Avec tes mots')+'</span><textarea id="txt">'+esc(d.text)+'</textarea><span class="small">Gardé avec tes réponses, sur cet appareil. Ça ne change pas le calcul.</span></label>':'')+
   '<button class="cta'+(au?' auto':'')+'" data-a="valid"'+(can?'':' disabled')+'><span>'+(st.edit?'Enregistrer':au?'Suivante':'Valider')+'</span></button>'+
   '<div class="ligne"><button class="link" data-a="'+(st.edit?'cn':'prec')+'"'+(!st.edit&&!st.order.length?' hidden':'')+'>'+(st.edit?'Annuler':'← Changer ma dernière réponse')+'</button>'+(st.edit?'':'<button class="link" data-a="auto" role="switch" aria-checked="'+(st.auto!==false)+'">Suite auto : '+(st.auto!==false?'oui':'non')+'</button>')+'</div>'+
-  (st.edit?'':'<details class="indices"><summary>Où en est l’hypothèse ?</summary><p class="small">À regarder plutôt à la fin : la connaître peut influencer tes réponses.</p><p><b>'+M.label(h).map(ins).join(' : ')+'</b></p><p class="small">'+ins(st.why||'')+'</p></details>');
+  (st.edit?'':'<details class="indices"><summary>Où en est l’hypothèse ?</summary><p class="small">À regarder plutôt à la fin : la connaître peut influencer tes réponses.</p><p><b>'+M.label(h).map(x=>mot(ins(x))).join(' : ')+'</b></p><p class="small">'+ins(st.why||'')+'</p></details>');
 }
 function vFin(){
   const v=lire(),r=v.test,h=M.compute();
@@ -58,11 +58,11 @@ function vFin(){
   '<p>Une hypothèse, pas une étiquette : tu gardes le dernier mot.</p><div class="actions"><a class="cta" href="'+B+'portrait/">Découvrir mon portrait'+(mien?' : '+mien:'')+'</a><a class="sec" href="'+B+'contre-validation/">Contre-valider en 6 questions</a></div>'+
   (plus?'<button class="link" data-a="jouer">Affiner avec une autre scène</button>':'')+'<button class="link" data-a="cn">Revoir ou modifier mes réponses</button>'+bRaz();
 }
-function texte(id){const a=st.ans[id],s=M.getScene(id,a.pair),o=a.sel.map(i=>s.ch[i]&&s.ch[i].t).filter(Boolean);
-  if(a.chip==='dep')o.push('Ça dépend'+(a.text?' : '+a.text:''));if(a.chip==='none')o.push('Aucune');if(a.chip==='free')o.push('« '+a.text+' »');return o.map(ins).join('<br>')}
+function texte(id){const a=st.ans[id],s=M.getScene(id,a.pair),tel=x=>'<span data-tel>'+ins(x)+'</span>',o=a.sel.map(i=>s.ch[i]&&s.ch[i].t).filter(Boolean).map(ins);
+  if(a.chip==='dep')o.push('Ça dépend'+(a.text?' : '+tel(a.text):''));if(a.chip==='none')o.push('Aucune');if(a.chip==='free')o.push('«\u00a0'+tel(a.text)+'\u00a0»');return o.map((x,i)=>'<span class="rp">'+x+'</span>').join('<br>')}
 function vCn(){
   return '<h1>Mes réponses</h1><p class="lead">Change une réponse quand tu veux : tout se recalcule, et ton type avec.</p><button class="cta" data-a="jouer">'+(suite()?'Continuer le labyrinthe':'Voir mon résultat')+'</button><div class="liste-rep">'+
-  st.order.filter(id=>st.ans[id]&&M.getScene(id,st.ans[id].pair)).map((id,k)=>{const s=M.getScene(id,st.ans[id].pair);return '<div class="card"><p class="k">Scène '+(k+1)+' · '+M.CTX[s.ctx]+'</p><b>'+ins(s.title)+'</b><p>'+texte(id)+'</p><button class="link" data-a="edit" data-v="'+id+'">Modifier</button></div>'}).join('')+'</div>'+
+  st.order.filter(id=>st.ans[id]&&M.getScene(id,st.ans[id].pair)).map((id,k)=>{const s=M.getScene(id,st.ans[id].pair);return '<div class="card"><p class="k">Scène '+(k+1)+' · '+mot(M.CTX[s.ctx])+'</p><b>'+ins(s.title)+'</b><p>'+texte(id)+'</p><button class="link" data-a="edit" data-v="'+id+'">Modifier</button></div>'}).join('')+'</div>'+
   (fait()?'<details class="pli"><summary>L’échauffement</summary><div>'+SW.map((c,i)=>st.sw[i]?'<div class="lsw"><p>'+ins(c.t)+'</p><div class="chips">'+[['y','C’est moi'],['n','Pas moi'],['d','Ça dépend']].map(([v,t])=>'<button class="chip" data-a="swset" data-i="'+i+'" data-v="'+v+'" aria-pressed="'+(st.sw[i]===v)+'">'+t+'</button>').join('')+'</div></div>':'').join('')+'</div></details>':'')+bRaz();
 }
 const suite=()=>!!L.suivant(M.compute());

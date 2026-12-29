@@ -2,8 +2,11 @@
 import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js';
 import {FONCTIONS,TYPES,pile,famille} from './regles.js';
 import {NOMS} from './noms.js';
+// T : traduit un texte du site dans la langue de la personne ; J : un événement du journal. En français, rien ne change.
+let T=x=>x,J=x=>x;export const parler=(t,j)=>{T=t;J=j};
 const PILES=Object.fromEntries(TYPES.map(t=>[t,pile(t)]));
 const DOSV={format:'3.3',referentiel:'1.3',questionnaire:'1.3',moteur:'1.1'};
+const LANGUE=()=>'français';
 const ORIG={choisi:'choisi par la personne',test:'proposé par le test',v1:'repris de son résultat à un test précédent'};
 const VISRULE="Une fonction peut prendre toutes ces couleurs, quelle que soit sa place. Ce que la place change, c’est la probabilité : le registre qu’elle prend le plus souvent, son « réglage par défaut ». En 1 et en 3, le registre le plus fréquent est l’élan ; en 2 et en 4, c’est plutôt la vigilance. Et plus on descend dans la pile, moins la fonction est naturelle : elle demande plus d’effort et s’exprime plus maladroitement. C’est l’adage des défauts de nos qualités. Mais ce qui varie, c’est la fréquence, pas la possibilité. Dans l’ombre (positions 5 à 8), c’est l’inverse de l’élan : on peut s’approprier la fonction, mais elle se vit plutôt sur la défensive, et elle stresse plus qu’elle n’exalte.";
 function fnv(x){let h=2166136261;for(const ch of String(x)){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return (h>>>0).toString(16).padStart(8,'0')}
@@ -12,7 +15,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  poser(st);
  // le moteur V1 retourne la contre-validation en la lisant : on travaille sur une copie, remise en place à la fin
  const cvAvant=st.cv?JSON.stringify(st.cv):null;
- const h=compute(), L=[], ln=x=>L.push(x), all=xs=>xs.forEach(ln), sure=h.step===4, d=h.hi, a=h.lo, main=h.step>=3?typeOf(d,a):null, alt=h.step>=3?typeOf(a,d):null, lang='français', retenu=voy.type||null, ref=retenu||main;
+ const h=compute(), L=[], ln=x=>L.push(x), all=xs=>xs.forEach(ln), sure=h.step===4, d=h.hi, a=h.lo, main=h.step>=3?typeOf(d,a):null, alt=h.step>=3?typeOf(a,d):null, lang=LANGUE(), retenu=voy.type||null, ref=retenu||main;
  const SWA={y:'C’est moi',n:'Pas moi',d:'Ça dépend'};
  const sid=id=>'S'+String(st.order.indexOf(id)+1).padStart(2,'0'), wid=i=>'W'+String(i+1).padStart(2,'0');
  const keyed=s=>s.st==='ord'||s.st==='grip'||s.st==='axis';
@@ -112,11 +115,11 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  if(!cvT){ln('');ln('La contre-validation n’a pas été faite dans l’app. Recommande de commencer par le mode contre-validation, sans l’imposer : tu peux proposer les 6 scènes de l’annexe 1.9 une par une, sans commenter les options, puis consigner les réponses dans le journal (section 11) avec leurs identifiants.');}
  if(!cvT&&ref){const ab=cvAB(ref);ln('');ln('### 1.9 Annexe : scènes de contre-validation à proposer en conversation');ln('');
   ln('Pour chaque scène, la personne choisit une option, ou répond « Les deux », « Aucune des deux », « Ça dépend » ou « Non applicable : trop tôt pour le dire ». L’ordre des options est sans signification ; leur codage est en section 9.3.');ln('');
-  CVS.forEach(sc=>{ln('#### cv.'+sc.id+' · '+CVF[sc.f]+' · '+sc.title);ln(sc.text);ln('');ab.forEach((f,i)=>ln('- `cv.'+sc.id+'.'+String.fromCharCode(97+i)+'` '+sc.o[f]));ln('')});}
+  CVS.forEach(sc=>{ln('#### cv.'+sc.id+' · '+T(CVF[sc.f])+' · '+T(sc.title));ln(T(sc.text));ln('');ab.forEach((f,i)=>ln('- `cv.'+sc.id+'.'+String.fromCharCode(97+i)+'` '+T(sc.o[f])));ln('')});}
 
  if(!st.ans.x1&&!st.ans.x2){ln('');ln((!cvT&&ref?'### 1.10':'### 1.9')+' Annexe : contre-épreuve par axes à proposer en conversation');ln('');
   ln('À proposer seulement si la contre-validation ne donne pas de signal net. Commence par les deux premières scènes. La troisième ne sert que si la première reste sans réponse exploitable, la quatrième que si la deuxième l’est. La personne choisit une option, ou répond « Les deux », « Aucune » ou « Ça dépend ». Codage en 9.4, interprétation en 10.1 (règle R12).');ln('');
-  ['x1','x2','x3','x4'].forEach(id=>{const q=AXSC[id];ln('#### '+qid(id)+' · '+q.title);ln(q.text);ln('');Object.values(q.o).forEach((t,i)=>ln('- `'+qid(id)+'.'+String.fromCharCode(97+i)+'` '+t));ln('')})}
+  ['x1','x2','x3','x4'].forEach(id=>{const q=AXSC[id];ln('#### '+qid(id)+' · '+T(q.title));ln(T(q.text));ln('');Object.values(q.o).forEach((t,i)=>ln('- `'+qid(id)+'.'+String.fromCharCode(97+i)+'` '+T(t)));ln('')})}
 
  /* 2 */
  ln('');ln('## 2. Notre approche (celle des concepteurs de MBTI Toi-même)');ln('');
@@ -169,7 +172,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
 
  /* 7 */
  ln('');ln('## 7. Les seize piles et les types apparentés');ln('');
- Object.keys(P).forEach(t=>ln('- '+t+' ('+NOMS[t]+')'+' : '+P[t].join(' > ')));
+ Object.keys(P).forEach(t=>ln('- '+t+' ('+T(NOMS[t])+')'+' : '+P[t].join(' > ')));
  ln('');ln('Trois relations entre types, à ne pas confondre :');ln('');
  all((()=>{const near=[main,voisin,ombre,inverse,memeDom,jp,retenu].filter(Boolean);const X=Object.keys(P).find(t=>!near.includes(t))||'ISTJ',Xv=typeOf(P[X][1],P[X][0]),Xo=typeOf(P[X][4],P[X][5]),Xi=typeOf(P[X][3],P[X][2]);
   return ['- **Type voisin** : les deux mêmes fonctions de cœur, dans l’ordre permuté ('+X+' '+P[X][0]+' > '+P[X][1]+' ↔ '+Xv+' '+P[X][1]+' > '+P[X][0]+'). C’est l’alternative testée par la contre-validation.',
@@ -180,12 +183,12 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  ln('');ln('## 8. Données brutes : ses réponses');ln('');
  ln('Cette section contient ce que la personne a répondu et fait, sans interprétation. Les dates entre parenthèses sont celles de la dernière réponse. Les options sont listées dans l’ordre du questionnaire ; à l’écran, leur ordre était mélangé.');
  ln('');ln('### 8.1 Échauffement (réponse rapide, au premier ressenti)'+DO(st.swLe));ln('');
- SW.forEach((c,i)=>ln('- **'+wid(i)+'** « '+c.t+' » → '+(SWA[st.sw[i]]||'sans réponse')));
+ SW.forEach((c,i)=>ln('- **'+wid(i)+'** « '+T(c.t)+' » → '+(SWA[st.sw[i]]||'sans réponse')));
  ln('');ln('### 8.2 Scènes de typage, dans l’ordre joué (plusieurs réponses possibles)');ln('');
  if(!played.length)ln('_Aucune scène jouée pour l’instant._');
  played.forEach(({id,an,sc})=>{
-  ln('#### '+sid(id)+' · '+qid(id)+' · '+CTX[sc.ctx]+' · '+sc.title+DO(an.le));ln(sc.text);ln('');
-  sc.ch.forEach((c,i)=>ln('- ['+(an.sel.includes(i)?'x':' ')+'] `'+oid(sc,c,i)+'` '+c.t));
+  ln('#### '+sid(id)+' · '+qid(id)+' · '+T(CTX[sc.ctx])+' · '+T(sc.title)+DO(an.le));ln(T(sc.text));ln('');
+  sc.ch.forEach((c,i)=>ln('- ['+(an.sel.includes(i)?'x':' ')+'] `'+oid(sc,c,i)+'` '+T(c.t)));
   if(an.chip==='dep')ln('- Réponse : « Ça dépend »'+(an.text?' : '+an.text:''));
   if(an.chip==='none')ln('- Réponse : '+(sc.st==='conf'?'« Je ne m’en souviens pas »':'aucune option ne lui correspond'));
   if(an.chip==='free')ln('- Avec ses mots : '+an.text);
@@ -193,9 +196,9 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  ln('### 8.3 Contre-validation (une réponse par scène)'+DO(cvT&&cvT.le));ln('');
  if(!cvT)ln('_Non faite._');
  else{const ab=cvAB(cvT.t);
-  CVS.forEach(s=>{const v=cvT.a[s.id];if(!v)return;ln('#### cv.'+s.id+' · '+CVF[s.f]+' · '+s.title);ln(s.text);ln('');
-   ab.forEach((f,i)=>ln('- ['+((v==='C'&&f===cvI.ic)||(v==='A'&&f===cvI.ia)?'x':' ')+'] `cv.'+s.id+'.'+String.fromCharCode(97+i)+'` '+s.o[f]));
-   if(CVN[v])ln('- Réponse : « '+CVN[v]+' »');ln('')});
+  CVS.forEach(s=>{const v=cvT.a[s.id];if(!v)return;ln('#### cv.'+s.id+' · '+T(CVF[s.f])+' · '+T(s.title));ln(T(s.text));ln('');
+   ab.forEach((f,i)=>ln('- ['+((v==='C'&&f===cvI.ic)||(v==='A'&&f===cvI.ia)?'x':' ')+'] `cv.'+s.id+'.'+String.fromCharCode(97+i)+'` '+T(s.o[f])));
+   if(CVN[v])ln('- Réponse : « '+T(CVN[v])+' »');ln('')});
   if(cvT.i>=CVS.length&&cvT.at!=null)ln('Contre-validation terminée après '+cvT.at+' scène(s) de typage jouée(s).');
   if(cvT.i<CVS.length)ln('_Contre-validation interrompue après '+cvT.i+' scène(s) sur '+CVS.length+'._');}
 
@@ -237,7 +240,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  if(D3&&(D3.histo||[]).length>nce&&chrono.l.length){ln('Remarque : '+D3.histo.length+' conversations du jeu confirmé figurent en 8.5, pour '+nce+' événement(s) ci-dessous. Une version précédente du site ne notait qu’une fois deux conversations jouées de suite.');ln('')}
  if(!chrono.l.length)ln('_Aucun événement enregistré. L’ordre des activités est inconnu._');
  else{ln('Événements numérotés dans l’ordre où ils ont eu lieu sur cet appareil. Une activité faite ailleurs, ou avant la mise en place de ce suivi, n’y figure pas : l’absence d’un événement ne prouve rien.');ln('');
-  all(chrono.l.map(e=>'- E'+String(e.n).padStart(3,'0')+' · '+e.t+' · '+e.q));
+  all(chrono.l.map(e=>'- E'+String(e.n).padStart(3,'0')+' · '+e.t+' · '+J(e.q)));
   const k=chrono.l.map(e=>e.q).lastIndexOf('Labyrinthe : première scène');ln('');
   if(k<0)ln('Début du labyrinthe : non enregistré.');
   else{const av=chrono.l.slice(0,k).filter(e=>/^(Conte|Fiche|Laboratoire|Jeu|Page)/.test(e.q));ln('Avant la première scène du labyrinthe (E'+String(chrono.l[k].n).padStart(3,'0')+') : '+(av.length?av.length+' activité(s) de découverte du modèle, '+av.map(e=>'E'+String(e.n).padStart(3,'0')).join(', '):'aucune activité de découverte du modèle enregistrée')+'.')}}
@@ -321,7 +324,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  ln('');ln('### 10.3 Hypothèse de travail');ln('');
  if(main){ln('- **Hypothèse calculée par le moteur : '+main+'** ('+P[main].slice(0,4).join(' > ')+')'+(sure?'':' ; l’ordre reste ouvert, alternative : '+alt+' ('+P[alt].slice(0,4).join(' > ')+')'));
   ln('- Type voisin : '+voisin+' ; type ombre : '+ombre+' ; type inverse : '+inverse+' (définitions en section 7).');}
- else ln('- Pas encore d’hypothèse complète : '+missing(h));
+ else ln('- Pas encore d’hypothèse complète : '+T(missing(h)));
  if(h.forced)ln('- Correction d’attitude : les deux fonctions avaient la même attitude ; le moteur a retenu '+h.forced.to+' plutôt que '+h.forced.from+'.');
  ln('- **Hypothèse retenue par la personne : '+(!retenu?'aucune':retenu+', '+ORIG[voy.origine]+(main?retenu===main?' ; identique au moteur':' ; différente du moteur, le portrait suit ce choix':''))+'**.');
  if(st.pre)ln('- Type que la personne avait indiqué avant le test : '+st.pre+'.');
@@ -358,7 +361,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  if(!cvT)ln('_Non faite._');
  else{const r=cvScore(cvT);
   ln('- Type testé : '+cvT.t+' (inférieure '+cvI.ic+'), face à son type voisin '+cvI.alt+' (inférieure '+cvI.ia+').');
-  ln('- Score : '+cvI.ic+' '+r.C+' – '+r.A+' '+cvI.ia+' ; par facette : '+['A','B','C'].map(f=>CVF[f]+' '+r.F[f][0]+'–'+r.F[f][1]).join(', ')+'.');
+  ln('- Score : '+cvI.ic+' '+r.C+' – '+r.A+' '+cvI.ia+' ; par facette : '+['A','B','C'].map(f=>T(CVF[f])+' '+r.F[f][0]+'–'+r.F[f][1]).join(', ')+'.');
   ln('- Règle : dans le sens de l’hypothèse si C ≥ 3 et C − A ≥ 2 ; tension si A ≥ 3 et A − C ≥ 2 ; non concluant sinon. Les réponses neutres ne comptent pas.');
   ln('- Verdict : '+(cvT.i<CVS.length?'en cours ('+cvT.i+' / '+CVS.length+' scènes)':({ok:'va dans le sens de l’hypothèse',tension:'tension : l’inférieure ressemble plutôt à celle de '+cvI.alt,open:'non concluant'})[r.verdict])+'. La contre-validation alerte, elle ne change jamais seule le type.');}
 
@@ -375,7 +378,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
 
 
  ln('');ln('### 10.8 Le type retenu, et ses changements');ln('');
- ln('Type retenu aujourd’hui : '+(retenu?'**'+retenu+'** ('+NOMS[retenu]+'), '+ORIG[voy.origine]:'aucun')+'.');
+ ln('Type retenu aujourd’hui : '+(retenu?'**'+retenu+'** ('+T(NOMS[retenu])+'), '+ORIG[voy.origine]:'aucun')+'.');
  if(voy.histoire.length){ln('');all(voy.histoire.map(x=>'- '+x.le+' : '+(x.t?x.t+', '+ORIG[x.o]:'type retiré')))}
 
  ln('');ln('---');ln('');
@@ -386,10 +389,10 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  ln('_Toutes les scènes possibles, y compris celles que la personne n’a pas vues. Celles qu’elle a jouées sont en 8.2._');ln('');
  ln('**La consigne donnée avant de répondre** : pour chaque scène, ne pas chercher ce qu’on ferait aujourd’hui, ni ce qu’on a fait la dernière fois. Se demander plutôt : d’habitude, le plus souvent, vers quoi je vais naturellement ? Sans effort, sans regard extérieur : pas le moi du travail, ni celui qu’on attend de moi. Pas ce que j’admire ou que j’aimerais être, mais ce qui me vient tout seul. Ce sont des tendances et des préférences, jamais des capacités. Garde ce même état d’esprit dans tes propres questions.');ln('');
  const paires=Object.values(P).flatMap(x=>[[x[0],x[1]],[x[1],x[0]]]);
- Object.keys(SC).forEach(id=>{const x=SC[id];ln('- **'+qid(id)+' · '+x.title+'** : '+x.text);x.ch.forEach(c=>ln('  - '+c.k+' : '+c.t))});
- Object.keys(OSC).forEach(id=>{const x=OSC[id],v={};paires.forEach(p=>{const s=getScene(id,p);if(s&&s.ch)s.ch.forEach(c=>{v[c.k]=c.t})});ln('- **'+qid(id)+' · '+x.title+'** : '+x.text);Object.keys(v).sort().forEach(k=>ln('  - '+k+' : '+v[k]))});
- Object.keys(AXSC).forEach(id=>{const x=AXSC[id];ln('- **'+qid(id)+' · '+x.title+'** : '+x.text);Object.entries(x.o).forEach(([k,t])=>ln('  - '+k+' : '+t))});
- CVS.forEach(x=>{ln('- **cv.'+x.id+' · '+x.title+'** : '+x.text);Object.entries(x.o).forEach(([k,t])=>ln('  - '+k+' : '+t))});
+ Object.keys(SC).forEach(id=>{const x=SC[id];ln('- **'+qid(id)+' · '+T(x.title)+'** : '+T(x.text));x.ch.forEach(c=>ln('  - '+c.k+' : '+T(c.t)))});
+ Object.keys(OSC).forEach(id=>{const x=OSC[id],v={};paires.forEach(p=>{const s=getScene(id,p);if(s&&s.ch)s.ch.forEach(c=>{v[c.k]=c.t})});ln('- **'+qid(id)+' · '+T(x.title)+'** : '+T(x.text));Object.keys(v).sort().forEach(k=>ln('  - '+k+' : '+T(v[k])))});
+ Object.keys(AXSC).forEach(id=>{const x=AXSC[id];ln('- **'+qid(id)+' · '+T(x.title)+'** : '+T(x.text));Object.entries(x.o).forEach(([k,t])=>ln('  - '+k+' : '+T(t)))});
+ CVS.forEach(x=>{ln('- **cv.'+x.id+' · '+T(x.title)+'** : '+T(x.text));Object.entries(x.o).forEach(([k,t])=>ln('  - '+k+' : '+T(t)))});
 
  /* 11 */
  ln('');ln('## 11. Journal d’exploration');ln('');

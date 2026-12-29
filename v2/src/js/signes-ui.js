@@ -7,3 +7,7 @@ export const F=(f,z=17)=>'<b class="fn '+famille(f)+'">'+sig(f,z)+f+'</b>';
 export const signer=t=>t.replace(/\((Ne|Ni|Se|Si|Fe|Fi|Te|Ti)\)/g,(_,f)=>'<span class="nw">('+F(f)+')</span>').replace(/(appelle )(Ne|Ni|Se|Si|Fe|Fi|Te|Ti)\b/g,(_,a,f)=>a+F(f));
 /** Bandeau de révélation : icône, code et nom complet. */
 export const titreF=(f,nom)=>'<span class="revf '+famille(f)+'">'+sig(f,34)+'<b>'+f+'</b><span>'+nom+'</span></span>';
+
+/** Un morceau de texte glissé dans une phrase : il se traduit à part, et la phrase garde son ordre dans chaque langue. motA : pareil, dans un attribut. */
+export const mot=x=>'<span data-m>'+x+'</span>';
+export const motA=x=>'\u2063'+x+'\u2063';

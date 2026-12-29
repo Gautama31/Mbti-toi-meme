@@ -4,7 +4,7 @@ import {F} from './signes-ui.js';
 import {etiquette,nom} from './types-ui.js';
 import {lire,retenir,typeV1} from './voyage.js';
 const ORIGINE={choisi:'C’est toi qui l’as choisi.',test:'C’est le test qui te l’a proposé.',v1:'Repris de ton résultat à un test précédent.'};
-const ORIGINES_NOMS=new URL('../comprendre/inspirations/',import.meta.url).pathname;
+const ORIGINES_NOMS=(document.documentElement.dataset.base||'/v2/')+'comprendre/inspirations/';
 export function monterChoix(el,change){
   let ouvert=false;
   const grille=t=>'<div class="grille types">'+TYPES.map(x=>'<button data-c="prendre" data-v="'+x+'" aria-pressed="'+(x===t)+'">'+etiquette(x)+'</button>').join('')+'</div><a class="lien" href="'+ORIGINES_NOMS+'">D’où viennent ces noms ?</a>';
