@@ -373,6 +373,12 @@ To decode a type: letters 2 and 3 give the first two functions; J turns judgment
 
 名称由我们从英文翻译。其他网站使用别的名称：例如 16Personalities 把 INTJ 称为“建筑师”。
 
+#### C.S. Joseph
+
+两个想法。无论处在哪个位置，一种功能都可能还年轻，也可能已经成熟。另外，有些类型在光中的四种功能相同，只是顺序不同：他的指南把它们归为一组，社会人格学也是如此。我们用自己的话重述了这些想法，没有采用他体系的其余部分。
+
+“Type Grid Companion”，2022。
+
 #### 还有本站的作者
 
 故事、游戏、测试、八个位置出现的条件、从冲劲与谨慎角度的解读，以及驯服自己阴影的方法。
@@ -1287,6 +1293,45 @@ In the lab, you combine two functions or choose a type, then observe the stack, 
 - Fi : 1. 忠于自己的价值 ; 2. 捍卫正确的事 ; 3. 真诚的心动 ; 4. 说出感受，有些拘谨
 - Te : 1. 定方向，做组织 ; 2. 为了稳妥而组织 ; 3. 把组织当游戏 ; 4. 组织和计算，需要费力
 - Ti : 1. 在一切中寻找逻辑 ; 2. 检查一切是否站得住 ; 3. 和逻辑玩耍 ; 4. 精细的逻辑，需要费力
+
+#### Une même fonction, encore jeune ou mûrie, selon sa place
+
+_Idée inspirée du « Type Grid Companion » de C.S. Joseph (2022), textes du site. « Jeune » et « mûrie » parlent de la fonction, pas de l’âge de la personne._
+
+- Se, place 1. Encore jeune : 你一头冲上去，事后才发现后果。 Mûrie : 你享受当下，也懂得等待合适的时刻。
+- Se, place 2. Encore jeune : 你对什么都立刻反应，哪怕并不着急。 Mûrie : 你在合适的时候行动，别人可以放心依靠。
+- Se, place 3. Encore jeune : 你追求强烈的感受，没人跟上就会不高兴。 Mûrie : 你单纯地享受，也让别人想一起享受。
+- Se, place 4. Encore jeune : 你回避意外，或回避别人看你做事的目光。 Mûrie : 你敢去试，有时笨拙，却慢慢喜欢上了。
+- Si, place 1. Encore jeune : 你坚持自己的做法，因为它一直管用。 Mûrie : 你传递自己的经验，但不把它变成所有人的规矩。
+- Si, place 2. Encore jeune : 你不停提起出过的差错，为了预防一切而耗尽力气。 Mûrie : 你持续地守护，也接受新的方法同样行得通。
+- Si, place 3. Encore jeune : 有人打乱你的习惯或舒适时，你会生闷气。 Mûrie : 你温柔地分享自己的回忆和小仪式。
+- Si, place 4. Encore jeune : 你逃避规律的生活，或忘了倾听自己的身体。 Mûrie : 你给自己立几个支点，发现它们让人安心。
+- Ne, place 1. Encore jeune : 你打开许多条路，总觉得最新的那条最好。 Mûrie : 你选出重要的路，也欢迎别人提出的路。
+- Ne, place 2. Encore jeune : 你中途改变计划，别人跟不上。 Mûrie : 你打开有用的选项，并帮忙选出一个。
+- Ne, place 3. Encore jeune : 想法没被认真对待时，你会不高兴。 Mûrie : 你乐于玩味各种想法，自己的和别人的都一样。
+- Ne, place 4. Encore jeune : 你拒绝新事物，害怕它会带来什么。 Mûrie : 你尝试一件陌生的事，发现其实还挺顺利。
+- Ni, place 1. Encore jeune : 你对自己的远见很确定，别人看不到就会烦躁。 Mûrie : 你提出自己的远见，也接受它可能是错的。
+- Ni, place 2. Encore jeune : 你跟着预感走，却不向任何人解释。 Mûrie : 你说出自己想去的方向，并在路上调整。
+- Ni, place 3. Encore jeune : 觉得路不再由自己选择时，你会变得强硬。 Mûrie : 你轻松地跟随直觉，猜错了也一笑而过。
+- Ni, place 4. Encore jeune : 你回避去想未来，或把它看得一片灰暗。 Mûrie : 你敢去想象自己要去哪里，一步一步来。
+- Fe, place 1. Encore jeune : 你为别人做了很多，并等着他们注意到。 Mûrie : 你用心维护关系，不计较得失，也愿意接受别人的好意。
+- Fe, place 2. Encore jeune : 你背负着所有人的情绪，或在没人开口时就去帮忙。 Mûrie : 你给予支持，同时把各自的部分留给各自。
+- Fe, place 3. Encore jeune : 你寻求群体的关注，得不到就会受伤。 Mûrie : 你给身边带来温暖，只因为乐意。
+- Fe, place 4. Encore jeune : 你害怕不被接纳，于是保持距离。 Mûrie : 你敢表现出对别人的在乎，哪怕有些笨拙。
+- Fi, place 1. Encore jeune : 你以为自己的价值观对所有人都理所当然。 Mûrie : 你忠于自己的价值观，也让别人保有他们的。
+- Fi, place 2. Encore jeune : 你生硬地捍卫原则，很快就下谴责。 Mûrie : 你有分寸地捍卫正当的事，从自己做起。
+- Fi, place 3. Encore jeune : 你所爱的东西别人无动于衷时，你会受伤。 Mûrie : 你简单地展示打动你的东西。
+- Fi, place 4. Encore jeune : 你怀疑自己的价值，并把它藏在所做的事后面。 Mûrie : 你敢说出自己的感受，也敢要求对自己重要的东西。
+- Te, place 1. Encore jeune : 你认为最有效的方法一定是自己的方法。 Mûrie : 你瞄准结果，也倾听会用别的方法做的人。
+- Te, place 2. Encore jeune : 你什么都想规范，连本来就运转良好的也不例外。 Mûrie : 你只做必要的安排，让事情向前推进。
+- Te, place 3. Encore jeune : 有人质疑你的效率时，你很难接受。 Mûrie : 你为了乐趣接受具体的挑战，并向懂的人学习。
+- Te, place 4. Encore jeune : 你害怕显得无能，于是拖延，或者控制一切。 Mûrie : 你投入一件具体的事，并把它做完。
+- Ti, place 1. Encore jeune : 你纠正最小的矛盾，并以为问题已经想透了。 Mûrie : 你努力理解，也乐意说：“我不知道。”
+- Ti, place 2. Encore jeune : 你批评得很快，却不总是检查自己的推理。 Mûrie : 你先检查，再用简单的话解释。
+- Ti, place 3. Encore jeune : 别人跟不上你的推理时，你会不高兴。 Mûrie : 你喜欢拆解一个想法，哪怕是自己的。
+- Ti, place 4. Encore jeune : 你害怕显得笨，于是回避讨论。 Mûrie : 你坦然提问，并乐于学习。
+
+Le laboratoire montre aussi, pour chaque type, les trois autres types qui ont les mêmes quatre fonctions de lumière dans un autre ordre (ENFJ, ISTP et ESTP pour INFJ). Ce rapprochement ne remplace pas les familles SJ, SP, NF et NT.
 
 #### The eight positions, in the lab
 

@@ -19,4 +19,6 @@ export const estType=t=>Object.hasOwn(PAR_TYPE,t);
 export const jumeau=t=>{const p=pile(t);return typeDe(p[0],secondaires(p[0]).find(f=>f!==p[1]))};
 export const inverse=t=>{const p=pile(t);return typeDe(p[3],p[2])};
 export const ombre=t=>{const p=pile(t);return typeDe(p[4],p[5])};
+/** Les types qui ont les mêmes quatre fonctions de lumière, dans un autre ordre. */
+export const memes=t=>{const c=pile(t).slice(0,4);return TYPES.filter(x=>x!==t&&pile(x).slice(0,4).every(f=>c.includes(f)))};
 export const typesAvec=(f,rang)=>TYPES.filter(t=>pile(t)[rang]===f);

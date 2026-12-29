@@ -233,12 +233,20 @@ with sync_playwright() as p:
     # Une seule entrée pour les types et le laboratoire
     for z in ('','comprendre/'): g.goto(U+'/'+z); ok('une seule porte vers les types '+z,g.locator('main .liste a[href*="laboratoire"]').count()==1 and 'Le laboratoire des 16 types' in g.inner_text('main'))
     g.click('main .liste a[href*="laboratoire"]'); g.wait_for_selector('.grille.types button'); ok('les 16 types d’abord',g.locator('.grille.types button').count()==16 and g.get_attribute('[data-a=mode][data-v=type]','aria-pressed')=='true')
+    # Fonction encore jeune ou mûrie, et types aux mêmes fonctions
+    tx=set()
+    for t in piles:
+        g.goto(U+L+'?type='+t); m=g.evaluate("[...document.querySelectorAll('#memes [data-v]')].map(b=>b.dataset.v)"); ok('mêmes fonctions '+t,sorted(m)==sorted(x for x in piles if x!=t and set(piles[x][:4])==set(piles[t][:4])) and len(m)==3)
+        for i in range(8):
+            g.locator('.noeud').nth(i).dispatch_event('click'); d=g.locator('.detail .mur dd').all_inner_texts(); ok(f'maturité {t} {i}',len(d)==(2 if i<4 else 0)); tx|=set(d)
+    ok('64 textes de maturité',len(tx)==64)
+    g.click('#memes [data-v]'); ok('ouvre le type voisin',g.inner_text('.eq strong')!=t)
     # Liens vers les autres sites
     LK="()=>[...document.querySelectorAll('[data-ailleurs]')].map(a=>a.dataset.ailleurs+' '+a.href)"
     g.evaluate("localStorage.clear()"); g.goto(U+'/mon-voyage/'); ok('ailleurs sans type',g.evaluate(LK)==['sakinorva https://sakinorva.net/test/function_bunya?lang=fr'])
     g.evaluate("localStorage.setItem('mtm-v2-voyage',JSON.stringify({v:1,type:'INFJ',origine:'choisi',vus:[],histoire:[]}))"); v9=[]
     for z in ('mon-voyage/','se-decouvrir/portrait/'): g.goto(U+'/'+z); v9.append(g.evaluate(LK))
-    ok('mêmes trois liens au voyage et au portrait',v9[0]==v9[1] and len(v9[0])==3 and v9[0][1].endswith('/fr/la-personnalite-infj'))
+    ok('maturité au portrait',g.locator('#lumiere .mur').count()==4 and g.locator('#lumiere .lien').get_attribute('href')=='/comprendre/inspirations/'); ok('mêmes trois liens au voyage et au portrait',v9[0]==v9[1] and len(v9[0])==3 and v9[0][1].endswith('/fr/la-personnalite-infj'))
     g.goto(U+'/en/mon-voyage/'); ok('liens en anglais',g.evaluate(LK)[1:]==['16p https://www.16personalities.com/infj-personality','sakinorva https://sakinorva.net/test/function_bunya']); g.evaluate("localStorage.clear()")
     # Installation de l'application, sources
     M=json.loads((V2/'manifest.webmanifest').read_text()); ok('fiche de l’application',M['scope']=='/'==M['start_url']==M['id'] and all((RACINE/i['src'].strip('/')).exists() for i in M['icons']))

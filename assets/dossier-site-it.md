@@ -373,6 +373,12 @@ Lui ragionava in quattro temperamenti. Il legame con le funzioni è una nostra l
 
 Nomi tradotti da noi dall’inglese. Altri siti usano altri nomi: 16Personalities, per esempio, chiama «Architetto» l’INTJ.
 
+#### C.S. Joseph
+
+Due idee. Una funzione può essere ancora giovane o essere maturata, qualunque sia il suo posto. E alcuni tipi hanno le stesse quattro funzioni di luce, in un altro ordine: la sua guida li riunisce in gruppi, e la socionica anche. Abbiamo ripreso queste idee con parole nostre, non il resto del suo sistema.
+
+«Type Grid Companion», 2022.
+
 #### E l’autore di questo sito
 
 Il racconto, i giochi, il test, le condizioni in cui compaiono le otto posizioni, la lettura in slancio e prudenza, e il modo di addomesticare la propria ombra.
@@ -1287,6 +1293,45 @@ In the lab, you combine two functions or choose a type, then observe the stack, 
 - Fi : 1. fedele ai suoi valori ; 2. difende ciò che è giusto ; 3. colpi di fulmine sinceri ; 4. dire ciò che sente, con pudore
 - Te : 1. fissa la rotta e organizza ; 2. organizza per mettere al sicuro ; 3. organizzare come un gioco ; 4. organizzare e far di conto, con fatica
 - Ti : 1. cerca la logica di tutto ; 2. verifica che tutto regga ; 3. gioca con la logica ; 4. la logica fine, con fatica
+
+#### Une même fonction, encore jeune ou mûrie, selon sa place
+
+_Idée inspirée du « Type Grid Companion » de C.S. Joseph (2022), textes du site. « Jeune » et « mûrie » parlent de la fonction, pas de l’âge de la personne._
+
+- Se, place 1. Encore jeune : Ti butti, e scopri le conseguenze dopo. Mûrie : Assapori il momento, e sai anche aspettare quello giusto.
+- Se, place 2. Encore jeune : Reagisci a tutto e subito, anche quando non c’è fretta. Mûrie : Agisci al momento giusto, e gli altri possono contarci.
+- Se, place 3. Encore jeune : Cerchi sensazioni forti, e te la prendi se nessuno ti segue. Mûrie : Ti godi le cose con semplicità, e fai venire voglia agli altri di goderne.
+- Se, place 4. Encore jeune : Eviti l’imprevisto, o lo sguardo degli altri su ciò che fai. Mûrie : Osi, a volte con goffaggine, e ci prendi gusto.
+- Si, place 1. Encore jeune : Tieni al tuo modo di fare, perché ha sempre funzionato. Mûrie : Trasmetti la tua esperienza, senza farne una regola per tutti.
+- Si, place 2. Encore jeune : Ricordi di continuo ciò che è andato storto, e ti sfinisci a prevedere tutto. Mûrie : Vegli con costanza, e accetti che anche un modo nuovo funzioni.
+- Si, place 3. Encore jeune : Metti il broncio quando qualcuno sconvolge le tue abitudini o la tua comodità. Mûrie : Condividi i tuoi ricordi e i tuoi rituali con tenerezza.
+- Si, place 4. Encore jeune : Fuggi la routine, o dimentichi di ascoltare il tuo corpo. Mûrie : Ti dai qualche punto fermo, e scopri che è riposante.
+- Ne, place 1. Encore jeune : Apri un sacco di piste, e credi che l’ultima sia sempre la migliore. Mûrie : Scegli le piste che contano, e accogli anche quelle degli altri.
+- Ne, place 2. Encore jeune : Cambi progetto per strada, e gli altri si perdono. Mûrie : Apri opzioni utili, e aiuti a sceglierne una.
+- Ne, place 3. Encore jeune : Te la prendi quando le tue idee non vengono prese sul serio. Mûrie : Ti diverti con le idee, le tue come quelle degli altri.
+- Ne, place 4. Encore jeune : Rifiuti la novità, per paura di ciò che potrebbe portare. Mûrie : Provi qualcosa di sconosciuto, e vedi che va piuttosto bene.
+- Ni, place 1. Encore jeune : Hai la certezza della tua visione, e ti irrita che gli altri non la vedano. Mûrie : Proponi la tua visione, e accetti che possa essere sbagliata.
+- Ni, place 2. Encore jeune : Segui il tuo presentimento, senza spiegarlo a nessuno. Mûrie : Dici dove pensi di andare, e aggiusti lungo il cammino.
+- Ni, place 3. Encore jeune : Ti irrigidisci quando senti di non scegliere più la tua strada. Mûrie : Segui le tue intuizioni con leggerezza, e sorridi quando sbagliano.
+- Ni, place 4. Encore jeune : Eviti di pensare al futuro, o lo vedi nero. Mûrie : Osi immaginare dove vuoi andare, un passo alla volta.
+- Fe, place 1. Encore jeune : Fai molto per gli altri, e aspetti che lo notino. Mûrie : Hai cura del legame senza tenere i conti, e accetti anche di ricevere.
+- Fe, place 2. Encore jeune : Porti le emozioni di tutti, o aiuti senza che nessuno l’abbia chiesto. Mûrie : Sostieni, lasciando a ciascuno la sua parte.
+- Fe, place 3. Encore jeune : Cerchi l’attenzione del gruppo, e ci resti male se non l’hai. Mûrie : Porti calore intorno a te, per il piacere di farlo.
+- Fe, place 4. Encore jeune : Temi di non essere accettato, e allora tieni le distanze. Mûrie : Osi mostrare che tieni agli altri, anche con goffaggine.
+- Fi, place 1. Encore jeune : Credi che i tuoi valori dovrebbero essere ovvi per tutti. Mûrie : Resti fedele ai tuoi valori, e lasci che gli altri abbiano i loro.
+- Fi, place 2. Encore jeune : Difendi i tuoi principi con rigidità, e condanni in fretta. Mûrie : Difendi ciò che è giusto con tatto, cominciando da te.
+- Fi, place 3. Encore jeune : Ci resti male quando ciò che ami lascia gli altri indifferenti. Mûrie : Mostri ciò che ti tocca, con semplicità.
+- Fi, place 4. Encore jeune : Dubiti del tuo valore, e lo nascondi dietro ciò che fai. Mûrie : Osi dire ciò che senti, e chiedere ciò che conta per te.
+- Te, place 1. Encore jeune : Pensi che il modo più efficace sia per forza il tuo. Mûrie : Punti al risultato, ascoltando chi farebbe diversamente.
+- Te, place 2. Encore jeune : Vuoi inquadrare tutto, anche ciò che già funzionava. Mûrie : Organizzi quanto basta perché le cose vadano avanti.
+- Te, place 3. Encore jeune : Prendi male che qualcuno metta in dubbio la tua efficienza. Mûrie : Affronti sfide concrete per piacere, e impari da chi sa.
+- Te, place 4. Encore jeune : Temi di sembrare incompetente, e allora rimandi, o controlli tutto. Mûrie : Ti lanci in una cosa concreta, e la porti a termine.
+- Ti, place 1. Encore jeune : Correggi la minima incoerenza, e credi di avere esaurito la questione. Mûrie : Cerchi di capire, e dici volentieri: «Non lo so».
+- Ti, place 2. Encore jeune : Critichi in fretta, senza sempre verificare il tuo ragionamento. Mûrie : Verifichi, poi spieghi con parole semplici.
+- Ti, place 3. Encore jeune : Te la prendi quando gli altri non seguono il tuo ragionamento. Mûrie : Ti diverti a smontare un’idea, anche la tua.
+- Ti, place 4. Encore jeune : Hai paura di passare per stupido, e allora eviti il dibattito. Mûrie : Fai le tue domande senza vergogna, e impari volentieri.
+
+Le laboratoire montre aussi, pour chaque type, les trois autres types qui ont les mêmes quatre fonctions de lumière dans un autre ordre (ENFJ, ISTP et ESTP pour INFJ). Ce rapprochement ne remplace pas les familles SJ, SP, NF et NT.
 
 #### The eight positions, in the lab
 

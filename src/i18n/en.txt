@@ -779,3 +779,74 @@ P654|Yes.
 929|Choose a type to explore it, or combine two functions to build one. Either way, you see how it is made.
 930|Explore a type
 931|Build a type
+932|You charge ahead, and discover the consequences afterwards.
+933|You savour the moment, and you also know how to wait for the right one.
+934|You react to everything at once, even when nothing is urgent.
+935|You act at the right time, and others can count on it.
+936|You look for strong sensations, and take it badly if nobody follows.
+937|You simply enjoy things, and make others want to enjoy them too.
+938|You avoid the unexpected, or other people’s eyes on what you do.
+939|You dare, clumsily at times, and you get a taste for it.
+940|You hold on to your way of doing things, because it has always worked.
+941|You pass on your experience, without making it a rule for everyone.
+942|You keep bringing up what went wrong, and wear yourself out trying to foresee everything.
+943|You watch over things steadily, and accept that a new way can work too.
+944|You sulk when someone disturbs your habits or your comfort.
+945|You share your memories and rituals with tenderness.
+946|You run from routine, or forget to listen to your body.
+947|You give yourself a few bearings, and find that they are restful.
+948|You open lots of paths, and always believe the latest is the best.
+949|You choose the paths that matter, and welcome other people’s too.
+950|You switch projects along the way, and others get lost.
+951|You open useful options, and help to choose one.
+952|You take it badly when your ideas are not taken seriously.
+953|You play with ideas, your own as well as other people’s.
+954|You refuse what is new, for fear of what it might lead to.
+955|You try something unknown, and see that it goes rather well.
+956|You are sure of your vision, and annoyed that others do not see it.
+957|You offer your vision, and accept that it may be wrong.
+958|You follow your hunch, without explaining it to anyone.
+959|You say where you think you are heading, and adjust along the way.
+960|You dig in your heels when you feel you no longer choose your path.
+961|You follow your intuitions lightly, and smile when they miss.
+962|You avoid thinking about the future, or see it as bleak.
+963|You dare to imagine where you want to go, one step at a time.
+964|You do a lot for others, and wait for them to notice.
+965|You care for the bond without keeping score, and you also accept receiving.
+966|You carry everyone’s emotions, or help when nobody asked.
+967|You support people, and leave each one their share.
+968|You look for the group’s attention, and feel hurt when you do not get it.
+969|You spread warmth around you, for the pleasure of it.
+970|You fear not being accepted, so you keep your distance.
+971|You dare to show that you care about others, even clumsily.
+972|You believe your values should be obvious to everyone.
+973|You stay true to your values, and let others have theirs.
+974|You defend your principles rigidly, and condemn quickly.
+975|You defend what is right with tact, starting with yourself.
+976|You feel hurt when what you love leaves others indifferent.
+977|You show what touches you, simply.
+978|You doubt your worth, and hide it behind what you do.
+979|You dare to say what you feel, and to ask for what matters to you.
+980|You think the most efficient way is bound to be yours.
+981|You aim for the result, and listen to those who would do it differently.
+982|You want to structure everything, even what already worked.
+983|You organise just enough to keep things moving.
+984|You take it badly when someone questions your efficiency.
+985|You take on concrete challenges for fun, and learn from those who know.
+986|You fear looking incompetent, so you put things off, or control everything.
+987|You start something concrete, and see it through.
+988|You correct the slightest inconsistency, and believe you have covered the question.
+989|You seek to understand, and you readily say: “I don’t know.”
+990|You criticise quickly, without always checking your own reasoning.
+991|You check, then explain in simple words.
+992|You take it badly when others do not follow your reasoning.
+993|You enjoy taking an idea apart, even your own.
+994|You are afraid of looking stupid, so you avoid the debate.
+995|You ask your questions without shame, and learn gladly.
+996|When it is still young
+997|When it has matured
+998|Same functions, different order
+999|These types have the same four functions in the light as {0}, in other positions. What comes easily to one often takes more effort for the other.
+1000|Part of this section is inspired by C.{0}. Joseph’s guide. The texts are ours.
+1001|Two ideas. A function can still be young or have matured, whatever its position. And some types have the same four functions in the light, in a different order: his guide brings them together in groups, and so does socionics. We took up these ideas in our own words, not the rest of his system.
+1002|“Type Grid Companion”, {0}.

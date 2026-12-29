@@ -1,11 +1,11 @@
 // Le portrait suit toujours le type retenu : choisi par la personne ou proposé par le test.
-import {partagent,sakinorva} from './ailleurs.js?v=b50c839cc7';
-import * as M from './moteur.js?v=b50c839cc7';
-import * as L from './labyrinthe.js?v=b50c839cc7';
-import {pile,famille,typesAvec} from './regles.js?v=b50c839cc7';
-import {F,sig,signer,titreF,mot} from './signes-ui.js?v=b50c839cc7';
-import {lire,retenir} from './voyage.js?v=b50c839cc7';
-import {monterChoix} from './choix-type.js?v=b50c839cc7';
+import {partagent,sakinorva} from './ailleurs.js?v=5127963250';
+import * as M from './moteur.js?v=5127963250';
+import * as L from './labyrinthe.js?v=5127963250';
+import {pile,famille,typesAvec} from './regles.js?v=5127963250';
+import {F,sig,signer,titreF,mot} from './signes-ui.js?v=5127963250';
+import {lire,retenir} from './voyage.js?v=5127963250';
+import {monterChoix} from './choix-type.js?v=5127963250';
 const R=JSON.parse(document.getElementById('referentiel').textContent),el=document.getElementById('portrait'),B=el.dataset.base,LAB=el.dataset.lab;
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0')),p=x=>'<p>'+ins(x)+'</p>',maj=x=>x[0].toUpperCase()+x.slice(1);
 const st=L.charger();
@@ -25,7 +25,7 @@ function sections(t){
   S.push(['hypothese','Mon hypothèse','<p>'+(v.origine==='test'?'Le test t’a proposé '+t+'.':v.origine==='v1'?'Tu as repris '+t+' de ton résultat à un test précédent.':'Tu as choisi '+t+'.'+(r&&r!==t?' Le test, lui, proposait '+r+'.':''))+' C’est une lecture d’aujourd’hui, que tu peux changer.</p>'+
    (pour?'<h3>Une réponse qui va dans ce sens</h3>'+rappel(pour,'C’est ce qui se rapproche le plus de '+F(pour.tok)+', ton héros dans '+t+'.'):'')+(contre?'<h3>Une réponse qui pourrait changer la lecture</h3>'+rappel(contre,'Ça ressemble plutôt à '+F(contre.tok)+', ton parent dans '+t+'.'):'')+
    (r&&r!==t?'<button class="sec" data-a="type" data-v="'+r+'">Prendre le résultat du test : '+r+'</button>':'')+(joue?'':'<a class="sec" href="'+B+'test/">Vérifier avec le test</a>')]);
-  S.push(['lumiere','Mes quatre fonctions de lumière',pl.slice(0,4).map((f,i)=>bloc(f,i,R.fonctions[f].places[i].court,p(lum(f,i)))).join('')+'<a class="sec" href="'+LAB+'?type='+t+'">Voir ma pile au laboratoire</a>']);
+  S.push(['lumiere','Mes quatre fonctions de lumière',pl.slice(0,4).map((f,i)=>bloc(f,i,R.fonctions[f].places[i].court,p(lum(f,i))+'<dl class="mur"><div><dt>Quand elle est encore jeune</dt><dd>'+ins(R.fonctions[f].places[i].jeune)+'</dd></div><div><dt>Quand elle a mûri</dt><dd>'+ins(R.fonctions[f].places[i].mur)+'</dd></div></dl>')).join('')+'<p class="small credit">Une partie de cette section s’inspire du guide de C.S. Joseph. Les textes sont de nous.</p><a class="lien" href="'+B.replace('se-decouvrir/','comprendre/inspirations/')+'">Nos inspirations</a>'+'<a class="sec" href="'+LAB+'?type='+t+'">Voir ma pile au laboratoire</a>']);
   S.push(['enfance','Et quand j’étais enfant ?','<h3>'+ins(Q.enfance[pl[0]][0])+'</h3>'+'<p>'+mot(ins(Q.enfance_avant))+' '+mot(ins(Q.enfance[pl[0]][1]))+'</p>'+p(Q.enfance_apres)]);
   S.push(['alternative','L’hypothèse la plus proche\u00a0: '+alt,'<p>Mêmes deux premières fonctions, dans l’ordre inverse. '+t+' commence par '+F(pl[0])+', '+alt+' par '+F(pl[1])+'.</p><p><b>'+t+' :</b> '+mot(ins(R.fonctions[pl[0]].places[0].court))+', puis '+mot(ins(R.fonctions[pl[1]].places[1].court))+'.</p><p><b>'+alt+' :</b> '+mot(ins(R.fonctions[pl[1]].places[0].court))+', puis '+mot(ins(R.fonctions[pl[0]].places[1].court))+'.</p><button class="sec" data-a="type" data-v="'+alt+'">Je me reconnais plutôt dans '+alt+'</button>']);
   S.push(['exces','Quand ma lumière en fait trop','<h3>Ta force, quand plus rien ne la tempère</h3>'+p(Y.exces.force)+'<h3>La boucle</h3>'+p(Y.exces.boucle)+'<h3>La sortie</h3>'+p(Y.exces.sortie)]);

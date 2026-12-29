@@ -1,10 +1,10 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=b50c839cc7';
-import {etiquette,nom} from './types-ui.js?v=b50c839cc7';
-import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=b50c839cc7';
-import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=b50c839cc7';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js?v=5127963250';
+import {etiquette,nom} from './types-ui.js?v=5127963250';
+import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=5127963250';
+import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=5127963250';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
-import {SIGNES as SIG} from './signes.js?v=b50c839cc7';
+import {SIGNES as SIG} from './signes.js?v=5127963250';
 const el=document.getElementById('labo');
 const q=new URLSearchParams(location.search),s0=lire();
 const demande=(q.get('type')||'').toUpperCase();
@@ -32,7 +32,7 @@ function schema(pl){
 function detail(pl){
   const f=pl[place],P=R.positions[place],D=R.fonctions[f],c=famille(f),lum=place<4,ts=typesAvec(f,place).filter(t=>t!==T);
   return '<div class="detail '+c+'" aria-live="polite"><p class="k">'+(place+1)+' · '+mot(P.nom)+' · '+mot(P.repere)+'</p><h3 class="'+c+'">'+sig(f,24)+' '+f+' <small data-m>'+D.nom+'</small></h3><p class="ess">'+ins(D.essence)+'</p>'+
-   (lum?'<p class="court"><span class="small">À cette place :</span> '+mot(ins(D.places[place].court))+'</p>'+p(D.places[place].manifestation)+'<p><span class="reg">'+(place%2?'Vigilance':'Élan')+'</span> <span class="small">: c’est le registre le plus fréquent à cette place</span></p>':'')+
+   (lum?'<p class="court"><span class="small">À cette place :</span> '+mot(ins(D.places[place].court))+'</p>'+p(D.places[place].manifestation)+'<p><span class="reg">'+(place%2?'Vigilance':'Élan')+'</span> <span class="small">: c’est le registre le plus fréquent à cette place</span></p>'+'<dl class="mur"><div><dt>Quand elle est encore jeune</dt><dd>'+ins(D.places[place].jeune)+'</dd></div><div><dt>Quand elle a mûri</dt><dd>'+ins(D.places[place].mur)+'</dd></div></dl>':'')+
    p(P.texte)+(ts.length?'<p class="small">Même place chez '+ts.map(t=>'<button class="tlien" data-a="type" data-v="'+t+'">'+t+'</button>').join(', ')+'</p>':'')+'</div>';
 }
 const ETATS=[['naturel','Au naturel'],['exces','En excès'],['stress','Sous stress'],['ombre','Son ombre']];
@@ -54,6 +54,9 @@ function comparer(pl){
    pl.map((f,i)=>'<tr'+(i===4?' class="sep"':'')+'><th scope="row">'+(i+1)+' · '+mot(R.positions[i].nom)+'</th><td>'+F(f)+'</td><td'+(pb[i]===f?' class="egal"':'')+'>'+F(pb[i])+'</td></tr>').join('')+
    '</tbody></table><button class="sec" data-a="type" data-v="'+B+'">Observer '+B+' au laboratoire</button>';
 }
+function meme(){
+  return '<div class="card texte" id="memes"><h3>Mêmes fonctions, autre ordre</h3><p>Ces types ont les mêmes quatre fonctions de lumière que '+T+', à d’autres places. Ce qui vient facilement à l’un demande souvent plus d’effort à l’autre.</p><div class="memes">'+memes(T).map(t=>'<button data-a="type" data-v="'+t+'"><span><b>'+t+'</b><small>'+nom(t)+'</small></span><span class="suite">'+pile(t).slice(0,4).map(f=>'<i class="'+famille(f)+'">'+sig(f,20)+f+'</i>').join('')+'</span></button>').join('')+'</div>'+'<p class="small credit">Une partie de cette section s’inspire du guide de C.S. Joseph. Les textes sont de nous.</p><a class="lien" href="'+el.dataset.insp+'">Nos inspirations</a>'+'</div>';
+}
 function monType(){
   const m=lire().type,v1=typeV1();
   if(m===T)return '<p class="mien">C’est ton type. Le laboratoire s’ouvrira toujours dessus.</p>';
@@ -69,7 +72,7 @@ function rendre(foc){
    (mode==='type'?'<div class="grille types">'+TYPES.map(t=>'<button data-a="type" data-v="'+t+'" aria-pressed="'+(t===T)+'">'+etiquette(t)+'</button>').join('')+'</div>'
    :'<p class="k">Choisis un héros</p><div class="grille">'+FONCTIONS.map(f=>'<button class="'+famille(f)+'" data-a="f1" data-v="'+f+'" aria-pressed="'+(f===a)+'">'+sig(f,17)+' '+f+'</button>').join('')+'</div><p class="k">puis son parent : deux possibles, pas plus</p><div class="grille g2">'+secondaires(a).map(f=>'<button class="'+famille(f)+'" data-a="f2" data-v="'+f+'" aria-pressed="'+(f===b)+'">'+sig(f,17)+' '+f+' <small>'+typeDe(a,f)+'</small></button>').join('')+'</div>')+
    monType()+'</div></div><div class="obs">'+
-   '<section><h2>Comment '+T+' est fait</h2><p class="lead">Touche une case pour voir ce que la fonction devient à cette place.</p><div class="card">'+schema(pl)+detail(pl)+'</div></section>'+
+   '<section><h2>Comment '+T+' est fait</h2><p class="lead">Touche une case pour voir ce que la fonction devient à cette place.</p><div class="card">'+schema(pl)+detail(pl)+'</div>'+meme()+'</section>'+
    '<section id="reactions"><h2>Comment '+T+' réagit</h2><p class="lead">Touche une situation pour voir ce qui change.</p><div class="colle"><div class="seg quatre" role="group" aria-label="Situation">'+ETATS.map(([k,n])=>'<button data-a="etat" data-v="'+k+'" aria-pressed="'+(etat===k)+'">'+n+'</button>').join('')+'</div></div><div class="card texte">'+reaction(pl)+'</div></section>'+
    '<section><h2>Comparer '+T+' avec un autre</h2><div class="card texte">'+comparer(pl)+'</div></section>'+
    '<p class="small">Des tendances dans le cadre du modèle, pas des certitudes sur une personne.</p></div>';

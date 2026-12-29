@@ -787,3 +787,74 @@ P654|Sim.
 929|Escolha um tipo para explorá-lo, ou junte duas funções para construir um. Nos dois casos, você vê como ele é feito.
 930|Explorar um tipo
 931|Construir um tipo
+932|Você se joga, e descobre as consequências depois.
+933|Você saboreia o momento, e também sabe esperar o certo.
+934|Você reage a tudo na hora, mesmo quando nada tem pressa.
+935|Você age no momento certo, e os outros podem contar com isso.
+936|Você busca sensações fortes, e se chateia se ninguém acompanha.
+937|Você aproveita com simplicidade, e dá aos outros vontade de aproveitar.
+938|Você evita o imprevisto, ou o olhar dos outros sobre o que faz.
+939|Você ousa, às vezes sem jeito, e toma gosto.
+940|Você se apega ao seu jeito de fazer, porque sempre funcionou.
+941|Você transmite a sua experiência, sem fazer dela uma regra para todos.
+942|Você lembra o tempo todo o que deu errado, e se esgota tentando prever tudo.
+943|Você cuida com constância, e aceita que um jeito novo também funcione.
+944|Você fica emburrado quando alguém mexe nos seus hábitos ou no seu conforto.
+945|Você compartilha as suas lembranças e os seus rituais com ternura.
+946|Você foge da rotina, ou se esquece de escutar o corpo.
+947|Você se dá alguns pontos de referência, e descobre que eles descansam.
+948|Você abre um monte de caminhos, e acha que o último é sempre o melhor.
+949|Você escolhe os caminhos que contam, e acolhe também os dos outros.
+950|Você muda de projeto no meio, e os outros se perdem.
+951|Você abre opções úteis, e ajuda a escolher uma.
+952|Você se chateia quando as suas ideias não são levadas a sério.
+953|Você se diverte com as ideias, as suas e as dos outros.
+954|Você recusa a novidade, por medo do que ela poderia trazer.
+955|Você experimenta algo desconhecido, e vê que corre bastante bem.
+956|Você tem certeza da sua visão, e se irrita porque os outros não a veem.
+957|Você propõe a sua visão, e aceita que ela possa estar errada.
+958|Você segue o seu pressentimento, sem explicá-lo a ninguém.
+959|Você diz aonde acha que vai, e ajusta no caminho.
+960|Você se fecha quando sente que já não escolhe o seu caminho.
+961|Você segue as suas intuições com leveza, e sorri quando elas erram.
+962|Você evita pensar no futuro, ou o vê sombrio.
+963|Você ousa imaginar aonde quer ir, um passo de cada vez.
+964|Você faz muito pelos outros, e espera que eles reparem.
+965|Você cuida do vínculo sem fazer contas, e também aceita receber.
+966|Você carrega as emoções de todos, ou ajuda sem que ninguém tenha pedido.
+967|Você apoia, deixando a cada um a sua parte.
+968|Você busca a atenção do grupo, e se magoa quando não a tem.
+969|Você espalha calor à sua volta, por prazer.
+970|Você teme não ser aceito, então mantém distância.
+971|Você ousa mostrar que se importa com os outros, mesmo sem jeito.
+972|Você acha que os seus valores deveriam ser óbvios para todo mundo.
+973|Você continua fiel aos seus valores, e deixa os outros terem os deles.
+974|Você defende os seus princípios com rigidez, e condena depressa.
+975|Você defende o que é justo com tato, começando por si.
+976|Você se magoa quando o que ama deixa os outros indiferentes.
+977|Você mostra o que toca você, com simplicidade.
+978|Você duvida do seu valor, e esconde isso atrás do que faz.
+979|Você ousa dizer o que sente, e pedir o que conta para você.
+980|Você acha que o jeito mais eficaz é forçosamente o seu.
+981|Você mira o resultado, e escuta quem faria de outro jeito.
+982|Você quer enquadrar tudo, até o que já funcionava.
+983|Você organiza só o necessário para as coisas andarem.
+984|Você leva a mal que alguém questione a sua eficiência.
+985|Você encara desafios concretos por prazer, e aprende com quem sabe.
+986|Você teme parecer incompetente, então adia, ou controla tudo.
+987|Você se lança em algo concreto, e leva até o fim.
+988|Você corrige a menor incoerência, e acha que esgotou a questão.
+989|Você procura entender, e diz sem problema: “Não sei.”
+990|Você critica depressa, sem sempre verificar o próprio raciocínio.
+991|Você verifica, e depois explica com palavras simples.
+992|Você se chateia quando os outros não acompanham o seu raciocínio.
+993|Você se diverte desmontando uma ideia, até a sua.
+994|Você tem medo de passar por bobo, então evita o debate.
+995|Você faz as suas perguntas sem vergonha, e aprende com gosto.
+996|Quando ainda é jovem
+997|Quando amadureceu
+998|Mesmas funções, outra ordem
+999|Estes tipos têm as mesmas quatro funções da luz que {0}, em outros lugares. O que vem fácil para um costuma pedir mais esforço ao outro.
+1000|Uma parte desta seção se inspira no guia de C.{0}. Joseph. Os textos são nossos.
+1001|Duas ideias. Uma função pode ser ainda jovem ou ter amadurecido, seja qual for o seu lugar. E alguns tipos têm as mesmas quatro funções da luz, em outra ordem: o guia dele os reúne em grupos, e a socionia também. Retomamos essas ideias com as nossas palavras, não o resto do sistema dele.
+1002|“Type Grid Companion”, {0}.

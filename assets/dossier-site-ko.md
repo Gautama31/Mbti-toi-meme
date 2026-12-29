@@ -373,6 +373,12 @@ To decode a type: letters 2 and 3 give the first two functions; J turns judgment
 
 영어 이름을 우리가 옮긴 것이에요. 다른 사이트에서는 다른 이름을 써요. 예를 들어 16Personalities는 INTJ를 ‘건축가’라고 불러요.
 
+#### C.S. Joseph
+
+두 가지 생각이에요. 어느 자리에 있든 기능은 아직 어릴 수도, 성숙했을 수도 있어요. 그리고 어떤 유형들은 빛의 네 기능이 같고 순서만 달라요. 그의 가이드는 이들을 한 그룹으로 묶고, 소시오닉스도 그래요. 저희는 이 생각을 저희 말로 풀었고, 그의 나머지 체계는 가져오지 않았어요.
+
+“Type Grid Companion”, 2022.
+
 #### 그리고 이 사이트의 만든이
 
 동화, 게임, 테스트, 여덟 자리가 나타나는 조건, 기세와 신중함으로 읽는 방식, 그리고 자신의 그림자를 길들이는 방법.
@@ -1287,6 +1293,45 @@ In the lab, you combine two functions or choose a type, then observe the stack, 
 - Fi : 1. 자신의 가치에 충실해요 ; 2. 옳은 것을 지켜요 ; 3. 진심 어린 끌림 ; 4. 느끼는 것을 말하기, 조심스럽게
 - Te : 1. 방향을 정하고 정리해요 ; 2. 안전하게 하려고 정리해요 ; 3. 놀이처럼 정리하기 ; 4. 정리와 계산, 애써서
 - Ti : 1. 모든 것의 논리를 찾아요 ; 2. 모든 게 맞는지 확인해요 ; 3. 논리를 가지고 놀아요 ; 4. 섬세한 논리, 애써서
+
+#### Une même fonction, encore jeune ou mûrie, selon sa place
+
+_Idée inspirée du « Type Grid Companion » de C.S. Joseph (2022), textes du site. « Jeune » et « mûrie » parlent de la fonction, pas de l’âge de la personne._
+
+- Se, place 1. Encore jeune : 일단 뛰어들고, 결과는 나중에야 알게 돼요. Mûrie : 순간을 즐기면서도 알맞은 때를 기다릴 줄 알아요.
+- Se, place 2. Encore jeune : 급한 일이 아니어도 모든 것에 바로 반응해요. Mûrie : 알맞은 때에 움직여서 다른 사람들이 믿고 기댈 수 있어요.
+- Se, place 3. Encore jeune : 강한 자극을 찾고, 아무도 함께하지 않으면 토라져요. Mûrie : 편안하게 즐기고, 다른 사람도 즐기고 싶게 만들어요.
+- Se, place 4. Encore jeune : 뜻밖의 일이나, 내가 하는 일을 보는 남의 시선을 피해요. Mûrie : 때로는 서툴러도 용기를 내고, 점점 재미를 느껴요.
+- Si, place 1. Encore jeune : 늘 통했다는 이유로 자기 방식을 고집해요. Mûrie : 경험을 전하지만, 모두의 규칙으로 만들지는 않아요.
+- Si, place 2. Encore jeune : 잘못됐던 일을 계속 떠올리고, 모든 것을 대비하느라 지쳐요. Mûrie : 꾸준히 살피면서, 새로운 방식도 통할 수 있다고 받아들여요.
+- Si, place 3. Encore jeune : 누군가 습관이나 편안함을 흔들면 토라져요. Mûrie : 추억과 나만의 의식을 다정하게 나눠요.
+- Si, place 4. Encore jeune : 반복되는 일상을 피하거나, 몸의 소리를 듣는 걸 잊어요. Mûrie : 몇 가지 기준을 세우고, 그것이 쉼이 된다는 걸 알게 돼요.
+- Ne, place 1. Encore jeune : 많은 길을 열고, 늘 마지막 길이 가장 좋다고 믿어요. Mûrie : 중요한 길을 고르고, 다른 사람의 길도 반갑게 맞아요.
+- Ne, place 2. Encore jeune : 도중에 계획을 바꿔서 다른 사람들이 헷갈려요. Mûrie : 쓸모 있는 선택지를 열고, 하나를 고르도록 도와요.
+- Ne, place 3. Encore jeune : 자기 생각이 진지하게 받아들여지지 않으면 토라져요. Mûrie : 내 생각이든 남의 생각이든 즐겁게 가지고 놀아요.
+- Ne, place 4. Encore jeune : 무엇을 불러올지 두려워 새로운 것을 거부해요. Mûrie : 낯선 것을 해 보고, 꽤 괜찮다는 걸 알게 돼요.
+- Ni, place 1. Encore jeune : 자기 통찰을 확신하고, 남들이 보지 못하면 답답해해요. Mûrie : 자기 통찰을 제안하고, 틀릴 수도 있다고 받아들여요.
+- Ni, place 2. Encore jeune : 아무에게도 설명하지 않고 예감을 따라가요. Mûrie : 어디로 가려는지 말하고, 가면서 조정해요.
+- Ni, place 3. Encore jeune : 더는 스스로 길을 고르지 못한다고 느끼면 고집을 부려요. Mûrie : 직관을 가볍게 따르고, 빗나가면 웃어넘겨요.
+- Ni, place 4. Encore jeune : 미래를 생각하기를 피하거나, 어둡게만 봐요. Mûrie : 가고 싶은 곳을 용기 내어 그려 봐요. 한 걸음씩요.
+- Fe, place 1. Encore jeune : 남을 위해 많은 일을 하고, 알아주기를 기다려요. Mûrie : 따지지 않고 관계를 돌보고, 받을 줄도 알아요.
+- Fe, place 2. Encore jeune : 모두의 감정을 짊어지거나, 아무도 부탁하지 않았는데 도와요. Mûrie : 각자의 몫은 각자에게 남겨 두면서 힘이 되어 줘요.
+- Fe, place 3. Encore jeune : 모임의 관심을 바라고, 얻지 못하면 상처받아요. Mûrie : 그저 좋아서 주변을 따뜻하게 해요.
+- Fe, place 4. Encore jeune : 받아들여지지 않을까 두려워 거리를 둬요. Mûrie : 서툴더라도 다른 사람을 아낀다는 걸 용기 내어 보여 줘요.
+- Fi, place 1. Encore jeune : 자기 가치가 모두에게 당연해야 한다고 믿어요. Mûrie : 자기 가치에 충실하면서, 다른 사람의 가치도 존중해요.
+- Fi, place 2. Encore jeune : 원칙을 딱딱하게 지키고, 빨리 비난해요. Mûrie : 나부터 시작해서, 옳은 것을 세심하게 지켜요.
+- Fi, place 3. Encore jeune : 내가 사랑하는 것에 남들이 무관심하면 상처받아요. Mûrie : 마음을 움직이는 것을 담백하게 보여 줘요.
+- Fi, place 4. Encore jeune : 자기 가치를 의심하고, 그 마음을 하는 일 뒤에 숨겨요. Mûrie : 느끼는 것을 용기 내어 말하고, 나에게 중요한 것을 부탁해요.
+- Te, place 1. Encore jeune : 가장 효율적인 방법은 당연히 자기 방법이라고 생각해요. Mûrie : 결과를 향해 가면서, 다르게 할 사람들의 말도 들어요.
+- Te, place 2. Encore jeune : 이미 잘되던 것까지 모두 틀에 맞추려 해요. Mûrie : 일이 나아갈 만큼만 정리해요.
+- Te, place 3. Encore jeune : 누군가 효율을 문제 삼으면 언짢아해요. Mûrie : 재미로 구체적인 도전을 하고, 잘 아는 사람에게 배워요.
+- Te, place 4. Encore jeune : 무능해 보일까 두려워 미루거나, 모든 것을 통제해요. Mûrie : 구체적인 일을 시작하고, 끝까지 해내요.
+- Ti, place 1. Encore jeune : 작은 모순도 바로잡고, 문제를 다 파악했다고 믿어요. Mûrie : 이해하려 하고, 기꺼이 “모르겠어요”라고 말해요.
+- Ti, place 2. Encore jeune : 빨리 비판하지만, 자기 추론은 늘 확인하지 않아요. Mûrie : 확인한 다음, 쉬운 말로 설명해요.
+- Ti, place 3. Encore jeune : 남들이 자기 추론을 따라오지 못하면 토라져요. Mûrie : 자기 생각까지도 즐겁게 뜯어봐요.
+- Ti, place 4. Encore jeune : 바보처럼 보일까 두려워 토론을 피해요. Mûrie : 부끄러워하지 않고 질문하고, 기꺼이 배워요.
+
+Le laboratoire montre aussi, pour chaque type, les trois autres types qui ont les mêmes quatre fonctions de lumière dans un autre ordre (ENFJ, ISTP et ESTP pour INFJ). Ce rapprochement ne remplace pas les familles SJ, SP, NF et NT.
 
 #### The eight positions, in the lab
 

@@ -373,6 +373,12 @@ Lui raisonnait en quatre tempéraments. Le lien avec les fonctions, c’est notr
 
 Noms traduits par nos soins depuis l’anglais. D’autres sites emploient d’autres noms : 16Personalities, par exemple, appelle « Architecte » l’INTJ.
 
+#### C.S. Joseph
+
+Deux idées. Une fonction peut être encore jeune ou avoir mûri, quelle que soit sa place. Et certains types ont les mêmes quatre fonctions de lumière, dans un autre ordre : son guide les réunit en groupes, et la socionique aussi. On a repris ces idées avec nos mots, pas le reste de son système.
+
+« Type Grid Companion », 2022.
+
 #### Et l’auteur de ce site
 
 Le conte, les jeux, le test, les conditions d’apparition des huit positions, la lecture en élan et en prudence, et la façon d’apprivoiser son ombre.
@@ -1287,6 +1293,45 @@ Au laboratoire, on assemble deux fonctions ou on choisit un type, puis on observ
 - Fi : 1. fidèle à ses valeurs ; 2. défend ce qui est juste ; 3. des coups de cœur sincères ; 4. dire ce qu’on ressent, avec pudeur
 - Te : 1. fixe le cap et organise ; 2. organise pour sécuriser ; 3. organiser comme un jeu ; 4. organiser et chiffrer, avec effort
 - Ti : 1. cherche la logique de tout ; 2. vérifie que tout tient ; 3. joue avec la logique ; 4. la logique fine, avec effort
+
+#### Une même fonction, encore jeune ou mûrie, selon sa place
+
+_Idée inspirée du « Type Grid Companion » de C.S. Joseph (2022), textes du site. « Jeune » et « mûrie » parlent de la fonction, pas de l’âge de la personne._
+
+- Se, place 1. Encore jeune : On fonce, et on découvre les conséquences après coup. Mûrie : On savoure l’instant, et on sait aussi attendre le bon.
+- Se, place 2. Encore jeune : On réagit à tout, tout de suite, même quand rien ne presse. Mûrie : On agit au bon moment, et les autres peuvent compter dessus.
+- Se, place 3. Encore jeune : On cherche la sensation forte, et on se vexe si personne ne suit. Mûrie : On profite simplement, et on donne envie aux autres d’en profiter.
+- Se, place 4. Encore jeune : On évite l’imprévu, ou le regard des autres sur ce qu’on fait. Mûrie : On ose, maladroitement parfois, et on y prend goût.
+- Si, place 1. Encore jeune : On tient à sa façon de faire, parce qu’elle a toujours marché. Mûrie : On transmet son expérience, sans en faire une règle pour tous.
+- Si, place 2. Encore jeune : On rappelle sans cesse ce qui a mal tourné, et on s’épuise à tout prévoir. Mûrie : On veille avec constance, en acceptant qu’une nouvelle façon marche aussi.
+- Si, place 3. Encore jeune : On boude quand quelqu’un bouscule ses habitudes ou son confort. Mûrie : On partage ses souvenirs et ses rituels avec tendresse.
+- Si, place 4. Encore jeune : On fuit la routine, ou on oublie d’écouter son corps. Mûrie : On se donne quelques repères, et on découvre qu’ils reposent.
+- Ne, place 1. Encore jeune : On ouvre plein de pistes, et on croit que la dernière est toujours la meilleure. Mûrie : On choisit les pistes qui comptent, et on accueille aussi celles des autres.
+- Ne, place 2. Encore jeune : On change de projet en route, et les autres s’y perdent. Mûrie : On ouvre des options utiles, et on aide à en choisir une.
+- Ne, place 3. Encore jeune : On se vexe quand ses idées ne sont pas prises au sérieux. Mûrie : On s’amuse des idées, les siennes comme celles des autres.
+- Ne, place 4. Encore jeune : On refuse la nouveauté, par peur de ce qu’elle pourrait entraîner. Mûrie : On essaie une chose inconnue, et on voit que ça se passe plutôt bien.
+- Ni, place 1. Encore jeune : On est sûr de sa vision, et on s’agace que les autres ne la voient pas. Mûrie : On propose sa vision, et on accepte qu’elle puisse être fausse.
+- Ni, place 2. Encore jeune : On suit son pressentiment, sans l’expliquer à personne. Mûrie : On dit où on pense aller, et on ajuste en chemin.
+- Ni, place 3. Encore jeune : On se braque quand on a l’impression de ne plus choisir sa voie. Mûrie : On suit ses intuitions avec légèreté, et on sourit quand elles tombent à côté.
+- Ni, place 4. Encore jeune : On évite de penser à l’avenir, ou on le voit en noir. Mûrie : On ose imaginer où on veut aller, un pas à la fois.
+- Fe, place 1. Encore jeune : On en fait beaucoup pour les autres, et on attend qu’ils le remarquent. Mûrie : On prend soin du lien sans tenir les comptes, et on accepte aussi de recevoir.
+- Fe, place 2. Encore jeune : On porte les émotions de tous, ou on aide sans que personne ne l’ait demandé. Mûrie : On soutient, en laissant à chacun sa part.
+- Fe, place 3. Encore jeune : On cherche l’attention du groupe, et on se sent blessé de ne pas l’avoir. Mûrie : On met de la chaleur autour de soi, pour le plaisir.
+- Fe, place 4. Encore jeune : On craint de ne pas être accepté, alors on garde ses distances. Mûrie : On ose montrer qu’on tient aux autres, même avec maladresse.
+- Fi, place 1. Encore jeune : On croit que ses valeurs devraient aller de soi pour tout le monde. Mûrie : On reste fidèle à ses valeurs, et on laisse les autres avoir les leurs.
+- Fi, place 2. Encore jeune : On défend ses principes avec raideur, et on condamne vite. Mûrie : On défend ce qui est juste avec tact, en commençant par soi.
+- Fi, place 3. Encore jeune : On se sent blessé quand ce qu’on aime laisse les autres indifférents. Mûrie : On montre ce qui nous touche, avec simplicité.
+- Fi, place 4. Encore jeune : On doute de sa valeur, et on le cache derrière ce qu’on fait. Mûrie : On ose dire ce qu’on ressent, et demander ce qui compte pour soi.
+- Te, place 1. Encore jeune : On pense que la façon la plus efficace est forcément la sienne. Mûrie : On vise le résultat, en écoutant ceux qui feraient autrement.
+- Te, place 2. Encore jeune : On veut tout cadrer, même ce qui marchait déjà. Mûrie : On organise juste ce qu’il faut pour que ça avance.
+- Te, place 3. Encore jeune : On prend mal que quelqu’un remette en cause son efficacité. Mûrie : On relève des défis concrets pour le plaisir, et on apprend de ceux qui savent.
+- Te, place 4. Encore jeune : On craint de paraître incompétent, alors on repousse, ou on contrôle tout. Mûrie : On se lance dans une chose concrète, et on la mène au bout.
+- Ti, place 1. Encore jeune : On corrige la moindre incohérence, et on croit avoir fait le tour de la question. Mûrie : On cherche à comprendre, et on dit volontiers : « Je ne sais pas. »
+- Ti, place 2. Encore jeune : On critique vite, sans toujours vérifier son propre raisonnement. Mûrie : On vérifie, puis on explique avec des mots simples.
+- Ti, place 3. Encore jeune : On se vexe quand les autres ne suivent pas son raisonnement. Mûrie : On s’amuse à démonter une idée, même la sienne.
+- Ti, place 4. Encore jeune : On a peur de passer pour bête, alors on évite le débat. Mûrie : On pose ses questions sans honte, et on apprend volontiers.
+
+Le laboratoire montre aussi, pour chaque type, les trois autres types qui ont les mêmes quatre fonctions de lumière dans un autre ordre (ENFJ, ISTP et ESTP pour INFJ). Ce rapprochement ne remplace pas les familles SJ, SP, NF et NT.
 
 #### Les huit places, au laboratoire
 
