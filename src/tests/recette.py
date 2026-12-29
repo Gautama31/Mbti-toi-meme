@@ -54,7 +54,7 @@ with sync_playwright() as p:
     g.goto(U+L+'?type=ESFP'); ok('lien prioritaire',T()=='ESFP'); g.goto(U+L); ok('mon type par défaut',T()=='INTJ')
     g.goto(U+L+'?type=<b>x'); ok('type invalide ignoré',T()=='INTJ')
     g.goto(U+'/'); ok('reprise',g.is_visible('#reprise') and 'INTJ' in g.inner_text('#reprise'))
-    g.goto(U+'/mon-voyage/'); ok('voyage',('INTJ' in g.inner_text('#mon-voyage')) and '16 / 16' in g.inner_text('#mon-voyage'))
+    g.goto(U+'/mon-voyage/'); ok('portrait depuis le voyage',g.get_attribute('#mv-portrait a','href')=='/se-decouvrir/portrait/' and g.inner_text('#mv-portrait').strip().endswith('INTJ')); ok('voyage',('INTJ' in g.inner_text('#mon-voyage')) and '16 / 16' in g.inner_text('#mon-voyage'))
     g.click('[data-a=effacer]');g.click('[data-a=effacer]'); g.wait_for_load_state(); ok('effacé',g.evaluate("localStorage.getItem('mtm-v2-voyage')") is None)
     # Moteur : 200 parcours enregistrés sur la V1, mêmes conclusions et mêmes scènes suivantes
     e=json.loads((V2/'src/tests/etalon_v1.json').read_text()); g.goto(U+'/')
@@ -259,7 +259,7 @@ with sync_playwright() as p:
     g.click('#memes [data-v]'); ok('ouvre le type voisin',g.inner_text('.eq strong')!=t)
     # Liens vers les autres sites
     LK="()=>[...document.querySelectorAll('[data-ailleurs]')].map(a=>a.dataset.ailleurs+' '+a.href)"
-    g.evaluate("localStorage.clear()"); g.goto(U+'/mon-voyage/'); ok('ailleurs sans type',g.evaluate(LK)==['sakinorva https://sakinorva.net/test/function_bunya?lang=fr'])
+    g.evaluate("localStorage.clear()"); g.goto(U+'/mon-voyage/'); ok('sans type, vers le test',g.get_attribute('#mv-portrait a','href')=='/se-decouvrir/test/'); ok('ailleurs sans type',g.evaluate(LK)==['sakinorva https://sakinorva.net/test/function_bunya?lang=fr'])
     g.evaluate("localStorage.setItem('mtm-v2-voyage',JSON.stringify({v:1,type:'INFJ',origine:'choisi',vus:[],histoire:[]}))"); v9=[]
     for z in ('mon-voyage/','se-decouvrir/portrait/'): g.goto(U+'/'+z); v9.append(g.evaluate(LK))
     ok('maturité au portrait',g.locator('#lumiere .mur').count()==4 and g.locator('#lumiere .lien').get_attribute('href')=='/comprendre/inspirations/'); ok('mêmes trois liens au voyage et au portrait',v9[0]==v9[1] and len(v9[0])==3 and v9[0][1].endswith('/fr/la-personnalite-infj'))

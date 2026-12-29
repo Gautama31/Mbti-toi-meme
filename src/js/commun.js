@@ -26,7 +26,7 @@ const etats=()=>{const s=lire(),t=lireTest(),n=t?t.order.length:0,cv=t&&t.cv&&t.
 if(mt){monterChoix(mt,etats);etats()}
 const mv=$('#mon-voyage');
 if(mv){
-  mv.innerHTML='<div id="mv-type"></div><div id="mv-reste" class="pilev"></div>';
+  mv.innerHTML='<div id="mv-type"></div><div id="mv-portrait"></div><div id="mv-reste" class="pilev"></div>';
   const reste=$('#mv-reste');
   const vue=()=>{
     const s=lire(),j=lireJeu('debutant'),t=lireTest(),av=avancement();
@@ -36,6 +36,7 @@ if(mv){
     h+='<div class="card"><h2>Mes jeux</h2>'+[['Débutant',av.debutant],['Intermédiaire',av.intermediaire],['Confirmé',av.confirme]].map(([n,x])=>[n,x.commence?x.n+' / '+x.sur:'À découvrir']).concat([]).map(([n,x])=>'<div class="ligne"><span>'+n+'</span><b>'+x+'</b></div>').join('')+(best.length?'<p class="small">Du premier coup : '+best.map(x=>'<span class="nw" data-m>'+x+'</span>').join(', ')+'.</p>':'')+'<a class="sec" href="'+mv.dataset.jeu+'">Jouer</a></div>';
     h+='<div class="card" id="ailleurs"><h2>Voir ailleurs</h2>'+(s.type?'<b>Ils partagent mon type</b>'+partagent(s.type)+'<b>Mesurer mes 8 fonctions</b>':'')+sakinorva()+'</div>';
     if(s.type||s.vus.length||j||j2||j3||t||lus)h+='<button class="link" data-a="effacer">Effacer mon voyage</button>';
+    $('#mv-portrait').innerHTML=s.type?'<a class="cta" href="'+mv.dataset.portrait+'">Voir mon portrait : '+s.type+'</a>':'<a class="cta" href="'+mv.dataset.test+'">Trouver mon type</a>';
     reste.innerHTML=h;
   };
   const monter=()=>monterChoix($('#mv-type'),vue);
@@ -43,7 +44,7 @@ if(mv){
     if(!b.dataset.sur){b.dataset.sur=1;b.textContent='Toucher encore pour tout effacer';return}
     effacer();location.reload()});
   monter();vue();
-  const dos=$('#dossier');if(dos){$('#mv-type').after(dos);if(location.hash==='#dossier')dos.scrollIntoView()}
+  const dos=$('#dossier');if(dos){$('#mv-portrait').after(dos);if(location.hash==='#dossier')dos.scrollIntoView()}
 }
 
 // Retour en arrière : le navigateur peut ressortir l’ancienne page telle quelle. On la recharge pour que l’avancement soit à jour.
