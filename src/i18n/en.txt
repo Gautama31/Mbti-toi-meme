@@ -1049,7 +1049,7 @@ P654|Yes.
 1199|The same job, their way
 1200|I’d love your feedback
 1201|What spoke to you, what rings false, what is missing? Write to me, even just two lines. That is how the site gets better: the part about work came from a comment.
-1202|I read everything. Preferably in French or English.
+1202|I read everything. Write in your own language.
 1203|Give my feedback
 1204|Does this portrait sound like you, or not at all?
-1205|Tell me what rings true and what rings false, even in two lines. I read everything, preferably in French or English.
+1205|Tell me what rings true and what rings false, even in two lines, in your own language. I read everything.
