@@ -1,7 +1,7 @@
 // Pages « Les 8 positions » et « Les quatre lettres » : on déroule un type en exemple, sans toucher au type enregistré.
-import {pile,famille} from './regles.js?v=02c847736f';
-import {F,titreF} from './signes-ui.js?v=02c847736f';
-import {lire} from './voyage.js?v=02c847736f';
+import {pile,famille} from './regles.js?v=bc230b94f1';
+import {F,titreF} from './signes-ui.js?v=bc230b94f1';
+import {lire} from './voyage.js?v=bc230b94f1';
 const N=JSON.parse(document.getElementById('noms').textContent),sel=document.getElementById('ex-type'),lab=document.getElementById('ex-labo'),dec=document.getElementById('decode');
 const pl=document.getElementById('places'),M=pl&&JSON.parse(pl.textContent);
 const moi=lire().type;if(moi)sel.value=moi;

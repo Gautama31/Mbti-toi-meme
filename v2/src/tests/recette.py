@@ -60,6 +60,34 @@ with sync_playwright() as p:
     sys.path.insert(0,str(V2/'src/tests')); from reconstruire import reconstruire
     ds=g.evaluate("""async L=>{const m=await import('/v2/assets/moteur.js'),d=await import('/v2/assets/dossier.js'),R=await (await fetch('/v2/assets/dossier-donnees.json')).json();R.site=await (await fetch('/v2/assets/dossier-site.md')).text();const V={type:null,origine:null,test:null,vus:[],labo:null,histoire:[]};return L.map(x=>d.dossier(Object.assign(m.neuf(),x.st),V,{},{lus:[],rep:{}},R))}""",e)
     ok('calcul refait depuis les dossiers',all(reconstruire(t)==((a:=x['att'])['step'],a['hi'] if a['step']>2 else None,a['lo'] if a['step']>2 else None) for x,t in zip(e,ds))); ok('dossiers sans trou',not any(m in t for t in ds for m in('undefined','NaN','[object')))
+    # Parcours complexes tirés au hasard (toujours les mêmes) : le dossier seul doit suffire à tout refaire, et chaque cas délicat doit être couvert
+    SIM="""async N=>{const m=await import('/v2/assets/moteur.js'),d=await import('/v2/assets/dossier.js'),r=await import('/v2/assets/regles.js'),R=await (await fetch('/v2/assets/dossier-donnees.json')).json();R.site='## Annexe A. (coupée pour le test)';
+     let g=1;const al=()=>{g=(g*1103515245+12345)%2147483648;return g/2147483648},pick=a=>a[Math.floor(al()*a.length)],out=[];
+     for(let n=0;n<N;n++){const p=r.pile(pick(r.TYPES)),bruit=[0,.15,.35,1][n%4],st=m.neuf();m.poser(st);
+      const rang=k=>{k=k.replace(/^[xg]:/,'');const i=k.includes('-')?p.slice(0,4).findIndex(f=>k.split('-').includes(f)):p.findIndex(f=>k.length===2?f===k:f[0]===k);return i<0?9:i};
+      if(n%5)m.SW.forEach((c,i)=>{st.sw[i]=al()<bruit?pick(['y','n','d']):rang(c.k)<2?'y':'n'});st.si=16;if(n%7===0)st.pre=pick(r.TYPES);
+      let cvFait=false;for(let t=0;t<60;t++){const h=m.compute(),c0=st.cv?JSON.stringify(st.cv):null,nx=m.next(h);if(c0)st.cv=JSON.parse(c0);
+       if(!nx){if(cvFait||h.step<3||n%6===5)break;const T=m.typeOf(h.hi,h.lo),mode=n%4;st.cv={t:T,v:m.CVV,a:{},i:m.CVS.length,at:st.order.length};m.CVS.forEach((q,i)=>{st.cv.a[q.id]=mode===0?'C':mode===1?'A':mode===2?(i%2?'C':'A'):pick(['C','A','both','none','dep','early'])});cvFait=true;continue}
+       const id=nx[0],pp=m.prePairs(h),pair=m.SC[id]?undefined:m.PREQ[id]&&pp[id]?pp[id].slice():h.pair?h.pair.slice():undefined,s=m.getScene(id,pair),z=al();let sel=[];
+       if(z<bruit*.25)sel=[];else if(z<bruit*.45&&s.ch.length>1)sel=[0,1];else if(al()<bruit)sel=[Math.floor(al()*s.ch.length)];else sel=[s.ch.map((c,i)=>[rang(c.k),i]).sort((a,b)=>a[0]-b[0])[0][1]];
+       if(id[0]==='x'&&n%3===0)sel=pick([[],[],[0,1],[1]]);
+       st.ans[id]={sel,chip:sel.length?null:'none',text:'',pair};const k=st.order.indexOf(id);if(k>=0)st.order.splice(k,1);st.order.push(id)}
+      const c0=st.cv?JSON.stringify(st.cv):null,h=m.compute(),V={type:n%2?pick(r.TYPES):null,origine:n%2?'choisi':null,test:null,vus:[],labo:null,histoire:[]},avant=JSON.stringify(st),md=d.dossier(st,V,{},{lus:[],rep:{}},R),pur=JSON.stringify(st)===avant;
+      let neutre=true;const xs=st.order.filter(i=>i[0]==='x');if(xs.length&&xs.every(i=>st.ans[i].sel.length!==1)){const s2=JSON.parse(avant);s2.order=s2.order.filter(i=>i[0]!=='x');xs.forEach(i=>delete s2.ans[i]);m.poser(s2);const h2=m.compute();neutre=h2.hi===h.hi&&h2.lo===h.lo&&h2.step===h.step}
+      out.push({md,pur,neutre,step:h.step,hi:h.step>2?h.hi:null,lo:h.step>2?h.lo:null,n:st.order.length,type:h.step===4?m.typeOf(h.hi,h.lo):null,sel:st.order.map(i=>st.ans[i].sel.length)})}
+     return out}"""
+    S9=g.evaluate(SIM,600); faux=[i for i,z in enumerate(S9) if reconstruire(z['md'])!=(z['step'],z['hi'],z['lo'])]; ok(f'600 parcours complexes refaits depuis le dossier seul ({len(faux)} faux) {faux[:5]}',not faux)
+    cas={'réponses multiples':lambda z:2 in z['sel'],'réponses neutres':lambda z:0 in z['sel'],'égalité départagée':lambda z:'par une règle de départage (R8)' in z['md'],'avance de l’échauffement':lambda z:'(échauffement, R2)' in z['md'],'avance de cohérence':lambda z:'(cohérence, R7)' in z['md'],'correction de structure':lambda z:'correction de structure (R9)' in z['md'],
+     'toutes les scènes jouées':lambda z:'toutes les scènes prévues ont été jouées' in z['md'],'contre-validation favorable':lambda z:'- Verdict : va dans le sens' in z['md'],'contre-validation en tension':lambda z:'- Verdict : tension' in z['md'],'contre-validation sans signal':lambda z:'- Verdict : non concluant' in z['md'],
+     'ordre rouvert':lambda z:'[R11 :' in z['md'] and 'Réouverture de l’ordre : oui' in z['md'],'famille rouverte par les axes':lambda z:'[R12 :' in z['md'] and 'non conforme (choisi' in z['md'],'axe sans réponse':lambda z:'sans réponse exploitable. Aucun effet' in z['md'],'axe double':lambda z:'réponse double. Aucun effet' in z['md'],'type changé par la personne':lambda z:'différente du moteur' in z['md'],'plafond de scènes':lambda z:z['n']>=28}
+    nb={k:sum(f(z) for z in S9) for k,f in cas.items()}; print('Cas couverts :',nb)
+    for k,v in nb.items(): ok(f'cas couvert : {k} ({v})',v>=3)
+    ok('axes sans réponse : jamais défavorables',all(z['neutre'] for z in S9)); ok('créer le dossier ne change pas le parcours',all(z['pur'] for z in S9))
+    der=[z for z in S9 if z['type'] and 'Hypothèse à ce moment' in z['md']]; ko=[i for i,z in enumerate(der) if re.findall(r'Hypothèse à ce moment : (\w{4})',z['md'].split('### 10.3')[0])[-1]!=z['type']]; ok(f'le déroulé finit sur la bonne hypothèse ({len(ko)} faux sur {len(der)})',not ko and len(der)>300)
+    ok('dossiers complexes sans trou',not any(m in z['md'] for z in S9 for m in('undefined','NaN','[object','null')))
+    for z in S9[:60]:
+        c9=z['md'].split('### 10.4')[1].split('### 10.5')[0] if '### 10.5' in z['md'] else z['md'].split('### 10.4')[1].split('### 10.6')[0]; ok('couverture des huit fonctions',len(re.findall(r'(?m)^\| (?:Ne|Ni|Se|Si|Fe|Fi|Te|Ti) \|',c9))==8)
+        n9=re.findall(r'(?m)^### (1\.\d+)',z['md']); ok('numérotation 1.x continue',n9==[f'1.{i+1}' for i in range(len(n9))])
     # Se découvrir : choisir, tester, garder, changer
     DE='/v2/se-decouvrir/'; ty=lambda:g.evaluate("(JSON.parse(localStorage.getItem('mtm-v2-voyage'))||{}).type")
     g.evaluate('localStorage.clear()'); g.goto(U+DE); ok('aucun type',g.locator('#mon-type .types button').count()==16)
@@ -352,9 +380,10 @@ with sync_playwright() as p:
     for z in q9:
         if k9<len(att) and z.startswith(att[k9]): k9+=1
     ok(f'chronologie dans l’ordre ({k9})',k9==len(att)); ok('rien appris avant le test','aucune activité de découverte du modèle enregistrée' in ch)
-    ok('consignes nouvelles',all(t in f for t in('### 1.4 Rouvrir','### 1.5 Lire une réponse','**La confrontation**','### 1.10 Annexe','### 9.4 Contre-épreuve par axes','**R15')))
+    ok('consignes nouvelles',all(t in f for t in('### 1.4 Rouvrir','### 1.5 Lire une réponse','**La confrontation**','### 1.9 Annexe : contre-épreuve par axes','### 9.4 Contre-épreuve par axes','**R15')))
+    ok('format 3.3',all(t in f for t in('| Format du dossier | 3.3 |','### Tenir l’état des hypothèses','Seule la section 11 s’enrichit','Déroulé des décisions','**Où en est chaque activité**','Erreurs repérées dans le dossier')) and not _re.search('Niveau [123]\\*\\*|discordan|confortée|Verdict : cohérent|Parties terminées :',f))
     ok('type caché avant la section 10',not _re.search(r'INFP\*\*|retenu.{0,40}(INFP|INFJ|INTP)',f.split('\n## 9.')[0])); ok('jamais proposées','Jamais proposées dans ses scènes : ' in f)
-    g.goto(U+'/v2/comprendre/fonctions/'); g.click('#Ni summary'); g.wait_for_timeout(200); g.goto(U+'/v2/mon-voyage/'); ok('fiche notée','Fiche de fonction lue : Ni' in g.evaluate("localStorage.getItem('mtm-v2-journal')")); g.wait_for_selector('#dos-dl:not([disabled])')
+    g.goto(U+'/v2/comprendre/fonctions/'); g.click('#Ni summary'); g.wait_for_timeout(200); g.goto(U+'/v2/mon-voyage/'); ok('fiche notée','Fiche de fonction ouverte : Ni' in g.evaluate("localStorage.getItem('mtm-v2-journal')")); g.wait_for_selector('#dos-dl:not([disabled])')
     g.click('#dossier summary'); g.wait_for_timeout(200); ok('lecture à l’écran',len(g.input_value('#dos-txt'))>20000)
     if CAP: g.screenshot(path=str(CAP/'mv.png'),full_page=True)
     g.evaluate('localStorage.clear()')

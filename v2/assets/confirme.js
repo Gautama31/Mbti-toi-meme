@@ -1,9 +1,9 @@
 // Niveau confirmé : « Devine le type », les conversations SMS de la V1.
 // En plus : tout afficher, pause, vitesse, indices gradués, élisions.
-import {TYPES,pile,famille} from './regles.js?v=02c847736f';
-import {F,sig,signer,titreF} from './signes-ui.js?v=02c847736f';
-import {etiquette,nom} from './types-ui.js?v=02c847736f';
-import {lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=02c847736f';
+import {TYPES,pile,famille} from './regles.js?v=bc230b94f1';
+import {F,sig,signer,titreF} from './signes-ui.js?v=bc230b94f1';
+import {etiquette,nom} from './types-ui.js?v=bc230b94f1';
+import {lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=bc230b94f1';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie'),CV=D.conversations,B=D.liens;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const ins=x=>esc(x).replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
@@ -59,10 +59,10 @@ function avancer(){
   const r=z.getBoundingClientRect();if(r.top>innerHeight-150&&r.top<innerHeight+260)scrollBy({top:r.bottom-innerHeight+96,behavior:doux()});
 }
 const aller=id=>{const z=document.getElementById(id);if(z)z.scrollIntoView({behavior:doux(),block:'start'})};
-function noter(juste){if(S.lecture||S.note)return;S.note=1;consigner('Jeu confirmé : une conversation jouée');J.n++;if(juste)J.ok++;if(!J.vus.includes(S.c.id))J.vus.push(S.c.id)}
+function noter(juste){if(S.lecture||S.note)return;S.note=1;consigner('Jeu confirmé : conversation « '+S.c.title+' », réponse donnée');J.n++;if(juste)J.ok++;if(!J.vus.includes(S.c.id))J.vus.push(S.c.id)}
 el.addEventListener('click',e=>{const b=e.target.closest('button[data-a]');if(!b)return;const a=b.dataset.a,v=b.dataset.v;
   if(a==='porte'){tirer(PORTES[+v]);rendre();scrollTo(0,0)}
-  else if(a==='lire'){S={p:PORTES[0],c:CV.find(c=>c.type===v),i:0,essais:[],su:true,lecture:true};rendre();scrollTo(0,0)}
+  else if(a==='lire'){S={p:PORTES[0],c:CV.find(c=>c.type===v),i:0,essais:[],su:true,lecture:true};consigner('Jeu confirmé : conversation « '+S.c.title+' » lue sans jouer');rendre();scrollTo(0,0)}
   else if(a==='portes'){S=null;rendre();scrollTo(0,0)}
   else if(a==='pause'){S.pause=!S.pause;rendre()}
   else if(a==='vitesse'){J.vitesse=(J.vitesse+1)%3;save();rendre()}
