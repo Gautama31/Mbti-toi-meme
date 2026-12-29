@@ -1062,3 +1062,4 @@ P654|Sì.
 1203|Dare la mia opinione
 1204|Questo ritratto ti somiglia, o per niente?
 1205|Dimmi che cosa suona giusto e che cosa suona falso, anche in due righe, nella tua lingua. Leggo tutto.
+1206|Tocca lo schermo per restare qui.

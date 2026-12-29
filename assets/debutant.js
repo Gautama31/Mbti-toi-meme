@@ -1,6 +1,7 @@
 // Jeu débutant : les questions du conte à la suite, avec le contexte et les deux choix expliqués à chaque fois.
-import {F,sig,signer,titreF} from './signes-ui.js?v=7b8e15e367';
-import {lireConte,lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=7b8e15e367';
+import {F,sig,signer,titreF} from './signes-ui.js?v=0e89ba7ba2';
+import {enchainer} from './auto.js?v=0e89ba7ba2';
+import {lireConte,lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=0e89ba7ba2';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie');
 const Q=D.manches.flatMap((m,k)=>m.items.map((x,j)=>({...x,m,k,j,id:m.id+j})));
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'));
@@ -52,7 +53,7 @@ function vueFin(){
 }
 function rendre(f){el.innerHTML=accueil?vueAccueil():P.i>=P.file.length?vueFin():vueQuestion();const n=f&&document.getElementById(f);if(n)n.focus({preventScroll:f!=='suite'})}
 el.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
-  if(a==='rep'){const q=cur();if(P.rep[q.id])return;P.rep[q.id]=b.dataset.v;P.le=moment();save();rendre('suite');document.getElementById('suite').scrollIntoView({block:'nearest'});return}
+  if(a==='rep'){const q=cur();if(P.rep[q.id])return;P.rep[q.id]=b.dataset.v;P.le=moment();save();rendre('suite');const s=document.getElementById('suite');if(P.rep[q.id]===q.a)enchainer(s,el.querySelector('.retour').innerText);(s.nextElementSibling||s).scrollIntoView({block:'nearest'});return}
   if(a==='suite'){avancer(P);if(P.i>=P.file.length&&complet()){P.fini=true;consigner('Jeu débutant : partie terminée');(P.parties=P.parties||[]).push({le:moment(),ok:bons(),sur:Q.length});P.parties=P.parties.slice(-20);P.meilleur=Math.max(P.meilleur,bons())}}
   if(a==='suivre'){accueil=false;consigner('Jeu débutant : partie commencée');P=neuf();reprendre(P);avancer(P)}
   if(a==='neuf'){accueil=false;consigner('Jeu débutant : partie commencée');P=neuf();P.ignore=vusConte.slice()}

@@ -1,7 +1,8 @@
 // Niveau intermédiaire : les 32 scènes de la V1, par séries de 8, avec des indices gradués.
-import {FONCTIONS,famille} from './regles.js?v=7b8e15e367';
-import {F,sig,signer,titreF,motA} from './signes-ui.js?v=7b8e15e367';
-import {lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=7b8e15e367';
+import {FONCTIONS,famille} from './regles.js?v=0e89ba7ba2';
+import {F,sig,signer,titreF,motA} from './signes-ui.js?v=0e89ba7ba2';
+import {enchainer} from './auto.js?v=0e89ba7ba2';
+import {lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=0e89ba7ba2';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie'),S=D.scenes,N=S.length,PAS=8;
 const ins=x=>x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
 /** Ordre mélangé, sans deux fonctions de même mode à la suite. */
@@ -35,7 +36,7 @@ function vPause(){const s=P.i/PAS;return '<div class="card"><h2 id="q" tabindex=
 function vFin(){const n=nb(0,N);return '<div class="card"><h2 id="q" tabindex="-1">'+n+' sur '+N+' du premier coup</h2><p>'+(n>=26?'Très bel œil : tu reconnais les fonctions dans la vie de tous les jours.':n>=16?'Bonne base. L’attitude (i ou e) est souvent ce qui se travaille le plus.':'Un bon début : refais une série, les images vont s’installer.')+'</p>'+cf()+'<button class="cta" data-a="neuf">Rejouer dans un autre ordre</button><a class="sec" href="'+D.liens.suite+'">Passer au niveau 3</a></div>'}
 function rendre(f){el.innerHTML=accueil?vAccueil():P.i>=N?vFin():P.pause?vPause():vScene();const n=f&&document.getElementById(f);if(n)n.focus({preventScroll:f!=='suite'})}
 el.addEventListener('click',e=>{const b=e.target.closest('button[data-a]');if(!b)return;const a=b.dataset.a,k=P.ordre[P.i];
-  if(a==='rep'){const q=S[k],t=P.essais[k]||(P.essais[k]=[]);if(P.vu[k]||t.includes(q.f))return;t.push(b.dataset.v);P.le=moment();if(t.length>=4&&!t.includes(q.f))P.vu[k]=1;save();const f=P.vu[k]||t.includes(q.f);rendre(f?'suite':null);el.querySelector('.retour').scrollIntoView({block:'nearest'});if(f)document.getElementById('suite').scrollIntoView({block:'nearest'});return}
+  if(a==='rep'){const q=S[k],t=P.essais[k]||(P.essais[k]=[]);if(P.vu[k]||t.includes(q.f))return;t.push(b.dataset.v);P.le=moment();if(t.length>=4&&!t.includes(q.f))P.vu[k]=1;save();const f=P.vu[k]||t.includes(q.f);rendre(f?'suite':null);el.querySelector('.retour').scrollIntoView({block:'nearest'});if(f){const s=document.getElementById('suite');if(t.includes(q.f))enchainer(s,el.querySelector('.retour p').innerText);(s.nextElementSibling||s).scrollIntoView({block:'nearest'})}return}
   if(a==='voir'){P.vu[k]=1;save();rendre('suite');return}
   if(a==='suite'){P.i++;P.pause=P.i<N&&P.i%PAS===0?1:0;if(P.i>=N){P.fini=true;consigner('Jeu intermédiaire : partie terminée');(P.parties=P.parties||[]).push({le:moment(),ok:nb(0,N),sur:N});P.parties=P.parties.slice(-20);P.meilleur=Math.max(P.meilleur,nb(0,N))}}
   if(a==='reprendre')P.pause=0;if(a==='neuf'){accueil=false;consigner('Jeu intermédiaire : partie commencée');P=neuf()}

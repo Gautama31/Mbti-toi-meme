@@ -241,6 +241,14 @@ with sync_playwright() as p:
     ok('seize contenus différents',len(vt)==16); ok('comparaison repliée',not g.is_visible('#autres')); g.click('[data-w=comparer]'); vp=set()
     for z in piles: g.click(f'#autres [data-v={z}]'); vp.add(g.inner_text('.exprof')); ok('enseignant '+z,f'comment un {z} l’exercerait' in g.inner_text('#prof'))
     ok('seize enseignants',len(vp)==16)
+    # Passage automatique : seulement si la réponse est trouvée, et annulé par un toucher
+    g.evaluate('localStorage.clear()'); g.goto(U+'/jeu/debutant/'); g.click('[data-a=neuf]'); av=lambda:g.inner_text('.avance .ligne span')
+    g.click('.choixr[data-v=r]'); ok('annonce du passage',g.is_visible('.rester') and g.locator('#suite.auto').count()==1); g.wait_for_function("document.querySelector('.avance .ligne span').innerText.startsWith('2')",timeout=9000); ok('trouvé : question suivante',av()=='2 / 20')
+    g.click('.choixr[data-v=r]'); ok('raté : rien d’annoncé',g.locator('.rester').count()==0); g.wait_for_timeout(7600); ok('raté : on reste',av()=='2 / 20'); g.click('#suite')
+    g.click('.choixr[data-v=c]'); g.click('h1'); ok('toucher annule',g.locator('.rester').count()==0); g.wait_for_timeout(7600); ok('annulé : on reste',av()=='3 / 20'); g.click('#suite'); ok('bouton toujours utile',av()=='4 / 20')
+    J2={x['t']:x['f'] for x in json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']['intermediaire']}; pl9=lambda x:x.replace('\u00a0',' ').strip()
+    g.goto(U+'/jeu/intermediaire/'); g.click('[data-a=neuf]'); t9=pl9(g.inner_text('blockquote')); g.click(f'[data-a=rep][data-v={J2[t9]}]'); g.wait_for_function("t=>document.querySelector('blockquote').innerText.replace(/\\u00a0/g,' ').trim()!==t",arg=t9,timeout=9000); ok('niveau 2 : scène suivante',av()=='2 / 8')
+    g.click('[data-a=rep] >> nth=0') if J2[pl9(g.inner_text('blockquote'))]!='Ne' else g.click('[data-a=rep] >> nth=1'); g.click('[data-a=voir]'); ok('niveau 2 : réponse demandée, on reste',g.locator('.rester').count()==0); g.evaluate('localStorage.clear()')
     # Le travail au laboratoire, et une fonction dans tous ses états
     g.evaluate('localStorage.clear()')
     for t in piles:

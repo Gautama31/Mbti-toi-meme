@@ -1061,3 +1061,4 @@ P654|Sí.
 1203|Dar mi opinión
 1204|¿Este retrato se parece a ti, o nada en absoluto?
 1205|Dime qué suena acertado y qué suena falso, aunque sea en dos líneas, en tu idioma. Lo leo todo.
+1206|Toca la pantalla para quedarte aquí.

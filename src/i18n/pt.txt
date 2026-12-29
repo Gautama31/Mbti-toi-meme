@@ -1061,3 +1061,4 @@ P654|Sim.
 1203|Dar a minha opinião
 1204|Este retrato se parece com você, ou nem um pouco?
 1205|Diga o que soa certo e o que soa falso, mesmo em duas linhas, na sua língua. Leio tudo.
+1206|Toque na tela para ficar aqui.
