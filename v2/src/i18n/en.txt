@@ -765,8 +765,8 @@ P654|Yes.
 915|Your first two functions are taking shape
 916|Find the two
 917|See which one comes first
-918|Now the goal changes. We are looking for the one that comes first, even when nothing is asked of you.
-919|Both answers may sound like you. That’s normal: choose the one that comes before the other.
+918|The next questions will look like the previous ones, but the goal changes. We are no longer looking for what sounds like you: we are looking for what comes first, even when nothing is asked of you.
+919|Both answers may speak to you. That’s normal: choose the one that arrives before the other.
 920|Decide between them
 921|See which ones
 922|<x1/> and <x2/>. Knowing them may influence your answers.

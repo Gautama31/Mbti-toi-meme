@@ -38,7 +38,7 @@ const ETAPE={1:'Tes deux préférences',2:'Leur attitude',3:'Laquelle vient en p
 const pause=()=>{if(st.v!=='sc'||st.edit||st.halte||!st.order.length)return null;const h=M.compute();
   return h.step===3&&h.pair&&!st.order.some(id=>{const c=M.getScene(id,st.ans[id].pair);return c&&c.st==='ord'})?h.pair:null};
 const vPause=([a,b])=>'<div class="card halte"><p class="niv">Point d’étape</p><h1 class="moyen" id="q" tabindex="-1">Tes deux premières fonctions se dessinent</h1><ul><li>Trouver les deux</li><li aria-current="step">Voir laquelle passe devant</li></ul>'+
-  '<p>Maintenant, le but change. On cherche celle qui vient en premier, même quand rien ne t’est demandé.</p><p>Les deux réponses vont peut-être te ressembler. C’est normal : choisis celle qui vient avant l’autre.</p>'+
+  '<p>Les prochaines questions vont ressembler aux précédentes, mais le but change. On ne cherche plus ce qui te ressemble : on cherche ce qui vient en premier, même quand rien ne t’est demandé.</p><p>Les deux réponses te parleront peut-être. C’est normal : choisis celle qui arrive avant l’autre.</p>'+
   '<button class="cta" data-a="halte">Départager</button><details class="indices"><summary>Voir lesquelles</summary><p class="small">'+F(a)+' et '+F(b)+'. Les connaître peut influencer tes réponses.</p></details></div>'+
   '<div class="ligne"><button class="link" data-a="prec">← Changer ma dernière réponse</button></div>';
 function vSc(){

@@ -1,6 +1,6 @@
 // Mon voyage : créer le dossier sur l’appareil, le télécharger ou le copier.
-import {neuf} from './moteur.js?v=f033524b39';
-import {lire,lireTest,lireJeu,lireConte,lireJournal,jour} from './voyage.js?v=f033524b39';
+import {neuf} from './moteur.js?v=f18dd5666a';
+import {lire,lireTest,lireJeu,lireConte,lireJournal,jour} from './voyage.js?v=f18dd5666a';
 const $=i=>document.getElementById(i),dl=$('dos-dl'),cp=$('dos-cp'),msg=$('dos-msg'),txt=$('dos-txt');
 // Hors français, le cadre et les consignes à l’IA sont en anglais, les textes du site et de la personne dans sa langue.
 const LG=document.documentElement.lang,FR=LG==='fr',suffixe=FR?'':'-'+LG,NOMF={en:'mbti-yourself-file',es:'mbti-dosier',it:'mbti-dossier',pt:'mbti-dossie'};

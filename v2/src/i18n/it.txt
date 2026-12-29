@@ -774,8 +774,8 @@ P654|Sì.
 915|Le tue prime due funzioni prendono forma
 916|Trovare le due
 917|Vedere quale passa davanti
-918|Ora l’obiettivo cambia. Cerchiamo quella che viene per prima, anche quando nessuno ti chiede nulla.
-919|Forse entrambe le risposte ti somiglieranno. È normale: scegli quella che viene prima dell’altra.
+918|Le prossime domande somiglieranno alle precedenti, ma l’obiettivo cambia. Non cerchiamo più ciò che ti somiglia: cerchiamo ciò che viene per primo, anche quando nessuno ti chiede nulla.
+919|Forse entrambe le risposte ti diranno qualcosa. È normale: scegli quella che arriva prima dell’altra.
 920|Decidere tra le due
 921|Vedere quali sono
 922|<x1/> e <x2/>. Conoscerle può influenzare le tue risposte.
