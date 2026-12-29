@@ -280,7 +280,7 @@
 "puis son parent : deux possibles, pas plus",
 "{0}, c’est mon type",
 "Comment {0} est fait",
-"Touche une case pour voir ce que la fonction devient à cette place.",
+"Touche une fonction du schéma pour voir comment elle s’exprime à sa place.",
 "Pile de {0}",
 "{0} ↔ {1} miroir",
 "iNtuition extravertie",
@@ -1001,5 +1001,7 @@
 "Ces types ont les mêmes quatre fonctions de lumière que {0}, à d’autres places. Ce qui vient facilement à l’un demande souvent plus d’effort à l’autre.",
 "Une partie de cette section s’inspire du guide de C.{0}. Joseph. Les textes sont de nous.",
 "Deux idées. Une fonction peut être encore jeune ou avoir mûri, quelle que soit sa place. Et certains types ont les mêmes quatre fonctions de lumière, dans un autre ordre : son guide les réunit en groupes, et la socionique aussi. On a repris ces idées avec nos mots, pas le reste de son système.",
-"« Type Grid Companion », {0}."
+"« Type Grid Companion », {0}.",
+"Fonction suivante : {0}",
+"Fonction précédente : {0}"
 ]

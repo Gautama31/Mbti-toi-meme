@@ -181,7 +181,7 @@ with sync_playwright() as p:
     if CAP: g.screenshot(path=str(CAP/'ac0.png'),full_page=True)
     g.goto(U+'/jeu/'); ok('invitation au niveau 1',g.is_visible('[data-invite]'))
     if CAP: g.screenshot(path=str(CAP/'ac1.png'),full_page=True)
-    g.goto(U+'/'); g.click('#debut'); ok('prologue annoncé','bases des fonctions cognitives' in g.inner_text('main')); g.click('text=Tourner la page'); g.wait_for_url('**/familles/'); g.wait_for_function("(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{}').lus||[]).length===2")
+    g.goto(U+'/'); g.click('#debut'); ok('prologue annoncé','bases des fonctions cognitives' in g.inner_text('main')); g.wait_for_function("(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{}').lus||[]).length===1"); g.click('text=Tourner la page'); g.wait_for_url('**/familles/'); g.wait_for_function("(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{}').lus||[]).length===2")
     g.goto(U+'/'); ok('reprendre le conte',g.inner_text('#debut')=='Reprendre le conte' and 'Chapitres lus : 2 sur 6' in g.inner_text('#debut-note')); g.goto(U+'/jeu/'); g.wait_for_function("document.querySelector('[data-invite]').innerText.includes('Reprendre')"); ok('reprise au niveau 1','Reprendre le conte, 2 / 6' in g.inner_text('[data-invite]'))
     g.evaluate("localStorage.setItem('mtm-v2-conte',JSON.stringify({lus:['a','b','c','d','e','f'],rep:{}}))"); g.goto(U+'/jeu/'); ok('conte toujours accessible au niveau 1',g.inner_text('[data-invite]').strip()=='Relire le conte'); g.goto(U+'/jeu/debutant/'); ok('plus d’invitation au jeu','le conte' not in g.inner_text('#partie').lower())
     CB=lambda:g.inner_text('#debut')=='Relire le conte' and g.get_attribute('#debut','href').endswith('/comprendre/conte/')
@@ -233,6 +233,14 @@ with sync_playwright() as p:
     # Une seule entrée pour les types et le laboratoire
     for z in ('','comprendre/'): g.goto(U+'/'+z); ok('une seule porte vers les types '+z,g.locator('main .liste a[href*="laboratoire"]').count()==1 and 'Le laboratoire des 16 types' in g.inner_text('main'))
     g.click('main .liste a[href*="laboratoire"]'); g.wait_for_selector('.grille.types button'); ok('les 16 types d’abord',g.locator('.grille.types button').count()==16 and g.get_attribute('[data-a=mode][data-v=type]','aria-pressed')=='true')
+    # Consigne et passage d'une fonction à la suivante
+    g.goto(U+L+'?type=INFJ'); ok('consigne du schéma','Touche une fonction du schéma' in g.inner_text('.consigne'))
+    ok('pas de précédente au début',g.locator('.precedente').count()==0)
+    for f in ('Fe','Ti','Se','Ne','Fi','Te','Si'): ok('suivante '+f,g.inner_text('.suivante').strip().endswith(f)); g.click('.suivante'); ok('affiche '+f,g.inner_text('.detail h3').strip().startswith(f))
+    ok('pas de suivante à la fin',g.locator('.suivante').count()==0); g.click('.precedente'); ok('revient à Te',g.inner_text('.detail h3').strip().startswith('Te'))
+    GL="([a,b])=>{const d=document.querySelector('.detail'),t=x=>new Touch({identifier:1,target:d,clientX:x,clientY:300});d.dispatchEvent(new TouchEvent('touchstart',{bubbles:true,touches:[t(a)]}));d.dispatchEvent(new TouchEvent('touchend',{bubbles:true,changedTouches:[t(b)]}))}"
+    g.evaluate(GL,[300,100]); ok('glisser vers la suivante',g.inner_text('.detail h3').strip().startswith('Si')); g.evaluate(GL,[100,300]); ok('glisser vers la précédente',g.inner_text('.detail h3').strip().startswith('Te')); g.evaluate(GL,[100,130]); ok('petit geste sans effet',g.inner_text('.detail h3').strip().startswith('Te'))
+    g.click('.noeud >> nth=2'); ok('toucher une fonction',g.inner_text('.detail h3').strip().startswith('Ti'))
     # Fonction encore jeune ou mûrie, et types aux mêmes fonctions
     tx=set()
     for t in piles:

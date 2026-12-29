@@ -251,7 +251,7 @@
 278|then its parent: two options, no more
 279|{0} is my type
 280|How {0} is made
-281|Tap a tile to see what the function becomes in that position.
+281|Tap a function in the diagram to see how it expresses itself in its position.
 282|Stack of {0}
 283|{0} ↔ {1} mirror
 284|Extraverted iNtuition
@@ -850,3 +850,5 @@ P654|Yes.
 1000|Part of this section is inspired by C.{0}. Joseph’s guide. The texts are ours.
 1001|Two ideas. A function can still be young or have matured, whatever its position. And some types have the same four functions in the light, in a different order: his guide brings them together in groups, and so does socionics. We took up these ideas in our own words, not the rest of his system.
 1002|“Type Grid Companion”, {0}.
+1003|Next function: {0}
+1004|Previous function: {0}

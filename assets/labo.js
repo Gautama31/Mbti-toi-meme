@@ -1,17 +1,17 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js?v=6573915e53';
-import {etiquette,nom} from './types-ui.js?v=6573915e53';
-import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=6573915e53';
-import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=6573915e53';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js?v=dc68b9c1c3';
+import {etiquette,nom} from './types-ui.js?v=dc68b9c1c3';
+import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=dc68b9c1c3';
+import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=dc68b9c1c3';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
-import {SIGNES as SIG} from './signes.js?v=6573915e53';
+import {SIGNES as SIG} from './signes.js?v=dc68b9c1c3';
 const el=document.getElementById('labo');
 const q=new URLSearchParams(location.search),s0=lire();
 const demande=(q.get('type')||'').toUpperCase();
 // Ordre voulu : lien partagé, puis type de la personne, puis dernier type observé, puis exemple.
 let T=estType(demande)?demande:s0.type||s0.labo||'ENFP';
 const dep=q.get('f');if(!estType(demande)&&FONCTIONS.includes(dep))T=typeDe(dep,secondaires(dep)[0]);
-let mode=q.get('par')==='fonctions'?'fonctions':'type',place=0,etat='naturel',autre=null;
+let sens=0,doigt=null,mode=q.get('par')==='fonctions'?'fonctions':'type',place=0,etat='naturel',autre=null;
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'));
 const p=x=>'<p>'+ins(x)+'</p>';
 const maj=x=>x[0].toUpperCase()+x.slice(1);
@@ -33,7 +33,7 @@ function detail(pl){
   const f=pl[place],P=R.positions[place],D=R.fonctions[f],c=famille(f),lum=place<4,ts=typesAvec(f,place).filter(t=>t!==T);
   return '<div class="detail '+c+'" aria-live="polite"><p class="k">'+(place+1)+' · '+mot(P.nom)+' · '+mot(P.repere)+'</p><h3 class="'+c+'">'+sig(f,24)+' '+f+' <small data-m>'+D.nom+'</small></h3><p class="ess">'+ins(D.essence)+'</p>'+
    (lum?'<p class="court"><span class="small">À cette place :</span> '+mot(ins(D.places[place].court))+'</p>'+p(D.places[place].manifestation)+'<p><span class="reg">'+(place%2?'Vigilance':'Élan')+'</span> <span class="small">: c’est le registre le plus fréquent à cette place</span></p>'+'<dl class="mur"><div><dt>Quand elle est encore jeune</dt><dd>'+ins(D.places[place].jeune)+'</dd></div><div><dt>Quand elle a mûri</dt><dd>'+ins(D.places[place].mur)+'</dd></div></dl>':'')+
-   p(P.texte)+(ts.length?'<p class="small">Même place chez '+ts.map(t=>'<button class="tlien" data-a="type" data-v="'+t+'">'+t+'</button>').join(', ')+'</p>':'')+'</div>';
+   p(P.texte)+(ts.length?'<p class="small">Même place chez '+ts.map(t=>'<button class="tlien" data-a="type" data-v="'+t+'">'+t+'</button>').join(', ')+'</p>':'')+'<div class="defile">'+(place>0?'<button class="sec precedente" data-a="place" data-v="'+(place-1)+'">Fonction précédente\u00a0: '+pl[place-1]+'</button>':'')+(place<7?'<button class="sec suivante" data-a="place" data-v="'+(place+1)+'">Fonction suivante\u00a0: '+pl[place+1]+'</button>':'')+'</div></div>';
 }
 const ETATS=[['naturel','Au naturel'],['exces','En excès'],['stress','Sous stress'],['ombre','Son ombre']];
 function reaction(pl){
@@ -72,7 +72,7 @@ function rendre(foc){
    (mode==='type'?'<div class="grille types">'+TYPES.map(t=>'<button data-a="type" data-v="'+t+'" aria-pressed="'+(t===T)+'">'+etiquette(t)+'</button>').join('')+'</div>'
    :'<p class="k">Choisis un héros</p><div class="grille">'+FONCTIONS.map(f=>'<button class="'+famille(f)+'" data-a="f1" data-v="'+f+'" aria-pressed="'+(f===a)+'">'+sig(f,17)+' '+f+'</button>').join('')+'</div><p class="k">puis son parent : deux possibles, pas plus</p><div class="grille g2">'+secondaires(a).map(f=>'<button class="'+famille(f)+'" data-a="f2" data-v="'+f+'" aria-pressed="'+(f===b)+'">'+sig(f,17)+' '+f+' <small>'+typeDe(a,f)+'</small></button>').join('')+'</div>')+
    monType()+'</div></div><div class="obs">'+
-   '<section><h2>Comment '+T+' est fait</h2><p class="lead">Touche une case pour voir ce que la fonction devient à cette place.</p><div class="card">'+schema(pl)+detail(pl)+'</div>'+meme()+'</section>'+
+   '<section><h2>Comment '+T+' est fait</h2><div class="card" id="pile"><p class="consigne">Touche une fonction du schéma pour voir comment elle s’exprime à sa place.</p>'+schema(pl)+detail(pl)+'</div>'+meme()+'</section>'+
    '<section id="reactions"><h2>Comment '+T+' réagit</h2><p class="lead">Touche une situation pour voir ce qui change.</p><div class="colle"><div class="seg quatre" role="group" aria-label="Situation">'+ETATS.map(([k,n])=>'<button data-a="etat" data-v="'+k+'" aria-pressed="'+(etat===k)+'">'+n+'</button>').join('')+'</div></div><div class="card texte">'+reaction(pl)+'</div></section>'+
    '<section><h2>Comparer '+T+' avec un autre</h2><div class="card texte">'+comparer(pl)+'</div></section>'+
    '<p class="small">Des tendances dans le cadre du modèle, pas des certitudes sur une personne.</p></div>';
@@ -84,15 +84,27 @@ function agir(a,v,n){
   if(a==='type')choisir(v);
   else if(a==='f1'){const b=pile(T)[1],c=secondaires(v);choisir(typeDe(v,c.includes(b)?b:c.find(f=>f[0]===b[0])||c[0]))}
   else if(a==='f2')choisir(typeDe(pile(T)[0],v));
-  else if(a==='mode')mode=v;else if(a==='place')place=+v;else if(a==='etat')etat=v;
+  else if(a==='mode')mode=v;else if(a==='place'){sens=Math.sign(+v-place);place=+v}else if(a==='etat')etat=v;
   else if(a==='autre'){if(!estType(v))return;autre=v}
   else if(a==='mien')retenir(T,'choisi');
   else if(a==='v1'){retenir(v,'v1');choisir(v)}
   rendre([a,v]);
   if(a==='etat'){const z=document.getElementById('reactions');if(z.getBoundingClientRect().top<0)z.scrollIntoView()}
+  if(a==='place'&&n.closest('.detail')){
+    const h=document.documentElement.dir==='rtl'?-1:1;
+    if(sens&&!matchMedia('(prefers-reduced-motion:reduce)').matches)el.querySelector('.detail').animate([{opacity:0,transform:'translateX('+sens*h*40+'px)'},{opacity:1,transform:'none'}],{duration:220,easing:'ease-out'});
+    document.getElementById('pile').scrollIntoView({block:'start'});
+  }
   if(y)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 }
 el.addEventListener('click',e=>{const n=e.target.closest('button[data-a],g[data-a]');if(n)agir(n.dataset.a,n.dataset.v,n)});
+// Glisser le doigt sur le cadre fait défiler les fonctions, comme les deux boutons.
+el.addEventListener('touchstart',e=>{const t=e.touches[0];doigt=e.touches.length===1&&e.target.closest('.detail')?[t.clientX,t.clientY]:null},{passive:true});
+el.addEventListener('touchend',e=>{
+  if(!doigt)return;const t=e.changedTouches[0],x=t.clientX-doigt[0],y=t.clientY-doigt[1];doigt=null;
+  if(Math.abs(x)<60||Math.abs(x)<2*Math.abs(y))return;
+  const n=el.querySelector((x<0)!==(document.documentElement.dir==='rtl')?'.suivante':'.precedente');if(n)agir('place',n.dataset.v,n);
+},{passive:true});
 el.addEventListener('keydown',e=>{const n=e.target.closest('g[data-a]');if(n&&(e.key==='Enter'||e.key===' ')){e.preventDefault();agir(n.dataset.a,n.dataset.v,n)}});
 el.addEventListener('change',e=>{if(e.target.matches('select[data-a]'))agir('autre',e.target.value,e.target)});
 rendre();

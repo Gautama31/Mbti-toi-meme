@@ -253,7 +253,7 @@
 278|y luego su padre: dos posibles, no más
 279|{0} es mi tipo
 280|Cómo está hecho {0}
-281|Toca una casilla para ver en qué se convierte la función en ese lugar.
+281|Toca una función del esquema para ver cómo se expresa en su lugar.
 282|Pila de {0}
 283|{0} ↔ {1} espejo
 284|iNtuición extravertida
@@ -858,3 +858,5 @@ P654|Sí.
 1000|Una parte de esta sección se inspira en la guía de C.{0}. Joseph. Los textos son nuestros.
 1001|Dos ideas. Una función puede ser aún joven o haber madurado, sea cual sea su lugar. Y algunos tipos tienen las mismas cuatro funciones de luz, en otro orden: su guía los reúne en grupos, y la socionia también. Hemos retomado estas ideas con nuestras palabras, no el resto de su sistema.
 1002|«Type Grid Companion», {0}.
+1003|Función siguiente: {0}
+1004|Función anterior: {0}
