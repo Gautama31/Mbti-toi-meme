@@ -770,3 +770,12 @@ P654|Yes.
 920|Decide between them
 921|See which ones
 922|<x1/> and <x2/>. Knowing them may influence your answers.
+923|Look elsewhere
+924|Measure my {0} functions
+925|The Sakinorva test measures the level of each of your {0} functions. It is long: {1} questions.
+926|Take the Sakinorva test ↗
+927|The lab of the {0} types
+928|Explore each type, and see how it is made and how it reacts.
+929|Choose a type to explore it, or combine two functions to build one. Either way, you see how it is made.
+930|Explore a type
+931|Build a type

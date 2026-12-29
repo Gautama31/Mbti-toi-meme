@@ -1,10 +1,10 @@
 // Niveau confirmé : « Devine le type », les conversations SMS de la V1.
 // En plus : tout afficher, pause, vitesse, indices gradués, élisions.
-import {compter} from './compteur.js?v=3a6fa695d3';
-import {TYPES,pile,famille} from './regles.js?v=3a6fa695d3';
-import {F,sig,mot,motA} from './signes-ui.js?v=3a6fa695d3';
-import {etiquette,nom} from './types-ui.js?v=3a6fa695d3';
-import {lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=3a6fa695d3';
+import {compter} from './compteur.js?v=b50c839cc7';
+import {TYPES,pile,famille} from './regles.js?v=b50c839cc7';
+import {F,sig,mot,motA} from './signes-ui.js?v=b50c839cc7';
+import {etiquette,nom} from './types-ui.js?v=b50c839cc7';
+import {lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=b50c839cc7';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie'),CV=D.conversations,B=D.liens;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const ins=x=>esc(x).replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');

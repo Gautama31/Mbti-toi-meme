@@ -1,4 +1,5 @@
 // Le portrait suit toujours le type retenu : choisi par la personne ou proposé par le test.
+import {partagent,sakinorva} from './ailleurs.js';
 import * as M from './moteur.js';
 import * as L from './labyrinthe.js';
 import {pile,famille,typesAvec} from './regles.js';
@@ -26,7 +27,7 @@ function sections(t){
    (r&&r!==t?'<button class="sec" data-a="type" data-v="'+r+'">Prendre le résultat du test : '+r+'</button>':'')+(joue?'':'<a class="sec" href="'+B+'test/">Vérifier avec le test</a>')]);
   S.push(['lumiere','Mes quatre fonctions de lumière',pl.slice(0,4).map((f,i)=>bloc(f,i,R.fonctions[f].places[i].court,p(lum(f,i)))).join('')+'<a class="sec" href="'+LAB+'?type='+t+'">Voir ma pile au laboratoire</a>']);
   S.push(['enfance','Et quand j’étais enfant ?','<h3>'+ins(Q.enfance[pl[0]][0])+'</h3>'+'<p>'+mot(ins(Q.enfance_avant))+' '+mot(ins(Q.enfance[pl[0]][1]))+'</p>'+p(Q.enfance_apres)]);
-  S.push(['alternative','L’hypothèse la plus proche : '+alt,'<p>Mêmes deux premières fonctions, dans l’ordre inverse. '+t+' commence par '+F(pl[0])+', '+alt+' par '+F(pl[1])+'.</p><p><b>'+t+' :</b> '+mot(ins(R.fonctions[pl[0]].places[0].court))+', puis '+mot(ins(R.fonctions[pl[1]].places[1].court))+'.</p><p><b>'+alt+' :</b> '+mot(ins(R.fonctions[pl[1]].places[0].court))+', puis '+mot(ins(R.fonctions[pl[0]].places[1].court))+'.</p><button class="sec" data-a="type" data-v="'+alt+'">Je me reconnais plutôt dans '+alt+'</button>']);
+  S.push(['alternative','L’hypothèse la plus proche\u00a0: '+alt,'<p>Mêmes deux premières fonctions, dans l’ordre inverse. '+t+' commence par '+F(pl[0])+', '+alt+' par '+F(pl[1])+'.</p><p><b>'+t+' :</b> '+mot(ins(R.fonctions[pl[0]].places[0].court))+', puis '+mot(ins(R.fonctions[pl[1]].places[1].court))+'.</p><p><b>'+alt+' :</b> '+mot(ins(R.fonctions[pl[1]].places[0].court))+', puis '+mot(ins(R.fonctions[pl[0]].places[1].court))+'.</p><button class="sec" data-a="type" data-v="'+alt+'">Je me reconnais plutôt dans '+alt+'</button>']);
   S.push(['exces','Quand ma lumière en fait trop','<h3>Ta force, quand plus rien ne la tempère</h3>'+p(Y.exces.force)+'<h3>La boucle</h3>'+p(Y.exces.boucle)+'<h3>La sortie</h3>'+p(Y.exces.sortie)]);
   S.push(['stress','Mon fonctionnement sous stress','<h3>Ta fonction inférieure, '+F(pl[3])+', peut prendre le dessus</h3>'+p(maj(R.fonctions[pl[3]].debordement))+'<h3>Pour en sortir, appuie-toi sur '+F(pl[1])+'</h3>'+p(maj(R.fonctions[pl[1]].appui)+'.')+'<p class="small">Une piste de lecture, pas un diagnostic : le stress a bien d’autres causes que le type.</p>']);
   const A=R.apprivoiser;
@@ -34,7 +35,7 @@ function sections(t){
   S.push(['chiffres','Mes réponses en chiffres',joue?chiffres(pl):'<p>Cette partie se remplit avec tes réponses au test.</p><a class="sec" href="'+B+'test/">Trouver mon type</a>']);
   const c=st.cv&&st.cv.t===t&&st.cv.i>=M.CVS.length?M.cvScore(st.cv):null;
   S.push(['contre','La contre-validation','<p>'+(c?{ok:'Faite : '+t+' est conforté.',tension:'Faite : il y a une tension avec '+alt+'.',open:'Faite : pas de signal net.'}[c.verdict]:'Six questions pour mettre '+t+' à l’épreuve, par la fonction qui te coûte le plus.')+'</p><a class="sec" href="'+B+'contre-validation/">'+(c?'Voir le détail':'Contre-valider '+t)+'</a>']);
-  S.push(['partagent','Ils partagent mon type','<p>Des célébrités et des personnages typés par les internautes, à prendre avec curiosité et recul. Ces sites n’utilisent pas toujours le même modèle qu’ici.</p><a class="sec" target="_blank" rel="noopener" href="https://www.personality-database.com/profile?personality='+Q.liens.pdb[t]+'">Voir sur Personality Database ↗</a><a class="sec" target="_blank" rel="noopener" href="https://www.16personalities.com/'+(document.documentElement.lang==='fr'?'fr/la-personnalite-'+t.toLowerCase():t.toLowerCase()+'-personality')+'">Voir sur 16Personalities ↗</a>']);
+  S.push(['partagent','Ils partagent mon type',partagent(t)]);
   S.push(['ia','En parler avec une IA','<p>Télécharge ton dossier complet et donne-le à l’IA de ton choix : elle pourra confirmer, nuancer ou te challenger.</p><a class="sec" href="'+el.dataset.voyage+'#dossier">Récupérer mon dossier</a>']);
   return S;
 }
@@ -43,7 +44,7 @@ function vue(ouvert){
   if(!t){el.innerHTML='<h1>Mon portrait</h1><div id="ct"></div><a class="cta" href="'+B+'test/">Trouver mon type avec le test</a>';monterChoix(document.getElementById('ct'),()=>vue());return}
   const X=R.types[t],S=sections(t);
   el.innerHTML='<h1>Mon portrait</h1><div id="ct"></div><section class="card texte"><h2>Ton fonctionnement d’ensemble</h2><p class="court">En une phrase : '+mot(ins(X.toi.phrase))+'</p>'+X.portrait.map(p).join('')+p(X.toi.melange)+'<p class="small">Des tendances, pas des certitudes : reconnais-toi là où ça résonne.</p></section><h2>Aller plus loin</h2><div class="plis">'+
-   S.map(([id,n,c],k)=>'<details class="pli" id="'+id+'"'+(ouvert===id?' open':'')+'><summary><span>'+(k+1)+'</span>'+n+'</summary><div>'+c+'</div></details>').join('')+'</div>';
+   S.map(([id,n,c],k)=>'<details class="pli" id="'+id+'"'+(ouvert===id?' open':'')+'><summary><span>'+(k+1)+'</span>'+n+'</summary><div>'+c+'</div></details>').join('')+'</div><section class="card" id="sakinorva"><h2>Mesurer mes 8 fonctions</h2>'+sakinorva()+'</section>';
   monterChoix(document.getElementById('ct'),()=>vue());
 }
 el.addEventListener('click',e=>{const b=e.target.closest('button[data-a=type]');if(!b)return;retenir(b.dataset.v,b.dataset.v===lire().test?'test':'choisi');vue();scrollTo(0,0)});

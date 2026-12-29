@@ -82,9 +82,8 @@ FCT = 'comprendre/fonctions/'
 CONTE = 'comprendre/conte/'
 INSP = 'comprendre/inspirations/'
 i_conte = ('Le conte','Les bases des fonctions cognitives, en six courts chapitres illustrés.',CONTE)
-i_labo = ('Le laboratoire','Construis un type, observe comment il est fait et comment il réagit.',LABO)
+i_labo = ('Le laboratoire des 16 types','Explore chaque type, et vois comment il est fait et comment il réagit.',LABO)
 i_fct = ('Les 8 fonctions','Leur définition, une par une.',FCT)
-i_types = ('Les 16 types','Choisis un type et ouvre-le au laboratoire.',LABO+'?par=type')
 i_test = ('Trouver mon type','Un échauffement, puis des scènes de la vie, une par écran.','se-decouvrir/test/')
 i_sms = ('Devine le type','Des conversations SMS drôles et caricaturales.','jeu/confirme/')
 i_deb = ('Jeu débutant : les outils du voyageur','20 questions pour poser les bases.','jeu/debutant/')
@@ -97,7 +96,7 @@ page('', 'MBTI Toi-même', 'Joue, comprends, découvre-toi et les autres.', tete
  '<p class="lead">Explore les fonctions cognitives de Jung, pour mieux comprendre ton fonctionnement et celui des autres.</p>'
  f'<div class="actions"><a class="cta" id="debut" href="{B}{CONTE}"><span data-lu="0">Commencer par le conte</span><span data-lu="1" hidden>Reprendre le conte</span><span data-lu="2" hidden>Relire le conte</span></a><p class="small" id="debut-note"><span data-lu="0">Six courts chapitres, environ 10 minutes, pour comprendre les bases des fonctions cognitives.</span><span data-lu="1" hidden>Chapitres lus : <b id="nlu">1</b> sur 6. Il explique les bases des fonctions cognitives.</span><span data-lu="2" hidden>Les bases des fonctions cognitives, en six courts chapitres.</span></p>'+DEBUT+f'<a class="sec" id="reprise" href="{B}{LABO}" data-test="{B}se-decouvrir/test/" data-portrait="{B}se-decouvrir/portrait/" hidden></a></div>')+
  '<h2>Ou choisis ta porte</h2><div class="univers">'+''.join(f'<a class="{c}" href="{B}{k}/">{ico(k)}<b>{n}</b><span>{t}</span></a>' for k,n,t,c in PORTES)+'</div>'
- '<h2>Accès directs</h2>'+liste([i_fct,i_types,i_test,i_sms]))
+ '<h2>Accès directs</h2>'+liste([i_fct,i_labo,i_test,i_sms]))
 NIV = [('Débutant','Les outils du voyageur','20 questions pour poser les bases : prise d’information ou de décision, puis les fonctions une à une.','jeu/debutant/'),
  ('Intermédiaire','Reconnais la fonction','32 petites scènes de tous les jours. À toi de trouver laquelle des 8 fonctions est à l’œuvre.','jeu/intermediaire/'),
  ('Confirmé','Devine le type','Des conversations SMS drôles et caricaturales. À toi de démasquer le type du personnage.','jeu/confirme/'),
@@ -115,7 +114,7 @@ def univers(k, img, intro, items):
     n = dict((u[0],u[1]) for u in UNIVERS)[k]
     page(k+'/', f'{n} · MBTI Toi-même', intro, tete(img,f'<h1>{n}</h1><p class="lead">{intro}</p>')+liste(items), k)
 page('jeu/','Jouer · MBTI Toi-même','Quatre niveaux, du débutant à l’expert.',tete('inn','<h1>Jouer</h1><p class="lead">Quatre niveaux, chacun s’appuie sur le précédent. Si tu débutes, commence par le premier.</p>')+niveaux(),'jeu')
-univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_conte,('Les fondamentaux','Perception et jugement, avec les mots de Jung.','comprendre/fondamentaux/'),i_fct,('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.','comprendre/quatre-lettres/'),('Les 8 positions','Du héros au démon.','comprendre/positions/'),i_labo,i_types,('Nos inspirations','De Jung à Beebe : qui a apporté quoi.',INSP)])
+univers('comprendre','four','Du conte pour débuter au laboratoire pour creuser. Entre par où tu veux.',[i_conte,('Les fondamentaux','Perception et jugement, avec les mots de Jung.','comprendre/fondamentaux/'),i_fct,('Les quatre lettres','Ce qu’elles disent, et ce qu’elles ne disent pas.','comprendre/quatre-lettres/'),('Les 8 positions','Du héros au démon.','comprendre/positions/'),i_labo,('Nos inspirations','De Jung à Beebe : qui a apporté quoi.',INSP)])
 def carte(titre, texte, lien, etat):
     return f'<li><a href="{B}{lien}"><span class="tx"><b>{titre}</b><span>{texte}</span><strong data-etat="{etat}"></strong></span><span class="fl" aria-hidden="true">→</span></a></li>'
 DEC = 'se-decouvrir/'
@@ -131,7 +130,7 @@ def fiche(f):
 page(FCT,'Les 8 fonctions · MBTI Toi-même','Quatre modes, deux attitudes : huit fonctions.','<h1>Les 8 fonctions</h1><p class="lead">Quatre modes, chacun tourné vers l’intérieur (i) ou l’extérieur (e). Touche une fonction pour lire sa définition.</p>'
  '<h2>Prise d’information (perception)</h2><div class="fonctions">'+''.join(map(fiche,['Ne','Ni','Se','Si']))+'</div><h2>Prise de décision (jugement)</h2><div class="fonctions">'+''.join(map(fiche,['Fe','Fi','Te','Ti']))+'</div>','comprendre',[('Comprendre','comprendre/')])
 js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',',':')).replace('</','<\\/')
-page(LABO,'Le laboratoire · MBTI Toi-même','Construis un type et observe comment il réagit.','<h1>Le laboratoire</h1><p class="lead">Assemble deux fonctions ou choisis un type : le reste de la pile en découle.</p><div id="labo"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
+page(LABO,'Le laboratoire des 16 types · MBTI Toi-même','Explore chaque type, et vois comment il est fait et comment il réagit.','<h1>Le laboratoire des 16 types</h1><p class="lead">Choisis un type pour l’explorer, ou assemble deux fonctions pour en construire un. Dans les deux cas, tu vois comment il est fait.</p><div id="labo"><noscript>Le laboratoire a besoin de JavaScript.</noscript></div>'
  f'<script type="application/json" id="referentiel">{js(dict({k:R[k] for k in ("fonctions","positions","apprivoiser")}, types={t:{k:v for k,v in x.items() if k!="toi"} for t,x in R["types"].items()}))}</script>','comprendre',[('Comprendre','comprendre/')],['labo.js'])
 
 jeu = dict(R['jeux']['debutant'], noms={k:v['nom'] for k,v in R['fonctions'].items()}, definitions={k:v['definition'] for k,v in R['fonctions'].items()}, liens={'fonctions':B+FCT,'jouer':B+'jeu/','conte':B+CONTE,'suite':B+'jeu/intermediaire/'})
@@ -192,7 +191,7 @@ CHAP = [
 url = lambda k: CONTE if k=='prologue' else CONTE+k+'/'
 for i,(k,court,titre,img,sur,corps) in enumerate(CHAP):
     nav = '<nav class="cps" aria-label="Chapitres du conte">'+''.join(f'<a href="{B}{url(c[0])}" data-c="{c[0]}"{" aria-current=page" if c[0]==k else ""}><i></i>{c[1]}</a>' for c in CHAP)+'</nav>'
-    fin = f'<a class="cta" href="{B}{url(CHAP[i+1][0])}">Tourner la page</a>' if i<5 else f'<a class="cta" href="{B}{DEC}test/">Trouver mon type</a><a class="sec" href="{B}jeu/debutant/">Jouer avec ce que j’ai appris</a><a class="sec" href="{B}{LABO}">Voir comment un type se construit</a>'
+    fin = f'<a class="cta" href="{B}{url(CHAP[i+1][0])}">Tourner la page</a>' if i<5 else f'<a class="cta" href="{B}{DEC}test/">Trouver mon type</a><a class="sec" href="{B}jeu/debutant/">Jouer avec ce que j’ai appris</a><a class="sec" href="{B}{LABO}?par=fonctions">Voir comment un type se construit</a>'
     if i: fin += f'<a class="link" href="{B}{url(CHAP[i-1][0])}">← Page précédente</a>'
     page(url(k),f'{titre} · Le conte · MBTI Toi-même','Le voyageur aux huit outils.',f'<article class="pilev etroit conte" data-chapitre="{k}">{nav}<p class="niv">{sur}</p><h1 data-fr="{titre}">{titre}</h1>{image(img)}{corps}<div class="pilev">{fin}</div></article>','comprendre',[('Comprendre','comprendre/')]+([('Le conte',CONTE)] if i else []),['conte.js'])
 
@@ -228,7 +227,7 @@ import tempfile; (Path(tempfile.gettempdir())/'mtm-annexe.json').write_text(json
 (A/'dossier-donnees.json').write_text(json.dumps({'conditions':[v[0] for v in CP.VIE],'fonctions':R['fonctions'],'debutant':[{'id':m['id'],'nom':m['nom'],'question':m.get('question'),'items':m['items']} for m in dj['debutant']['manches']],'choix':dj['debutant']['choix'],'conte_choix':CO['choix'],'conte_q':CO['questions_huit'],
  'conte':[{'id':c[0],'titre':c[2]} for c in CHAP],'scenes':dj['intermediaire'],'conversations':[{'id':c['id'],'type':c['type'],'name':c['name'],'title':c['title']} for c in dj['confirme']['conversations']]},ensure_ascii=False),'utf-8')
 (A/'signes.js').write_text('export const SIGNES='+json.dumps(SIG)+';\n','utf-8')
-(A/'noms.js').write_text('export const NOMS='+json.dumps(R['noms_types'],ensure_ascii=False)+';\n','utf-8')
+(A/'noms.js').write_text('export const NOMS='+json.dumps(R['noms_types'],ensure_ascii=False)+';\nexport const PDB='+json.dumps(R['portrait']['liens']['pdb'])+';\n','utf-8')
 if not SE_DEVELOPPER and (V2/'se-developper').is_dir():
     import shutil; shutil.rmtree(V2/'se-developper')
 print(len(PAGES),'pages, version',version)

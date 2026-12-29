@@ -25,7 +25,7 @@ with sync_playwright() as p:
     liens=set()
     for u in PAGES:
         g.goto(U+u); ok('visible de Google '+u,('noindex' in g.get_attribute('meta[name=robots]','content'))==any(u.endswith(z) for z in CACHEES)); ok('compteur '+u,g.locator('script[data-goatcounter]').count()==1); ok('adresse officielle '+u,g.get_attribute('link[rel=canonical]','href')=='https://mbtitoimeme.com'+u); ok('neuf versions '+u,g.locator('link[hreflang]').count()==(0 if any(u.endswith(z) for z in CACHEES) else 10)); ok('9 langues '+u,g.locator('.lch').count()==9); ok('un h1 '+u,g.locator('h1').count()==1)
-        liens|=set(g.evaluate("[...document.querySelectorAll('main a,nav a,header a')].map(a=>a.pathname)"))
+        liens|=set(g.evaluate("[...document.querySelectorAll('main a,nav a,header a')].filter(a=>a.origin===location.origin).map(a=>a.pathname)"))
         for w in (320,360,366,390,768,1280):
             g.set_viewport_size({'width':w,'height':844}); ok(f'débordement {w} {u}',g.evaluate('document.documentElement.scrollWidth<=innerWidth')); ok(f'langues à l’écran {w} {u}',g.evaluate("(()=>{const l=[...document.querySelectorAll('.lch')],f=innerWidth-15;return l.every((b,i)=>{const r=b.getBoundingClientRect();const rtl=document.dir==='rtl',v=i&&l[i-1].getBoundingClientRect();return r.right<=f&&r.left>=15&&b.scrollWidth<=b.clientWidth+1&&(!i||(rtl?r.right<=v.left:r.left>=v.right))})})()")); ok(f'texte coupé {w} {u}',g.evaluate("[...document.querySelectorAll('main *:not(svg *),.nav *:not(svg *)')].filter(e=>e.offsetParent&&!e.closest('svg')).every(e=>{const r=e.getBoundingClientRect(),q=e.parentElement.getBoundingClientRect();return r.width===0||r.right<=q.right+1.5&&r.left>=q.left-1.5})"))
             if CAP and w in(390,1280): g.screenshot(path=str(CAP/(u.strip('/').replace('/','_')+f'_{w}.png')),full_page=True)
@@ -181,8 +181,8 @@ with sync_playwright() as p:
     if CAP: g.screenshot(path=str(CAP/'ac0.png'),full_page=True)
     g.goto(U+'/jeu/'); ok('invitation au niveau 1',g.is_visible('[data-invite]'))
     if CAP: g.screenshot(path=str(CAP/'ac1.png'),full_page=True)
-    g.goto(U+'/'); g.click('#debut'); ok('prologue annoncé','bases des fonctions cognitives' in g.inner_text('main')); g.click('text=Tourner la page'); g.wait_for_url('**/familles/'); g.wait_for_timeout(200)
-    g.goto(U+'/'); ok('reprendre le conte',g.inner_text('#debut')=='Reprendre le conte' and 'Chapitres lus : 2 sur 6' in g.inner_text('#debut-note')); g.goto(U+'/jeu/'); ok('reprise au niveau 1','Reprendre le conte, 2 / 6' in g.inner_text('[data-invite]'))
+    g.goto(U+'/'); g.click('#debut'); ok('prologue annoncé','bases des fonctions cognitives' in g.inner_text('main')); g.click('text=Tourner la page'); g.wait_for_url('**/familles/'); g.wait_for_function("(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{}').lus||[]).length===2")
+    g.goto(U+'/'); ok('reprendre le conte',g.inner_text('#debut')=='Reprendre le conte' and 'Chapitres lus : 2 sur 6' in g.inner_text('#debut-note')); g.goto(U+'/jeu/'); g.wait_for_function("document.querySelector('[data-invite]').innerText.includes('Reprendre')"); ok('reprise au niveau 1','Reprendre le conte, 2 / 6' in g.inner_text('[data-invite]'))
     g.evaluate("localStorage.setItem('mtm-v2-conte',JSON.stringify({lus:['a','b','c','d','e','f'],rep:{}}))"); g.goto(U+'/jeu/'); ok('conte toujours accessible au niveau 1',g.inner_text('[data-invite]').strip()=='Relire le conte'); g.goto(U+'/jeu/debutant/'); ok('plus d’invitation au jeu','le conte' not in g.inner_text('#partie').lower())
     CB=lambda:g.inner_text('#debut')=='Relire le conte' and g.get_attribute('#debut','href').endswith('/comprendre/conte/')
     g.goto(U+'/'); ok('conte lu : bouton du conte gardé',CB()); ok('puis le test',g.inner_text('#reprise')=='Trouver mon type' and '/test/' in g.get_attribute('#reprise','href'))
@@ -215,7 +215,7 @@ with sync_playwright() as p:
     g.goto(U+D); g.click('[data-a=neuf]'); ok('tout refaire','1 / 20' in g.inner_text('.avance')); g.evaluate('localStorage.clear()')
     g.goto(U+D); g.click('[data-a=neuf]'); g.click('.choixr[data-v=r]'); g.click('#suite'); g.goto(U+CT+'familles/'); ok('partie en cours visible',g.locator('.deja').first.is_visible()); g.evaluate('localStorage.clear()')
     # Fondamentaux, positions, quatre lettres
-    g.goto(U+'/comprendre/'); ok('plus rien en préparation dans Comprendre',g.locator('.liste em').count()==0 and g.locator('.liste a').count()==8)
+    g.goto(U+'/comprendre/'); ok('plus rien en préparation dans Comprendre',g.locator('.liste em').count()==0 and g.locator('.liste a').count()==7)
     REF=json.loads((V2/'src/referentiel/piles_v1.json').read_text())
     for z in ('fondamentaux','positions','quatre-lettres'):
         g.goto(U+f'/comprendre/{z}/'); x=g.inner_text('main'); ok(z+' sans tiret long ni trou','—' not in x and 'None' not in x and 'undefined' not in x)
@@ -230,6 +230,16 @@ with sync_playwright() as p:
     ok('exemple sans effet sur le type',g.evaluate("JSON.parse(localStorage.getItem('mtm-v2-voyage')||'{}').type||null") is None)
     g.goto(U+'/se-decouvrir/test/'); x=g.inner_text('main'); ok('état d’esprit avant le test',all(z in x for z in ('Avant de commencer','trouve ton réflexe premier','ni ce que tu as fait la dernière fois','pas le moi du travail','des tendances et des préférences, jamais des capacités')))
     if CAP: g.set_viewport_size({'width':367,'height':844}); g.screenshot(path=str(CAP/'intro.png'),full_page=True)
+    # Une seule entrée pour les types et le laboratoire
+    for z in ('','comprendre/'): g.goto(U+'/'+z); ok('une seule porte vers les types '+z,g.locator('main .liste a[href*="laboratoire"]').count()==1 and 'Le laboratoire des 16 types' in g.inner_text('main'))
+    g.click('main .liste a[href*="laboratoire"]'); g.wait_for_selector('.grille.types button'); ok('les 16 types d’abord',g.locator('.grille.types button').count()==16 and g.get_attribute('[data-a=mode][data-v=type]','aria-pressed')=='true')
+    # Liens vers les autres sites
+    LK="()=>[...document.querySelectorAll('[data-ailleurs]')].map(a=>a.dataset.ailleurs+' '+a.href)"
+    g.evaluate("localStorage.clear()"); g.goto(U+'/mon-voyage/'); ok('ailleurs sans type',g.evaluate(LK)==['sakinorva https://sakinorva.net/test/function_bunya?lang=fr'])
+    g.evaluate("localStorage.setItem('mtm-v2-voyage',JSON.stringify({v:1,type:'INFJ',origine:'choisi',vus:[],histoire:[]}))"); v9=[]
+    for z in ('mon-voyage/','se-decouvrir/portrait/'): g.goto(U+'/'+z); v9.append(g.evaluate(LK))
+    ok('mêmes trois liens au voyage et au portrait',v9[0]==v9[1] and len(v9[0])==3 and v9[0][1].endswith('/fr/la-personnalite-infj'))
+    g.goto(U+'/en/mon-voyage/'); ok('liens en anglais',g.evaluate(LK)[1:]==['16p https://www.16personalities.com/infj-personality','sakinorva https://sakinorva.net/test/function_bunya']); g.evaluate("localStorage.clear()")
     # Installation de l'application, sources
     M=json.loads((V2/'manifest.webmanifest').read_text()); ok('fiche de l’application',M['scope']=='/'==M['start_url']==M['id'] and all((RACINE/i['src'].strip('/')).exists() for i in M['icons']))
     g.set_viewport_size({'width':367,'height':844}); g.goto(U+'/comprendre/'); ok('bouton télécharger partout','Télécharger l’application' in g.inner_text('#installer') and g.locator('header #installer').count()==1 and g.get_attribute('link[rel=manifest]','href')=='/manifest.webmanifest')

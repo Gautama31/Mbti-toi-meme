@@ -778,3 +778,12 @@ P654|Sí.
 920|Desempatar
 921|Ver cuáles son
 922|<x1/> y <x2/>. Conocerlas puede influir en tus respuestas.
+923|Mirar en otros sitios
+924|Medir mis {0} funciones
+925|El test de Sakinorva mide el nivel de cada una de tus {0} funciones. Es largo: {1} preguntas.
+926|Hacer el test de Sakinorva ↗
+927|El laboratorio de los {0} tipos
+928|Explora cada tipo y mira cómo está hecho y cómo reacciona.
+929|Elige un tipo para explorarlo, o combina dos funciones para construir uno. En ambos casos, ves cómo está hecho.
+930|Explorar un tipo
+931|Construir un tipo

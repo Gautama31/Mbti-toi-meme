@@ -779,3 +779,12 @@ P654|Sì.
 920|Decidere tra le due
 921|Vedere quali sono
 922|<x1/> e <x2/>. Conoscerle può influenzare le tue risposte.
+923|Guardare altrove
+924|Misurare le mie {0} funzioni
+925|Il test di Sakinorva misura il livello di ognuna delle tue {0} funzioni. È lungo: {1} domande.
+926|Fare il test di Sakinorva ↗
+927|Il laboratorio dei {0} tipi
+928|Esplora ogni tipo, e guarda com’è fatto e come reagisce.
+929|Scegli un tipo per esplorarlo, o unisci due funzioni per costruirne uno. In entrambi i casi vedi com’è fatto.
+930|Esplorare un tipo
+931|Costruire un tipo

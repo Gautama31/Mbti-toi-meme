@@ -1,17 +1,17 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=3a6fa695d3';
-import {etiquette,nom} from './types-ui.js?v=3a6fa695d3';
-import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=3a6fa695d3';
-import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=3a6fa695d3';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec} from './regles.js?v=b50c839cc7';
+import {etiquette,nom} from './types-ui.js?v=b50c839cc7';
+import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=b50c839cc7';
+import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=b50c839cc7';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
-import {SIGNES as SIG} from './signes.js?v=3a6fa695d3';
+import {SIGNES as SIG} from './signes.js?v=b50c839cc7';
 const el=document.getElementById('labo');
 const q=new URLSearchParams(location.search),s0=lire();
 const demande=(q.get('type')||'').toUpperCase();
 // Ordre voulu : lien partagé, puis type de la personne, puis dernier type observé, puis exemple.
 let T=estType(demande)?demande:s0.type||s0.labo||'ENFP';
 const dep=q.get('f');if(!estType(demande)&&FONCTIONS.includes(dep))T=typeDe(dep,secondaires(dep)[0]);
-let mode=q.get('par')==='type'?'type':'fonctions',place=0,etat='naturel',autre=null;
+let mode=q.get('par')==='fonctions'?'fonctions':'type',place=0,etat='naturel',autre=null;
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'));
 const p=x=>'<p>'+ins(x)+'</p>';
 const maj=x=>x[0].toUpperCase()+x.slice(1);
@@ -65,7 +65,7 @@ function rendre(foc){
   const pl=pile(T),[a,b]=pl;
   el.innerHTML='<div class="banc"><div class="card paillasse">'+
    '<div class="eq" aria-live="polite" aria-label="'+a+' plus '+b+' égale '+T+'"><span class="tube '+famille(a)+'">'+sig(a,22)+'<b>'+a+'</b><small>Héros</small></span><i>+</i><span class="tube '+famille(b)+'">'+sig(b,22)+'<b>'+b+'</b><small>Parent</small></span><i>=</i><strong>'+T+'</strong></div><p class="nomt droite">'+nom(T)+'</p>'+
-   '<div class="seg" role="group" aria-label="Façon de construire">'+[['fonctions','Par les fonctions'],['type','Par le type']].map(([k,n])=>'<button data-a="mode" data-v="'+k+'" aria-pressed="'+(mode===k)+'">'+n+'</button>').join('')+'</div>'+
+   '<div class="seg" role="group" aria-label="Façon de construire">'+[['type','Explorer un type'],['fonctions','Construire un type']].map(([k,n])=>'<button data-a="mode" data-v="'+k+'" aria-pressed="'+(mode===k)+'">'+n+'</button>').join('')+'</div>'+
    (mode==='type'?'<div class="grille types">'+TYPES.map(t=>'<button data-a="type" data-v="'+t+'" aria-pressed="'+(t===T)+'">'+etiquette(t)+'</button>').join('')+'</div>'
    :'<p class="k">Choisis un héros</p><div class="grille">'+FONCTIONS.map(f=>'<button class="'+famille(f)+'" data-a="f1" data-v="'+f+'" aria-pressed="'+(f===a)+'">'+sig(f,17)+' '+f+'</button>').join('')+'</div><p class="k">puis son parent : deux possibles, pas plus</p><div class="grille g2">'+secondaires(a).map(f=>'<button class="'+famille(f)+'" data-a="f2" data-v="'+f+'" aria-pressed="'+(f===b)+'">'+sig(f,17)+' '+f+' <small>'+typeDe(a,f)+'</small></button>').join('')+'</div>')+
    monType()+'</div></div><div class="obs">'+

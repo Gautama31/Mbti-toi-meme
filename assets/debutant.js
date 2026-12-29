@@ -1,6 +1,6 @@
 // Jeu débutant : les questions du conte à la suite, avec le contexte et les deux choix expliqués à chaque fois.
-import {F,sig,signer,titreF} from './signes-ui.js?v=3a6fa695d3';
-import {lireConte,lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=3a6fa695d3';
+import {F,sig,signer,titreF} from './signes-ui.js?v=b50c839cc7';
+import {lireConte,lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=b50c839cc7';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie');
 const Q=D.manches.flatMap((m,k)=>m.items.map((x,j)=>({...x,m,k,j,id:m.id+j})));
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'));

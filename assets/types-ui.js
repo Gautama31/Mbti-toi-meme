@@ -1,4 +1,4 @@
 // Un bouton de type : le code, et dessous son nom d’après Keirsey.
-import {NOMS} from './noms.js?v=3a6fa695d3';
+import {NOMS} from './noms.js?v=b50c839cc7';
 export const nom=t=>NOMS[t];
 export const etiquette=t=>'<span class="ty"><b>'+t+'</b><small>'+NOMS[t]+'</small></span>';

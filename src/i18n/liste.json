@@ -921,5 +921,14 @@
 "Les deux réponses te parleront peut-être. C’est normal : choisis celle qui arrive avant l’autre.",
 "Départager",
 "Voir lesquelles",
-"<x1/> et <x2/>. Les connaître peut influencer tes réponses."
+"<x1/> et <x2/>. Les connaître peut influencer tes réponses.",
+"Voir ailleurs",
+"Mesurer mes {0} fonctions",
+"Le test de Sakinorva mesure le niveau de chacune de tes {0} fonctions. Il est long : {1} questions.",
+"Faire le test de Sakinorva ↗",
+"Le laboratoire des {0} types",
+"Explore chaque type, et vois comment il est fait et comment il réagit.",
+"Choisis un type pour l’explorer, ou assemble deux fonctions pour en construire un. Dans les deux cas, tu vois comment il est fait.",
+"Explorer un type",
+"Construire un type"
 ]

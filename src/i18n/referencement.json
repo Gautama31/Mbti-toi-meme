@@ -1,3 +1,154 @@
-{"jeu/":{"fr":["Jeux MBTI gratuits : reconnaître les types et les fonctions","Quatre niveaux pour apprendre à reconnaître les fonctions cognitives et les 16 types MBTI, de débutant à expert. Gratuit, sans inscription."],"en":["Free MBTI games: recognize types and functions","Four levels to learn to recognize cognitive functions and the 16 MBTI types, from beginner to expert. Free, no sign-up."],"es":["Juegos MBTI gratis: reconoce los tipos y las funciones","Cuatro niveles para aprender a reconocer las funciones cognitivas y los 16 tipos MBTI, de principiante a experto. Gratis, sin registro."],"it":["Giochi MBTI gratuiti: riconoscere i tipi e le funzioni","Quattro livelli per imparare a riconoscere le funzioni cognitive e i 16 tipi MBTI, da principiante a esperto. Gratis, senza registrazione."],"pt":["Jogos MBTI gratuitos: reconheça os tipos e as funções","Quatro níveis para aprender a reconhecer as funções cognitivas e os 16 tipos MBTI, de iniciante a especialista. Grátis, sem cadastro."],"ru":["Бесплатные игры MBTI: узнавай типы и функции","Четыре уровня, чтобы научиться узнавать когнитивные функции и 16 типов MBTI, от начинающего до эксперта. Бесплатно, без регистрации."],"zh":["免费 MBTI 小游戏：认出类型和功能","四个级别，从初级到专家，学会辨认认知功能和 16 种 MBTI 类型。免费，无需注册。"],"ko":["무료 MBTI 게임: 유형과 기능 알아보기","초급부터 전문가까지 네 단계로 인지 기능과 16가지 MBTI 유형을 알아보는 법을 익혀요. 무료, 가입 없음."],"ar":["ألعاب MBTI مجانية: تعرّف على الأنماط والوظائف","أربعة مستويات لتتعلّم تمييز الوظائف المعرفية وأنماط MBTI الستة عشر، من المبتدئ إلى الخبير. مجانًا ومن دون تسجيل."]},
-"se-decouvrir/test/":{"fr":["Test MBTI gratuit : trouver mon type","Un test MBTI gratuit fondé sur les fonctions cognitives de Jung : des scènes de la vie, sans inscription, et une hypothèse que tu peux vérifier."],"en":["Free MBTI test: find my type","A free MBTI test based on Jung’s cognitive functions: real-life scenes, no sign-up, and a hypothesis you can check."],"es":["Test MBTI gratis: encontrar mi tipo","Un test MBTI gratis basado en las funciones cognitivas de Jung: escenas de la vida, sin registro, y una hipótesis que puedes comprobar."],"it":["Test MBTI gratuito: trovare il mio tipo","Un test MBTI gratuito basato sulle funzioni cognitive di Jung: scene di vita, senza registrazione, e un’ipotesi che puoi verificare."],"pt":["Teste MBTI gratuito: descobrir meu tipo","Um teste MBTI gratuito baseado nas funções cognitivas de Jung: cenas da vida, sem cadastro, e uma hipótese que você pode verificar."],"ru":["Бесплатный тест MBTI: найти мой тип","Бесплатный тест MBTI на основе когнитивных функций Юнга: сцены из жизни, без регистрации, и гипотеза, которую можно проверить."],"zh":["免费 MBTI 测试：找到我的类型","基于荣格认知功能的免费 MBTI 测试：生活场景，无需注册，得到一个可以核实的假设。"],"ko":["무료 MBTI 테스트: 내 유형 찾기","융의 인지 기능을 바탕으로 한 무료 MBTI 테스트. 생활 속 장면으로, 가입 없이, 확인해 볼 수 있는 가설을 얻어요."],"ar":["اختبار MBTI مجاني: اعثر على نمطي","اختبار MBTI مجاني قائم على وظائف يونغ المعرفية: مشاهد من الحياة، من دون تسجيل، وفرضية يمكنك التحقّق منها."]},
-"comprendre/fonctions/":{"fr":["Les 8 fonctions cognitives de Jung : Ni, Ne, Si, Se, Ti, Te, Fi, Fe","Les huit fonctions cognitives du MBTI expliquées simplement : quatre modes, chacun tourné vers l’intérieur ou vers l’extérieur."],"en":["Jung’s 8 cognitive functions: Ni, Ne, Si, Se, Ti, Te, Fi, Fe","The eight cognitive functions of the MBTI, simply explained: four modes, each turned inward or outward."],"es":["Las 8 funciones cognitivas de Jung: Ni, Ne, Si, Se, Ti, Te, Fi, Fe","Las ocho funciones cognitivas del MBTI explicadas de forma sencilla: cuatro modos, cada uno dirigido hacia el interior o el exterior."],"it":["Le 8 funzioni cognitive di Jung: Ni, Ne, Si, Se, Ti, Te, Fi, Fe","Le otto funzioni cognitive dell’MBTI spiegate in modo semplice: quattro modi, ognuno rivolto verso l’interno o l’esterno."],"pt":["As 8 funções cognitivas de Jung: Ni, Ne, Si, Se, Ti, Te, Fi, Fe","As oito funções cognitivas do MBTI explicadas de forma simples: quatro modos, cada um voltado para o interior ou o exterior."],"ru":["8 когнитивных функций Юнга: Ni, Ne, Si, Se, Ti, Te, Fi, Fe","Восемь когнитивных функций MBTI простыми словами: четыре способа, каждый обращён внутрь или наружу."],"zh":["荣格的 8 种认知功能：Ni、Ne、Si、Se、Ti、Te、Fi、Fe","简单讲解 MBTI 的八种认知功能：四种模式，每一种都朝内或朝外。"],"ko":["융의 8가지 인지 기능: Ni, Ne, Si, Se, Ti, Te, Fi, Fe","MBTI의 여덟 가지 인지 기능을 쉽게 설명해요. 네 가지 방식이 각각 안쪽 또는 바깥쪽을 향해요."],"ar":["وظائف يونغ المعرفية الثماني: Ni وNe وSi وSe وTi وTe وFi وFe","شرح مبسّط للوظائف المعرفية الثماني في MBTI: أربعة أنماط عمل، كل منها متّجه نحو الداخل أو الخارج."]}}
+{
+"jeu/": {
+"fr": [
+"Jeux MBTI gratuits : reconnaître les types et les fonctions",
+"Quatre niveaux pour apprendre à reconnaître les fonctions cognitives et les 16 types MBTI, de débutant à expert. Gratuit, sans inscription."
+],
+"en": [
+"Free MBTI games: recognize types and functions",
+"Four levels to learn to recognize cognitive functions and the 16 MBTI types, from beginner to expert. Free, no sign-up."
+],
+"es": [
+"Juegos MBTI gratis: reconoce los tipos y las funciones",
+"Cuatro niveles para aprender a reconocer las funciones cognitivas y los 16 tipos MBTI, de principiante a experto. Gratis, sin registro."
+],
+"it": [
+"Giochi MBTI gratuiti: riconoscere i tipi e le funzioni",
+"Quattro livelli per imparare a riconoscere le funzioni cognitive e i 16 tipi MBTI, da principiante a esperto. Gratis, senza registrazione."
+],
+"pt": [
+"Jogos MBTI gratuitos: reconheça os tipos e as funções",
+"Quatro níveis para aprender a reconhecer as funções cognitivas e os 16 tipos MBTI, de iniciante a especialista. Grátis, sem cadastro."
+],
+"ru": [
+"Бесплатные игры MBTI: узнавай типы и функции",
+"Четыре уровня, чтобы научиться узнавать когнитивные функции и 16 типов MBTI, от начинающего до эксперта. Бесплатно, без регистрации."
+],
+"zh": [
+"免费 MBTI 小游戏：认出类型和功能",
+"四个级别，从初级到专家，学会辨认认知功能和 16 种 MBTI 类型。免费，无需注册。"
+],
+"ko": [
+"무료 MBTI 게임: 유형과 기능 알아보기",
+"초급부터 전문가까지 네 단계로 인지 기능과 16가지 MBTI 유형을 알아보는 법을 익혀요. 무료, 가입 없음."
+],
+"ar": [
+"ألعاب MBTI مجانية: تعرّف على الأنماط والوظائف",
+"أربعة مستويات لتتعلّم تمييز الوظائف المعرفية وأنماط MBTI الستة عشر، من المبتدئ إلى الخبير. مجانًا ومن دون تسجيل."
+]
+},
+"se-decouvrir/test/": {
+"fr": [
+"Test MBTI gratuit : trouver mon type",
+"Un test MBTI gratuit fondé sur les fonctions cognitives de Jung : des scènes de la vie, sans inscription, et une hypothèse que tu peux vérifier."
+],
+"en": [
+"Free MBTI test: find my type",
+"A free MBTI test based on Jung’s cognitive functions: real-life scenes, no sign-up, and a hypothesis you can check."
+],
+"es": [
+"Test MBTI gratis: encontrar mi tipo",
+"Un test MBTI gratis basado en las funciones cognitivas de Jung: escenas de la vida, sin registro, y una hipótesis que puedes comprobar."
+],
+"it": [
+"Test MBTI gratuito: trovare il mio tipo",
+"Un test MBTI gratuito basato sulle funzioni cognitive di Jung: scene di vita, senza registrazione, e un’ipotesi che puoi verificare."
+],
+"pt": [
+"Teste MBTI gratuito: descobrir meu tipo",
+"Um teste MBTI gratuito baseado nas funções cognitivas de Jung: cenas da vida, sem cadastro, e uma hipótese que você pode verificar."
+],
+"ru": [
+"Бесплатный тест MBTI: найти мой тип",
+"Бесплатный тест MBTI на основе когнитивных функций Юнга: сцены из жизни, без регистрации, и гипотеза, которую можно проверить."
+],
+"zh": [
+"免费 MBTI 测试：找到我的类型",
+"基于荣格认知功能的免费 MBTI 测试：生活场景，无需注册，得到一个可以核实的假设。"
+],
+"ko": [
+"무료 MBTI 테스트: 내 유형 찾기",
+"융의 인지 기능을 바탕으로 한 무료 MBTI 테스트. 생활 속 장면으로, 가입 없이, 확인해 볼 수 있는 가설을 얻어요."
+],
+"ar": [
+"اختبار MBTI مجاني: اعثر على نمطي",
+"اختبار MBTI مجاني قائم على وظائف يونغ المعرفية: مشاهد من الحياة، من دون تسجيل، وفرضية يمكنك التحقّق منها."
+]
+},
+"comprendre/fonctions/": {
+"fr": [
+"Les 8 fonctions cognitives de Jung : Ni, Ne, Si, Se, Ti, Te, Fi, Fe",
+"Les huit fonctions cognitives du MBTI expliquées simplement : quatre modes, chacun tourné vers l’intérieur ou vers l’extérieur."
+],
+"en": [
+"Jung’s 8 cognitive functions: Ni, Ne, Si, Se, Ti, Te, Fi, Fe",
+"The eight cognitive functions of the MBTI, simply explained: four modes, each turned inward or outward."
+],
+"es": [
+"Las 8 funciones cognitivas de Jung: Ni, Ne, Si, Se, Ti, Te, Fi, Fe",
+"Las ocho funciones cognitivas del MBTI explicadas de forma sencilla: cuatro modos, cada uno dirigido hacia el interior o el exterior."
+],
+"it": [
+"Le 8 funzioni cognitive di Jung: Ni, Ne, Si, Se, Ti, Te, Fi, Fe",
+"Le otto funzioni cognitive dell’MBTI spiegate in modo semplice: quattro modi, ognuno rivolto verso l’interno o l’esterno."
+],
+"pt": [
+"As 8 funções cognitivas de Jung: Ni, Ne, Si, Se, Ti, Te, Fi, Fe",
+"As oito funções cognitivas do MBTI explicadas de forma simples: quatro modos, cada um voltado para o interior ou o exterior."
+],
+"ru": [
+"8 когнитивных функций Юнга: Ni, Ne, Si, Se, Ti, Te, Fi, Fe",
+"Восемь когнитивных функций MBTI простыми словами: четыре способа, каждый обращён внутрь или наружу."
+],
+"zh": [
+"荣格的 8 种认知功能：Ni、Ne、Si、Se、Ti、Te、Fi、Fe",
+"简单讲解 MBTI 的八种认知功能：四种模式，每一种都朝内或朝外。"
+],
+"ko": [
+"융의 8가지 인지 기능: Ni, Ne, Si, Se, Ti, Te, Fi, Fe",
+"MBTI의 여덟 가지 인지 기능을 쉽게 설명해요. 네 가지 방식이 각각 안쪽 또는 바깥쪽을 향해요."
+],
+"ar": [
+"وظائف يونغ المعرفية الثماني: Ni وNe وSi وSe وTi وTe وFi وFe",
+"شرح مبسّط للوظائف المعرفية الثماني في MBTI: أربعة أنماط عمل، كل منها متّجه نحو الداخل أو الخارج."
+]
+},
+"comprendre/laboratoire/": {
+"fr": [
+"Les 16 types MBTI : explore-les au laboratoire",
+"Explore chaque type, et vois comment il est fait et comment il réagit."
+],
+"en": [
+"The 16 MBTI types: explore them in the lab",
+"Explore each type, and see how it is made and how it reacts."
+],
+"es": [
+"Los 16 tipos MBTI: explóralos en el laboratorio",
+"Explora cada tipo y mira cómo está hecho y cómo reacciona."
+],
+"it": [
+"I 16 tipi MBTI: esplorali nel laboratorio",
+"Esplora ogni tipo, e guarda com’è fatto e come reagisce."
+],
+"pt": [
+"Os 16 tipos MBTI: explore-os no laboratório",
+"Explore cada tipo e veja como ele é feito e como reage."
+],
+"ru": [
+"16 типов MBTI: исследуй их в лаборатории",
+"Исследуй каждый тип: как он устроен и как реагирует."
+],
+"zh": [
+"16 种 MBTI 类型：在实验室里探索",
+"探索每一种类型，看看它如何构成、如何反应。"
+],
+"ko": [
+"16가지 MBTI 유형: 실험실에서 탐색하기",
+"유형을 하나씩 탐색하고, 어떻게 이루어지고 어떻게 반응하는지 보세요."
+],
+"ar": [
+"أنماط MBTI الستة عشر: استكشفها في المختبر",
+"استكشف كل نمط، وانظر كيف يتكوّن وكيف يتفاعل."
+]
+}
+}
