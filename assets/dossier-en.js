@@ -1,7 +1,7 @@
 // Dossier pour une IA : repris de la V1 (sections 0 à 11), complété avec tout le parcours V2 (8.4 à 8.6, 10.8).
-import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=db8bad69f6';
-import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=db8bad69f6';
-import {NOMS} from './noms.js?v=db8bad69f6';
+import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=af80b47369';
+import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=af80b47369';
+import {NOMS} from './noms.js?v=af80b47369';
 // T : traduit un texte du site dans la langue de la personne ; J : un événement du journal. En français, rien ne change.
 let T=x=>x,J=x=>x;export const parler=(t,j)=>{T=t;J=j};
 const SUITE=x=>{const m=x.match(/\b[SNFT][ie]?(?: ou |, puis )[SNFT][ie]?\b/g)||[],q=m.map(y=>y.replace(' ou ',' or ')).join(', then ');return /^Une question/.test(x)?'A question is settled at 3 answers with a lead of 2, or 4 answers (7 scenes at most): '+q+'.':/^Même/.test(x)?'Same rule for the attitude: '+q+'. In the model, the two functions have opposite attitudes.':/^Laquelle/.test(x)?'Which of '+q+' comes first: it will be the primary function. First to 3.':'The clues converge.'};
@@ -386,7 +386,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  ln("**End of the original data ("+pid+").** Nothing above this line must be modified, nor appendix A below.");
 
  /* annexe A : le site, puis la banque de scènes */
- ln('');ln(R.site.trim());ln('');ln("### A.12 Complete bank of the test scenes, with their coding");ln('');
+ ln('');ln(R.site.trim());ln('');ln("### A.13 Complete bank of the test scenes, with their coding");ln('');
  ln("_All the possible scenes, including those the person did not see. Those they played are in 8.2._");ln('');
  ln("**The instruction given before answering**: for each scene, do not look for what you would do today, nor what you did last time. Ask yourself instead: usually, most often, what do I naturally go towards? Without effort, without anyone watching: not the self at work, nor the one expected of me. Not what I admire or would like to be, but what comes to me on its own. These are tendencies and preferences, never abilities. Keep this same frame of mind in your own questions.");ln('');
  const paires=Object.values(P).flatMap(x=>[[x[0],x[1]],[x[1],x[0]]]);

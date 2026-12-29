@@ -1,10 +1,10 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js?v=db8bad69f6';
-import {etiquette,nom} from './types-ui.js?v=db8bad69f6';
-import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=db8bad69f6';
-import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=db8bad69f6';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js?v=af80b47369';
+import {etiquette,nom} from './types-ui.js?v=af80b47369';
+import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=af80b47369';
+import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=af80b47369';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
-import {SIGNES as SIG} from './signes.js?v=db8bad69f6';
+import {SIGNES as SIG} from './signes.js?v=af80b47369';
 const el=document.getElementById('labo');
 const q=new URLSearchParams(location.search),s0=lire();
 const demande=(q.get('type')||'').toUpperCase();

@@ -385,7 +385,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
  ln('**Fin des données d’origine ('+pid+').** Rien au-dessus de cette ligne ne doit être modifié, ni l’annexe A qui suit.');
 
  /* annexe A : le site, puis la banque de scènes */
- ln('');ln(R.site.trim());ln('');ln('### A.12 Banque complète des scènes du test, avec leur codage');ln('');
+ ln('');ln(R.site.trim());ln('');ln('### A.13 Banque complète des scènes du test, avec leur codage');ln('');
  ln('_Toutes les scènes possibles, y compris celles que la personne n’a pas vues. Celles qu’elle a jouées sont en 8.2._');ln('');
  ln('**La consigne donnée avant de répondre** : pour chaque scène, ne pas chercher ce qu’on ferait aujourd’hui, ni ce qu’on a fait la dernière fois. Se demander plutôt : d’habitude, le plus souvent, vers quoi je vais naturellement ? Sans effort, sans regard extérieur : pas le moi du travail, ni celui qu’on attend de moi. Pas ce que j’admire ou que j’aimerais être, mais ce qui me vient tout seul. Ce sont des tendances et des préférences, jamais des capacités. Garde ce même état d’esprit dans tes propres questions.');ln('');
  const paires=Object.values(P).flatMap(x=>[[x[0],x[1]],[x[1],x[0]]]);
