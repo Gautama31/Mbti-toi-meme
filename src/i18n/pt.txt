@@ -1055,3 +1055,9 @@ P654|Sim.
 1197|Uma função pode assumir todas essas cores, seja qual for o seu lugar. O que o lugar muda é a frequência.
 1198|Imagine-se na pele de um {0}.
 1199|A mesma profissão, do jeito dele
+1200|A sua opinião me interessa
+1201|O que tocou você, o que soa falso, o que falta? Escreva para mim, nem que sejam duas linhas. É assim que o site melhora: a parte sobre o trabalho nasceu de um comentário.
+1202|Leio tudo. De preferência em francês ou inglês.
+1203|Dar a minha opinião
+1204|Este retrato se parece com você, ou nem um pouco?
+1205|Diga o que soa certo e o que soa falso, mesmo em duas linhas. Leio tudo, de preferência em francês ou inglês.

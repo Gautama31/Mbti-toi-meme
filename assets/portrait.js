@@ -1,12 +1,13 @@
 // Le portrait suit toujours le type retenu : choisi par la personne ou proposé par le test.
-import {partagent,sakinorva} from './ailleurs.js?v=0a1e2d577a';
-import * as M from './moteur.js?v=0a1e2d577a';
-import * as L from './labyrinthe.js?v=0a1e2d577a';
-import {pile,famille,typesAvec} from './regles.js?v=0a1e2d577a';
-import {F,sig,signer,titreF,mot} from './signes-ui.js?v=0a1e2d577a';
-import {lire,retenir} from './voyage.js?v=0a1e2d577a';
-import {travail,ecouterTravail} from './travail.js?v=0a1e2d577a';
-import {monterChoix} from './choix-type.js?v=0a1e2d577a';
+import {partagent,sakinorva} from './ailleurs.js?v=122b888a50';
+import {avisPortrait} from './ecrire.js?v=122b888a50';
+import * as M from './moteur.js?v=122b888a50';
+import * as L from './labyrinthe.js?v=122b888a50';
+import {pile,famille,typesAvec} from './regles.js?v=122b888a50';
+import {F,sig,signer,titreF,mot} from './signes-ui.js?v=122b888a50';
+import {lire,retenir} from './voyage.js?v=122b888a50';
+import {travail,ecouterTravail} from './travail.js?v=122b888a50';
+import {monterChoix} from './choix-type.js?v=122b888a50';
 const R=JSON.parse(document.getElementById('referentiel').textContent),el=document.getElementById('portrait'),B=el.dataset.base,LAB=el.dataset.lab;
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0')),p=x=>'<p>'+ins(x)+'</p>',maj=x=>x[0].toUpperCase()+x.slice(1);
 const st=L.charger();
@@ -46,7 +47,7 @@ function vue(ouvert){
   if(!t){el.innerHTML='<h1>Mon portrait</h1><div id="ct"></div><a class="cta" href="'+B+'test/">Trouver mon type avec le test</a>';monterChoix(document.getElementById('ct'),()=>vue());return}
   const X=R.types[t],S=sections(t);
   el.innerHTML='<h1>Mon portrait</h1><div id="ct"></div><section class="card texte"><h2>Ton fonctionnement d’ensemble</h2><p class="court">En une phrase : '+mot(ins(X.toi.phrase))+'</p>'+X.portrait.map(p).join('')+p(X.toi.melange)+'<p class="small">Des tendances, pas des certitudes : reconnais-toi là où ça résonne.</p></section><h2>Aller plus loin</h2><div class="plis">'+
-   S.map(([id,n,c],k)=>'<details class="pli" id="'+id+'"'+(ouvert===id?' open':'')+'><summary><span>'+(k+1)+'</span>'+n+'</summary><div>'+c+'</div></details>').join('')+'</div><section class="card" id="sakinorva"><h2>Mesurer mes 8 fonctions</h2>'+sakinorva()+'</section>';
+   S.map(([id,n,c],k)=>'<details class="pli" id="'+id+'"'+(ouvert===id?' open':'')+'><summary><span>'+(k+1)+'</span>'+n+'</summary><div>'+c+'</div></details>').join('')+'</div>'+avisPortrait(t)+'<section class="card" id="sakinorva"><h2>Mesurer mes 8 fonctions</h2>'+sakinorva()+'</section>';
   monterChoix(document.getElementById('ct'),()=>vue());
 }
 ecouterTravail(el,R.travail);

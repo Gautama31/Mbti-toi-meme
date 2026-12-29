@@ -269,10 +269,10 @@ with sync_playwright() as p:
     g.click('#memes [data-v]'); ok('ouvre le type voisin',g.inner_text('.eq strong')!=t)
     # Liens vers les autres sites
     LK="()=>[...document.querySelectorAll('[data-ailleurs]')].map(a=>a.dataset.ailleurs+' '+a.href)"
-    g.evaluate("localStorage.clear()"); g.goto(U+'/mon-voyage/'); ok('sans type, vers le test',g.get_attribute('#mv-portrait a','href')=='/se-decouvrir/test/'); ok('ailleurs sans type',g.evaluate(LK)==['sakinorva https://sakinorva.net/test/function_bunya?lang=fr'])
+    g.evaluate("localStorage.clear()"); g.goto(U+'/mon-voyage/'); ok('sans type, vers le test',g.get_attribute('#mv-portrait a','href')=='/se-decouvrir/test/'); ok('écrire sans type',g.get_attribute('#avis [data-ecrire]','href')=='mailto:mbtitoimeme@gmail.com?subject=MBTI%20Toi-m%C3%AAme'); ok('ailleurs sans type',g.evaluate(LK)==['sakinorva https://sakinorva.net/test/function_bunya?lang=fr'])
     g.evaluate("localStorage.setItem('mtm-v2-voyage',JSON.stringify({v:1,type:'INFJ',origine:'choisi',vus:[],histoire:[]}))"); v9=[]
     for z in ('mon-voyage/','se-decouvrir/portrait/'): g.goto(U+'/'+z); v9.append(g.evaluate(LK))
-    ok('maturité au portrait',g.locator('#lumiere .mur').count()==4 and g.locator('#lumiere .lien').get_attribute('href')=='/comprendre/inspirations/'); ok('mêmes trois liens au voyage et au portrait',v9[0]==v9[1] and len(v9[0])==3 and v9[0][1].endswith('/fr/la-personnalite-infj'))
+    ok('écrire depuis le portrait',g.get_attribute('#avis [data-ecrire]','href').startswith('mailto:mbtitoimeme@gmail.com?subject=MBTI%20Toi-m%C3%AAme%20%C2%B7%20')); ok('maturité au portrait',g.locator('#lumiere .mur').count()==4 and g.locator('#lumiere .lien').get_attribute('href')=='/comprendre/inspirations/'); ok('mêmes trois liens au voyage et au portrait',v9[0]==v9[1] and len(v9[0])==3 and v9[0][1].endswith('/fr/la-personnalite-infj'))
     g.goto(U+'/en/mon-voyage/'); ok('liens en anglais',g.evaluate(LK)[1:]==['16p https://www.16personalities.com/infj-personality','sakinorva https://sakinorva.net/test/function_bunya']); g.evaluate("localStorage.clear()")
     # Installation de l'application, sources
     M=json.loads((V2/'manifest.webmanifest').read_text()); ok('fiche de l’application',M['scope']=='/'==M['start_url']==M['id'] and all((RACINE/i['src'].strip('/')).exists() for i in M['icons']))
