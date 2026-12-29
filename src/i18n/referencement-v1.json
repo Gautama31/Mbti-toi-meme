@@ -1,0 +1,146 @@
+{
+ "fr": {
+  "accueil": [
+   "MBTI Toi-même · Test MBTI gratuit par les fonctions cognitives de Jung",
+   "Découvre ton type par les 8 fonctions cognitives de Jung : un conte illustré, des scènes et ton portrait détaillé, en 9 langues.",
+   "/og.png",
+   "MBTI Toi-même",
+   "fr_FR"
+  ],
+  "devine": [
+   "Devine le type, le jeu · MBTI Toi-même, test MBTI gratuit",
+   "Une conversation SMS défile. Un seul personnage est typé : sauras-tu le démasquer ?",
+   "/jeu/og-jeu.png",
+   "Devine le type ! Le jeu de MBTI Toi-même",
+   "fr_FR"
+  ]
+ },
+ "en": {
+  "accueil": [
+   "MBTI Yourself · Free MBTI test based on Jung’s cognitive functions",
+   "Discover your type through Jung’s 8 cognitive functions: an illustrated tale, real-life scenes and a detailed portrait. Free, in 9 languages.",
+   "/og/app-en.png",
+   "MBTI Yourself",
+   "en_US"
+  ],
+  "devine": [
+   "Guess the type, the game · MBTI Yourself, free MBTI test",
+   "A text conversation scrolls by. Only one character is typed: can you unmask them?",
+   "/og/jeu-en.png",
+   "Guess the type! The MBTI Yourself game",
+   "en_US"
+  ]
+ },
+ "es": {
+  "accueil": [
+   "MBTI Tú mismo · Test MBTI gratis por las funciones cognitivas de Jung",
+   "Descubre tu tipo con las 8 funciones cognitivas de Jung: un cuento ilustrado, escenas de la vida y un retrato detallado. Gratis, en 9 idiomas.",
+   "/og/app-es.png",
+   "MBTI Tú mismo",
+   "es_ES"
+  ],
+  "devine": [
+   "Adivina el tipo, el juego · MBTI Tú mismo, test MBTI gratis",
+   "Una conversación por SMS avanza. Solo un personaje tiene tipo: ¿sabrás desenmascararlo?",
+   "/og/jeu-es.png",
+   "¡Adivina el tipo! El juego de MBTI Tú mismo",
+   "es_ES"
+  ]
+ },
+ "it": {
+  "accueil": [
+   "MBTI Te stesso · Test MBTI gratuito sulle funzioni cognitive di Jung",
+   "Scopri il tuo tipo con le 8 funzioni cognitive di Jung: una fiaba illustrata, scene di vita e un ritratto dettagliato. Gratis, in 9 lingue.",
+   "/og/app-it.png",
+   "MBTI Te stesso",
+   "it_IT"
+  ],
+  "devine": [
+   "Indovina il tipo, il gioco · MBTI Te stesso, test MBTI gratuito",
+   "Scorre una conversazione via SMS. Un solo personaggio ha un tipo: saprai smascherarlo?",
+   "/og/jeu-it.png",
+   "Indovina il tipo! Il gioco di MBTI Te stesso",
+   "it_IT"
+  ]
+ },
+ "pt": {
+  "accueil": [
+   "MBTI Você mesmo · Teste MBTI gratuito pelas funções cognitivas de Jung",
+   "Descubra seu tipo pelas 8 funções cognitivas de Jung: um conto ilustrado, cenas do dia a dia e um retrato detalhado. Grátis, em 9 idiomas.",
+   "/og/app-pt.png",
+   "MBTI Você mesmo",
+   "pt_BR"
+  ],
+  "devine": [
+   "Adivinhe o tipo, o jogo · MBTI Você mesmo, teste MBTI gratuito",
+   "Uma conversa por mensagem vai passando. Só um personagem tem tipo: você consegue desmascará-lo?",
+   "/og/jeu-pt.png",
+   "Adivinhe o tipo! O jogo do MBTI Você mesmo",
+   "pt_BR"
+  ]
+ },
+ "ru": {
+  "accueil": [
+   "MBTI: узнай себя · бесплатный тест MBTI по когнитивным функциям Юнга",
+   "Узнай свой тип через 8 когнитивных функций Юнга: иллюстрированная сказка, жизненные сцены и подробный портрет. Бесплатно, на 9 языках.",
+   "/og/app-ru.png",
+   "MBTI: узнай себя",
+   "ru_RU"
+  ],
+  "devine": [
+   "Угадай тип, игра · MBTI: узнай себя, бесплатный тест MBTI",
+   "Перед тобой переписка. Тип есть только у одного героя: сумеешь его разгадать?",
+   "/og/jeu-ru.png",
+   "Угадай тип! Игра от «MBTI: узнай себя»",
+   "ru_RU"
+  ]
+ },
+ "zh": {
+  "accueil": [
+   "MBTI 认识自己 · 基于荣格认知功能的免费 MBTI 测试",
+   "通过荣格的 8 种认知功能发现你的类型：一则图文童话、日常场景和一份详细画像。免费，支持 9 种语言。",
+   "/og/app-zh.png",
+   "MBTI 认识自己",
+   "zh_CN"
+  ],
+  "devine": [
+   "猜类型小游戏 · MBTI 认识自己，免费 MBTI 测试",
+   "一段聊天记录徐徐展开。只有一个人物有类型：你能识破 TA 吗？",
+   "/og/jeu-zh.png",
+   "猜猜类型！MBTI 认识自己的小游戏",
+   "zh_CN"
+  ]
+ },
+ "ko": {
+  "accueil": [
+   "MBTI 나 자신 · 융의 인지 기능으로 보는 무료 MBTI 테스트",
+   "융의 8가지 인지 기능으로 나의 유형을 찾아보세요. 그림 동화, 일상 장면, 자세한 초상까지. 무료, 9개 언어 지원.",
+   "/og/app-ko.png",
+   "MBTI 나 자신",
+   "ko_KR"
+  ],
+  "devine": [
+   "유형 맞히기 게임 · MBTI 나 자신, 무료 MBTI 테스트",
+   "문자 대화가 이어집니다. 유형이 있는 인물은 단 한 명: 정체를 밝혀낼 수 있을까요?",
+   "/og/jeu-ko.png",
+   "유형을 맞혀 봐! MBTI 나 자신의 게임",
+   "ko_KR"
+  ]
+ },
+ "ar": {
+  "accueil": [
+   "MBTI بنفسك · اختبار MBTI مجاني بالوظائف المعرفية ليونغ",
+   "اكتشف نمطك عبر وظائف يونغ المعرفية الثماني: حكاية مصوّرة ومشاهد من الحياة وصورة مفصّلة لشخصيتك. مجاني وبتسع لغات.",
+   "/og/app-ar.png",
+   "MBTI بنفسك",
+   "ar_AR"
+  ],
+  "devine": [
+   "خمّن النمط، اللعبة · MBTI بنفسك، اختبار MBTI مجاني",
+   "محادثة نصية تمرّ أمامك. شخصية واحدة فقط لها نمط: هل تكشفها؟",
+   "/og/jeu-ar.png",
+   "خمّن النمط! لعبة MBTI بنفسك",
+   "ar_AR"
+  ]
+ }
+}

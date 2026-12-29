@@ -1,0 +1,772 @@
+0|MBTI Yourself
+1|Play, understand, discover yourself and others.
+2|Skip to content
+3|Language
+4|Download <x1>the app</x1>
+5|Main navigation
+6|Explore Jung’s cognitive functions to better understand how you work, and how others do.
+7|Start with the tale
+8|Six short chapters, about {0} minutes, to understand the basics of the cognitive functions.
+9|Or choose your door
+10|Play
+11|Observe and guess
+12|Understand
+13|Explore the model
+14|Self-discovery
+15|Look for your type
+16|My journey
+17|My type and my file
+18|Shortcuts
+19|Their definitions, one by one.
+20|The {0} types
+21|Pick a type and open it in the lab.
+22|A warm-up, then scenes from life, one per screen.
+23|Guess the type
+24|Funny, over-the-top text conversations.
+25|Your type and your progress, on this device.
+26|Breadcrumb
+27|Home
+28|Your answers stay on this device. We only count visits, steps completed and types found, without cookies and without knowing who you are.
+29|Pick it, or let the test suggest a hypothesis. You can always change it.
+30|Counselor
+31|Healer
+32|Teacher
+33|Champion
+34|Mastermind
+35|Architect
+36|Fieldmarshal
+37|Inventor
+38|Protector
+39|Inspector
+40|Provider
+41|Supervisor
+42|Composer
+43|Crafter
+44|Performer
+45|Promoter
+46|Where do these names come from?
+47|My file for an AI
+48|A single file with your whole journey: your test answers, your type, your cross-check, your games, and the site’s method. Give it to Claude, ChatGPT or another AI for a real conversation about it.
+49|Download my file
+50|See what it contains
+51|The file is created on your device. Nothing is sent: you choose who to give it to. It also contains what you wrote in your own words.
+52|Types observed in the lab
+53|{0} types observed out of {1}
+54|Open the lab
+55|My games
+56|Beginner
+57|To discover
+58|Intermediate
+59|Advanced
+60|You haven’t taken the test yet: the file will be more useful afterwards.
+61|Pick your type or find it with the test.
+62|A hypothesis to explore, not a box. You choose, you test, you change your mind: you decide.
+63|A warm-up, then the maze.
+64|My portrait
+65|Your type in detail, section by section.
+66|Pick a type or take the test
+67|The cross-check
+68|Six questions to put your type to the test.
+69|From the tale for beginners to the lab for digging deeper. Come in wherever you like.
+70|The basics of the cognitive functions, in six short illustrated chapters.
+71|The fundamentals
+72|Perception and judgment, in Jung’s own terms.
+73|The four letters
+74|What they say, and what they don’t.
+75|The {0} positions
+76|From hero to demon.
+77|The lab
+78|Build a type, see how it is made and how it reacts.
+79|Our inspirations
+80|From Jung to Beebe: who contributed what.
+81|Four levels, from beginner to expert.
+82|Four levels, each building on the one before. If you’re new, start with the first.
+83|{0} questions done out of {1}
+85|The traveller’s tools
+86|{0} questions to lay the foundations: gathering information or making decisions, then the functions one by one.
+87|Start here
+88|New to the cognitive functions? The tale explains the basics in six short chapters.
+89|Read the tale first
+91|Recognize the function
+92|{0} short everyday scenes. Find which of the {1} functions is at work.
+93|{0} conversations played out of {1}
+95|Funny, over-the-top text conversations. Unmask the character’s type.
+96|Level {0} · Expert
+97|Nuanced exchanges
+98|More mature characters, ambiguous clues, and sometimes several defensible answers.
+99|Coming soon
+100|Text conversations to decode.
+101|Level {0} · Advanced
+102|A conversation unfolds. Only one character is typed, and deliberately exaggerated. Read, then find their type.
+103|No games played yet.
+104|Random
+105|SJ
+106|SP
+107|Read a type without playing
+108|Pick a type: its conversation appears with the functions under each message. It doesn’t count towards your score.
+109|The basics of the cognitive functions in {0} questions.
+110|Level {0} · Beginner
+111|Two gestures, all the time
+112|Perception: what we notice, what we remember, what we imagine.
+113|Judgment: what we weigh, what we settle.
+114|The tale explains these basics step by step, following a traveller. If this is new to you, start there.
+115|What you’ll learn to recognize
+116|Information or decision
+117|Sensing or iNtuition
+118|Feeling or Thinking
+119|Extraverted or introverted
+120|The eight functions
+121|{0} questions, always explained. Stop whenever you like, your game will wait for you.
+122|Start
+123|{0} everyday scenes.
+124|Level {0} · Intermediate
+125|{0} short everyday scenes, in sets of {1}. If you get one wrong, a hint brings you closer to the answer.
+126|These scenes exaggerate a little: in real life, a single gesture is never enough to recognize a function.
+127|Review the basics with level {0}
+128|Perception and judgment, in Jung’s own terms.
+129|Perception and judgment: the two great families, as Jung conceived them in {0}.
+130|Perceiving, judging
+131|At every moment, the mind does two things. It takes in information, then it does something with it.
+132|Perception
+133|Something presents itself to me. I didn’t choose it, I receive it.
+134|Judgment
+135|I take a position: I connect, I weigh, I conclude.
+136|Judging, here, doesn’t mean criticizing people. It means evaluating, the way you judge a distance or the right time to leave.
+137|Jung’s words: irrational and rational
+138|Jung calls the perception functions <x1>irrational</x1>, and the judgment functions <x2>rational</x2>. The first word is startling, so he takes care to clarify it:
+139|“I do not use this term in the sense of contrary to reason.”
+141|He means: outside of reason. His example is the Moon. That the Earth has one is neither logical nor absurd. That’s how it is, and all we can do is note it.
+142|Sensing and iNtuition work the same way: they welcome what is given, before any sorting. Thinking and Feeling, on the other hand, measure it against criteria. That’s why Jung calls them both rational, <x1>Feeling just as much as Thinking</x1>.
+143|Four functions, four questions
+144|Each family has two ways of working. Jung summed them up more or less like this:
+145|Sensing
+146|In Jung: <x1>Empfindung</x1>
+147|“What is there?”
+148|It brings into awareness what the senses receive. It notes, without explaining.
+149|iNtuition
+150|In Jung: <x1>Intuition</x1>
+151|“Where does it come from, where is it going?”
+152|It perceives through an unconscious path. The result arrives whole, without our knowing how we got there.
+153|Thinking
+154|In Jung: <x1>Denken</x1>
+155|“What is it?”
+156|It connects what is perceived through concepts. It names, it sorts, it looks for what holds together.
+157|Feeling
+158|In Jung: <x1>Fühlen</x1>
+159|“What is it worth?”
+160|It assigns a value, it accepts or refuses. For Jung this is a true judgment, distinct from the emotion that shakes the body.
+161|The same scene, four ways of looking
+162|At the inn, someone hands the traveller a sealed letter.
+163|The wax is red, the paper is damp, there’s a thumbprint.
+164|This letter will change the evening. He can’t say why.
+165|The seal is the notary’s: so it’s an official matter.
+166|You don’t read that in front of everyone. It isn’t done.
+167|The first two receive. The other two take a stand. We all have the four, but not with the same ease.
+168|When the two families look at each other
+169|Jung describes a misunderstanding we all recognize.
+170|Judgment looks at perception
+171|It thinks it sees someone who reasons badly and lets events carry them along.
+172|Perception looks at judgment
+173|It thinks it sees someone only half alive, locked inside their principles.
+174|Neither is right. One trusts first what happens, the other what they conclude from it. And each also does what the other does, just less consciously.
+175|One leads, one helps
+176|For Jung, only one function can lead. Two leaders would pull in opposite directions.
+177|A second one comes to help, provided it doesn’t compete. So it comes from <x1>the other family</x1>: if the first is a perception function, the second is a judgment function, and vice versa. We need both to move forward.
+178|And the one most opposed to the first, within the same family, stays in the background. It’s called the inferior function. Jung says it happens to us, more than we steer it.
+179|Outward or inward
+180|Each function can turn towards the world or towards the inside. Jung speaks of an extraverted or introverted <x1>attitude</x1>. Four functions, two attitudes: that makes the site’s eight functions.
+181|Discover the {0} functions
+182|Practise at beginner level
+183|Next: the four letters
+184|See it all again in the tale
+185|Source: C. G. Jung, <x1>Psychologische Typen</x1>, {0}, chapter X (the types) and chapter XI (the definitions). The quotation is our own translation, the rest is paraphrased. The letter at the inn is ours.
+186|Who brought what to the model.
+187|The model used here was built up in layers. Here is who contributed what.
+189|The functions: perceiving through sensing or intuition, judging through thinking or feeling, each turned outward or inward. He also distinguishes the function that leads, the one that helps it, and the inferior one.
+190|“Psychological Types”, {0}.
+191|His words, in the fundamentals
+192|Isabel Briggs Myers and Katharine Briggs
+193|The sixteen types and their four letters, based on Jung’s ideas. We owe them the last letter, J or P. The foundation that continues their work also describes how functions develop throughout life.
+195|The ages. He proposed a timetable: the first function asserts itself in childhood, then the others arrive one after another. We use it as a guide, not as a rule.
+197|The positions. This Jungian analyst gave each of the eight functions a role: the hero, the parent, the child, all the way to the demon in the shadow. Our names for the positions come from him, with a few adaptations.
+200|Stress. This psychologist described what happens when tiredness tips us into our inferior function, and how we come back from it.
+203|The names of the types. This American psychologist gave each of the sixteen types a name, such as the Architect for {0}. We chose his because we find them closer to how each type actually works.
+204|He reasoned in terms of four temperaments. The link with the functions is our own reading.
+205|The Idealists (NF)
+209|The Rationals (NT)
+214|The Guardians (SJ)
+219|The Artisans (SP)
+224|Keirsey’s own names. Other sites use other names: {0}6Personalities, for example, calls the {1} “Architect”.
+225|And the author of this site
+226|The tale, the games, the test, the conditions in which the eight positions appear, the reading in terms of momentum and caution, and the way to tame your shadow.
+227|These layers are lenses. They help us reflect on ourselves, they don’t form a single validated theory.
+228|The traveller with eight tools.
+229|A tale in six short chapters, with little games, to understand the basics of the cognitive functions.
+230|First, he <x1>gathered</x1>: what he saw, felt, sensed. Then he <x2>chose</x2>: which way to go, whom to trust, what to do.
+231|A code, not four sliders
+232|The letters are often read one by one, like four settings. In fact, they are read together. They let you work out your first two functions, and the whole stack follows from there.
+233|E or I
+234|Where your main function turns: outward or inward.
+235|{0} or {1}
+236|Your way of perceiving, among your first two functions: Sensing or iNtuition.
+237|Your way of judging, among your first two functions: Thinking or Feeling.
+238|J or P
+239|Which of the two is turned outward: your judgment (J) or your perception (P).
+240|Decode a type
+241|See with a type <x1/>
+242|<x1>{0} and {1}</x1>: its first two functions are <x2/> and <x3/>.
+243|<x1/>: <x2/> turns outward, so <x3/> (<x4/>). The other turns inward: <x5/> (<x6/>).
+246|<x1/>: the main function is the one that turns <x2/>. That’s <x3/>, and <x4/> comes to help it.
+247|inward
+248|The next two are their mirrors:<x1/>
+249|See this type in the lab
+250|What they don’t say
+251|E, sociable? I, shy?
+252|No. It’s the direction of your main function. Some introverts are very comfortable in public.
+253|{0}, smarter? {1}, down-to-earth?
+254|No. These are two ways of perceiving, neither is above the other.
+255|{0}, emotional? {1}, cold?
+256|No. Everyone has emotions. Feeling weighs values, Thinking weighs logical criteria.
+257|J, tidy? P, messy?
+258|No. The letter says what you show outwardly: conclusions, or openness. The state of your desk has nothing to do with it.
+259|A level? A percentage?
+260|Not that either. They indicate an order of preference. They measure neither talent nor maturity.
+261|The J and P trap
+262|{0} and {1} differ by just one letter. People think they’re neighbours. Look at their first four functions:
+263|Not a single one in common. The last letter turns everything around.
+264|Another surprise: an {0} has a J, yet their first function is a perception function. The J only speaks of what turns outward, here their second function. For introverts, the last letter therefore describes the second function, not the first.
+265|Where do they come from?
+266|Jung described the functions and the two attitudes. The four letters aren’t his: they come from Katharine Briggs and her daughter Isabel Briggs Myers. They are the ones who added the last one, J or P.
+267|Jung sorted things differently. He looked at the family of the <x1>main</x1> function: for him, an {0} would be on the perception side.
+268|Who contributed what
+269|Next: the {0} positions
+270|Back to the fundamentals
+271|Build a type and see how it reacts.
+272|Combine two functions or pick a type: the rest of the stack follows.
+273|{0} plus {1} equals {2}
+274|How to build
+275|By functions
+276|By type
+277|Choose a hero
+278|then its parent: two options, no more
+279|{0} is my type
+280|How {0} is made
+281|Tap a tile to see what the function becomes in that position.
+282|Stack of {0}
+283|{0} ↔ {1} mirror
+284|Extraverted iNtuition
+285|In this position:
+286|Momentum
+287|: the most frequent register in this position
+288|This is where we draw our energy: the first reflex, what we do effortlessly.
+289|Same position in <x1/>
+290|How {0} reacts
+291|Tap a situation to see what changes.
+292|Situation
+293|Naturally
+294|In excess
+295|Their shadow
+296|In one sentence: <x1/>
+297|Compare {0} with another
+298|Same hero
+299|Its inverse
+300|Or another type
+301|Choose
+302|Both start with <x1/>. The function that accompanies it changes everything else.
+303|Position
+304|Observe {0} in the lab
+305|Tendencies within the model, not certainties about a person.
+306|Four modes, two attitudes: eight functions.
+307|Four modes, each turned inward ({0}) or outward ({1}). Tap a function to read its definition.
+308|See {0} as hero in the lab
+309|Introverted iNtuition
+310|Extraverted Sensing
+311|Introverted Sensing
+312|Extraverted Feeling
+313|Introverted Feeling
+314|Extraverted Thinking
+315|Productivity, efficiency, logic
+316|Introverted Thinking
+317|From hero to demon: what position changes.
+318|From hero to demon. The same function isn’t lived the same way depending on the position it holds.
+319|Why positions?
+320|We all have the eight functions. What changes from one type to another is the order. In first position, a function carries you. In fourth, the same function costs you.
+321|Jung distinguished the function that leads, the one that helps it, and the inferior one. The Jungian analyst John Beebe went further: he gave each of the eight an inner character, an archetype.
+322|The four in the light
+323|The ones we recognize ourselves in.
+324|{0}. Hero
+325|In {0}
+326|“That’s simply me.”
+327|When it appears, how it evolves
+328|When it appears
+329|During childhood and adolescence, between about {0} and {1}. It’s often what family and friends already noticed in the child.
+330|Over time
+331|It’s the one we feel most at ease with. Little by little, we learn not to solve everything with it.
+332|Facing life
+333|Each success strengthens it. The day it’s no longer enough, we tend to do even more of it: that’s light overdoing it.
+334|In Beebe: the hero or heroine
+335|{0}. Parent
+336|It balances the primary. If the first is a perception function, the second is a judgment function, and vice versa; its attitude is also reversed.
+337|“Leave it, I’ll take care of it.”
+338|It also starts in childhood and adolescence, but needs more time. It’s often completed in early adulthood, around {0} to {1}.
+339|It gains confidence and balances the first. When we neglect it, we can end up looping between the first and the third.
+340|Responsibilities make it grow. It’s the one to turn to for a way out of a loop.
+341|In Beebe: the father or mother
+342|{0}. Child
+343|It answers the second: same family, but the other function and the other attitude. More playful, less mastered.
+344|“Look what I can do!”
+345|Later, often after {0}, when we explore other sides of ourselves and other interests.
+346|It matures without losing its playful side.
+347|Encouragement makes it bloom, mockery makes it close up.
+348|In Beebe: the eternal child (puer, puella)
+349|{0}. Inferior
+350|The mirror
+351|It’s the mirror of the primary: same family, opposite function, opposite attitude. The stronger the primary, the more this one costs, especially under stress.
+352|“That’s really not my thing.” And yet it attracts us.
+353|Sometimes not before the late twenties or early thirties. We first meet it through tiredness or stress, and we think: “That wasn’t me.”
+354|It’s harder to recognize and integrate. Often around midlife, it claims its place, and it can bring balance.
+355|It’s a challenge. It attracts us in others as much as it irritates us.
+356|In Beebe: the anima or animus
+357|The first and the fourth form an axis: same family, but everything else is opposed. The more room one takes, the less is left for the other. The second and the third answer each other in the same way.
+358|Momentum or caution
+359|The first and third tend to express themselves with momentum: we go for it, we believe in it. The second and fourth are more on their guard: we’re careful, we feel responsible, or we dread it.
+360|These are tendencies. A lower function can have wonderful moments.
+361|The four in the shadow
+362|The same functions, turned around: what went outward goes inward, and vice versa. We recognize ourselves less in them. Often it’s other people who point them out.
+363|{0}. Anti-hero
+364|Reflection of the primary
+365|“No, I don’t agree with that at all.”
+366|At any age, especially in times of stress or great change, or when we feel contradicted.
+367|Once recognized, it offers a second angle on what we thought we already knew well.
+368|It wakes up around people who do the same thing as us, but the other way round.
+369|In Beebe: the opposing personality
+370|{0}. Critical parent
+371|Reflection of the secondary
+372|“You should be ashamed.”
+373|When a situation clashes with our personality or our values. Stress and conflict make it easier to reach.
+374|Its severity can become clear-sightedness: setting a limit without wounding.
+375|We often hear it as an inner voice, before hearing it in what we say to others.
+376|In Beebe: the stern old sage or the witch (senex, witch)
+377|{0}. Rebel child
+378|Reflection of the tertiary
+379|“You want to play that game? Let’s play.”
+380|It often stays hidden. It comes out in stress or change, or when we feel cornered.
+381|It takes a deeper exploration of oneself to integrate it. It can then turn into humour, and help us step back.
+382|It comes out when faced with rules and people that box us in.
+383|In Beebe: the trickster
+384|{0}. Demon
+385|Reflection of the inferior
+386|“If that’s how it is, I’ll smash everything.”
+387|It’s the least developed. It may not show in everyday life, and still quietly influence our choices. Major crises lay it bare.
+388|Explored gently, it helps us understand ourselves as a whole, and can open a way where we saw none.
+389|It comes with life’s great upheavals. If you’re going through one, talk to someone you trust or to a professional.
+390|In Beebe: the demonic personality
+391|The shadow isn’t the enemy
+392|The shadow mostly holds what we haven’t yet lived consciously. Even the eighth, the most disconcerting, can bring something new. Beebe says so too.
+393|See this type react in the lab
+394|Each arrives in its own time
+395|We aren’t born with four functions ready to use. Here is roughly the path:
+396|Before {0}
+397|The child tries a bit of everything, with no real visible preference.
+398|From about {0} to {1}
+399|The first asserts itself. We lean on it without thinking.
+400|The second is completed and comes to balance it. It started earlier, but needs more time.
+401|After {0}
+402|The third takes up more room. We dare things we used to keep for our free time.
+403|The thirties, and often later
+404|The fourth knocks at the door. Making peace with it takes time, often until midlife.
+405|At any age
+406|The four in the shadow keep no hours. Hardships and changes are what wake them.
+407|These are landmarks, not a timetable. From one author to another, the ages shift by several years. Practitioners looked for a real switch around fifty in their data, and didn’t find one. Everyone moves at their own pace.
+408|When life steps in
+409|The people around us
+410|A function can be encouraged or discouraged very early, by family, school or work. Discouraged, it doesn’t disappear: it waits, and that creates tension. We can look like another type than our own for a long time.
+411|Tiredness and stress
+412|When energy runs low, the first can let go, and the inferior takes the wheel. The psychologist Naomi Quenk has described these moments at length. To her, they are normal and temporary. What helps: resting, lightening the load, going back to what we do well.
+413|Encountering difference
+414|You have to rub up against what isn’t like you: someone who does everything the opposite way, a situation where your reflexes are no longer enough.
+415|At first, it’s irritating. Then one day you understand why, in that precise situation, the other way was the right one. From there, you can try it yourself, clumsily at first, then by choice. That’s called growing up.
+416|Sources: John Beebe, “Evolving the eight-function model”, {0}; the site author’s “MBTI Toi-même” workbook, Harold Grant and the Myers & Briggs Foundation for the ages; Naomi Quenk, “Was That Really Me?”, {1}, for stress. Momentum and caution, and the way to tame the shadow, also come from the site’s author. The names of the positions are adapted, and the short sentences in quotation marks are ours. This is a lens, not a validated theory.
+417|Each of the four functions could turn in two ways. Towards <x1>the road</x1>: what presents itself, what can be checked outside. Or towards <x2>the inner house</x2>: its own bearings, its impressions, its criteria.
+418|Extraverted ({0}), towards the road
+419|<x1/> · He tastes the inn’s wine just as it is, here, tonight.
+420|<x1/> · He sees ten possible projects for this old inn.
+421|<x1/> · He senses the mood of the room and puts everyone at ease.
+422|<x1/> · He organizes the service so the whole table eats on time.
+423|Introverted ({0}), towards the house
+424|<x1/> · He compares it with the wine from his village, which he remembers perfectly.
+425|<x1/> · A single image imposes itself: he knows what this inn will become.
+426|<x1/> · He stays true to what he feels is right, even in silence.
+427|<x1/> · He tries to understand why the chimney draws so badly.
+428|For each one, does the tool turn towards the road or towards the house?
+429|You already answered this in the beginner game
+430|Towards the road
+431|Extraverted ({0}): what presents itself, what can be checked outside
+432|Towards the house
+433|Introverted ({0}): its own bearings, its impressions, its criteria
+434|Erase my answers for this chapter
+435|← Previous page
+436|Together, they give your four-letter MBTI type. You have yours too.
+437|Play with what I’ve learned
+438|See how a type is built
+439|To gather, the traveller had two lanterns. To choose, two pairs of scales. Tap each tool to see how he uses it at the inn.
+440|to gather
+441|<x1/> Sensing <x2>The lantern of the senses</x2>
+442|<x1/> iNtuition <x2>The lantern of possibilities</x2>
+443|to choose
+444|<x1/> Feeling <x2>The scales of the heart</x2>
+445|<x1/> Thinking <x2>The scales of reason</x2>
+446|Which tool does the traveller use for each of these thoughts?
+447|What we can’t see yet: links, meaning, what could be
+448|What is there: facts, details, what we can touch
+449|What matters: values, how it affects people
+450|Criteria: consistency, causes and effects
+451|For each thought, guess whether he is gathering or choosing.
+452|He gathers
+453|Information gathering (perception): he notices, he remembers, he imagines
+454|He chooses
+455|Decision making (judgment): he settles, he knows what to do
+456|Four functions, each extraverted or introverted: that makes eight tools. The MBTI calls them the <x1>cognitive functions</x1>.
+457|The traveller and his eight tools
+458|The traveller laid his hand on the bark, tasted the water of the stream, felt the wind turn before anyone else. What was there, now, entered him directly.
+459|In his bag, the traveller kept precise memories: the taste of the bread of his childhood, the path that had already led him safely home. He recognized what had proven itself.
+460|At every crossroads, the traveller saw ten possible roads, and on each a different story. One idea lit another, like a string of lanterns.
+461|The traveller closed his eyes and, little by little, scattered clues gathered into a single image. He knew where the road would lead, without always being able to say why.
+462|Entering the inn, the traveller sensed at once who was alone, who was tense, and what to say so the whole table could breathe.
+463|Deep inside him shone a small compass. It didn’t point north, but to what was right for him. He showed it to no one, and never betrayed it.
+464|To cross the river, the traveller measured, organized, shared out the tasks. What mattered: that the bridge hold, and that they cross before nightfall.
+465|The traveller took the old mill apart piece by piece, until he understood why it turned. An explanation that didn’t hold gave him no rest.
+466|We leave the inn for the real description of the functions. Here they are, two by two.
+471|No need to memorize them: you’ll meet them again in the games and in the lab.
+472|Your type in detail.
+473|Find my type with the test
+474|A test to help you recognize yourself, never to label you.
+475|We all use the eight functions. Here, nothing is binary: it’s not about saying yes or no, or putting you in a box. We’re looking for your <x1>first reflex</x1>, what you go towards spontaneously. These are tendencies and preferences, never abilities.
+476|{0} · About {1} minute
+477|The warm-up
+478|{0} sentences, on first instinct. They count very little in the result.
+479|Start with the warm-up
+480|{0} · About {1} minutes
+481|The maze
+482|Scenes from life, one per screen. About fifteen if your answers are clear, a few more if you hesitate.
+483|Skip the warm-up
+484|Your answers stay on this device. This test is still being refined: your feedback helps improve it.
+485|Put your type to the test in six questions.
+486|It puts a type to the test: you need to have one first.
+487|Reread the tale
+488|The basics of the cognitive functions, in six short chapters.
+489|Their inferior function, <x1/>, can take over
+490|To get out of it, lean on <x1/>
+491|A way of reading, not a diagnosis: stress has many causes other than type.
+492|As long as it isn’t tamed
+493|How to tame it
+494|Through experience. You have to rub up against what isn’t like you: someone who does everything the opposite way, a situation where your reflexes are no longer enough.
+495|The first to meet here is <x1/>. It’s in the foreground in <x2/> and <x3/>. Notice the moments when their way of doing things is spot on.
+496|Once worked on, it becomes a real function
+497|And if you’re here reading all this, you’ve already begun: you’re stepping back to look at your strengths, your weaknesses and the flaws of your qualities 😉
+498|Vigilance
+499|It balances the primary. If the first gathers, the second decides, and vice versa; its attitude is also reversed.
+500|This is your type. The lab will always open on it.
+501|Back to my type, {0}
+502|My type is actually {0}
+503|See my portrait: {0}
+504|My type
+505|You chose it yourself. You can change it whenever you like.
+506|Change type
+507|Erase my journey
+508|You haven’t taken the test yet: the file will be more useful afterwards. It already contains your type, {0}.
+509|Tap again to erase everything
+510|Filled in with {0}
+511|To do for {0}
+512|Go further
+513|You chose {0}. It’s how things look today, and you can change it.
+514|Check with the test
+515|Your natural ground, your “hero”. This is how you approach the world spontaneously, even when nothing is asked of you. Turned inward, it isn’t necessarily what others notice first: they often see your secondary first.
+516|Your “parent”, which completes the primary. Your primary decides <x1/>, your secondary feeds your choices by taking in information <x2/>.
+517|Your “child”. A more playful, less assured way of doing things: you go there to relax or create, without always mastering it. It often matures over the years.
+518|Your challenge. This is the function that costs you most. It mostly surfaces under stress or tiredness, sometimes clumsily or excessively. Taming it is long-term work.
+519|See my stack in the lab
+520|If not, two questions are worth asking. Why did you have to develop this trait: a role to hold, an environment that demanded it, a need to protect yourself or find yourself again? And what came first, before that? It’s only a clue: childhood memories get rewritten too.
+521|Same first two functions, in reverse order. {0} starts with <x1/>, {1} with <x2/>.
+522|<x1/> <x2/>, then <x3/>.
+523|I recognize myself more in {0}
+524|Your inferior function, <x1/>, can take over
+525|To get out of it, lean on <x1/>
+526|The first to meet here is <x1/>. It’s in the foreground in {0} and {1}. Notice the moments when their way of doing things is spot on.
+527|This part fills in with your test answers.
+528|Six questions to put {0} to the test, through the function that costs you most.
+529|Cross-check {0}
+530|Celebrities and characters typed by internet users, to be taken with curiosity and distance. These sites don’t always use the same model as here.
+531|Download your full file and give it to the AI of your choice: it can confirm, nuance or challenge you.
+532|You indicated <x1/>. The test doesn’t start from there: it only adds one or two scenes to compare, if needed.
+533|Does this usually sound like you?
+534|You can also swipe the card: right for yes, left for no.
+535|← Previous sentence
+536|Start over
+537|Step {0} of {1} · <x1/>
+538|Scene {0}
+539|Usually, most often. Not last time, not the ideal. You can choose several.
+540|← Change my last answer
+541|Auto-advance: on
+542|Where does the hypothesis stand?
+543|Better to look at the end: knowing it can influence your answers.
+544|settled at {0} answers with a lead of {1}
+545|Information gathering (perception): {0} or {1}? So far {2} {3} – {4} {5}. Settled at {6} answers with a lead of {7}, or {8} answers.
+546|Other people
+547|Decision making (judgment): {0} or {1}? So far {2} {3} – {4} {5}. Settled at {6} answers with a lead of {7}, or {8} answers.
+548|Learning
+549|Everyday life
+550|looking for the other preference
+551|Alone
+552|looking for their attitude: {0} or {1}
+553|{0}: introverted ({1}) or extraverted ({2})? So far {3} {4} – {5} {6}. Settled at {7} answers with a lead of {8}, or {9} answers.
+554|which one comes first?
+555|Between {0} and {1}, which one comes first? So far {2} {3} – {4} {5}. Settled at {6} answers with a lead of {7}, or {8} answers: that will be your primary function.
+556|Final checks
+557|primary and secondary found
+558|You had <x1/> in mind, the test suggests <x2/>. Your portrait now follows {0}.
+559|Keep {0} instead
+560|Discover my portrait: {0}
+561|Cross-check in {0} questions
+562|Review or change my answers
+563|You kept <x1/>. Your portrait follows your choice.
+564|Take the test result: {0}
+565|The test suggested it. You can change it whenever you like.
+566|Latest result: {0}
+567|The test suggested {0}. It’s how things look today, and you can change it.
+568|An answer that points this way
+569|In the test, scene “<x1/>”
+570|You answered: “<x1/>”
+571|That’s what comes closest to <x1/>, your hero in {0}.
+572|Your “parent”, which completes the primary. Your primary takes in information <x1/>, your secondary decides and moves to action <x2/>.
+573|How many times you chose each function when a scene offered it to you.
+575|These figures describe your answers, not the strength of your functions.
+576|Six scenes, about two minutes, to check that {0} holds up. The test looks at what costs you most.
+577|← Previous scene
+578|Under stress, people can react in many ways, and for many other reasons. If nothing sounds like you, say so: it’s useful information.
+579|Your answers look more like the inferior function of an {0} ({1}). That alone doesn’t change your type: look again at the order of your first two functions. Which one really comes first?
+580|Facet
+581|Neutral answers don’t count.
+582|Replay two scenes to settle it
+583|Take {0} instead
+584|Cross-check: under stress, you react more as if {0} came first. Two more scenes to settle the order.
+585|Childhood
+586|My answers
+587|Change an answer whenever you like: everything is recalculated, including your type.
+588|Scene {0} · <x1/>
+589|You’re changing your answer to scene {0}
+590|Continue the maze
+591|I’m not sure any more, remove my type
+592|Your natural ground, your “hero”. This is how you approach the world spontaneously, even when nothing is asked of you. It’s often what others notice first.
+593|Go back to the test result: {0}
+594|You chose {0}. The test suggested {1}. It’s how things look today, and you can change it.
+595|Done for {0}
+596|Done: there’s a tension with {0}.
+597|Free time
+598|Tap again to erase my answers
+599|Our mind does two things: it takes in information, then it makes decisions. Jung speaks of perception and judgment.
+600|Not sure? See this step in the tale
+601|What’s happening in this thought?
+602|Perception: we notice, we remember, we imagine. Nothing is decided.
+603|Judgment: we settle, we choose what to do.
+604|Yes, that’s it.
+605|Information arrives, nothing is decided yet. That’s perception.
+606|Continue
+607|He relies on something to settle the matter. That’s judgment.
+608|He weighs, then he settles. That’s judgment.
+609|A memory comes back to him, he decides nothing. That’s perception.
+610|We’re in perception, information gathering. There are two ways to perceive.
+611|Sensing or iNtuition?
+612|It’s a concrete fact, perceived by the senses: Sensing.
+613|It’s a link, a hypothesis about what can’t be seen: iNtuition.
+614|“This old barn could become a theatre.”
+615|He sees what could be, beyond what is: iNtuition.
+616|“The soup is still steaming, and it smells of thyme.”
+617|He picks up what his senses give him, here, now: Sensing.
+618|We’re in judgment, decision making. There are two ways to decide.
+619|Feeling doesn’t mean “having emotions”. Thinking doesn’t mean “not having any”.
+620|Feeling or Thinking?
+621|He weighs what matters to people: Feeling.
+622|He applies a logical criterion: Thinking.
+623|“I leave at dawn: four hours’ walk, and I avoid the heat.”
+624|He reasons in causes and effects: Thinking.
+625|“I won’t haggle: she put her whole heart into this meal.”
+626|He weighs how it would affect the other person: Feeling.
+627|The same function can turn outward ({0}) or inward ({1}).
+628|Nothing to do with being shy or sociable.
+629|Extraverted or introverted?
+630|Turned outward: what presents itself, what can be checked outside
+631|Turned inward: its own bearings, its impressions, its criteria
+632|Here, Sensing draws on its inner bearings. It’s called <x1/>.
+633|Here, Sensing turns towards what presents itself. It’s called <x1/>.
+634|Here, Feeling turns towards the group. It’s called <x1/>.
+635|Here, Feeling follows its inner values. It’s called <x1/>.
+636|Four functions, two attitudes: that makes eight functions. Here are two, described side by side.
+641|{0} out of {1} on the first try
+642|The basics are there. Take your time to review what didn’t click.
+643|Review my mistake
+644|Play again from the start
+645|What next?
+646|At intermediate level, you recognize the eight functions in everyday scenes.
+647|Go to level {0}
+648|Reread the {0} functions
+649|See the levels
+650|You’ve got the basics well in hand.
+651|On the first try: <x1/>.
+652|beginner {0} / {1}
+653|<x1>Not quite.</x1> Look closely, then tap the other answer.
+670|Resume the tale
+671|{0} chapters read out of {1}. It explains the basics of the cognitive functions.
+672|Resume the tale, {0} / {1}
+673|<x1>You’ve already answered {0} of these questions in the tale.</x1> They count: you have {1} left.
+674|Answer the other {0}
+675|Redo everything from the start
+676|{0} out of {1} already done in the tale
+677|Your {0} answers from the tale are already counted.
+678|Set {0} of {1}
+679|Right family, but not the right mode: {0} or {1}?
+680|← Choose another door
+681|The character to guess: <x1/>.
+682|typing
+683|Pause
+684|Show all
+685|Normal
+686|Speed: <y1/>
+687|What is <x1/>’s type?
+688|None of the four functions of an {0} is found in <x1/>.
+689|Reread their messages: what comes back most often gives away their hero.
+690|With your {0} answers from the tale.
+691|Your best score: {0} out of {1} on the first try.
+692|Play again
+695|outward
+700|Look for the install icon in the address bar, or “Install” in the browser menu. It needs the internet to work.
+701|Review my {0} mistakes
+702|You’ve already seen this question in the tale.
+703|Hint: this is more about gathering information (perception).
+704|The right mode! Now look at the attitude: extraverted ({0}), turned outward, or introverted ({1}), turned inward?
+705|Reread the definition of <x1/>
+706|Yes, on the first try!
+707|Hint: this is more about making a decision (judgment).
+708|It was this one.
+709|Set {0} complete
+710|{0} out of {1} on the first try.
+711|Set {0}
+712|Stop here for now
+713|Play again in a different order
+714|Paused
+715|Resume
+716|Fast
+717|The typed character is <x1/>: {0}.
+718|Well done! <x1/> is {0}, <x2/>
+719|In the conversation, each of <x1/>’s messages shows its function and position. These labels are the answer key to a fiction: you don’t type someone from one sentence.
+720|Reread the annotated conversation
+721|Open {0} in the lab
+722|Another conversation
+723|{0} shares {1} functions out of four with <x1/>.
+724|In common: <x1/> and <x2/>.
+725|Their hero is an extraverted perception function.
+726|So close!
+727|<x1/>’s four functions are indeed those of an {0}, but in a different order.
+728|Their hero is an introverted perception function.
+729|<x1/> is {0}, <x2/>
+732|One small question though: you’re counting on {0} customers at the same time, but the place you’re after seats {1}. The two don’t match 😄
+733|{0} found on the first try out of {1} · {2} types recognized out of {3}
+734|← Back
+735|Reading
+737|intermediate {0} / {1}
+738|advanced {0} / {1}
+739|File created. Look for it in your downloads.
+740|What does it depend on? (optional)
+741|Kept with your answers, on this device. It doesn’t change the calculation.
+742|In your own words
+743|{0} is supported
+744|Your answers point to {0} as your inferior function, the one {1} predicts: the ground that costs you and overflows under stress.
+745|See my portrait
+746|<x1>You’ve already answered {0} of these questions in the tale.</x1> It counts: you have {1} left.
+747|Another conversation (<x1/>)
+748|Done: {0} is supported.
+749|It contains {0} test scenes and your type, {1}, plus everything the site explains.
+750|You found <x1/> in an earlier test.
+751|Make it my type here
+752|Chapters read: <x1/> out of {0}. It explains the basics of the cognitive functions.
+753|Taken from your result in an earlier test. You can change it whenever you like.
+754|Use {0}, found in an earlier test
+755|Resume in the lab: {0}
+756|In progress, {0} scenes played
+757|In progress, {0} scene played
+758|{0} found on the first try out of {1} · {2} types recognized out of {3}
+759|{0} shares {1} function out of four with <x1/>.
+760|In common: <x1/>.
+762|Their hero is an extraverted judgment function.
+763|Their hero is an introverted judgment function.
+765|Slow
+770|You mostly mix up <x1/> and <x2/>. Take your time to compare them.
+771|You mostly mix up <x1/> and <x2/>, then <x3/> and <x4/>. Take your time to compare them.
+772|A new round
+773|Good foundation. The attitude ({0} or {1}) is often what takes the most practice.
+774|That’s normal at first: these ideas are learned by practising them.
+775|Copied. It’s long: if your AI refuses the text, give it the file instead.
+776|Automatic copying is blocked here: the text is selected, copy it by hand.
+777|The file couldn’t be prepared. Reload the page to try again.
+778|It contains {0} test scenes, plus everything the site explains.
+779|It contains {0} test scene, plus everything the site explains.
+780|It contains {0} test scene and your type, {1}, plus everything the site explains.
+781|Tap your browser’s Share button, then “Add to Home Screen”. It needs the internet to work.
+782|Open your browser menu (the three dots), then “Install app” or “Add to Home screen”. It needs the internet to work.
+783|The same four functions in the light, in reverse order: one’s hero is the other’s inferior.
+784|The same modes in the same positions, with the attitude reversed. This is the shadow stack of {0}.
+785|They share {0} of their four functions in the light.
+786|No functions in the light in common.
+787|You took {0} from your result in an earlier test. It’s how things look today, and you can change it.
+788|An answer that could change the reading
+789|This looks more like <x1/>, your parent in {0}.
+790|Done: no clear signal.
+791|Do the warm-up
+792|Resume, sentence {0}
+793|Resume the maze
+794|The order of your two functions is still open: {0} is also possible.
+795|Check
+796|Auto-advance: off
+797|It depends: <x1/>
+798|A problem
+799|Cross-check: your answer on the axes doesn’t fit the hypothesis. Two more scenes to check.
+800|Cross-check: it gave no clear signal. These scenes check your axes ({0} against a neighbour like {1}); they don’t settle the order of your two core functions.
+801|Never offered in your scenes:
+889|Right answer
+890|Your choice
+891|Here, the function is already known:
+892|My hypothesis
+P467|Which description matches {N}?
+P637|{E}: looks at what presents itself outside. {I}: relies on inner bearings.
+P766|Hint: look towards {M}.
+P654|Yes.
+893|Beginner game
+894|And when I was a child?
+895|The closest hypothesis: {0}
+896|When my light overdoes it
+897|Talk it over with an AI
+898|In {0}, your type
+899|{0} types
+900|# Cognitive exploration file · MBTI Yourself
+901|This file has two readers: you, who made the journey (section {0}), and the AI you entrust it to (sections {1} to {2}).
+902|## {0}. For you, who made the journey
+903|- This file is your exploration record. Keep it: it contains your whole journey, and you can give it to any AI (Claude, ChatGPT, Gemini, Mistral…) to continue, without redoing the questionnaire.
+904|- Sections {0} to {1} and appendix A make up the original file: they are never modified. Only section {2} grows. You will find the instructions and the reference ({3} to {4}), your answers ({5}), their reading by the engine ({6} and {7}) and the content of the site (appendix A). Section {8} is a journal: at the end of each exchange, ask the AI for the entry to add, then paste it after the previous ones.
+905|- This is not a psychological assessment: it is a tool for introspection. The type suggested is a working hypothesis, and you have the last word.
+906|move, do something concrete with your hands, go outside
+907|find your bearings again, your routines, familiar places
+908|open up possibilities, talk about ideas, get a change of scene
+909|step back alone, let an overall view take shape again
+910|talk to someone you trust, find connection again
+911|get back in touch with what matters to you, write
+912|set up a simple action plan again, take one measurable step
+913|understand what happened, bring some logic back
+914|Checkpoint
+915|Your first two functions are taking shape
+916|Find the two
+917|See which one comes first
+918|The next questions will look like the previous ones, but the goal changes. We are no longer looking for what sounds like you: we are looking for what comes first, even when nothing is asked of you.
+919|Both answers may speak to you. That’s normal: choose the one that arrives before the other.
+920|Decide between them
+921|See which ones
+922|<x1/> and <x2/>. Knowing them may influence your answers.

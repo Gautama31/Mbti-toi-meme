@@ -1,0 +1,781 @@
+0|MBTI Te stesso
+1|Gioca, comprendi, scopri te stesso e gli altri.
+2|Vai al contenuto
+3|Lingua
+4|Scarica <x1>l’applicazione</x1>
+5|Navigazione principale
+6|Esplora le funzioni cognitive di Jung, per capire meglio come funzioni tu e come funzionano gli altri.
+7|Cominciare dal racconto
+8|Sei brevi capitoli, circa {0} minuti, per capire le basi delle funzioni cognitive.
+9|Oppure scegli la tua porta
+10|Giocare
+11|Osservare e indovinare
+12|Capire
+13|Esplorare il modello
+14|Scoprirsi
+15|Cercare il proprio tipo
+16|Il mio viaggio
+17|Il mio tipo e il mio dossier
+18|Accessi rapidi
+19|La loro definizione, una per una.
+20|I {0} tipi
+21|Scegli un tipo e aprilo nel laboratorio.
+22|Un riscaldamento, poi scene di vita, una per schermata.
+23|Indovina il tipo
+24|Conversazioni via messaggio, buffe ed esagerate.
+25|Il tuo tipo e i tuoi progressi, su questo dispositivo.
+26|Percorso di navigazione
+27|Home
+28|Le tue risposte restano su questo dispositivo. Contiamo solo le visite, le tappe superate e i tipi trovati, senza cookie e senza sapere chi sei.
+29|Sceglilo tu, o lascia che il test ti proponga un’ipotesi. Potrai sempre cambiare.
+30|Consigliere
+31|Guaritore
+32|Insegnante
+33|Campione
+34|Stratega
+35|Architetto
+36|Maresciallo
+37|Inventore
+38|Protettore
+39|Ispettore
+40|Dispensatore
+41|Supervisore
+42|Compositore
+43|Artefice
+44|Artista di scena
+45|Promotore
+46|Da dove vengono questi nomi?
+47|Il mio dossier per un’IA
+48|Un solo file con tutto il tuo percorso: le tue risposte al test, il tuo tipo, la tua controvalidazione, i tuoi giochi e il metodo del sito. Dallo a Claude, ChatGPT o a un’altra IA per parlarne davvero.
+49|Scarica il mio dossier
+50|Leggere cosa contiene
+51|Il file viene creato sul tuo dispositivo. Non viene inviato nulla: sei tu a scegliere a chi darlo. Contiene anche ciò che hai scritto con parole tue.
+52|Tipi osservati nel laboratorio
+53|{0} tipi osservati su {1}
+54|Apri il laboratorio
+55|I miei giochi
+56|Principiante
+57|Da scoprire
+58|Intermedio
+59|Avanzato
+60|Non hai ancora fatto il test: il dossier sarà più utile dopo.
+61|Scegli il tuo tipo o trovalo con il test.
+62|Un’ipotesi da esplorare, non una casella. Scegli, provi, cambi idea: decidi tu.
+63|Un riscaldamento, poi il labirinto.
+64|Il mio ritratto
+65|Il tuo tipo in dettaglio, sezione per sezione.
+66|Scegli un tipo o fai il test
+67|La controvalidazione
+68|Sei domande per mettere alla prova il tuo tipo.
+69|Dal racconto per iniziare al laboratorio per approfondire. Entra da dove vuoi.
+70|Le basi delle funzioni cognitive, in sei brevi capitoli illustrati.
+71|I fondamentali
+72|Percezione e giudizio, con le parole di Jung.
+73|Le quattro lettere
+74|Quello che dicono e quello che non dicono.
+75|Le {0} posizioni
+76|Dall’eroe al demone.
+77|Il laboratorio
+78|Costruisci un tipo, osserva com’è fatto e come reagisce.
+79|Le nostre ispirazioni
+80|Da Jung a Beebe: chi ha portato cosa.
+81|Quattro livelli, da principiante a esperto.
+82|Quattro livelli, ognuno si appoggia al precedente. Se inizi ora, comincia dal primo.
+83|{0} domande fatte su {1}
+85|Gli strumenti del viaggiatore
+86|{0} domande per gettare le basi: raccogliere informazioni o decidere, poi le funzioni una alla volta.
+87|Comincia da qui
+88|Stai scoprendo le funzioni cognitive? Il racconto ne spiega le basi, in sei brevi capitoli.
+89|Leggere prima il racconto
+91|Riconosci la funzione
+92|{0} piccole scene di tutti i giorni. A te trovare quale delle {1} funzioni è all’opera.
+93|{0} conversazioni giocate su {1}
+95|Conversazioni via messaggio, buffe ed esagerate. A te smascherare il tipo del personaggio.
+96|Livello {0} · Esperto
+97|Gli scambi sfumati
+98|Personaggi più maturi, indizi ambigui e a volte più risposte difendibili.
+99|In preparazione
+100|Conversazioni via messaggio da decifrare.
+101|Livello {0} · Avanzato
+102|Una conversazione scorre. Un solo personaggio è tipizzato, ed esagera volutamente i tratti. Leggi, poi trova il suo tipo.
+103|Nessuna partita giocata per ora.
+104|A caso
+105|SJ
+106|SP
+107|Leggere un tipo senza giocare
+108|Scegli un tipo: la sua conversazione appare con le funzioni sotto ogni messaggio. Non conta nel punteggio.
+109|Le basi delle funzioni cognitive in {0} domande.
+110|Livello {0} · Principiante
+111|Due gesti, tutto il tempo
+112|La percezione: ciò che notiamo, ciò che ricordiamo, ciò che immaginiamo.
+113|Il giudizio: ciò che soppesiamo, ciò che decidiamo.
+114|Il racconto spiega queste basi passo dopo passo, seguendo un viaggiatore. Se per te è tutto nuovo, comincia da lì.
+115|Quello che riconoscerai
+116|Informazione o decisione
+117|Sensazione o iNtuizione
+118|Feeling o Thinking
+119|Estroversa o introversa
+120|Le otto funzioni
+121|{0} domande, sempre spiegate. Puoi fermarti quando vuoi, la partita ti aspetterà.
+122|Iniziare
+123|{0} scene di tutti i giorni.
+124|Livello {0} · Intermedio
+125|{0} piccole scene di tutti i giorni, a serie di {1}. Se sbagli, un indizio ti avvicina alla risposta.
+126|Queste scene esagerano un po’: nella vita vera, un solo gesto non basta mai a riconoscere una funzione.
+127|Rivedere le basi con il livello {0}
+128|La percezione e il giudizio, con le parole di Jung.
+129|La percezione e il giudizio: le due grandi famiglie, così come Jung le ha pensate nel {0}.
+130|Percepire, giudicare
+131|In ogni istante la mente fa due cose. Prende informazioni, poi ne fa qualcosa.
+132|La percezione
+133|Qualcosa mi si presenta. Non l’ho scelto, lo ricevo.
+134|Il giudizio
+135|Prendo posizione: collego, soppeso, concludo.
+136|Giudicare, qui, non vuol dire criticare le persone. Vuol dire valutare, come quando si giudica una distanza o il momento buono per partire.
+137|Le parole di Jung: irrazionale e razionale
+138|Jung chiama <x1>irrazionali</x1> le funzioni di percezione e <x2>razionali</x2> quelle di giudizio. La prima parola sorprende, così si preoccupa di precisarla:
+139|«Non uso questo termine nel senso di contrario alla ragione.»
+141|Vuole dire: al di fuori della ragione. Il suo esempio è la Luna. Che la Terra ne abbia una non è né logico né assurdo. È così, e possiamo solo constatarlo.
+142|La Sensazione e l’iNtuizione fanno lo stesso: accolgono ciò che è dato, prima di ogni selezione. Il Thinking e il Feeling, invece, lo misurano in base a dei criteri. Per questo Jung li chiama entrambi razionali, <x1>il Feeling tanto quanto il Thinking</x1>.
+143|Quattro funzioni, quattro domande
+144|Ogni famiglia ha due modi di fare. Jung li riassumeva più o meno così:
+145|La Sensazione
+146|In Jung: <x1>Empfindung</x1>
+147|«Che cosa c’è?»
+148|Fa passare nella coscienza ciò che i sensi ricevono. Constata, senza spiegare.
+149|L’iNtuizione
+150|In Jung: <x1>Intuition</x1>
+151|«Da dove viene, dove va?»
+152|Percepisce per una via inconscia. Il risultato arriva intero, senza che si sappia come ci si è arrivati.
+153|Il Thinking
+154|In Jung: <x1>Denken</x1>
+155|«Che cos’è?»
+156|Collega ciò che è percepito attraverso dei concetti. Dà un nome, classifica, cerca ciò che sta in piedi.
+157|Il Feeling
+158|In Jung: <x1>Fühlen</x1>
+159|«Quanto vale?»
+160|Dà un valore, accetta o rifiuta. Per Jung è un vero giudizio, da distinguere dall’emozione che scuote il corpo.
+161|La stessa scena, quattro sguardi
+162|Alla locanda, qualcuno porge al viaggiatore una lettera sigillata.
+163|La cera è rossa, la carta è umida, c’è l’impronta di un pollice.
+164|Questa lettera cambierà la serata. Non sa dire perché.
+165|Il sigillo è quello del notaio: dunque è una faccenda ufficiale.
+166|Non si legge davanti a tutti. Non si fa.
+167|Le prime due ricevono. Le altre due si pronunciano. Abbiamo tutti e quattro, ma non con la stessa disinvoltura.
+168|Quando le due famiglie si guardano
+169|Jung descrive un malinteso che tutti riconosciamo.
+170|Il giudizio guarda la percezione
+171|Crede di vedere qualcuno che ragiona male e si lascia portare dagli eventi.
+172|La percezione guarda il giudizio
+173|Crede di vedere qualcuno che vive solo a metà, chiuso nei suoi principi.
+174|Nessuno dei due ha ragione. Uno si fida prima di ciò che accade, l’altro di ciò che ne conclude. E ognuno fa anche quello che fa l’altro, solo con meno consapevolezza.
+175|Una che guida, una che aiuta
+176|Per Jung, una sola funzione può guidare. Due capi darebbero due direzioni contrarie.
+177|Una seconda viene ad aiutarla, a patto di non farle concorrenza. Viene quindi dall’<x1>altra famiglia</x1>: se la prima è una percezione, la seconda è un giudizio, e viceversa. Servono entrambe per andare avanti.
+178|E quella che più si oppone alla prima, nella stessa famiglia, resta in disparte. Si chiama funzione inferiore. Jung dice che ci accade, più di quanto la guidiamo noi.
+179|Fuori o dentro
+180|Ogni funzione può rivolgersi al mondo o all’interno. Jung parla di <x1>atteggiamento</x1> estroverso o introverso. Quattro funzioni, due atteggiamenti: ecco le otto funzioni del sito.
+181|Scopri le {0} funzioni
+182|Esercitarmi al livello principiante
+183|Avanti: le quattro lettere
+184|Rivedere tutto questo nel racconto
+185|Fonte: C. G. Jung, <x1>Psychologische Typen</x1>, {0}, capitolo X (i tipi) e capitolo XI (le definizioni). La citazione è tradotta da noi, il resto è riformulato. La lettera alla locanda è nostra.
+186|Chi ha portato cosa al modello.
+187|Il modello usato qui si è costruito a strati. Ecco chi ha portato cosa.
+189|Le funzioni: percepire con la sensazione o l’intuizione, giudicare con il pensiero o il sentimento, ciascuna rivolta verso l’esterno o verso l’interno. Distingue anche la funzione che guida, quella che l’aiuta e l’inferiore.
+190|«Tipi psicologici», {0}.
+191|Le sue parole, nei fondamentali
+192|Isabel Briggs Myers e Katharine Briggs
+193|I sedici tipi e le loro quattro lettere, a partire dalle idee di Jung. A loro dobbiamo l’ultima, J o P. La fondazione che prosegue il loro lavoro descrive anche uno sviluppo delle funzioni lungo tutta la vita.
+195|Le età. Ha proposto un calendario: la prima funzione si afferma nell’infanzia, poi le altre arrivano ognuna a suo turno. Lo usiamo come punto di riferimento, non come regola.
+197|I posti. Questo analista junghiano ha dato un ruolo a ciascuna delle otto funzioni: l’eroe, il genitore, il bambino, fino al demone nell’ombra. I nostri nomi delle posizioni vengono da lui, con qualche adattamento.
+200|Lo stress. Questa psicologa ha descritto ciò che succede quando la stanchezza ci fa scivolare nella nostra funzione inferiore, e come se ne torna.
+203|I nomi dei tipi. Questo psicologo americano ha dato un nome a ciascuno dei sedici tipi, come l’Architetto per {0}. Abbiamo scelto i suoi perché li troviamo più vicini al modo in cui ogni tipo funziona.
+204|Lui ragionava in quattro temperamenti. Il legame con le funzioni è una nostra lettura.
+205|Gli idealisti (NF)
+209|I razionali (NT)
+214|I guardiani (SJ)
+219|Gli artigiani (SP)
+224|Nomi tradotti da noi dall’inglese. Altri siti usano altri nomi: {0}6Personalities, per esempio, chiama «Architetto» l’{1}.
+225|E l’autore di questo sito
+226|Il racconto, i giochi, il test, le condizioni in cui compaiono le otto posizioni, la lettura in slancio e prudenza, e il modo di addomesticare la propria ombra.
+227|Questi strati sono chiavi di lettura. Aiutano a riflettere su di sé, non formano una teoria validata in blocco.
+228|Il viaggiatore dagli otto strumenti.
+229|Un racconto in sei brevi capitoli, con piccoli giochi, per capire le basi delle funzioni cognitive.
+230|Prima <x1>raccoglieva</x1>: ciò che vedeva, sentiva, intuiva. Poi <x2>sceglieva</x2>: da dove passare, di chi fidarsi, cosa fare.
+231|Un codice, non quattro cursori
+232|Spesso si leggono le lettere una per una, come quattro regolazioni. In realtà si leggono insieme. Servono a ritrovare le tue prime due funzioni, e tutta la pila ne deriva.
+233|E o I
+234|Verso dove si rivolge la tua funzione principale: fuori o dentro.
+235|{0} o {1}
+236|Il tuo modo di percepire, tra le tue prime due funzioni: Sensazione o iNtuizione.
+237|Il tuo modo di giudicare, tra le tue prime due funzioni: Thinking o Feeling.
+238|J o P
+239|Quale delle due è rivolta verso l’esterno: il tuo giudizio (J) o la tua percezione (P).
+240|Decifrare un tipo
+241|Vedere con un tipo <x1/>
+242|<x1>{0} e {1}</x1>: le sue prime due funzioni sono <x2/> e <x3/>.
+243|<x1/>: è <x2/> a rivolgersi verso l’esterno, quindi <x3/> (<x4/>). L’altra si rivolge verso l’interno: <x5/> (<x6/>).
+244|il Feeling estroverso
+245|l’iNtuizione introversa
+246|<x1/>: la principale è quella che va verso <x2/>. È <x3/>, e <x4/> viene ad aiutarla.
+247|l’interno
+248|Le due successive sono i loro specchi:<x1/>
+249|Vedere questo tipo nel laboratorio
+250|Quello che non dicono
+251|E, socievole? I, timido?
+252|No. È il senso della tua funzione principale. Ci sono introversi molto a loro agio in pubblico.
+253|{0}, più intelligente? {1}, terra terra?
+254|No. Sono due modi di percepire, nessuno è superiore all’altro.
+255|{0}, emotivo? {1}, freddo?
+256|No. Tutti hanno emozioni. Il Feeling soppesa dei valori, il Thinking soppesa dei criteri logici.
+257|J, ordinato? P, disordinato?
+258|No. La lettera dice ciò che mostri all’esterno: delle conclusioni, o dell’apertura. Lo stato della tua scrivania non c’entra niente.
+259|Un livello? Una percentuale?
+260|Nemmeno. Indicano un ordine di preferenza. Non misurano né un talento né una maturità.
+261|La trappola della J e della P
+262|{0} e {1} hanno solo una lettera di differenza. Li crediamo vicini. Guarda le loro prime quattro funzioni:
+263|Nemmeno una in comune. L’ultima lettera ribalta tutto.
+264|Altra sorpresa: un {0} ha una J, ma la sua prima funzione è una percezione. La J parla solo di ciò che si rivolge verso l’esterno, qui la sua seconda funzione. Negli introversi, l’ultima lettera descrive quindi la seconda funzione, non la prima.
+265|Da dove vengono?
+266|Jung ha descritto le funzioni e i due atteggiamenti. Le quattro lettere non sono sue: vengono da Katharine Briggs e da sua figlia Isabel Briggs Myers. Sono state loro ad aggiungere l’ultima, J o P.
+267|Jung classificava in un altro modo. Guardava la famiglia della funzione <x1>principale</x1>: per lui, un {0} sarebbe dalla parte della percezione.
+268|Chi ha portato cosa
+269|Avanti: le {0} posizioni
+270|Tornare ai fondamentali
+271|Costruisci un tipo e osserva come reagisce.
+272|Unisci due funzioni o scegli un tipo: il resto della pila ne deriva.
+273|{0} più {1} uguale {2}
+274|Modo di costruire
+275|Dalle funzioni
+276|Dal tipo
+277|Scegli un eroe
+278|poi il suo genitore: due possibili, non di più
+279|{0} è il mio tipo
+280|Com’è fatto {0}
+281|Tocca una casella per vedere cosa diventa la funzione in quel posto.
+282|Pila di {0}
+283|{0} ↔ {1} specchio
+284|iNtuizione estroversa
+285|In questo posto:
+286|Slancio
+287|: è il registro più frequente in questo posto
+288|È lì che si attinge la propria energia: il riflesso primario, ciò che si fa senza sforzo.
+289|Stesso posto in <x1/>
+290|Come reagisce {0}
+291|Tocca una situazione per vedere cosa cambia.
+292|Situazione
+293|Al naturale
+294|In eccesso
+295|La sua ombra
+296|In una frase: <x1/>
+297|Confrontare {0} con un altro
+298|Stesso eroe
+299|Il suo inverso
+300|O un altro tipo
+301|Scegliere
+302|Entrambi cominciano con <x1/>. È la funzione che l’accompagna a cambiare tutto il resto.
+303|Posto
+304|Osservare {0} nel laboratorio
+305|Tendenze nel quadro del modello, non certezze su una persona.
+306|Quattro modi, due atteggiamenti: otto funzioni.
+307|Quattro modi, ognuno rivolto verso l’interno ({0}) o l’esterno ({1}). Tocca una funzione per leggerne la definizione.
+308|Vedere {0} come eroe nel laboratorio
+309|iNtuizione introversa
+310|Sensazione estroversa
+311|Sensazione introversa
+312|Feeling estroverso
+313|Feeling introverso
+314|Thinking estroverso
+315|Produttività, efficienza, logica
+316|Thinking introverso
+317|Dall’eroe al demone: ciò che cambia con il posto.
+318|Dall’eroe al demone. Una stessa funzione non si vive allo stesso modo a seconda del posto che occupa.
+319|Perché dei posti?
+320|Abbiamo tutti le otto funzioni. Ciò che cambia da un tipo all’altro è l’ordine. Al primo posto, una funzione ti porta. Al quarto, la stessa funzione ti costa.
+321|Jung distingueva la funzione che guida, quella che l’aiuta e l’inferiore. L’analista junghiano John Beebe è andato oltre: ha dato a ciascuna delle otto un personaggio interiore, un archetipo.
+322|Le quattro di luce
+323|Quelle in cui ci riconosciamo.
+324|{0}. Eroe
+325|In {0}
+326|«Sono io, semplicemente.»
+327|Quando compare, come evolve
+328|Quando compare
+329|Durante l’infanzia e l’adolescenza, tra i {0} e i {1} anni circa. Spesso è ciò che i familiari notavano già nel bambino.
+330|Con il tempo
+331|È quella con cui ci sentiamo più a nostro agio. Poco a poco impariamo a non risolvere tutto con lei.
+332|Di fronte alla vita
+333|Ogni successo la rafforza. Il giorno in cui non basta più, tendiamo a farne ancora di più: è la luce che esagera.
+334|In Beebe: l’eroe o l’eroina
+335|{0}. Genitore
+336|Controbilancia la primaria. Se la prima è una percezione, la seconda è un giudizio, e viceversa; anche il suo atteggiamento è invertito.
+337|«Lascia, ci penso io.»
+338|Comincia anche lei nell’infanzia e nell’adolescenza, ma chiede più tempo. Spesso si completa all’inizio dell’età adulta, verso i {0}-{1} anni.
+339|Prende sicurezza ed equilibra la prima. Quando la trascuriamo, possiamo girare in loop tra la prima e la terza.
+340|Le responsabilità la fanno crescere. È a lei che possiamo rivolgerci per uscire da un loop.
+341|In Beebe: il padre o la madre
+342|{0}. Bambino
+343|Risponde alla seconda: stessa famiglia, ma l’altra funzione e l’altro atteggiamento. Più giocosa, meno padroneggiata.
+344|«Guarda cosa so fare!»
+345|Più tardi, spesso dopo i {0} anni, quando esploriamo altri lati di noi e altri interessi.
+346|Matura senza perdere il suo lato giocoso.
+347|Un incoraggiamento la fa fiorire, una presa in giro la fa richiudere.
+348|In Beebe: l’eterno fanciullo (puer, puella)
+349|{0}. Inferiore
+350|Lo specchio
+351|È lo specchio della primaria: stessa famiglia, funzione opposta, atteggiamento opposto. Più la primaria è forte, più questa costa, soprattutto sotto stress.
+352|«Questo non fa per me.» Eppure attira.
+353|A volte non prima della fine dei vent’anni o dell’inizio dei trenta. La incrociamo prima nella stanchezza o nello stress, e ci diciamo: «Quello non ero io.»
+354|È più difficile da riconoscere e da integrare. Spesso verso la metà della vita reclama il suo posto, e può portare un equilibrio.
+355|È una sfida. Ci attira negli altri tanto quanto ci irrita.
+356|In Beebe: l’anima o l’animus
+357|La prima e la quarta formano un asse: stessa famiglia, ma tutto il resto si oppone. Più spazio prende una, meno ne resta all’altra. La seconda e la terza si rispondono allo stesso modo.
+358|Slancio o prudenza
+359|La prima e la terza si esprimono piuttosto con slancio: ci buttiamo, ci crediamo. La seconda e la quarta stanno piuttosto in guardia: facciamo attenzione, ci sentiamo responsabili, oppure temiamo.
+360|Sono tendenze. Una funzione più in basso può avere momenti bellissimi.
+361|Le quattro dell’ombra
+362|Le stesse funzioni, rovesciate: ciò che andava verso l’esterno va verso l’interno, e viceversa. Ci riconosciamo meno. Spesso sono gli altri a farcele notare.
+363|{0}. Antieroe
+364|Riflesso della primaria
+365|«Ah no, su questo non sono d’accordo.»
+366|A ogni età, soprattutto nei periodi di stress o di grande cambiamento, o quando ci sentiamo contraddetti.
+367|Una volta riconosciuta, offre un secondo punto di vista su ciò che credevamo di conoscere già bene.
+368|Si risveglia di fronte a chi fa la nostra stessa cosa, ma al contrario.
+369|In Beebe: la personalità oppositiva
+370|{0}. Genitore critico
+371|Riflesso della secondaria
+372|«Dovresti vergognarti.»
+373|Quando una situazione urta la nostra personalità o i nostri valori. Lo stress e i conflitti la rendono più accessibile.
+374|La sua severità può diventare lucidità: porre un limite senza ferire.
+375|Spesso la sentiamo come una voce interiore, prima di sentirla in ciò che diciamo agli altri.
+376|In Beebe: il vecchio saggio severo o la strega (senex, witch)
+377|{0}. Bambino ribelle
+378|Riflesso della terziaria
+379|«Vuoi giocare a questo gioco? Giochiamo.»
+380|Resta spesso nascosta. Esce nello stress o nel cambiamento, o quando ci sentiamo in trappola.
+381|Serve un’esplorazione più profonda di sé per integrarla. Allora può diventare umorismo, e aiutare a prendere distanza.
+382|Esce di fronte alle regole e alle persone che rinchiudono.
+383|In Beebe: il briccone (trickster)
+384|{0}. Demone
+385|Riflesso dell’inferiore
+386|«Se è così, spacco tutto.»
+387|È la meno sviluppata. Può non vedersi nel quotidiano e influenzare comunque le nostre scelte, con discrezione. Le grandi crisi la mettono a nudo.
+388|Esplorata con dolcezza, aiuta a comprendersi nell’insieme, e può aprire un passaggio dove non vedevamo più nulla.
+389|Accompagna i grandi sconvolgimenti. Se ne stai attraversando uno, parlane con qualcuno di cui ti fidi o con un professionista.
+390|In Beebe: la personalità demoniaca
+391|L’ombra non è il nemico
+392|Nell’ombra c’è soprattutto ciò che non abbiamo ancora vissuto consapevolmente. Anche l’ottava, la più sconcertante, può portare qualcosa di nuovo. Lo dice anche Beebe.
+393|Vedere questo tipo reagire nel laboratorio
+394|Arrivano ognuna a suo tempo
+395|Non nasciamo con quattro funzioni pronte all’uso. Ecco più o meno il percorso:
+396|Prima dei {0} anni
+397|Il bambino prova un po’ di tutto, senza una vera preferenza visibile.
+398|Dai {0} ai {1} anni circa
+399|La prima si afferma. Ci appoggiamo a lei senza pensarci.
+400|La seconda si completa e viene a equilibrarla. Era cominciata prima, ma chiede più tempo.
+401|Dopo i {0} anni
+402|La terza prende spazio. Osiamo cose che tenevamo per il tempo libero.
+403|I trent’anni, e spesso più tardi
+404|La quarta bussa alla porta. Fare pace con lei richiede tempo, spesso fino alla metà della vita.
+405|A ogni età
+406|Le quattro dell’ombra non hanno orario. Sono le prove e i cambiamenti a risvegliarle.
+407|Sono punti di riferimento, non un calendario. Da un autore all’altro, le età si spostano di diversi anni. Alcuni professionisti hanno cercato nei loro dati una vera svolta intorno ai cinquant’anni, e non l’hanno trovata. Ognuno avanza al proprio ritmo.
+408|Quando la vita ci mette lo zampino
+409|Le persone intorno
+410|Una funzione può essere incoraggiata o scoraggiata molto presto, dalla famiglia, dalla scuola o dal lavoro. Scoraggiata, non scompare: aspetta, e questo crea una tensione. Possiamo somigliare a lungo a un tipo diverso dal nostro.
+411|La stanchezza e lo stress
+412|Quando manca l’energia, la prima può cedere, e l’inferiore prende il volante. La psicologa Naomi Quenk ha descritto a lungo questi momenti. Per lei sono normali e passeggeri. Ciò che aiuta: riposarsi, alleggerire il carico, tornare a ciò che sappiamo fare bene.
+413|L’incontro con la differenza
+414|Bisogna confrontarsi con ciò che non ci somiglia: qualcuno che fa tutto al contrario di noi, una situazione in cui i nostri riflessi non bastano più.
+415|All’inizio irrita. Poi, un giorno, capiamo perché, in quella situazione precisa, l’altro modo di fare era quello giusto. Da lì possiamo provarlo anche noi, goffamente all’inizio, poi per scelta. Si chiama crescere.
+416|Fonti: John Beebe, «Evolving the eight-function model», {0}; il raccoglitore «MBTI Toi-même» dell’autore del sito, Harold Grant e la Myers & Briggs Foundation per le età; Naomi Quenk, «Was That Really Me?», {1}, per lo stress. Anche lo slancio e la prudenza, e il modo di addomesticare l’ombra, vengono dall’autore del sito. I nomi italiani dei posti sono un adattamento, e le brevi frasi tra virgolette sono nostre. È una chiave di lettura, non una teoria validata.
+417|Ciascuna delle quattro funzioni poteva rivolgersi in due modi. Verso <x1>la strada</x1>: ciò che si presenta, ciò che si verifica fuori. O verso <x2>la casa interiore</x2>: i suoi riferimenti, le sue impressioni, i suoi criteri.
+418|Estroversa ({0}), verso la strada
+419|<x1/> · Assaggia il vino della locanda così com’è, qui, stasera.
+420|<x1/> · Vede dieci progetti possibili per questa vecchia locanda.
+421|<x1/> · Sente l’atmosfera della sala e mette tutti a proprio agio.
+422|<x1/> · Organizza il servizio perché tutta la tavolata mangi in orario.
+423|Introversa ({0}), verso la casa
+424|<x1/> · Lo confronta con il vino del suo paese, che ricorda perfettamente.
+425|<x1/> · Una sola immagine s’impone: sa che cosa diventerà questa locanda.
+426|<x1/> · Resta fedele a ciò che sente giusto, anche in silenzio.
+427|<x1/> · Cerca di capire perché il camino tira così male.
+428|Per ciascuna, lo strumento si rivolge verso la strada o verso la casa?
+429|Hai già risposto nel gioco principiante
+430|Verso la strada
+431|Estroversa ({0}): ciò che si presenta, ciò che si verifica fuori
+432|Verso la casa
+433|Introversa ({0}): i suoi riferimenti, le sue impressioni, i suoi criteri
+434|Cancella le mie risposte di questo capitolo
+435|← Pagina precedente
+436|Insieme danno il tuo tipo MBTI in quattro lettere. Anche tu hai le tue.
+437|Giocare con ciò che ho imparato
+438|Vedere come si costruisce un tipo
+439|Per raccogliere, il viaggiatore aveva due lanterne. Per scegliere, due bilance. Tocca ogni strumento per vedere come lo usa nella locanda.
+440|per raccogliere
+441|<x1/> Sensazione <x2>La lanterna dei sensi</x2>
+442|<x1/> iNtuizione <x2>La lanterna dei possibili</x2>
+443|per scegliere
+444|<x1/> Feeling <x2>La bilancia del cuore</x2>
+445|<x1/> Thinking <x2>La bilancia della ragione</x2>
+446|Quale strumento usa il viaggiatore per ciascuno di questi pensieri?
+447|Ciò che non si vede ancora: i legami, il senso, ciò che potrebbe essere
+448|Ciò che c’è: i fatti, i dettagli, ciò che si tocca
+449|Ciò che conta: i valori, l’effetto sulle persone
+450|Dei criteri: la coerenza, le cause e gli effetti
+451|Per ogni pensiero, indovina se raccoglie o se sceglie.
+452|Raccoglie
+453|Raccolta di informazioni (percezione): nota, ricorda, immagina
+454|Sceglie
+455|Presa di decisione (giudizio): decide, sa cosa fare
+456|Quattro funzioni, ciascuna estroversa o introversa: fanno otto strumenti. L’MBTI le chiama <x1>funzioni cognitive</x1>.
+457|Il viaggiatore e i suoi otto strumenti
+458|Il viaggiatore posava la mano sulla corteccia, assaggiava l’acqua del torrente, sentiva girare il vento prima di tutti. Ciò che c’era, adesso, entrava in lui senza giri.
+459|Nella bisaccia il viaggiatore custodiva ricordi precisi: il sapore del pane della sua infanzia, il sentiero che lo aveva già condotto in porto. Riconosceva ciò che aveva dato prova di sé.
+460|A ogni crocevia il viaggiatore vedeva dieci strade possibili, e su ognuna una storia diversa. Un’idea ne accendeva un’altra, come una ghirlanda di lampioncini.
+461|Il viaggiatore chiudeva gli occhi e, a poco a poco, gli indizi sparsi si raccoglievano in una sola immagine. Sapeva dove avrebbe portato la strada, senza poter sempre dire perché.
+462|Entrando nella locanda, il viaggiatore sentiva subito chi era solo, chi era teso, e cosa bisognava dire perché tutta la tavolata respirasse.
+463|In fondo a lui brillava una piccola bussola. Non indicava il nord, ma ciò che era giusto per lui. Non la mostrava a nessuno, e non la tradiva mai.
+464|Per attraversare il fiume, il viaggiatore misurava, organizzava, divideva i compiti. Ciò che contava: che il ponte reggesse, e che si passasse prima di notte.
+465|Il viaggiatore smontava il vecchio mulino pezzo per pezzo, fino a capire perché girava. Una spiegazione che non reggeva non gli dava pace.
+466|Lasciamo la locanda per la vera descrizione delle funzioni. Eccole, a due a due.
+471|Non serve impararle a memoria: le ritroverai nei giochi e nel laboratorio.
+472|Il tuo tipo in dettaglio.
+473|Trovare il mio tipo con il test
+474|Un test per aiutarti a riconoscerti, mai per appiccicarti un’etichetta.
+475|Usiamo tutti le otto funzioni. Qui niente è binario: non si tratta di dire sì o no, né di metterti in una casella. Cerchiamo il tuo <x1>riflesso primario</x1>, ciò verso cui vai spontaneamente. Sono tendenze e preferenze, mai capacità.
+476|{0} · Circa {1} minuto
+477|Il riscaldamento
+478|{0} frasi, alla prima sensazione. Contano pochissimo nel risultato.
+479|Cominciare dal riscaldamento
+480|{0} · Circa {1} minuti
+481|Il labirinto
+482|Scene di vita, una per schermata. Una quindicina se le tue risposte sono nette, un po’ di più se esiti.
+483|Saltare il riscaldamento
+484|Le tue risposte restano su questo dispositivo. Questo test è ancora in prova: i tuoi riscontri aiutano a migliorarlo.
+485|Mettere alla prova il tuo tipo in sei domande.
+486|Mette alla prova un tipo: ce ne vuole uno.
+487|Rileggere il racconto
+488|Le basi delle funzioni cognitive, in sei brevi capitoli.
+489|La sua funzione inferiore, <x1/>, può prendere il sopravvento
+490|Per uscirne, appoggiarsi a <x1/>
+491|Una pista di lettura, non una diagnosi: lo stress ha molte altre cause oltre al tipo.
+492|Finché non è addomesticata
+493|Come la si addomestica
+494|Con l’esperienza. Bisogna confrontarsi con ciò che non ci somiglia: qualcuno che fa tutto al contrario di noi, una situazione in cui i nostri riflessi non bastano più.
+495|La prima da incontrare qui è <x1/>. È in primo piano in <x2/> e <x3/>. Osserva i momenti in cui il loro modo di fare colpisce nel segno.
+496|Una volta lavorata, diventa una vera funzione
+497|E se sei qui a leggere tutto questo, hai già cominciato: prendi distanza dalle tue forze, dalle tue debolezze e dai difetti delle tue qualità 😉
+498|Vigilanza
+499|Controbilancia la primaria. Se la prima raccoglie, la seconda decide, e viceversa; anche il suo atteggiamento è invertito.
+500|È il tuo tipo. Il laboratorio si aprirà sempre su questo.
+501|Tornare al mio tipo, {0}
+502|Il mio tipo è piuttosto {0}
+503|Vedere il mio ritratto: {0}
+504|Il mio tipo
+505|L’hai scelto tu. Puoi cambiarlo quando vuoi.
+506|Cambiare tipo
+507|Cancellare il mio viaggio
+508|Non hai ancora fatto il test: il dossier sarà più utile dopo. Contiene già il tuo tipo, {0}.
+509|Tocca ancora per cancellare tutto
+510|Compilato con {0}
+511|Da fare per {0}
+512|Andare oltre
+513|Hai scelto {0}. È una lettura di oggi, che puoi cambiare.
+514|Verificare con il test
+515|Il tuo terreno naturale, il tuo «eroe». È così che affronti il mondo spontaneamente, anche quando nessuno ti chiede nulla. Rivolta verso l’interno, non è per forza ciò che gli altri notano per primo: spesso vedono prima la tua secondaria.
+516|Il tuo «genitore», che completa la primaria. La tua primaria decide <x1/>, la tua secondaria nutre le tue scelte raccogliendo l’informazione <x2/>.
+517|Il tuo «bambino». Un modo di fare più giocoso e meno sicuro: ci vai per rilassarti o per creare, senza sempre padroneggiarlo. Spesso matura con gli anni.
+518|La tua sfida. È la funzione che ti costa di più. Emerge soprattutto sotto stress o stanchezza, a volte in modo goffo o eccessivo. Addomesticarla è un lavoro di lungo respiro.
+519|Vedere la mia pila nel laboratorio
+520|Se non è così, vale la pena farsi due domande. Perché hai dovuto sviluppare questo tratto: un ruolo da tenere, un ambiente che lo esigeva, un bisogno di proteggerti o di ritrovarti? E che cosa veniva per primo, prima? È solo un indizio: anche i ricordi d’infanzia si ricompongono.
+521|Le stesse prime due funzioni, in ordine inverso. {0} comincia con <x1/>, {1} con <x2/>.
+522|<x1/> <x2/>, poi <x3/>.
+523|Mi riconosco piuttosto in {0}
+524|La tua funzione inferiore, <x1/>, può prendere il sopravvento
+525|Per uscirne, appoggiati a <x1/>
+526|La prima da incontrare qui è <x1/>. È in primo piano in {0} e {1}. Osserva i momenti in cui il loro modo di fare colpisce nel segno.
+527|Questa parte si riempie con le tue risposte al test.
+528|Sei domande per mettere alla prova {0}, attraverso la funzione che ti costa di più.
+529|Controvalidare {0}
+530|Celebrità e personaggi tipizzati dagli utenti di internet, da prendere con curiosità e distanza. Questi siti non usano sempre lo stesso modello usato qui.
+531|Scarica il tuo dossier completo e dallo all’IA che preferisci: potrà confermare, sfumare o metterti in discussione.
+532|Hai indicato <x1/>. Il test non parte da lì: aggiunge soltanto, se serve, una o due scene per confrontare.
+533|Di solito, ti somiglia?
+534|Puoi anche far scorrere la carta: a destra per sì, a sinistra per no.
+535|← Frase precedente
+536|Ricominciare da zero
+537|Tappa {0} di {1} · <x1/>
+538|Scena {0}
+539|Di solito, il più delle volte. Non l’ultima volta, né l’ideale. Puoi sceglierne diverse.
+540|← Cambiare la mia ultima risposta
+541|Avanzamento automatico: sì
+542|A che punto è l’ipotesi?
+543|Meglio guardarla alla fine: conoscerla può influenzare le tue risposte.
+544|deciso a {0} risposte con {1} di vantaggio
+545|Raccolta di informazioni (percezione): {0} o {1}? Per ora {2} {3} – {4} {5}. Deciso a {6} risposte con {7} di vantaggio, oppure a {8} risposte.
+546|Gli altri
+547|Presa di decisione (giudizio): {0} o {1}? Per ora {2} {3} – {4} {5}. Deciso a {6} risposte con {7} di vantaggio, oppure a {8} risposte.
+548|Imparare
+549|Il quotidiano
+550|cerchiamo l’altra preferenza
+551|Da soli
+552|cerchiamo il loro atteggiamento: {0} o {1}
+553|{0}: introversa ({1}) o estroversa ({2})? Per ora {3} {4} – {5} {6}. Deciso a {7} risposte con {8} di vantaggio, oppure a {9} risposte.
+554|quale viene per prima?
+555|Tra {0} e {1}, quale viene per prima? Per ora {2} {3} – {4} {5}. Deciso a {6} risposte con {7} di vantaggio, oppure a {8} risposte: sarà la tua funzione primaria.
+556|Ultime verifiche
+557|primaria e secondaria trovate
+558|Avevi in mente <x1/>, il test propone <x2/>. Il tuo ritratto ora segue {0}.
+559|Tenere piuttosto {0}
+560|Scoprire il mio ritratto: {0}
+561|Controvalidare in {0} domande
+562|Rivedere o modificare le mie risposte
+563|Hai tenuto <x1/>. Il tuo ritratto segue la tua scelta.
+564|Prendere il risultato del test: {0}
+565|È il test che te l’ha proposto. Puoi cambiarlo quando vuoi.
+566|Ultimo risultato: {0}
+567|Il test ti ha proposto {0}. È una lettura di oggi, che puoi cambiare.
+568|Una risposta che va in questo senso
+569|Nel test, scena «<x1/>»
+570|Hai risposto: «<x1/>»
+571|È ciò che si avvicina di più a <x1/>, il tuo eroe in {0}.
+572|Il tuo «genitore», che completa la primaria. La tua primaria raccoglie l’informazione <x1/>, la tua secondaria decide e passa all’azione <x2/>.
+573|Quante volte hai scelto ogni funzione quando una scena te la proponeva.
+575|Queste cifre descrivono le tue risposte, non la forza delle tue funzioni.
+576|Sei scene, circa due minuti, per verificare che {0} regga. Il test guarda ciò che ti costa di più.
+577|← Scena precedente
+578|Sotto stress si può reagire in molti modi, e per molte altre ragioni. Se niente ti somiglia, dillo: è un’informazione utile.
+579|Le tue risposte somigliano di più all’inferiore di un {0} ({1}). Da solo, questo non cambia il tuo tipo: riguarda l’ordine delle tue prime due funzioni. Quale viene davvero per prima?
+580|Sfaccettatura
+581|Le risposte neutre non contano.
+582|Rigiocare due scene per decidere
+583|Prendere piuttosto {0}
+584|Controprova: sotto stress reagisci piuttosto come se {0} venisse per prima. Altre due scene per decidere l’ordine.
+585|L’infanzia
+586|Le mie risposte
+587|Cambia una risposta quando vuoi: tutto si ricalcola, compreso il tuo tipo.
+588|Scena {0} · <x1/>
+589|Stai modificando la tua risposta alla scena {0}
+590|Continuare il labirinto
+591|Non lo so più, togliere il mio tipo
+592|Il tuo terreno naturale, il tuo «eroe». È così che affronti il mondo spontaneamente, anche quando nessuno ti chiede nulla. Spesso è ciò che gli altri notano per primo.
+593|Riprendere il risultato del test: {0}
+594|Hai scelto {0}. Il test, invece, proponeva {1}. È una lettura di oggi, che puoi cambiare.
+595|Fatta per {0}
+596|Fatta: c’è una tensione con {0}.
+597|Il tempo libero
+598|Tocca ancora per cancellare le mie risposte
+599|La nostra mente fa due cose: raccoglie informazioni, poi prende decisioni. Jung parla di percezione e di giudizio.
+600|Un dubbio? Vedere questa tappa nel racconto
+601|Che cosa succede in questo pensiero?
+602|Percezione: notiamo, ricordiamo, immaginiamo. Niente è deciso.
+603|Giudizio: decidiamo, scegliamo cosa fare.
+604|Sì, è così.
+605|Arriva un’informazione, niente è ancora deciso. È percezione.
+606|Continuare
+607|Si appoggia a qualcosa per decidere. È giudizio.
+608|Soppesa, poi decide. È giudizio.
+609|Gli torna un ricordo, non decide nulla. È percezione.
+610|Siamo nella percezione, la raccolta di informazioni. Ci sono due modi di percepire.
+611|Sensazione o iNtuizione?
+612|È un fatto concreto, percepito dai sensi: Sensazione.
+613|È un legame, un’ipotesi su ciò che non si vede: iNtuizione.
+614|«Questo vecchio fienile potrebbe diventare un teatro.»
+615|Vede ciò che potrebbe essere, al di là di ciò che è: iNtuizione.
+616|«La zuppa fuma ancora, e profuma di timo.»
+617|Coglie ciò che i sensi gli danno, lì, adesso: Sensazione.
+618|Siamo nel giudizio, la presa di decisione. Ci sono due modi di decidere.
+619|Il Feeling non è «avere delle emozioni». Il Thinking non è «non averne».
+620|Feeling o Thinking?
+621|Soppesa ciò che conta per le persone: Feeling.
+622|Applica un criterio logico: Thinking.
+623|«Parto all’alba: quattro ore di cammino, ed evito il caldo.»
+624|Ragiona per cause ed effetti: Thinking.
+625|«Non contratto: ha messo tutto il cuore in questo pasto.»
+626|Soppesa l’effetto che farebbe all’altro: Feeling.
+627|Una stessa funzione può rivolgersi verso l’esterno ({0}) o verso l’interno ({1}).
+628|Niente a che vedere con l’essere timidi o socievoli.
+629|Estroversa o introversa?
+630|Rivolta verso l’esterno: ciò che si presenta, ciò che si verifica fuori
+631|Rivolta verso l’interno: i suoi riferimenti, le sue impressioni, i suoi criteri
+632|Qui la Sensazione attinge ai suoi riferimenti interiori. Si chiama <x1/>.
+633|Qui la Sensazione si rivolge a ciò che si presenta. Si chiama <x1/>.
+634|Qui il Feeling si rivolge al gruppo. Si chiama <x1/>.
+635|Qui il Feeling si regola sui suoi valori interiori. Si chiama <x1/>.
+636|Quattro funzioni, due atteggiamenti: fanno otto funzioni. Eccone due, descritte fianco a fianco.
+641|{0} su {1} al primo colpo
+642|Le basi ci sono. Rivedi con calma ciò che si è inceppato.
+643|Rivedere il mio errore
+644|Rigiocare dall’inizio
+645|E dopo?
+646|Al livello intermedio riconosci le otto funzioni in scene di tutti i giorni.
+647|Passare al livello {0}
+648|Rileggere le {0} funzioni
+649|Vedere i livelli
+650|Hai le basi ben in mano.
+651|Al primo colpo: <x1/>.
+652|principiante {0} / {1}
+653|<x1>Non proprio.</x1> Guarda bene, poi tocca l’altra risposta.
+670|Riprendere il racconto
+671|{0} capitoli letti su {1}. Spiega le basi delle funzioni cognitive.
+672|Riprendere il racconto, {0} / {1}
+673|<x1>Hai già risposto a {0} di queste domande nel racconto.</x1> Sono conteggiate: te ne restano {1}.
+674|Rispondere alle altre {0}
+675|Rifare tutto dall’inizio
+676|{0} su {1} già fatte nel racconto
+677|Le tue {0} risposte del racconto sono già conteggiate.
+678|Serie {0} di {1}
+679|Famiglia giusta, ma non il modo giusto: {0} o {1}?
+680|← Cambiare porta
+681|Il personaggio da indovinare: <x1/>.
+682|sta scrivendo
+683|Pausa
+684|Mostrare tutto
+685|Normale
+686|Velocità: <y1/>
+687|Qual è il tipo di <x1/>?
+688|Nessuna delle quattro funzioni di un {0} si trova in <x1/>.
+689|Rileggi i suoi messaggi: ciò che torna più spesso tradisce il suo eroe.
+690|Con le tue {0} risposte del racconto.
+691|Il tuo miglior punteggio: {0} su {1} al primo colpo.
+692|Rigiocare
+693|l’iNtuizione estroversa
+694|il Feeling introverso
+695|l’esterno
+696|il Thinking estroverso
+697|il Thinking introverso
+698|la Sensazione introversa
+699|la Sensazione estroversa
+700|Cerca l’icona di installazione nella barra degli indirizzi, oppure «Installa» nel menu del browser. Ha bisogno di internet per funzionare.
+701|Rivedere i miei {0} errori
+702|Hai già visto questa domanda nel racconto.
+703|Indizio: qui si tratta piuttosto di raccogliere informazioni (percezione).
+704|Il modo giusto! Guarda ora l’atteggiamento: estroversa ({0}), verso l’esterno, o introversa ({1}), verso l’interno?
+705|Rileggere la definizione di <x1/>
+706|Sì, al primo colpo!
+707|Indizio: qui si tratta piuttosto di prendere una decisione (giudizio).
+708|Era questa.
+709|Serie {0} terminata
+710|{0} su {1} al primo colpo.
+711|Serie {0}
+712|Fermarmi qui per ora
+713|Rigiocare in un altro ordine
+714|In pausa
+715|Riprendere
+716|Veloce
+717|Il personaggio tipizzato è <x1/>: {0}.
+718|Bravo! <x1/> è {0}, <x2/>
+719|Nella conversazione, ogni messaggio di <x1/> porta la sua funzione e il suo posto. Queste etichette sono la soluzione di una finzione: non si tipizza qualcuno da una frase.
+720|Rileggere la conversazione annotata
+721|Aprire {0} nel laboratorio
+722|Un’altra conversazione
+723|{0} condivide {1} funzioni su quattro con <x1/>.
+724|In comune: <x1/> e <x2/>.
+725|Il suo eroe è una funzione di percezione estroversa.
+726|Vicinissimo!
+727|Le quattro funzioni di <x1/> sono proprio quelle di un {0}, ma in un altro ordine.
+728|Il suo eroe è una funzione di percezione introversa.
+729|<x1/> è {0}, <x2/>
+732|Una piccola domanda, però: conti su {0} clienti contemporaneamente, ma il locale che hai in mente ha {1} posti. Le due cose non tornano 😄
+733|{0} trovati al primo colpo su {1} · {2} tipi riconosciuti su {3}
+734|← Indietro
+735|Lettura
+737|intermedio {0} / {1}
+738|avanzato {0} / {1}
+739|Dossier creato. Cercalo nei tuoi download.
+740|Da cosa dipende? (facoltativo)
+741|Conservato con le tue risposte, su questo dispositivo. Non cambia il calcolo.
+742|Con parole tue
+743|{0} ne esce rafforzato
+744|Le tue risposte indicano {0} come la tua funzione inferiore, quella prevista da {1}: il terreno che ti costa e che trabocca sotto stress.
+745|Vedere il mio ritratto
+746|<x1>Hai già risposto a {0} di queste domande nel racconto.</x1> È conteggiata: te ne restano {1}.
+747|Un’altra conversazione (<x1/>)
+748|Fatta: {0} ne esce rafforzato.
+749|Contiene {0} scene del test e il tuo tipo, {1}, più tutto ciò che il sito spiega.
+750|Hai trovato <x1/> in un test precedente.
+751|Farne il mio tipo qui
+752|Capitoli letti: <x1/> su {0}. Spiega le basi delle funzioni cognitive.
+753|Ripreso dal tuo risultato in un test precedente. Puoi cambiarlo quando vuoi.
+754|Riprendere {0}, trovato in un test precedente
+755|Riprendere nel laboratorio: {0}
+756|In corso, {0} scene giocate
+757|In corso, {0} scena giocata
+758|{0} trovato al primo colpo su {1} · {2} tipi riconosciuti su {3}
+759|{0} condivide {1} funzione su quattro con <x1/>.
+760|In comune: <x1/>.
+762|Il suo eroe è una funzione di giudizio estroversa.
+763|Il suo eroe è una funzione di giudizio introversa.
+765|Lenta
+770|Confondi soprattutto <x1/> e <x2/>. Confrontale con calma.
+771|Confondi soprattutto <x1/> e <x2/>, poi <x3/> e <x4/>. Confrontale con calma.
+772|Una nuova serie
+773|Buona base. L’atteggiamento ({0} o {1}) è spesso ciò su cui si lavora di più.
+774|All’inizio è normale: queste nozioni si imparano praticandole.
+775|Copiato. È lungo: se la tua IA rifiuta il testo, dalle piuttosto il file.
+776|La copia automatica qui è bloccata: il testo è selezionato, copialo a mano.
+777|Non è stato possibile preparare il dossier. Ricarica la pagina per riprovare.
+778|Contiene {0} scene del test, più tutto ciò che il sito spiega.
+779|Contiene {0} scena del test, più tutto ciò che il sito spiega.
+780|Contiene {0} scena del test e il tuo tipo, {1}, più tutto ciò che il sito spiega.
+781|Tocca il pulsante Condividi del tuo browser, poi «Aggiungi alla schermata Home». Ha bisogno di internet per funzionare.
+782|Apri il menu del tuo browser (i tre puntini), poi «Installa app» o «Aggiungi a schermata Home». Ha bisogno di internet per funzionare.
+783|Le stesse quattro funzioni di luce, in ordine inverso: l’eroe dell’uno è l’inferiore dell’altro.
+784|Gli stessi modi negli stessi posti, con l’atteggiamento invertito. È la pila d’ombra di {0}.
+785|Condividono {0} delle loro quattro funzioni di luce.
+786|Nessuna funzione di luce in comune.
+787|Hai ripreso {0} dal tuo risultato in un test precedente. È una lettura di oggi, che puoi cambiare.
+788|Una risposta che potrebbe cambiare la lettura
+789|Somiglia piuttosto a <x1/>, il tuo genitore in {0}.
+790|Fatta: nessun segnale netto.
+791|Fare il riscaldamento
+792|Riprendere, frase {0}
+793|Riprendere il labirinto
+794|L’ordine delle tue due funzioni resta aperto: anche {0} è possibile.
+795|Verifica
+796|Avanzamento automatico: no
+797|Dipende: <x1/>
+798|Un problema
+799|Controprova: la tua risposta sugli assi non combacia con l’ipotesi. Altre due scene per verificare.
+800|Controprova: la controvalidazione non ha dato un segnale netto. Queste scene verificano i tuoi assi ({0} di fronte a un vicino come {1}); non decidono l’ordine delle tue due funzioni centrali.
+801|Mai proposte nelle tue scene:
+889|Risposta giusta
+890|La tua scelta
+891|Qui la funzione è già nota:
+892|La mia ipotesi
+893|Gioco principiante
+894|E quando ero bambino?
+895|L’ipotesi più vicina: {0}
+896|Quando la mia luce esagera
+897|Parlarne con un’IA
+898|In {0}, il tuo tipo
+899|{0} tipi
+P467|Quale descrizione corrisponde a {N}?
+P637|{E}: guarda ciò che si presenta all’esterno. {I}: si appoggia ai riferimenti interiori.
+P766|Indizio: guarda verso {M}.
+P654|Sì.
+900|# Dossier di esplorazione cognitiva · MBTI Te stesso
+901|Questo dossier ha due lettori: tu, che hai fatto il percorso (sezione {0}), e l’IA a cui lo affidi (sezioni da {1} a {2}, con le istruzioni in inglese).
+902|## {0}. Per te, che hai fatto il percorso
+903|- Questo file è il tuo dossier di esplorazione. Conservalo: contiene tutto il tuo percorso, e puoi darlo a qualsiasi IA (Claude, ChatGPT, Gemini, Mistral…) per continuare, senza rifare il questionario.
+904|- Le sezioni da {0} a {1} e l’allegato A formano il dossier originale: non si modificano mai. Cresce solo la sezione {2}. Ci trovi le istruzioni e i riferimenti (da {3} a {4}), le tue risposte ({5}), la loro lettura da parte del motore ({6} e {7}) e il contenuto del sito (allegato A). La sezione {8} è un diario: alla fine di ogni conversazione, chiedi all’IA la voce da aggiungere, poi incollala dopo le precedenti.
+905|- Non è una valutazione psicologica: è uno strumento di introspezione. Il tipo proposto è un’ipotesi di lavoro, e l’ultima parola spetta a te.
+906|muoverti, fare qualcosa di concreto con le mani, uscire
+907|ritrovare i tuoi punti di riferimento, le tue abitudini, luoghi familiari
+908|aprire possibilità, parlare di idee, cambiare aria
+909|prendere distanza in solitudine, lasciare che si riformi una visione d’insieme
+910|parlare con qualcuno di cui ti fidi, ritrovare il legame
+911|riprendere contatto con ciò che conta per te, scrivere
+912|rimettere in piedi un piano d’azione semplice, avanzare di un passo misurabile
+913|capire che cosa è successo, rimettere un po’ di logica
+=Attitudes|Direzioni
+914|Punto della situazione
+915|Le tue prime due funzioni prendono forma
+916|Trovare le due
+917|Vedere quale passa davanti
+918|Le prossime domande somiglieranno alle precedenti, ma l’obiettivo cambia. Non cerchiamo più ciò che ti somiglia: cerchiamo ciò che viene per primo, anche quando nessuno ti chiede nulla.
+919|Forse entrambe le risposte ti diranno qualcosa. È normale: scegli quella che arriva prima dell’altra.
+920|Decidere tra le due
+921|Vedere quali sono
+922|<x1/> e <x2/>. Conoscerle può influenzare le tue risposte.

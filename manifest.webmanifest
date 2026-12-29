@@ -1,28 +1,29 @@
 {
+ "id": "/",
  "name": "MBTI Toi-même",
  "short_name": "MBTI Toi-même",
- "description": "Découvre ton type MBTI par les fonctions cognitives de Jung.",
- "start_url": "./",
- "scope": "./",
+ "description": "Joue, comprends, découvre-toi et les autres.",
+ "start_url": "/",
+ "scope": "/",
  "display": "standalone",
  "background_color": "#F5EFE4",
- "theme_color": "#5A4390",
+ "theme_color": "#F5EFE4",
  "lang": "fr",
  "icons": [
   {
-   "src": "icons/icon-192.png",
+   "src": "/icons/icon-192.png",
    "sizes": "192x192",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icons/icon-512.png",
+   "src": "/icons/icon-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any"
   },
   {
-   "src": "icons/icon-512.png",
+   "src": "/icons/icon-512.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
