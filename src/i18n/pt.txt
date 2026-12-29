@@ -868,7 +868,7 @@ P654|Sim.
 1010|A mesma profissão, do seu jeito
 1011|Uma mesma profissão pode ser exercida de {0} maneiras. Para ilustrar, vamos pegar a profissão de professor: veja como um {1} provavelmente a exerceria.
 1012|Ver como outro tipo a exerceria
-1013|Para se perguntar
+1013|E no seu trabalho atual?
 1014|Estas pistas foram escritas a partir das funções. Não são estatísticas.
 1015|Fazer algo que tenha sentido para você ({0}).
 1016|Ter espaço para imaginar e experimentar ({0}).
@@ -909,20 +909,20 @@ P654|Sim.
 1051|Passar longos dias sem ver ninguém.
 1052|O trabalho malfeito, e os compromissos não cumpridos.
 1053|Eu acredito no que faço?
-1054|O que me cansa: a profissão, ou o jeito como me fazem exercê-la?
-1055|Que pequena parte eu poderia fazer do meu jeito desde já?
-1056|Eu vejo para que serve o que faço?
-1057|Estou carregando coisas que não são minhas?
-1058|Tenho calma suficiente para pensar bem?
-1059|Ainda estou aprendendo alguma coisa?
-1060|O que tenho vontade de levar até o fim?
-1061|Ainda tenho espaço para experimentar?
-1062|Eu me dou tempo para algo além do resultado?
-1063|A quem eu poderia pedir uma opinião diferente da minha?
-1064|O que eu mantenho por hábito, e não por escolha?
-1065|Eu também sei pedir ajuda?
-1066|Eu me movimento o suficiente, e vejo coisas concretas?
-1067|Onde eu me vejo daqui a alguns anos, mesmo vagamente?
+1054|A sua primária é alimentada?
+1055|A sua secundária tem o seu lugar?
+1056|A sua inferior é exigida demais?
+1057|E do seu jeito?
+1058|Exigida um pouco, ela faz você crescer. É quando ela é exigida o dia todo que ela esgota.
+1059|Uma resposta que decepciona você não quer dizer que é preciso mudar de profissão. Às vezes basta alimentar essa função em outro lugar, ou deslocar uma pequena parte do trabalho.
+1060|Que parte da minha profissão eu poderia fazer mais do meu jeito?
+1061|Posso agir e ver algo concreto?
+1062|Posso me apoiar no que conheço, e fazer bem as coisas?
+1063|Ainda descubro ideias novas?
+1064|Eu vejo aonde isso leva?
+1065|Sinto um vínculo com as pessoas à minha volta?
+1066|Vejo as coisas avançarem graças a mim?
+1067|Tenho tempo de entender a fundo?
 1068|Ele prepara uma aula sólida, com regras claras desde o primeiro dia. Cada um sabe em que ponto está, e o que precisa revisar.
 1069|Ele se lembra do que ajudou cada aluno. Tranquiliza, retoma a instrução, e repara em quem está ficando para trás.
 1070|Ele dá um quadro sólido e objetivos claros. O programa avança, e os alunos sabem o que se espera deles.
@@ -1034,3 +1034,19 @@ P654|Sim.
 1176|eventos, casamentos, festas locais. Você pensa em cada um.
 1177|associações, projetos cidadãos, recursos humanos. Você dá vontade de avançar juntos.
 1178|teatro, rádio, condução de palestras. Você sente a sala e se adapta.
+1179|Tenho momentos para fazer, tocar, me mexer?
+1180|Tenho referências estáveis com que contar?
+1181|Tenho espaço para experimentar outra coisa?
+1182|Tenho tempo de recuar um passo e ver mais longe?
+1183|Sinto que ajudo alguém?
+1184|Continuo em acordo com o que conta para mim?
+1185|O meu trabalho resulta em algo concreto?
+1186|Posso procurar a causa de um problema, e não só resolvê-lo?
+1187|A urgência e o imprevisto tomam todo o espaço?
+1188|Os procedimentos e os detalhes enchem os meus dias?
+1189|Tudo muda sem parar, sem que eu saiba por quê?
+1190|Tenho de prever sem parar o que ainda é vago?
+1191|Passo os dias a poupar uns e outros?
+1192|Tenho de lidar sem parar com o que sinto, ou falar disso?
+1193|Passo os dias correndo atrás de números?
+1194|Tenho de justificar tudo sem parar pela lógica?

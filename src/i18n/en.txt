@@ -860,7 +860,7 @@ P654|Yes.
 1010|The same job, your way
 1011|The same job can be done in {0} ways. To illustrate this, let’s take teaching: here is how an {1} would probably do it.
 1012|See how another type would do it
-1013|Questions to ask yourself
+1013|And in your current job?
 1014|These leads are written from the functions. They are not statistics.
 1015|Doing something that has meaning for you ({0}).
 1016|Having room to imagine and try things ({0}).
@@ -901,20 +901,20 @@ P654|Yes.
 1051|Spending long days without seeing anyone.
 1052|Sloppy work, and broken commitments.
 1053|Do I believe in what I do?
-1054|What tires me: the job, or the way I am made to do it?
-1055|What small part could I do my own way right now?
-1056|Do I see what my work is for?
-1057|Am I carrying things that are not mine?
-1058|Do I have enough quiet to think well?
-1059|Am I still learning something?
-1060|What do I want to see through to the end?
-1061|Do I still have room to try things?
-1062|Do I leave myself time for something other than results?
-1063|Who could I ask for a view different from mine?
-1064|What do I keep out of habit, and not by choice?
-1065|Do I know how to ask for help too?
-1066|Do I move enough, and do I see concrete things?
-1067|Where do I see myself in a few years, even vaguely?
+1054|Is your primary being fed?
+1055|Does your secondary have its place?
+1056|Is your inferior asked for too much?
+1057|And your own way?
+1058|Used a little, it helps you grow. It is when it is used all day long that it wears you out.
+1059|An answer that disappoints you does not mean you must change jobs. Sometimes it is enough to feed this function elsewhere, or to shift a small part of the work.
+1060|What part of my job could I do more in my own way?
+1061|Can I act and see something concrete?
+1062|Can I rely on what I know, and do things well?
+1063|Am I still discovering new ideas?
+1064|Do I see where it is leading?
+1065|Do I feel connected to the people around me?
+1066|Do I see things move forward thanks to me?
+1067|Do I have time to understand things fully?
 1068|They prepare a solid lesson, with clear rules from day one. Everyone knows where they stand, and what to revise.
 1069|They remember what helped each pupil. They reassure, go over the instructions again, and notice the one who is falling behind.
 1070|They give a solid framework and clear goals. The curriculum moves forward, and pupils know what is expected of them.
@@ -1026,3 +1026,19 @@ P654|Yes.
 1176|events, weddings, local festivals. You think of everyone.
 1177|community groups, civic projects, human resources. You make people want to move forward together.
 1178|theatre, radio, hosting talks. You sense the room and adapt.
+1179|Do I have moments to do, touch, move?
+1180|Do I have stable points of reference to count on?
+1181|Do I have room to try something else?
+1182|Do I have time to step back and see further?
+1183|Do I feel that I am helping someone?
+1184|Am I staying in tune with what matters to me?
+1185|Does my work lead to something concrete?
+1186|Can I look for the cause of a problem, and not just fix it?
+1187|Are urgency and surprises taking up all the room?
+1188|Do procedures and details fill my days?
+1189|Does everything keep changing, without my knowing why?
+1190|Do I constantly have to plan for what is still vague?
+1191|Do I spend my days sparing everyone’s feelings?
+1192|Do I constantly have to manage what I feel, or talk about it?
+1193|Do I spend my days chasing numbers?
+1194|Do I constantly have to justify everything with logic?

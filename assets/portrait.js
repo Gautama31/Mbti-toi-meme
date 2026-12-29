@@ -1,12 +1,12 @@
 // Le portrait suit toujours le type retenu : choisi par la personne ou proposé par le test.
-import {partagent,sakinorva} from './ailleurs.js?v=af80b47369';
-import * as M from './moteur.js?v=af80b47369';
-import * as L from './labyrinthe.js?v=af80b47369';
-import {pile,famille,typesAvec} from './regles.js?v=af80b47369';
-import {F,sig,signer,titreF,mot} from './signes-ui.js?v=af80b47369';
-import {lire,retenir} from './voyage.js?v=af80b47369';
-import {etiquette} from './types-ui.js?v=af80b47369';
-import {monterChoix} from './choix-type.js?v=af80b47369';
+import {partagent,sakinorva} from './ailleurs.js?v=23d41383ce';
+import * as M from './moteur.js?v=23d41383ce';
+import * as L from './labyrinthe.js?v=23d41383ce';
+import {pile,famille,typesAvec} from './regles.js?v=23d41383ce';
+import {F,sig,signer,titreF,mot} from './signes-ui.js?v=23d41383ce';
+import {lire,retenir} from './voyage.js?v=23d41383ce';
+import {etiquette} from './types-ui.js?v=23d41383ce';
+import {monterChoix} from './choix-type.js?v=23d41383ce';
 const R=JSON.parse(document.getElementById('referentiel').textContent),el=document.getElementById('portrait'),B=el.dataset.base,LAB=el.dataset.lab;
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0')),p=x=>'<p>'+ins(x)+'</p>',maj=x=>x[0].toUpperCase()+x.slice(1);
 const st=L.charger();
@@ -23,7 +23,7 @@ function travail(t){
   const W=R.travail,x=W.types[t],liste=l=>'<ul>'+l.map(z=>'<li>'+ins(z)+'</li>').join('')+'</ul>';
   return '<p>'+W.intro+'</p><h3>Ce qui te porte</h3>'+liste(x.porte)+'<h3>Ce qui te coûte, à la longue</h3>'+liste(x.coute)+'<h3>Des métiers souvent plus naturels</h3><dl class="mur metiers">'+x.metiers.map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+ins(b)+'</dd></div>').join('')+'</dl>'+
    '<h3>Le même métier, à ta façon</h3><div id="prof">'+prof(t)+'</div><button class="sec" data-a="comparer" aria-expanded="false">Voir comment un autre type l’exercerait</button><div class="grille types" id="autres" hidden>'+Object.keys(R.types).map(z=>'<button data-a="prof" data-v="'+z+'" aria-pressed="'+(z===t)+'">'+etiquette(z)+'</button>').join('')+'</div>'+
-   '<h3>À te demander</h3>'+liste(x.questions)+'<p class="small">'+W.note+'</p>';
+   '<h3>Et dans ton travail actuel ?</h3><dl class="mur questions">'+x.questions.map(([a,b],i)=>{const f=pile(t)[[0,1,3][i]];return '<div><dt>'+(f?F(f)+' ':'')+mot(ins(a))+'</dt><dd>'+ins(b)+'</dd>'+(i===2?'<dd class="small">'+W.grandir+'</dd>':'')+'</div>'}).join('')+'</dl><p>'+W.conclusion+'</p>'+'<p class="small">'+W.note+'</p>';
 }
 const prof=t=>'<p>'+R.travail.exemple.replace('{t}',t)+'</p><p class="exprof">'+R.travail.types[t].prof+'</p>';
 function sections(t){

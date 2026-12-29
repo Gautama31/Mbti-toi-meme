@@ -1382,7 +1382,7 @@ If not, two questions are worth asking. Why did you have to develop this trait: 
 
 ### A.12 At work: leads for each type
 
-No job is reserved for one type. This is only what often takes less effort. These are leads, not rules. These leads are written from the functions. They are not statistics.
+No job is reserved for one type. This is only what often takes less effort. These are leads, not rules. These leads are written from the functions. They are not statistics. Used a little, it helps you grow. It is when it is used all day long that it wears you out. An answer that disappoints you does not mean you must change jobs. Sometimes it is enough to feed this function elsewhere, or to shift a small part of the work.
 
 _Part of the portrait. Never present a job as reserved for a type or closed to it: start from what the person experiences._
 
@@ -1395,7 +1395,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Mobilising : community groups, civic projects, human resources. You make people want to move forward together.
 - Speaking up : theatre, radio, hosting talks. You sense the room and adapt.
 - The same job, teacher: They believe in their pupils and tell them so. They sense when the energy drops, and get the group going again.
-- Questions to ask: Am I carrying things that are not mine? Do I know how to ask for help too? Do I see what my work is for?
+- Questions to ask: Is your primary being fed? Do I feel connected to the people around me? Does your secondary have its place? Do I have time to step back and see further? Is your inferior asked for too much? Do I constantly have to justify everything with logic? And your own way? What part of my job could I do more in my own way?
 
 #### ENFP, at work
 
@@ -1406,7 +1406,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Launching : starting a business, community groups, cultural projects. You open the way and make others want to follow.
 - Imagining : theatre, writing, game design. One idea leads to another.
 - The same job, teacher: They arrive with a new idea and try it at once. A pupil asks a question, and the lesson takes an unexpected turn.
-- Questions to ask: Do I still have room to try things? What do I want to see through to the end? Do I believe in what I do?
+- Questions to ask: Is your primary being fed? Am I still discovering new ideas? Does your secondary have its place? Am I staying in tune with what matters to me? Is your inferior asked for too much? Do procedures and details fill my days? And your own way? What part of my job could I do more in my own way?
 
 #### ENTJ, at work
 
@@ -1417,7 +1417,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Defending : law, negotiation, purchasing. You go straight to the point.
 - Planning : project management, urban planning, energy. You foresee the steps before others do.
 - The same job, teacher: They set an ambitious goal and push everyone to aim for it. They turn the class into a team that moves forward.
-- Questions to ask: Do I leave myself time for something other than results? Who could I ask for a view different from mine? Do I see what my work is for?
+- Questions to ask: Is your primary being fed? Do I see things move forward thanks to me? Does your secondary have its place? Do I have time to step back and see further? Is your inferior asked for too much? Do I constantly have to manage what I feel, or talk about it? And your own way? What part of my job could I do more in my own way?
 
 #### ENTP, at work
 
@@ -1428,7 +1428,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Solving : computing, engineering, crisis management. A new problem wakes you up.
 - Imagining : theatre, writing, game design. One idea leads to another.
 - The same job, teacher: They shake up ideas and start a debate. They sometimes defend the opposite of what they think, to see how pupils respond.
-- Questions to ask: Am I still learning something? What do I want to see through to the end? Do I still have room to try things?
+- Questions to ask: Is your primary being fed? Am I still discovering new ideas? Does your secondary have its place? Can I look for the cause of a problem, and not just fix it? Is your inferior asked for too much? Do procedures and details fill my days? And your own way? What part of my job could I do more in my own way?
 
 #### ESFJ, at work
 
@@ -1439,7 +1439,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Coordinating : school life, human resources, community groups. You connect people.
 - Celebrating : events, weddings, local festivals. You think of everyone.
 - The same job, teacher: They turn the class into a close-knit group. They celebrate successes, keep in touch with families, and see to it that nobody is left alone.
-- Questions to ask: Am I carrying things that are not mine? Do I know how to ask for help too? What tires me: the job, or the way I am made to do it?
+- Questions to ask: Is your primary being fed? Do I feel connected to the people around me? Does your secondary have its place? Do I have stable points of reference to count on? Is your inferior asked for too much? Do I constantly have to justify everything with logic? And your own way? What part of my job could I do more in my own way?
 
 #### ESFP, at work
 
@@ -1450,7 +1450,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Welcoming : catering, hotels, retail. You put people at ease.
 - Making people feel good : hairdressing, beauty care, early childhood. The effect shows right away, for real.
 - The same job, teacher: They bring the lesson to life like a show. Pupils laugh, take part, and remember what they experienced.
-- Questions to ask: Do I move enough, and do I see concrete things? Where do I see myself in a few years, even vaguely? What tires me: the job, or the way I am made to do it?
+- Questions to ask: Is your primary being fed? Can I act and see something concrete? Does your secondary have its place? Am I staying in tune with what matters to me? Is your inferior asked for too much? Do I constantly have to plan for what is still vague? And your own way? What part of my job could I do more in my own way?
 
 #### ESTJ, at work
 
@@ -1461,7 +1461,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Upholding rules : security, quality control, justice. You apply the rules the same way to everyone.
 - Managing : accounting, banking, property management. You like it when the accounts are clear.
 - The same job, teacher: They give a solid framework and clear goals. The curriculum moves forward, and pupils know what is expected of them.
-- Questions to ask: Who could I ask for a view different from mine? Do I leave myself time for something other than results? What do I keep out of habit, and not by choice?
+- Questions to ask: Is your primary being fed? Do I see things move forward thanks to me? Does your secondary have its place? Do I have stable points of reference to count on? Is your inferior asked for too much? Do I constantly have to manage what I feel, or talk about it? And your own way? What part of my job could I do more in my own way?
 
 #### ESTP, at work
 
@@ -1472,7 +1472,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Running a site : construction, logistics, stage management. You solve problems as they come.
 - Coaching sport : sport, dance, outdoor activities. You make people want to move.
 - The same job, teacher: They teach on their feet, with challenges and examples taken from life. They sense right away when attention drops.
-- Questions to ask: Do I move enough, and do I see concrete things? Where do I see myself in a few years, even vaguely? What do I want to see through to the end?
+- Questions to ask: Is your primary being fed? Can I act and see something concrete? Does your secondary have its place? Can I look for the cause of a problem, and not just fix it? Is your inferior asked for too much? Do I constantly have to plan for what is still vague? And your own way? What part of my job could I do more in my own way?
 
 #### INFJ, at work
 
@@ -1483,7 +1483,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Designing : architecture, strategy, service design. You see the whole before the details.
 - Expressing : writing, photography, documentary. You show a meaning others had not seen.
 - The same job, teacher: They see what a pupil could become. They sense the mood of the class, and adjust the lesson so that everyone can follow.
-- Questions to ask: Do I see what my work is for? Am I carrying things that are not mine? Do I have enough quiet to think well?
+- Questions to ask: Is your primary being fed? Do I see where it is leading? Does your secondary have its place? Do I feel that I am helping someone? Is your inferior asked for too much? Are urgency and surprises taking up all the room? And your own way? What part of my job could I do more in my own way?
 
 #### INFP, at work
 
@@ -1494,7 +1494,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Making by hand : arts and crafts, floristry, restoring objects. What you make looks like you.
 - Caring for living things : animal care, market gardening, nature conservation. You serve what matters to you.
 - The same job, teacher: They look for what makes each pupil unique. They go through a story or a detour, and remember the one nobody notices.
-- Questions to ask: Do I believe in what I do? What tires me: the job, or the way I am made to do it? What small part could I do my own way right now?
+- Questions to ask: Is your primary being fed? Do I believe in what I do? Does your secondary have its place? Do I have room to try something else? Is your inferior asked for too much? Do I spend my days chasing numbers? And your own way? What part of my job could I do more in my own way?
 
 #### INTJ, at work
 
@@ -1505,7 +1505,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Analysing : finance, research, expert work. You look for what will really count.
 - Programming : development, data, cybersecurity. You build a system that holds together.
 - The same job, teacher: They start from the goal: what pupils will need to know in the end. They build each step to get there, and teach them to think for themselves.
-- Questions to ask: Do I see what my work is for? Do I have enough quiet to think well? Who could I ask for a view different from mine?
+- Questions to ask: Is your primary being fed? Do I see where it is leading? Does your secondary have its place? Does my work lead to something concrete? Is your inferior asked for too much? Are urgency and surprises taking up all the room? And your own way? What part of my job could I do more in my own way?
 
 #### INTP, at work
 
@@ -1516,7 +1516,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Explaining : teaching, popular science, technical writing. You make clear what was confused.
 - Designing : engineering, game design, electronics. You like finding the elegant solution.
 - The same job, teacher: They want pupils to understand why, not only how. They take time for a good question, even if it means straying from the curriculum.
-- Questions to ask: Am I still learning something? Do I have enough quiet to think well? What tires me: the job, or the way I am made to do it?
+- Questions to ask: Is your primary being fed? Do I have time to understand things fully? Does your secondary have its place? Do I have room to try something else? Is your inferior asked for too much? Do I spend my days sparing everyone’s feelings? And your own way? What part of my job could I do more in my own way?
 
 #### ISFJ, at work
 
@@ -1527,7 +1527,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Assisting : secretarial work, administration, event organisation. With you, little gets forgotten.
 - Preserving : archives, documentation, heritage. You keep a record of what matters.
 - The same job, teacher: They remember what helped each pupil. They reassure, go over the instructions again, and notice the one who is falling behind.
-- Questions to ask: Am I carrying things that are not mine? Do I know how to ask for help too? What do I keep out of habit, and not by choice?
+- Questions to ask: Is your primary being fed? Can I rely on what I know, and do things well? Does your secondary have its place? Do I feel that I am helping someone? Is your inferior asked for too much? Does everything keep changing, without my knowing why? And your own way? What part of my job could I do more in my own way?
 
 #### ISFP, at work
 
@@ -1538,7 +1538,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Creating : photography, music, cooking, decoration. You feel what rings true, and you show it.
 - Caring : massage, personal care, early childhood. You help by being there, without big speeches.
 - The same job, teacher: They let everyone express themselves in their own way. They encourage quietly, and go through drawing, music or gesture.
-- Questions to ask: Do I believe in what I do? What small part could I do my own way right now? Do I move enough, and do I see concrete things?
+- Questions to ask: Is your primary being fed? Do I believe in what I do? Does your secondary have its place? Do I have moments to do, touch, move? Is your inferior asked for too much? Do I spend my days chasing numbers? And your own way? What part of my job could I do more in my own way?
 
 #### ISTJ, at work
 
@@ -1549,7 +1549,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Keeping things running : maintenance, transport, laboratory work. Others can count on you.
 - Preserving : archives, documentation, heritage. You keep a record of what matters.
 - The same job, teacher: They prepare a solid lesson, with clear rules from day one. Everyone knows where they stand, and what to revise.
-- Questions to ask: What do I keep out of habit, and not by choice? Who could I ask for a view different from mine? What tires me: the job, or the way I am made to do it?
+- Questions to ask: Is your primary being fed? Can I rely on what I know, and do things well? Does your secondary have its place? Does my work lead to something concrete? Is your inferior asked for too much? Does everything keep changing, without my knowing why? And your own way? What part of my job could I do more in my own way?
 
 #### ISTP, at work
 
@@ -1560,4 +1560,4 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Stepping in : rescue, piloting, security. You keep a cool head when things get moving.
 - Checking : technical inspection, software testing, expert assessment. You see what is off.
 - The same job, teacher: They say little and show a lot. Pupils take things apart, test, and understand by doing.
-- Questions to ask: Do I move enough, and do I see concrete things? What small part could I do my own way right now? What tires me: the job, or the way I am made to do it?
+- Questions to ask: Is your primary being fed? Do I have time to understand things fully? Does your secondary have its place? Do I have moments to do, touch, move? Is your inferior asked for too much? Do I spend my days sparing everyone’s feelings? And your own way? What part of my job could I do more in my own way?

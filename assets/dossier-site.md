@@ -1382,7 +1382,7 @@ Si ce n’est pas le cas, deux questions méritent d’être posées. Pourquoi a
 
 ### A.12 Au travail : des pistes par type
 
-Aucun métier n’est réservé à un type. Voici seulement ce qui demande souvent moins d’effort. Ce sont des pistes, pas des règles. Ces pistes sont écrites à partir des fonctions. Ce ne sont pas des statistiques.
+Aucun métier n’est réservé à un type. Voici seulement ce qui demande souvent moins d’effort. Ce sont des pistes, pas des règles. Ces pistes sont écrites à partir des fonctions. Ce ne sont pas des statistiques. Un peu sollicitée, elle te fait grandir. C’est quand elle l’est toute la journée qu’elle épuise. Une réponse qui te déçoit ne veut pas dire qu’il faut changer de métier. Parfois, il suffit de nourrir cette fonction ailleurs, ou de déplacer une petite part du travail.
 
 _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit à un type : pars de ce que la personne vit._
 
@@ -1395,7 +1395,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Mobiliser : vie associative, projets citoyens, ressources humaines. Tu donnes envie d’avancer ensemble.
 - Prendre la parole : théâtre, radio, animation de conférences. Tu sens la salle et tu t’adaptes.
 - Le même métier, enseignant : Il croit en ses élèves et le leur dit. Il sent quand l’élan retombe, et il relance le groupe.
-- À se demander : Est-ce que je porte des choses qui ne sont pas à moi ? Est-ce que je sais demander de l’aide, moi aussi ? Est-ce que je vois à quoi sert ce que je fais ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je me sens en lien avec les gens autour de moi ? Ta secondaire a-t-elle sa place ? Ai-je le temps de prendre du recul et de voir plus loin ? Ton inférieure est-elle trop sollicitée ? Est-ce que je dois sans cesse tout justifier par la logique ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### ENFP, au travail
 
@@ -1406,7 +1406,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Lancer : création d’entreprise, vie associative, projets culturels. Tu ouvres la voie et tu donnes envie de suivre.
 - Imaginer : théâtre, écriture, conception de jeux. Une idée en appelle une autre.
 - Le même métier, enseignant : Il arrive avec une idée nouvelle et l’essaie aussitôt. Un élève pose une question, et le cours part dans une direction inattendue.
-- À se demander : Ai-je encore de la place pour essayer ? Qu’est-ce que j’ai envie de mener jusqu’au bout ? Est-ce que je crois à ce que je fais ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je découvre encore des idées nouvelles ? Ta secondaire a-t-elle sa place ? Est-ce que je reste en accord avec ce qui compte pour moi ? Ton inférieure est-elle trop sollicitée ? Est-ce que les procédures et les détails remplissent mes journées ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### ENTJ, au travail
 
@@ -1417,7 +1417,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Défendre : droit, négociation, achats. Tu vas droit au but.
 - Planifier : gestion de projet, urbanisme, énergie. Tu prévois les étapes avant les autres.
 - Le même métier, enseignant : Il fixe un objectif ambitieux et pousse chacun à le viser. Il fait de la classe une équipe qui avance.
-- À se demander : Est-ce que je me laisse du temps pour autre chose que le résultat ? À qui pourrais-je demander un avis différent du mien ? Est-ce que je vois à quoi sert ce que je fais ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je vois les choses avancer grâce à moi ? Ta secondaire a-t-elle sa place ? Ai-je le temps de prendre du recul et de voir plus loin ? Ton inférieure est-elle trop sollicitée ? Est-ce que je dois sans cesse gérer ce que je ressens, ou en parler ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### ENTP, au travail
 
@@ -1428,7 +1428,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Résoudre : informatique, ingénierie, gestion de crise. Un problème nouveau te réveille.
 - Imaginer : théâtre, écriture, conception de jeux. Une idée en appelle une autre.
 - Le même métier, enseignant : Il bouscule les idées et lance le débat. Il défend parfois le contraire de ce qu’il pense, pour voir ce que les élèves répondent.
-- À se demander : Est-ce que j’apprends encore quelque chose ? Qu’est-ce que j’ai envie de mener jusqu’au bout ? Ai-je encore de la place pour essayer ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je découvre encore des idées nouvelles ? Ta secondaire a-t-elle sa place ? Est-ce que je peux chercher la cause d’un problème, et pas seulement le régler ? Ton inférieure est-elle trop sollicitée ? Est-ce que les procédures et les détails remplissent mes journées ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### ESFJ, au travail
 
@@ -1439,7 +1439,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Coordonner : vie scolaire, ressources humaines, associations. Tu fais le lien entre les gens.
 - Célébrer : événementiel, mariages, fêtes locales. Tu penses à chacun.
 - Le même métier, enseignant : Il fait de la classe un groupe soudé. Il fête les réussites, garde le lien avec les familles, et veille à ce que personne ne reste seul.
-- À se demander : Est-ce que je porte des choses qui ne sont pas à moi ? Est-ce que je sais demander de l’aide, moi aussi ? Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je me sens en lien avec les gens autour de moi ? Ta secondaire a-t-elle sa place ? Ai-je des repères stables sur lesquels compter ? Ton inférieure est-elle trop sollicitée ? Est-ce que je dois sans cesse tout justifier par la logique ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### ESFP, au travail
 
@@ -1450,7 +1450,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Accueillir : restauration, hôtellerie, commerce. Tu mets les gens à l’aise.
 - Faire du bien : coiffure, esthétique, petite enfance. L’effet se voit tout de suite, en vrai.
 - Le même métier, enseignant : Il fait vivre la leçon comme un spectacle. Les élèves rient, participent, et retiennent ce qu’ils ont vécu.
-- À se demander : Est-ce que je bouge assez, et est-ce que je vois du concret ? Où est-ce que je me vois dans quelques années, même vaguement ? Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je peux agir et voir du concret ? Ta secondaire a-t-elle sa place ? Est-ce que je reste en accord avec ce qui compte pour moi ? Ton inférieure est-elle trop sollicitée ? Est-ce que je dois sans cesse prévoir ce qui est encore flou ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### ESTJ, au travail
 
@@ -1461,7 +1461,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Faire respecter : sécurité, contrôle qualité, justice. Tu appliques les règles de la même façon pour chacun.
 - Gérer : comptabilité, banque, gestion d’immeubles. Tu aimes quand les comptes sont clairs.
 - Le même métier, enseignant : Il donne un cadre solide et des objectifs clairs. Le programme avance, et les élèves savent ce qui est attendu d’eux.
-- À se demander : À qui pourrais-je demander un avis différent du mien ? Est-ce que je me laisse du temps pour autre chose que le résultat ? Qu’est-ce que je garde par habitude, et pas par choix ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je vois les choses avancer grâce à moi ? Ta secondaire a-t-elle sa place ? Ai-je des repères stables sur lesquels compter ? Ton inférieure est-elle trop sollicitée ? Est-ce que je dois sans cesse gérer ce que je ressens, ou en parler ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### ESTP, au travail
 
@@ -1472,7 +1472,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Mener un chantier : bâtiment, logistique, régie de spectacle. Tu règles les problèmes au fur et à mesure.
 - Entraîner : sport, danse, activités de plein air. Tu donnes envie de bouger.
 - Le même métier, enseignant : Il fait cours debout, avec des défis et des exemples pris sur le vif. Il sent tout de suite quand l’attention baisse.
-- À se demander : Est-ce que je bouge assez, et est-ce que je vois du concret ? Où est-ce que je me vois dans quelques années, même vaguement ? Qu’est-ce que j’ai envie de mener jusqu’au bout ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je peux agir et voir du concret ? Ta secondaire a-t-elle sa place ? Est-ce que je peux chercher la cause d’un problème, et pas seulement le régler ? Ton inférieure est-elle trop sollicitée ? Est-ce que je dois sans cesse prévoir ce qui est encore flou ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### INFJ, au travail
 
@@ -1483,7 +1483,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Concevoir : architecture, stratégie, conception de services. Tu vois l’ensemble avant les détails.
 - Exprimer : écriture, photographie, documentaire. Tu montres un sens que les autres n’avaient pas vu.
 - Le même métier, enseignant : Il voit ce qu’un élève pourrait devenir. Il sent l’ambiance de la classe, et il ajuste son cours pour que chacun puisse suivre.
-- À se demander : Est-ce que je vois à quoi sert ce que je fais ? Est-ce que je porte des choses qui ne sont pas à moi ? Ai-je assez de calme pour bien penser ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je vois où ça mène ? Ta secondaire a-t-elle sa place ? Est-ce que je sens que j’aide quelqu’un ? Ton inférieure est-elle trop sollicitée ? Est-ce que l’urgence et l’imprévu prennent toute la place ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### INFP, au travail
 
@@ -1494,7 +1494,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Faire de ses mains : artisanat d’art, fleuristerie, restauration d’objets. Ce que tu fais te ressemble.
 - Prendre soin du vivant : soin aux animaux, maraîchage, protection de la nature. Tu sers ce qui compte pour toi.
 - Le même métier, enseignant : Il cherche ce qui rend chaque élève unique. Il passe par une histoire ou un détour, et il retient celui que personne ne remarque.
-- À se demander : Est-ce que je crois à ce que je fais ? Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ? Quelle petite part pourrais-je faire à ma manière dès maintenant ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je crois à ce que je fais ? Ta secondaire a-t-elle sa place ? Ai-je de la place pour essayer autre chose ? Ton inférieure est-elle trop sollicitée ? Est-ce que je passe mes journées à courir après des chiffres ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### INTJ, au travail
 
@@ -1505,7 +1505,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Analyser : finance, recherche, expertise. Tu cherches ce qui va vraiment peser.
 - Programmer : développement, données, sécurité informatique. Tu construis un système qui se tient.
 - Le même métier, enseignant : Il part du but : ce que les élèves devront savoir à la fin. Il construit chaque étape pour y arriver, et leur apprend à penser par eux-mêmes.
-- À se demander : Est-ce que je vois à quoi sert ce que je fais ? Ai-je assez de calme pour bien penser ? À qui pourrais-je demander un avis différent du mien ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je vois où ça mène ? Ta secondaire a-t-elle sa place ? Est-ce que mon travail aboutit à quelque chose de concret ? Ton inférieure est-elle trop sollicitée ? Est-ce que l’urgence et l’imprévu prennent toute la place ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### INTP, au travail
 
@@ -1516,7 +1516,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Expliquer : enseignement, vulgarisation, rédaction technique. Tu rends clair ce qui était confus.
 - Concevoir : ingénierie, conception de jeux, électronique. Tu aimes trouver la solution élégante.
 - Le même métier, enseignant : Il veut que les élèves comprennent pourquoi, pas seulement comment. Il prend le temps d’une bonne question, quitte à s’éloigner du programme.
-- À se demander : Est-ce que j’apprends encore quelque chose ? Ai-je assez de calme pour bien penser ? Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que j’ai le temps de comprendre à fond ? Ta secondaire a-t-elle sa place ? Ai-je de la place pour essayer autre chose ? Ton inférieure est-elle trop sollicitée ? Est-ce que je passe mes journées à ménager les uns et les autres ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### ISFJ, au travail
 
@@ -1527,7 +1527,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Assister : secrétariat, gestion administrative, organisation d’événements. Avec toi, peu de choses sont oubliées.
 - Conserver : archives, documentation, patrimoine. Tu gardes la trace de ce qui compte.
 - Le même métier, enseignant : Il se souvient de ce qui a aidé chaque élève. Il rassure, reprend la consigne, et remarque celui qui décroche.
-- À se demander : Est-ce que je porte des choses qui ne sont pas à moi ? Est-ce que je sais demander de l’aide, moi aussi ? Qu’est-ce que je garde par habitude, et pas par choix ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je peux m’appuyer sur ce que je connais, et bien faire les choses ? Ta secondaire a-t-elle sa place ? Est-ce que je sens que j’aide quelqu’un ? Ton inférieure est-elle trop sollicitée ? Est-ce que tout change sans cesse, sans que je sache pourquoi ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### ISFP, au travail
 
@@ -1538,7 +1538,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Créer : photographie, musique, cuisine, décoration. Tu sens ce qui sonne juste, et tu le montres.
 - Prendre soin : massage, soins à la personne, petite enfance. Tu aides par ta présence, sans grands discours.
 - Le même métier, enseignant : Il laisse chacun s’exprimer à sa façon. Il encourage discrètement, et passe par le dessin, la musique ou le geste.
-- À se demander : Est-ce que je crois à ce que je fais ? Quelle petite part pourrais-je faire à ma manière dès maintenant ? Est-ce que je bouge assez, et est-ce que je vois du concret ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je crois à ce que je fais ? Ta secondaire a-t-elle sa place ? Ai-je des moments pour faire, toucher, bouger ? Ton inférieure est-elle trop sollicitée ? Est-ce que je passe mes journées à courir après des chiffres ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### ISTJ, au travail
 
@@ -1549,7 +1549,7 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Assurer : maintenance, transport, laboratoire. Les autres peuvent compter sur toi.
 - Conserver : archives, documentation, patrimoine. Tu gardes la trace de ce qui compte.
 - Le même métier, enseignant : Il prépare un cours solide, avec des règles claires dès le premier jour. Chacun sait où il en est, et ce qu’il doit réviser.
-- À se demander : Qu’est-ce que je garde par habitude, et pas par choix ? À qui pourrais-je demander un avis différent du mien ? Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que je peux m’appuyer sur ce que je connais, et bien faire les choses ? Ta secondaire a-t-elle sa place ? Est-ce que mon travail aboutit à quelque chose de concret ? Ton inférieure est-elle trop sollicitée ? Est-ce que tout change sans cesse, sans que je sache pourquoi ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?
 
 #### ISTP, au travail
 
@@ -1560,4 +1560,4 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 - Intervenir : secours, pilotage, sécurité. Tu gardes la tête froide quand ça bouge.
 - Contrôler : contrôle technique, test de logiciels, expertise. Tu vois ce qui cloche.
 - Le même métier, enseignant : Il parle peu et montre beaucoup. Les élèves démontent, testent, et comprennent en faisant.
-- À se demander : Est-ce que je bouge assez, et est-ce que je vois du concret ? Quelle petite part pourrais-je faire à ma manière dès maintenant ? Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ?
+- À se demander : Ta primaire est-elle nourrie ? Est-ce que j’ai le temps de comprendre à fond ? Ta secondaire a-t-elle sa place ? Ai-je des moments pour faire, toucher, bouger ? Ton inférieure est-elle trop sollicitée ? Est-ce que je passe mes journées à ménager les uns et les autres ? Et à ta façon ? Quelle part de mon métier pourrais-je faire davantage à ma manière ?

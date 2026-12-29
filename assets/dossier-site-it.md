@@ -1382,7 +1382,7 @@ Se non è così, vale la pena farsi due domande. Perché hai dovuto sviluppare q
 
 ### A.12 At work: leads for each type
 
-Nessun mestiere è riservato a un tipo. Ecco solo ciò che spesso richiede meno sforzo. Sono piste, non regole. Queste piste sono scritte a partire dalle funzioni. Non sono statistiche.
+Nessun mestiere è riservato a un tipo. Ecco solo ciò che spesso richiede meno sforzo. Sono piste, non regole. Queste piste sono scritte a partire dalle funzioni. Non sono statistiche. Sollecitata un po’, ti fa crescere. È quando lo è tutto il giorno che sfinisce. Una risposta che ti delude non vuol dire che bisogna cambiare mestiere. A volte basta nutrire questa funzione altrove, o spostare una piccola parte del lavoro.
 
 _Part of the portrait. Never present a job as reserved for a type or closed to it: start from what the person experiences._
 
@@ -1395,7 +1395,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Mobilitare : associazioni, progetti civici, risorse umane. Fai venire voglia di andare avanti insieme.
 - Prendere la parola : teatro, radio, conduzione di conferenze. Senti la sala e ti adatti.
 - The same job, teacher: Crede nei suoi allievi e glielo dice. Sente quando lo slancio cala, e rilancia il gruppo.
-- Questions to ask: Sto portando cose che non sono mie? So chiedere aiuto anch’io? Vedo a cosa serve ciò che faccio?
+- Questions to ask: La tua primaria è nutrita? Sento un legame con le persone intorno a me? La tua secondaria ha il suo posto? Ho il tempo di fare un passo indietro e vedere più lontano? La tua inferiore è troppo sollecitata? Devo giustificare di continuo tutto con la logica? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### ENFP, at work
 
@@ -1406,7 +1406,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Lanciare : creazione d’impresa, associazioni, progetti culturali. Apri la strada e fai venire voglia di seguirti.
 - Immaginare : teatro, scrittura, ideazione di giochi. Un’idea tira l’altra.
 - The same job, teacher: Arriva con un’idea nuova e la prova subito. Un allievo fa una domanda, e la lezione prende una direzione inattesa.
-- Questions to ask: Ho ancora spazio per provare? Che cosa ho voglia di portare fino in fondo? Credo in ciò che faccio?
+- Questions to ask: La tua primaria è nutrita? Scopro ancora idee nuove? La tua secondaria ha il suo posto? Resto in accordo con ciò che conta per me? La tua inferiore è troppo sollecitata? Le procedure e i dettagli riempiono le mie giornate? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### ENTJ, at work
 
@@ -1417,7 +1417,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Difendere : diritto, negoziazione, acquisti. Vai dritto al punto.
 - Pianificare : gestione di progetti, urbanistica, energia. Prevedi le tappe prima degli altri.
 - The same job, teacher: Fissa un obiettivo ambizioso e spinge ognuno a puntarvi. Fa della classe una squadra che va avanti.
-- Questions to ask: Mi lascio del tempo per qualcosa che non sia il risultato? A chi potrei chiedere un parere diverso dal mio? Vedo a cosa serve ciò che faccio?
+- Questions to ask: La tua primaria è nutrita? Vedo le cose andare avanti grazie a me? La tua secondaria ha il suo posto? Ho il tempo di fare un passo indietro e vedere più lontano? La tua inferiore è troppo sollecitata? Devo gestire di continuo ciò che sento, o parlarne? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### ENTP, at work
 
@@ -1428,7 +1428,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Risolvere : informatica, ingegneria, gestione delle crisi. Un problema nuovo ti risveglia.
 - Immaginare : teatro, scrittura, ideazione di giochi. Un’idea tira l’altra.
 - The same job, teacher: Scuote le idee e lancia il dibattito. A volte difende il contrario di ciò che pensa, per vedere che cosa rispondono gli allievi.
-- Questions to ask: Sto ancora imparando qualcosa? Che cosa ho voglia di portare fino in fondo? Ho ancora spazio per provare?
+- Questions to ask: La tua primaria è nutrita? Scopro ancora idee nuove? La tua secondaria ha il suo posto? Posso cercare la causa di un problema, e non solo risolverlo? La tua inferiore è troppo sollecitata? Le procedure e i dettagli riempiono le mie giornate? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### ESFJ, at work
 
@@ -1439,7 +1439,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Coordinare : vita scolastica, risorse umane, associazioni. Fai da legame tra le persone.
 - Festeggiare : eventi, matrimoni, feste locali. Pensi a ognuno.
 - The same job, teacher: Fa della classe un gruppo unito. Festeggia i successi, tiene il legame con le famiglie, e bada che nessuno resti solo.
-- Questions to ask: Sto portando cose che non sono mie? So chiedere aiuto anch’io? Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare?
+- Questions to ask: La tua primaria è nutrita? Sento un legame con le persone intorno a me? La tua secondaria ha il suo posto? Ho punti di riferimento stabili su cui contare? La tua inferiore è troppo sollecitata? Devo giustificare di continuo tutto con la logica? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### ESFP, at work
 
@@ -1450,7 +1450,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Accogliere : ristorazione, alberghi, commercio. Metti le persone a loro agio.
 - Fare del bene : parrucchiere, estetica, prima infanzia. L’effetto si vede subito, davvero.
 - The same job, teacher: Fa vivere la lezione come uno spettacolo. Gli allievi ridono, partecipano, e ricordano ciò che hanno vissuto.
-- Questions to ask: Mi muovo abbastanza, e vedo cose concrete? Dove mi vedo tra qualche anno, anche vagamente? Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare?
+- Questions to ask: La tua primaria è nutrita? Posso agire e vedere qualcosa di concreto? La tua secondaria ha il suo posto? Resto in accordo con ciò che conta per me? La tua inferiore è troppo sollecitata? Devo prevedere di continuo ciò che è ancora vago? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### ESTJ, at work
 
@@ -1461,7 +1461,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Far rispettare : sicurezza, controllo qualità, giustizia. Applichi le regole allo stesso modo per ognuno.
 - Gestire : contabilità, banca, gestione di immobili. Ti piace quando i conti sono chiari.
 - The same job, teacher: Dà un quadro solido e obiettivi chiari. Il programma va avanti, e gli allievi sanno che cosa ci si aspetta da loro.
-- Questions to ask: A chi potrei chiedere un parere diverso dal mio? Mi lascio del tempo per qualcosa che non sia il risultato? Che cosa mantengo per abitudine, e non per scelta?
+- Questions to ask: La tua primaria è nutrita? Vedo le cose andare avanti grazie a me? La tua secondaria ha il suo posto? Ho punti di riferimento stabili su cui contare? La tua inferiore è troppo sollecitata? Devo gestire di continuo ciò che sento, o parlarne? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### ESTP, at work
 
@@ -1472,7 +1472,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Guidare un cantiere : edilizia, logistica, regia di spettacoli. Risolvi i problemi man mano.
 - Allenare : sport, danza, attività all’aperto. Fai venire voglia di muoversi.
 - The same job, teacher: Fa lezione in piedi, con sfide ed esempi presi dal vivo. Sente subito quando l’attenzione cala.
-- Questions to ask: Mi muovo abbastanza, e vedo cose concrete? Dove mi vedo tra qualche anno, anche vagamente? Che cosa ho voglia di portare fino in fondo?
+- Questions to ask: La tua primaria è nutrita? Posso agire e vedere qualcosa di concreto? La tua secondaria ha il suo posto? Posso cercare la causa di un problema, e non solo risolverlo? La tua inferiore è troppo sollecitata? Devo prevedere di continuo ciò che è ancora vago? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### INFJ, at work
 
@@ -1483,7 +1483,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Progettare : architettura, strategia, progettazione di servizi. Vedi l’insieme prima dei dettagli.
 - Esprimere : scrittura, fotografia, documentario. Mostri un senso che gli altri non avevano visto.
 - The same job, teacher: Vede ciò che un allievo potrebbe diventare. Sente l’atmosfera della classe, e adatta la lezione perché ognuno possa seguire.
-- Questions to ask: Vedo a cosa serve ciò che faccio? Sto portando cose che non sono mie? Ho abbastanza calma per pensare bene?
+- Questions to ask: La tua primaria è nutrita? Vedo dove porta tutto questo? La tua secondaria ha il suo posto? Sento di aiutare qualcuno? La tua inferiore è troppo sollecitata? L’urgenza e gli imprevisti prendono tutto lo spazio? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### INFP, at work
 
@@ -1494,7 +1494,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Fare con le mani : artigianato artistico, fioreria, restauro di oggetti. Ciò che fai ti somiglia.
 - Prendersi cura del vivente : cura degli animali, orticoltura, protezione della natura. Servi ciò che conta per te.
 - The same job, teacher: Cerca ciò che rende unico ogni allievo. Passa per una storia o una deviazione, e si ricorda di quello che nessuno nota.
-- Questions to ask: Credo in ciò che faccio? Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare? Quale piccola parte potrei fare a modo mio già da ora?
+- Questions to ask: La tua primaria è nutrita? Credo in ciò che faccio? La tua secondaria ha il suo posto? Ho spazio per provare altro? La tua inferiore è troppo sollecitata? Passo le giornate a rincorrere numeri? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### INTJ, at work
 
@@ -1505,7 +1505,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Analizzare : finanza, ricerca, perizie. Cerchi ciò che peserà davvero.
 - Programmare : sviluppo, dati, sicurezza informatica. Costruisci un sistema che sta in piedi.
 - The same job, teacher: Parte dallo scopo: ciò che gli allievi dovranno sapere alla fine. Costruisce ogni tappa per arrivarci, e insegna loro a pensare da soli.
-- Questions to ask: Vedo a cosa serve ciò che faccio? Ho abbastanza calma per pensare bene? A chi potrei chiedere un parere diverso dal mio?
+- Questions to ask: La tua primaria è nutrita? Vedo dove porta tutto questo? La tua secondaria ha il suo posto? Il mio lavoro porta a qualcosa di concreto? La tua inferiore è troppo sollecitata? L’urgenza e gli imprevisti prendono tutto lo spazio? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### INTP, at work
 
@@ -1516,7 +1516,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Spiegare : insegnamento, divulgazione, redazione tecnica. Rendi chiaro ciò che era confuso.
 - Progettare : ingegneria, ideazione di giochi, elettronica. Ti piace trovare la soluzione elegante.
 - The same job, teacher: Vuole che gli allievi capiscano perché, non solo come. Si prende il tempo di una buona domanda, anche a costo di allontanarsi dal programma.
-- Questions to ask: Sto ancora imparando qualcosa? Ho abbastanza calma per pensare bene? Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare?
+- Questions to ask: La tua primaria è nutrita? Ho il tempo di capire a fondo? La tua secondaria ha il suo posto? Ho spazio per provare altro? La tua inferiore è troppo sollecitata? Passo le giornate a usare riguardo con gli uni e gli altri? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### ISFJ, at work
 
@@ -1527,7 +1527,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Assistere : segreteria, gestione amministrativa, organizzazione di eventi. Con te, poche cose vengono dimenticate.
 - Conservare : archivi, documentazione, patrimonio. Conservi la traccia di ciò che conta.
 - The same job, teacher: Ricorda ciò che ha aiutato ogni allievo. Rassicura, riprende la consegna, e nota chi resta indietro.
-- Questions to ask: Sto portando cose che non sono mie? So chiedere aiuto anch’io? Che cosa mantengo per abitudine, e non per scelta?
+- Questions to ask: La tua primaria è nutrita? Posso appoggiarmi a ciò che conosco, e fare bene le cose? La tua secondaria ha il suo posto? Sento di aiutare qualcuno? La tua inferiore è troppo sollecitata? Tutto cambia di continuo, senza che io sappia perché? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### ISFP, at work
 
@@ -1538,7 +1538,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Creare : fotografia, musica, cucina, arredamento. Senti ciò che suona giusto, e lo mostri.
 - Prendersi cura : massaggio, cura della persona, prima infanzia. Aiuti con la tua presenza, senza grandi discorsi.
 - The same job, teacher: Lascia che ognuno si esprima a modo suo. Incoraggia con discrezione, e passa per il disegno, la musica o il gesto.
-- Questions to ask: Credo in ciò che faccio? Quale piccola parte potrei fare a modo mio già da ora? Mi muovo abbastanza, e vedo cose concrete?
+- Questions to ask: La tua primaria è nutrita? Credo in ciò che faccio? La tua secondaria ha il suo posto? Ho dei momenti per fare, toccare, muovermi? La tua inferiore è troppo sollecitata? Passo le giornate a rincorrere numeri? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### ISTJ, at work
 
@@ -1549,7 +1549,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Assicurare : manutenzione, trasporti, laboratorio. Gli altri possono contare su di te.
 - Conservare : archivi, documentazione, patrimonio. Conservi la traccia di ciò che conta.
 - The same job, teacher: Prepara una lezione solida, con regole chiare dal primo giorno. Ognuno sa a che punto è, e che cosa deve ripassare.
-- Questions to ask: Che cosa mantengo per abitudine, e non per scelta? A chi potrei chiedere un parere diverso dal mio? Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare?
+- Questions to ask: La tua primaria è nutrita? Posso appoggiarmi a ciò che conosco, e fare bene le cose? La tua secondaria ha il suo posto? Il mio lavoro porta a qualcosa di concreto? La tua inferiore è troppo sollecitata? Tutto cambia di continuo, senza che io sappia perché? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?
 
 #### ISTP, at work
 
@@ -1560,4 +1560,4 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Intervenire : soccorso, pilotaggio, sicurezza. Mantieni il sangue freddo quando le cose si muovono.
 - Controllare : controllo tecnico, test di software, perizie. Vedi ciò che non va.
 - The same job, teacher: Parla poco e mostra molto. Gli allievi smontano, provano, e capiscono facendo.
-- Questions to ask: Mi muovo abbastanza, e vedo cose concrete? Quale piccola parte potrei fare a modo mio già da ora? Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare?
+- Questions to ask: La tua primaria è nutrita? Ho il tempo di capire a fondo? La tua secondaria ha il suo posto? Ho dei momenti per fare, toccare, muovermi? La tua inferiore è troppo sollecitata? Passo le giornate a usare riguardo con gli uni e gli altri? E a modo tuo? Quale parte del mio mestiere potrei fare di più a modo mio?

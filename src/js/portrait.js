@@ -23,7 +23,7 @@ function travail(t){
   const W=R.travail,x=W.types[t],liste=l=>'<ul>'+l.map(z=>'<li>'+ins(z)+'</li>').join('')+'</ul>';
   return '<p>'+W.intro+'</p><h3>Ce qui te porte</h3>'+liste(x.porte)+'<h3>Ce qui te coûte, à la longue</h3>'+liste(x.coute)+'<h3>Des métiers souvent plus naturels</h3><dl class="mur metiers">'+x.metiers.map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+ins(b)+'</dd></div>').join('')+'</dl>'+
    '<h3>Le même métier, à ta façon</h3><div id="prof">'+prof(t)+'</div><button class="sec" data-a="comparer" aria-expanded="false">Voir comment un autre type l’exercerait</button><div class="grille types" id="autres" hidden>'+Object.keys(R.types).map(z=>'<button data-a="prof" data-v="'+z+'" aria-pressed="'+(z===t)+'">'+etiquette(z)+'</button>').join('')+'</div>'+
-   '<h3>À te demander</h3>'+liste(x.questions)+'<p class="small">'+W.note+'</p>';
+   '<h3>Et dans ton travail actuel ?</h3><dl class="mur questions">'+x.questions.map(([a,b],i)=>{const f=pile(t)[[0,1,3][i]];return '<div><dt>'+(f?F(f)+' ':'')+mot(ins(a))+'</dt><dd>'+ins(b)+'</dd>'+(i===2?'<dd class="small">'+W.grandir+'</dd>':'')+'</div>'}).join('')+'</dl><p>'+W.conclusion+'</p>'+'<p class="small">'+W.note+'</p>';
 }
 const prof=t=>'<p>'+R.travail.exemple.replace('{t}',t)+'</p><p class="exprof">'+R.travail.types[t].prof+'</p>';
 function sections(t){

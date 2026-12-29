@@ -237,7 +237,7 @@ with sync_playwright() as p:
     vt=set()
     for t in piles:
         g.goto(U+DE+'portrait/'); g.evaluate("t=>localStorage.setItem('mtm-v2-voyage',JSON.stringify({v:1,type:t,origine:'choisi',vus:[],histoire:[]}))",t); g.reload(); g.click('#travail summary'); x=g.inner_text('#travail')
-        ok('travail '+t,f'comment un {t} l’exercerait' in x and g.locator('#travail .metiers div').count()==4 and g.locator('#travail li').count()==8 and 'undefined' not in x); vt.add(x)
+        ok('travail '+t,f'comment un {t} l’exercerait' in x and g.locator('#travail .metiers div').count()==4 and g.locator('#travail li').count()==5 and [b.strip()[-2:] for b in g.locator('#travail .questions dt .fn').all_inner_texts()]==[piles[t][0],piles[t][1],piles[t][3]] and g.locator('.questions div').count()==4 and 'undefined' not in x); vt.add(x)
     ok('seize contenus différents',len(vt)==16); ok('comparaison repliée',not g.is_visible('#autres')); g.click('[data-a=comparer]'); vp=set()
     for z in piles: g.click(f'#autres [data-v={z}]'); vp.add(g.inner_text('.exprof')); ok('enseignant '+z,f'comment un {z} l’exercerait' in g.inner_text('#prof'))
     ok('seize enseignants',len(vp)==16)

@@ -869,7 +869,7 @@ P654|Sì.
 1010|Lo stesso mestiere, a modo tuo
 1011|Uno stesso mestiere si può fare in {0} modi. Per mostrarlo, prendiamo il mestiere di insegnante: ecco come lo farebbe probabilmente un {1}.
 1012|Vedi come lo farebbe un altro tipo
-1013|Da chiederti
+1013|E nel tuo lavoro attuale?
 1014|Queste piste sono scritte a partire dalle funzioni. Non sono statistiche.
 1015|Fare qualcosa che ha senso per te ({0}).
 1016|Avere spazio per immaginare e provare ({0}).
@@ -910,20 +910,20 @@ P654|Sì.
 1051|Passare lunghe giornate senza vedere nessuno.
 1052|Il lavoro fatto male, e gli impegni non mantenuti.
 1053|Credo in ciò che faccio?
-1054|Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare?
-1055|Quale piccola parte potrei fare a modo mio già da ora?
-1056|Vedo a cosa serve ciò che faccio?
-1057|Sto portando cose che non sono mie?
-1058|Ho abbastanza calma per pensare bene?
-1059|Sto ancora imparando qualcosa?
-1060|Che cosa ho voglia di portare fino in fondo?
-1061|Ho ancora spazio per provare?
-1062|Mi lascio del tempo per qualcosa che non sia il risultato?
-1063|A chi potrei chiedere un parere diverso dal mio?
-1064|Che cosa mantengo per abitudine, e non per scelta?
-1065|So chiedere aiuto anch’io?
-1066|Mi muovo abbastanza, e vedo cose concrete?
-1067|Dove mi vedo tra qualche anno, anche vagamente?
+1054|La tua primaria è nutrita?
+1055|La tua secondaria ha il suo posto?
+1056|La tua inferiore è troppo sollecitata?
+1057|E a modo tuo?
+1058|Sollecitata un po’, ti fa crescere. È quando lo è tutto il giorno che sfinisce.
+1059|Una risposta che ti delude non vuol dire che bisogna cambiare mestiere. A volte basta nutrire questa funzione altrove, o spostare una piccola parte del lavoro.
+1060|Quale parte del mio mestiere potrei fare di più a modo mio?
+1061|Posso agire e vedere qualcosa di concreto?
+1062|Posso appoggiarmi a ciò che conosco, e fare bene le cose?
+1063|Scopro ancora idee nuove?
+1064|Vedo dove porta tutto questo?
+1065|Sento un legame con le persone intorno a me?
+1066|Vedo le cose andare avanti grazie a me?
+1067|Ho il tempo di capire a fondo?
 1068|Prepara una lezione solida, con regole chiare dal primo giorno. Ognuno sa a che punto è, e che cosa deve ripassare.
 1069|Ricorda ciò che ha aiutato ogni allievo. Rassicura, riprende la consegna, e nota chi resta indietro.
 1070|Dà un quadro solido e obiettivi chiari. Il programma va avanti, e gli allievi sanno che cosa ci si aspetta da loro.
@@ -1035,3 +1035,19 @@ P654|Sì.
 1176|eventi, matrimoni, feste locali. Pensi a ognuno.
 1177|associazioni, progetti civici, risorse umane. Fai venire voglia di andare avanti insieme.
 1178|teatro, radio, conduzione di conferenze. Senti la sala e ti adatti.
+1179|Ho dei momenti per fare, toccare, muovermi?
+1180|Ho punti di riferimento stabili su cui contare?
+1181|Ho spazio per provare altro?
+1182|Ho il tempo di fare un passo indietro e vedere più lontano?
+1183|Sento di aiutare qualcuno?
+1184|Resto in accordo con ciò che conta per me?
+1185|Il mio lavoro porta a qualcosa di concreto?
+1186|Posso cercare la causa di un problema, e non solo risolverlo?
+1187|L’urgenza e gli imprevisti prendono tutto lo spazio?
+1188|Le procedure e i dettagli riempiono le mie giornate?
+1189|Tutto cambia di continuo, senza che io sappia perché?
+1190|Devo prevedere di continuo ciò che è ancora vago?
+1191|Passo le giornate a usare riguardo con gli uni e gli altri?
+1192|Devo gestire di continuo ciò che sento, o parlarne?
+1193|Passo le giornate a rincorrere numeri?
+1194|Devo giustificare di continuo tutto con la logica?

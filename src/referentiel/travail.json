@@ -45,21 +45,45 @@
   "bac": "Le travail bâclé, et les engagements non tenus."
  },
  "questions": {
-  "fi": "Est-ce que je crois à ce que je fais ?",
-  "fat": "Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ?",
-  "pet": "Quelle petite part pourrais-je faire à ma manière dès maintenant ?",
-  "ni": "Est-ce que je vois à quoi sert ce que je fais ?",
-  "por": "Est-ce que je porte des choses qui ne sont pas à moi ?",
-  "cal": "Ai-je assez de calme pour bien penser ?",
-  "app": "Est-ce que j’apprends encore quelque chose ?",
-  "fin": "Qu’est-ce que j’ai envie de mener jusqu’au bout ?",
-  "lib": "Ai-je encore de la place pour essayer ?",
-  "tps": "Est-ce que je me laisse du temps pour autre chose que le résultat ?",
-  "eco": "À qui pourrais-je demander un avis différent du mien ?",
-  "chg": "Qu’est-ce que je garde par habitude, et pas par choix ?",
-  "dem": "Est-ce que je sais demander de l’aide, moi aussi ?",
-  "bou": "Est-ce que je bouge assez, et est-ce que je vois du concret ?",
-  "sui": "Où est-ce que je me vois dans quelques années, même vaguement ?"
+  "titres": [
+   "Ta primaire est-elle nourrie ?",
+   "Ta secondaire a-t-elle sa place ?",
+   "Ton inférieure est-elle trop sollicitée ?",
+   "Et à ta façon ?"
+  ],
+  "primaire": {
+   "Se": "Est-ce que je peux agir et voir du concret ?",
+   "Si": "Est-ce que je peux m’appuyer sur ce que je connais, et bien faire les choses ?",
+   "Ne": "Est-ce que je découvre encore des idées nouvelles ?",
+   "Ni": "Est-ce que je vois où ça mène ?",
+   "Fe": "Est-ce que je me sens en lien avec les gens autour de moi ?",
+   "Fi": "Est-ce que je crois à ce que je fais ?",
+   "Te": "Est-ce que je vois les choses avancer grâce à moi ?",
+   "Ti": "Est-ce que j’ai le temps de comprendre à fond ?"
+  },
+  "secondaire": {
+   "Se": "Ai-je des moments pour faire, toucher, bouger ?",
+   "Si": "Ai-je des repères stables sur lesquels compter ?",
+   "Ne": "Ai-je de la place pour essayer autre chose ?",
+   "Ni": "Ai-je le temps de prendre du recul et de voir plus loin ?",
+   "Fe": "Est-ce que je sens que j’aide quelqu’un ?",
+   "Fi": "Est-ce que je reste en accord avec ce qui compte pour moi ?",
+   "Te": "Est-ce que mon travail aboutit à quelque chose de concret ?",
+   "Ti": "Est-ce que je peux chercher la cause d’un problème, et pas seulement le régler ?"
+  },
+  "inferieure": {
+   "Se": "Est-ce que l’urgence et l’imprévu prennent toute la place ?",
+   "Si": "Est-ce que les procédures et les détails remplissent mes journées ?",
+   "Ne": "Est-ce que tout change sans cesse, sans que je sache pourquoi ?",
+   "Ni": "Est-ce que je dois sans cesse prévoir ce qui est encore flou ?",
+   "Fe": "Est-ce que je passe mes journées à ménager les uns et les autres ?",
+   "Fi": "Est-ce que je dois sans cesse gérer ce que je ressens, ou en parler ?",
+   "Te": "Est-ce que je passe mes journées à courir après des chiffres ?",
+   "Ti": "Est-ce que je dois sans cesse tout justifier par la logique ?"
+  },
+  "facon": "Quelle part de mon métier pourrais-je faire davantage à ma manière ?",
+  "grandir": "Un peu sollicitée, elle te fait grandir. C’est quand elle l’est toute la journée qu’elle épuise.",
+  "conclusion": "Une réponse qui te déçoit ne veut pas dire qu’il faut changer de métier. Parfois, il suffit de nourrir cette fonction ailleurs, ou de déplacer une petite part du travail."
  },
  "prof": {
   "ISTJ": "Il prépare un cours solide, avec des règles claires dès le premier jour. Chacun sait où il en est, et ce qu’il doit réviser.",
@@ -288,11 +312,6 @@
     "Ne",
     "bac"
    ],
-   "questions": [
-    "chg",
-    "eco",
-    "fat"
-   ],
    "metiers": [
     "L4",
     "L3",
@@ -309,11 +328,6 @@
    "coute": [
     "Ne",
     "ten"
-   ],
-   "questions": [
-    "por",
-    "dem",
-    "chg"
    ],
    "metiers": [
     "N1",
@@ -332,11 +346,6 @@
     "Fi",
     "reu"
    ],
-   "questions": [
-    "eco",
-    "tps",
-    "chg"
-   ],
    "metiers": [
     "L1",
     "L2",
@@ -353,11 +362,6 @@
    "coute": [
     "Ti",
     "seu"
-   ],
-   "questions": [
-    "por",
-    "dem",
-    "fat"
    ],
    "metiers": [
     "F2",
@@ -376,11 +380,6 @@
     "Se",
     "ten"
    ],
-   "questions": [
-    "ni",
-    "por",
-    "cal"
-   ],
    "metiers": [
     "B1",
     "B2",
@@ -397,11 +396,6 @@
    "coute": [
     "Te",
     "cro"
-   ],
-   "questions": [
-    "fi",
-    "fat",
-    "pet"
    ],
    "metiers": [
     "A1",
@@ -420,11 +414,6 @@
     "Ti",
     "ten"
    ],
-   "questions": [
-    "por",
-    "dem",
-    "ni"
-   ],
    "metiers": [
     "B2",
     "G2",
@@ -441,11 +430,6 @@
    "coute": [
     "Si",
     "seu"
-   ],
-   "questions": [
-    "lib",
-    "fin",
-    "fi"
    ],
    "metiers": [
     "G1",
@@ -464,11 +448,6 @@
     "Se",
     "abs"
    ],
-   "questions": [
-    "ni",
-    "cal",
-    "eco"
-   ],
    "metiers": [
     "B3",
     "J1",
@@ -485,11 +464,6 @@
    "coute": [
     "Fe",
     "abs"
-   ],
-   "questions": [
-    "app",
-    "cal",
-    "fat"
    ],
    "metiers": [
     "I1",
@@ -508,11 +482,6 @@
     "Fi",
     "reu"
    ],
-   "questions": [
-    "tps",
-    "eco",
-    "ni"
-   ],
    "metiers": [
     "K1",
     "K2",
@@ -529,11 +498,6 @@
    "coute": [
     "Si",
     "abs"
-   ],
-   "questions": [
-    "app",
-    "fin",
-    "lib"
    ],
    "metiers": [
     "H1",
@@ -552,11 +516,6 @@
     "Fe",
     "reu"
    ],
-   "questions": [
-    "bou",
-    "pet",
-    "fat"
-   ],
    "metiers": [
     "D1",
     "D2",
@@ -573,11 +532,6 @@
    "coute": [
     "Te",
     "cro"
-   ],
-   "questions": [
-    "fi",
-    "pet",
-    "bou"
    ],
    "metiers": [
     "A3",
@@ -596,11 +550,6 @@
     "Ni",
     "reu"
    ],
-   "questions": [
-    "bou",
-    "sui",
-    "fin"
-   ],
    "metiers": [
     "D3",
     "E1",
@@ -617,11 +566,6 @@
    "coute": [
     "Ni",
     "seu"
-   ],
-   "questions": [
-    "bou",
-    "sui",
-    "fat"
    ],
    "metiers": [
     "E3",

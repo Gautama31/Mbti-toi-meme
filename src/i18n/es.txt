@@ -868,7 +868,7 @@ P654|Sí.
 1010|El mismo oficio, a tu manera
 1011|Un mismo oficio se puede ejercer de {0} maneras. Para ilustrarlo, tomemos el oficio de profesor: así lo ejercería probablemente un {1}.
 1012|Ver cómo lo ejercería otro tipo
-1013|Para preguntarte
+1013|¿Y en tu trabajo actual?
 1014|Estas pistas están escritas a partir de las funciones. No son estadísticas.
 1015|Hacer algo que tenga sentido para ti ({0}).
 1016|Tener espacio para imaginar y probar ({0}).
@@ -909,20 +909,20 @@ P654|Sí.
 1051|Pasar días largos sin ver a nadie.
 1052|El trabajo mal hecho, y los compromisos incumplidos.
 1053|¿Creo en lo que hago?
-1054|¿Qué me cansa: el oficio, o la forma en que me lo hacen hacer?
-1055|¿Qué pequeña parte podría hacer a mi manera desde ahora?
-1056|¿Veo para qué sirve lo que hago?
-1057|¿Estoy cargando con cosas que no son mías?
-1058|¿Tengo bastante calma para pensar bien?
-1059|¿Sigo aprendiendo algo?
-1060|¿Qué tengo ganas de llevar hasta el final?
-1061|¿Me queda espacio para probar?
-1062|¿Me dejo tiempo para algo más que el resultado?
-1063|¿A quién podría pedir una opinión distinta de la mía?
-1064|¿Qué mantengo por costumbre, y no por elección?
-1065|¿Sé pedir ayuda yo también?
-1066|¿Me muevo bastante, y veo cosas concretas?
-1067|¿Dónde me veo dentro de unos años, aunque sea vagamente?
+1054|¿Se alimenta tu primaria?
+1055|¿Tiene su lugar tu secundaria?
+1056|¿Se le pide demasiado a tu inferior?
+1057|¿Y a tu manera?
+1058|Si se usa un poco, te hace crecer. Es cuando se usa todo el día cuando agota.
+1059|Una respuesta que te decepciona no quiere decir que haya que cambiar de oficio. A veces basta con alimentar esa función en otra parte, o con mover una pequeña parte del trabajo.
+1060|¿Qué parte de mi oficio podría hacer más a mi manera?
+1061|¿Puedo actuar y ver algo concreto?
+1062|¿Puedo apoyarme en lo que conozco, y hacer bien las cosas?
+1063|¿Sigo descubriendo ideas nuevas?
+1064|¿Veo adónde lleva esto?
+1065|¿Siento un vínculo con la gente que me rodea?
+1066|¿Veo que las cosas avanzan gracias a mí?
+1067|¿Tengo tiempo de comprender a fondo?
 1068|Prepara una clase sólida, con reglas claras desde el primer día. Cada uno sabe cómo va, y qué debe repasar.
 1069|Recuerda lo que ayudó a cada alumno. Tranquiliza, repite la consigna, y se fija en quien se queda atrás.
 1070|Da un marco sólido y objetivos claros. El programa avanza, y los alumnos saben lo que se espera de ellos.
@@ -1034,3 +1034,19 @@ P654|Sí.
 1176|eventos, bodas, fiestas locales. Piensas en cada uno.
 1177|asociaciones, proyectos ciudadanos, recursos humanos. Das ganas de avanzar juntos.
 1178|teatro, radio, presentación de conferencias. Sientes la sala y te adaptas.
+1179|¿Tengo momentos para hacer, tocar, moverme?
+1180|¿Tengo referencias estables con las que contar?
+1181|¿Tengo espacio para probar otra cosa?
+1182|¿Tengo tiempo de tomar distancia y ver más lejos?
+1183|¿Siento que ayudo a alguien?
+1184|¿Sigo de acuerdo con lo que cuenta para mí?
+1185|¿Mi trabajo acaba en algo concreto?
+1186|¿Puedo buscar la causa de un problema, y no solo resolverlo?
+1187|¿La urgencia y los imprevistos ocupan todo el espacio?
+1188|¿Los procedimientos y los detalles llenan mis días?
+1189|¿Cambia todo sin parar, sin que sepa por qué?
+1190|¿Tengo que prever sin parar lo que todavía es vago?
+1191|¿Paso los días tratando a unos y otros con pinzas?
+1192|¿Tengo que gestionar sin parar lo que siento, o hablar de ello?
+1193|¿Paso los días corriendo detrás de cifras?
+1194|¿Tengo que justificarlo todo sin parar con la lógica?

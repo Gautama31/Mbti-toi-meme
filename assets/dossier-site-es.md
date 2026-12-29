@@ -1382,7 +1382,7 @@ Si no es así, vale la pena hacerse dos preguntas. ¿Por qué tuviste que desarr
 
 ### A.12 At work: leads for each type
 
-Ningún oficio está reservado a un tipo. Aquí tienes solo lo que suele pedir menos esfuerzo. Son pistas, no reglas. Estas pistas están escritas a partir de las funciones. No son estadísticas.
+Ningún oficio está reservado a un tipo. Aquí tienes solo lo que suele pedir menos esfuerzo. Son pistas, no reglas. Estas pistas están escritas a partir de las funciones. No son estadísticas. Si se usa un poco, te hace crecer. Es cuando se usa todo el día cuando agota. Una respuesta que te decepciona no quiere decir que haya que cambiar de oficio. A veces basta con alimentar esa función en otra parte, o con mover una pequeña parte del trabajo.
 
 _Part of the portrait. Never present a job as reserved for a type or closed to it: start from what the person experiences._
 
@@ -1395,7 +1395,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Movilizar : asociaciones, proyectos ciudadanos, recursos humanos. Das ganas de avanzar juntos.
 - Tomar la palabra : teatro, radio, presentación de conferencias. Sientes la sala y te adaptas.
 - The same job, teacher: Cree en sus alumnos y se lo dice. Siente cuándo decae el impulso, y reanima al grupo.
-- Questions to ask: ¿Estoy cargando con cosas que no son mías? ¿Sé pedir ayuda yo también? ¿Veo para qué sirve lo que hago?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Siento un vínculo con la gente que me rodea? ¿Tiene su lugar tu secundaria? ¿Tengo tiempo de tomar distancia y ver más lejos? ¿Se le pide demasiado a tu inferior? ¿Tengo que justificarlo todo sin parar con la lógica? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### ENFP, at work
 
@@ -1406,7 +1406,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Lanzar : creación de empresas, asociaciones, proyectos culturales. Abres camino y das ganas de seguirte.
 - Imaginar : teatro, escritura, diseño de juegos. Una idea llama a otra.
 - The same job, teacher: Llega con una idea nueva y la prueba enseguida. Un alumno hace una pregunta, y la clase toma un rumbo inesperado.
-- Questions to ask: ¿Me queda espacio para probar? ¿Qué tengo ganas de llevar hasta el final? ¿Creo en lo que hago?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Sigo descubriendo ideas nuevas? ¿Tiene su lugar tu secundaria? ¿Sigo de acuerdo con lo que cuenta para mí? ¿Se le pide demasiado a tu inferior? ¿Los procedimientos y los detalles llenan mis días? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### ENTJ, at work
 
@@ -1417,7 +1417,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Defender : derecho, negociación, compras. Vas directo al grano.
 - Planificar : gestión de proyectos, urbanismo, energía. Prevés las etapas antes que los demás.
 - The same job, teacher: Fija un objetivo ambicioso y empuja a cada uno a apuntar hacia él. Hace de la clase un equipo que avanza.
-- Questions to ask: ¿Me dejo tiempo para algo más que el resultado? ¿A quién podría pedir una opinión distinta de la mía? ¿Veo para qué sirve lo que hago?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Veo que las cosas avanzan gracias a mí? ¿Tiene su lugar tu secundaria? ¿Tengo tiempo de tomar distancia y ver más lejos? ¿Se le pide demasiado a tu inferior? ¿Tengo que gestionar sin parar lo que siento, o hablar de ello? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### ENTP, at work
 
@@ -1428,7 +1428,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Resolver : informática, ingeniería, gestión de crisis. Un problema nuevo te despierta.
 - Imaginar : teatro, escritura, diseño de juegos. Una idea llama a otra.
 - The same job, teacher: Sacude las ideas y lanza el debate. A veces defiende lo contrario de lo que piensa, para ver qué responden los alumnos.
-- Questions to ask: ¿Sigo aprendiendo algo? ¿Qué tengo ganas de llevar hasta el final? ¿Me queda espacio para probar?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Sigo descubriendo ideas nuevas? ¿Tiene su lugar tu secundaria? ¿Puedo buscar la causa de un problema, y no solo resolverlo? ¿Se le pide demasiado a tu inferior? ¿Los procedimientos y los detalles llenan mis días? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### ESFJ, at work
 
@@ -1439,7 +1439,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Coordinar : vida escolar, recursos humanos, asociaciones. Unes a las personas.
 - Celebrar : eventos, bodas, fiestas locales. Piensas en cada uno.
 - The same job, teacher: Hace de la clase un grupo unido. Celebra los logros, mantiene el vínculo con las familias, y cuida de que nadie se quede solo.
-- Questions to ask: ¿Estoy cargando con cosas que no son mías? ¿Sé pedir ayuda yo también? ¿Qué me cansa: el oficio, o la forma en que me lo hacen hacer?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Siento un vínculo con la gente que me rodea? ¿Tiene su lugar tu secundaria? ¿Tengo referencias estables con las que contar? ¿Se le pide demasiado a tu inferior? ¿Tengo que justificarlo todo sin parar con la lógica? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### ESFP, at work
 
@@ -1450,7 +1450,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Acoger : restauración, hostelería, comercio. Haces que la gente se sienta a gusto.
 - Hacer bien : peluquería, estética, primera infancia. El efecto se ve enseguida, de verdad.
 - The same job, teacher: Da vida a la lección como a un espectáculo. Los alumnos ríen, participan, y retienen lo que han vivido.
-- Questions to ask: ¿Me muevo bastante, y veo cosas concretas? ¿Dónde me veo dentro de unos años, aunque sea vagamente? ¿Qué me cansa: el oficio, o la forma en que me lo hacen hacer?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Puedo actuar y ver algo concreto? ¿Tiene su lugar tu secundaria? ¿Sigo de acuerdo con lo que cuenta para mí? ¿Se le pide demasiado a tu inferior? ¿Tengo que prever sin parar lo que todavía es vago? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### ESTJ, at work
 
@@ -1461,7 +1461,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Hacer respetar : seguridad, control de calidad, justicia. Aplicas las reglas igual para cada uno.
 - Gestionar : contabilidad, banca, gestión de edificios. Te gusta que las cuentas estén claras.
 - The same job, teacher: Da un marco sólido y objetivos claros. El programa avanza, y los alumnos saben lo que se espera de ellos.
-- Questions to ask: ¿A quién podría pedir una opinión distinta de la mía? ¿Me dejo tiempo para algo más que el resultado? ¿Qué mantengo por costumbre, y no por elección?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Veo que las cosas avanzan gracias a mí? ¿Tiene su lugar tu secundaria? ¿Tengo referencias estables con las que contar? ¿Se le pide demasiado a tu inferior? ¿Tengo que gestionar sin parar lo que siento, o hablar de ello? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### ESTP, at work
 
@@ -1472,7 +1472,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Llevar una obra : construcción, logística, regiduría de espectáculos. Resuelves los problemas según llegan.
 - Entrenar : deporte, danza, actividades al aire libre. Das ganas de moverse.
 - The same job, teacher: Da la clase de pie, con retos y ejemplos tomados de la vida. Siente enseguida cuándo baja la atención.
-- Questions to ask: ¿Me muevo bastante, y veo cosas concretas? ¿Dónde me veo dentro de unos años, aunque sea vagamente? ¿Qué tengo ganas de llevar hasta el final?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Puedo actuar y ver algo concreto? ¿Tiene su lugar tu secundaria? ¿Puedo buscar la causa de un problema, y no solo resolverlo? ¿Se le pide demasiado a tu inferior? ¿Tengo que prever sin parar lo que todavía es vago? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### INFJ, at work
 
@@ -1483,7 +1483,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Concebir : arquitectura, estrategia, diseño de servicios. Ves el conjunto antes que los detalles.
 - Expresar : escritura, fotografía, documental. Muestras un sentido que los demás no habían visto.
 - The same job, teacher: Ve lo que un alumno podría llegar a ser. Siente el ambiente de la clase, y ajusta la lección para que cada uno pueda seguir.
-- Questions to ask: ¿Veo para qué sirve lo que hago? ¿Estoy cargando con cosas que no son mías? ¿Tengo bastante calma para pensar bien?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Veo adónde lleva esto? ¿Tiene su lugar tu secundaria? ¿Siento que ayudo a alguien? ¿Se le pide demasiado a tu inferior? ¿La urgencia y los imprevistos ocupan todo el espacio? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### INFP, at work
 
@@ -1494,7 +1494,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Hacer con las manos : artesanía, floristería, restauración de objetos. Lo que haces se parece a ti.
 - Cuidar de lo vivo : cuidado de animales, horticultura, protección de la naturaleza. Sirves a lo que cuenta para ti.
 - The same job, teacher: Busca lo que hace único a cada alumno. Pasa por una historia o un rodeo, y se acuerda de aquel en quien nadie se fija.
-- Questions to ask: ¿Creo en lo que hago? ¿Qué me cansa: el oficio, o la forma en que me lo hacen hacer? ¿Qué pequeña parte podría hacer a mi manera desde ahora?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Creo en lo que hago? ¿Tiene su lugar tu secundaria? ¿Tengo espacio para probar otra cosa? ¿Se le pide demasiado a tu inferior? ¿Paso los días corriendo detrás de cifras? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### INTJ, at work
 
@@ -1505,7 +1505,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Analizar : finanzas, investigación, peritaje. Buscas lo que de verdad va a pesar.
 - Programar : desarrollo, datos, seguridad informática. Construyes un sistema que se sostiene.
 - The same job, teacher: Parte del objetivo: lo que los alumnos deberán saber al final. Construye cada etapa para llegar, y les enseña a pensar por sí mismos.
-- Questions to ask: ¿Veo para qué sirve lo que hago? ¿Tengo bastante calma para pensar bien? ¿A quién podría pedir una opinión distinta de la mía?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Veo adónde lleva esto? ¿Tiene su lugar tu secundaria? ¿Mi trabajo acaba en algo concreto? ¿Se le pide demasiado a tu inferior? ¿La urgencia y los imprevistos ocupan todo el espacio? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### INTP, at work
 
@@ -1516,7 +1516,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Explicar : enseñanza, divulgación, redacción técnica. Aclaras lo que era confuso.
 - Concebir : ingeniería, diseño de juegos, electrónica. Te gusta encontrar la solución elegante.
 - The same job, teacher: Quiere que los alumnos comprendan por qué, no solo cómo. Se toma tiempo para una buena pregunta, aunque se aleje del programa.
-- Questions to ask: ¿Sigo aprendiendo algo? ¿Tengo bastante calma para pensar bien? ¿Qué me cansa: el oficio, o la forma en que me lo hacen hacer?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Tengo tiempo de comprender a fondo? ¿Tiene su lugar tu secundaria? ¿Tengo espacio para probar otra cosa? ¿Se le pide demasiado a tu inferior? ¿Paso los días tratando a unos y otros con pinzas? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### ISFJ, at work
 
@@ -1527,7 +1527,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Asistir : secretaría, gestión administrativa, organización de eventos. Contigo, pocas cosas se olvidan.
 - Conservar : archivos, documentación, patrimonio. Guardas la huella de lo que cuenta.
 - The same job, teacher: Recuerda lo que ayudó a cada alumno. Tranquiliza, repite la consigna, y se fija en quien se queda atrás.
-- Questions to ask: ¿Estoy cargando con cosas que no son mías? ¿Sé pedir ayuda yo también? ¿Qué mantengo por costumbre, y no por elección?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Puedo apoyarme en lo que conozco, y hacer bien las cosas? ¿Tiene su lugar tu secundaria? ¿Siento que ayudo a alguien? ¿Se le pide demasiado a tu inferior? ¿Cambia todo sin parar, sin que sepa por qué? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### ISFP, at work
 
@@ -1538,7 +1538,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Crear : fotografía, música, cocina, decoración. Sientes lo que suena auténtico, y lo muestras.
 - Cuidar : masaje, cuidado de personas, primera infancia. Ayudas con tu presencia, sin grandes discursos.
 - The same job, teacher: Deja que cada uno se exprese a su manera. Anima con discreción, y pasa por el dibujo, la música o el gesto.
-- Questions to ask: ¿Creo en lo que hago? ¿Qué pequeña parte podría hacer a mi manera desde ahora? ¿Me muevo bastante, y veo cosas concretas?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Creo en lo que hago? ¿Tiene su lugar tu secundaria? ¿Tengo momentos para hacer, tocar, moverme? ¿Se le pide demasiado a tu inferior? ¿Paso los días corriendo detrás de cifras? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### ISTJ, at work
 
@@ -1549,7 +1549,7 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Asegurar : mantenimiento, transporte, laboratorio. Los demás pueden contar contigo.
 - Conservar : archivos, documentación, patrimonio. Guardas la huella de lo que cuenta.
 - The same job, teacher: Prepara una clase sólida, con reglas claras desde el primer día. Cada uno sabe cómo va, y qué debe repasar.
-- Questions to ask: ¿Qué mantengo por costumbre, y no por elección? ¿A quién podría pedir una opinión distinta de la mía? ¿Qué me cansa: el oficio, o la forma en que me lo hacen hacer?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Puedo apoyarme en lo que conozco, y hacer bien las cosas? ¿Tiene su lugar tu secundaria? ¿Mi trabajo acaba en algo concreto? ¿Se le pide demasiado a tu inferior? ¿Cambia todo sin parar, sin que sepa por qué? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?
 
 #### ISTP, at work
 
@@ -1560,4 +1560,4 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 - Intervenir : rescate, pilotaje, seguridad. Mantienes la cabeza fría cuando hay movimiento.
 - Controlar : inspección técnica, pruebas de software, peritaje. Ves lo que no encaja.
 - The same job, teacher: Habla poco y muestra mucho. Los alumnos desmontan, prueban, y comprenden haciendo.
-- Questions to ask: ¿Me muevo bastante, y veo cosas concretas? ¿Qué pequeña parte podría hacer a mi manera desde ahora? ¿Qué me cansa: el oficio, o la forma en que me lo hacen hacer?
+- Questions to ask: ¿Se alimenta tu primaria? ¿Tengo tiempo de comprender a fondo? ¿Tiene su lugar tu secundaria? ¿Tengo momentos para hacer, tocar, moverme? ¿Se le pide demasiado a tu inferior? ¿Paso los días tratando a unos y otros con pinzas? ¿Y a tu manera? ¿Qué parte de mi oficio podría hacer más a mi manera?

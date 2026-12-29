@@ -14,7 +14,8 @@ SORTIE = V2 if LG=='fr' else V2/LG
 R = json.loads((SRC/'referentiel/fr.json').read_text('utf-8'))
 # Au travail : chaque phrase est écrite une seule fois dans travail.json, chaque type pioche dedans.
 TV = json.loads((SRC/'referentiel/travail.json').read_text('utf-8'))
-R['travail'] = {'intro':TV['intro'],'note':TV['note'],'exemple':TV['exemple'],'types':{t:{'prof':TV['prof'][t],**{k:[TV[k][i] for i in x[k]] for k in ('porte','coute','questions','metiers')}} for t,x in TV['types'].items()}}
+TQ = TV['questions']
+R['travail'] = {'grandir':TQ['grandir'],'conclusion':TQ['conclusion'],'intro':TV['intro'],'note':TV['note'],'exemple':TV['exemple'],'types':{t:{'prof':TV['prof'][t],**{k:[TV[k][i] for i in x[k]] for k in ('porte','coute','metiers')},'questions':list(zip(TQ['titres'],(TQ['primaire'][x['porte'][0][:2]],TQ['secondaire'][x['porte'][1][:2]],TQ['inferieure'][x['coute'][0]],TQ['facon'])))} for t,x in TV['types'].items()}}
 SIG = json.loads((SRC/'images/signes.json').read_text('utf-8'))
 E = html.escape
 LANGUES = [('fr','FR','Français'),('en','EN','English'),('es','ES','Español'),('it','IT','Italiano'),('pt','PT','Português'),('ru','RU','Русский'),('zh','中文','中文'),('ko','한국어','한국어'),('ar','عربي','العربية')]
