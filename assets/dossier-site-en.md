@@ -1379,3 +1379,185 @@ In the theory, your type doesn’t change over your lifetime: your primary funct
 - Se : Has your presence in the moment and in your senses (Se) always been there? were you already in the action, drawn to everything you could see and touch?
 
 If not, two questions are worth asking. Why did you have to develop this trait: a role to hold, an environment that demanded it, a need to protect yourself or find yourself again? And what came first, before that? It’s only a clue: childhood memories get rewritten too.
+
+### A.12 At work: leads for each type
+
+No job is reserved for one type. This is only what often takes less effort. These are leads, not rules. These leads are written from the functions. They are not statistics.
+
+_Part of the portrait. Never present a job as reserved for a type or closed to it: start from what the person experiences._
+
+#### ENFJ, at work
+
+- What carries them: Creating bonds, and feeling that the group is doing well (Fe). Seeing further than today’s task (Ni). Seeing people grow around you.
+- What costs them, in the long run: Cold criticism, and endless debates (Ti). The tensions nobody names, and that you end up carrying.
+- Passing on : teaching, training, running workshops. You link ideas and take the group into account.
+- Supporting people : guidance, coaching, social work. You see each person’s potential.
+- Mobilising : community groups, civic projects, human resources. You make people want to move forward together.
+- Speaking up : theatre, radio, hosting talks. You sense the room and adapt.
+- The same job, teacher: They believe in their pupils and tell them so. They sense when the energy drops, and get the group going again.
+- Questions to ask: Am I carrying things that are not mine? Do I know how to ask for help too? Do I see what my work is for?
+
+#### ENFP, at work
+
+- What carries them: Opening paths, and linking what seemed unrelated (Ne). Staying true to what matters to you (Fi). Having varied days, and people to meet.
+- What costs them, in the long run: Routine, procedures and details to keep track of (Si). Spending long days without seeing anyone.
+- Communicating : journalism, communications, content creation. You talk about what excites you.
+- Supporting people : guidance, coaching, social work. You see each person’s potential.
+- Launching : starting a business, community groups, cultural projects. You open the way and make others want to follow.
+- Imagining : theatre, writing, game design. One idea leads to another.
+- The same job, teacher: They arrive with a new idea and try it at once. A pupil asks a question, and the lesson takes an unexpected turn.
+- Questions to ask: Do I still have room to try things? What do I want to see through to the end? Do I believe in what I do?
+
+#### ENTJ, at work
+
+- What carries them: Setting a course, organising, and seeing the result (Te). Seeing further than today’s task (Ni). Having real responsibilities, and room to progress.
+- What costs them, in the long run: The moments when you have to talk about what you feel (Fi). Meetings that lead nowhere.
+- Leading : team leadership, business management, catering. You set a course and share out the roles.
+- Growing a business : starting a business, trade, consulting. You think big and take action.
+- Defending : law, negotiation, purchasing. You go straight to the point.
+- Planning : project management, urban planning, energy. You foresee the steps before others do.
+- The same job, teacher: They set an ambitious goal and push everyone to aim for it. They turn the class into a team that moves forward.
+- Questions to ask: Do I leave myself time for something other than results? Who could I ask for a view different from mine? Do I see what my work is for?
+
+#### ENTP, at work
+
+- What carries them: Opening paths, and linking what seemed unrelated (Ne). Taking a problem apart, and finding where it is stuck (Ti). Having autonomy, and the freedom to do things differently.
+- What costs them, in the long run: Routine, procedures and details to keep track of (Si). Following a rule nobody can justify.
+- Inventing : innovation, starting a business, applied research. You test what nobody has tried.
+- Persuading : consulting, law, communications. You see both sides of an argument.
+- Solving : computing, engineering, crisis management. A new problem wakes you up.
+- Imagining : theatre, writing, game design. One idea leads to another.
+- The same job, teacher: They shake up ideas and start a debate. They sometimes defend the opposite of what they think, to see how pupils respond.
+- Questions to ask: Am I still learning something? What do I want to see through to the end? Do I still have room to try things?
+
+#### ESFJ, at work
+
+- What carries them: Creating bonds, and feeling that the group is doing well (Fe). Relying on what has proved itself (Si). Feeling that your help is useful, and that it is noticed.
+- What costs them, in the long run: Cold criticism, and endless debates (Ti). Spending long days without seeing anyone.
+- Welcoming : catering, hotels, retail. You put people at ease.
+- Watching over : early childhood, school, care of older people. You remember what each person needs.
+- Coordinating : school life, human resources, community groups. You connect people.
+- Celebrating : events, weddings, local festivals. You think of everyone.
+- The same job, teacher: They turn the class into a close-knit group. They celebrate successes, keep in touch with families, and see to it that nobody is left alone.
+- Questions to ask: Am I carrying things that are not mine? Do I know how to ask for help too? What tires me: the job, or the way I am made to do it?
+
+#### ESFP, at work
+
+- What carries them: Acting right away, in the real world (Se). Staying true to what matters to you (Fi). Having varied days, and people to meet.
+- What costs them, in the long run: Long projections into an abstract future (Ni). Spending long days without seeing anyone.
+- Coaching sport : sport, dance, outdoor activities. You make people want to move.
+- Entertaining : shows, events, tourism. You bring life wherever you go.
+- Welcoming : catering, hotels, retail. You put people at ease.
+- Making people feel good : hairdressing, beauty care, early childhood. The effect shows right away, for real.
+- The same job, teacher: They bring the lesson to life like a show. Pupils laugh, take part, and remember what they experienced.
+- Questions to ask: Do I move enough, and do I see concrete things? Where do I see myself in a few years, even vaguely? What tires me: the job, or the way I am made to do it?
+
+#### ESTJ, at work
+
+- What carries them: Setting a course, organising, and seeing the result (Te). Relying on what has proved itself (Si). Having a clear framework, and rules that hold.
+- What costs them, in the long run: The moments when you have to talk about what you feel (Fi). Meetings that lead nowhere.
+- Organising : logistics, administration, site supervision. With you, things get done on time.
+- Supervising : team leadership, retail, armed forces. Everyone knows what they have to do.
+- Upholding rules : security, quality control, justice. You apply the rules the same way to everyone.
+- Managing : accounting, banking, property management. You like it when the accounts are clear.
+- The same job, teacher: They give a solid framework and clear goals. The curriculum moves forward, and pupils know what is expected of them.
+- Questions to ask: Who could I ask for a view different from mine? Do I leave myself time for something other than results? What do I keep out of habit, and not by choice?
+
+#### ESTP, at work
+
+- What carries them: Acting right away, in the real world (Se). Taking a problem apart, and finding where it is stuck (Ti). Having varied days, and people to meet.
+- What costs them, in the long run: Long projections into an abstract future (Ni). Meetings that lead nowhere.
+- Stepping in : rescue, piloting, security. You keep a cool head when things get moving.
+- Negotiating : sales, trade, property. You sense the right moment, and you seize it.
+- Running a site : construction, logistics, stage management. You solve problems as they come.
+- Coaching sport : sport, dance, outdoor activities. You make people want to move.
+- The same job, teacher: They teach on their feet, with challenges and examples taken from life. They sense right away when attention drops.
+- Questions to ask: Do I move enough, and do I see concrete things? Where do I see myself in a few years, even vaguely? What do I want to see through to the end?
+
+#### INFJ, at work
+
+- What carries them: Understanding where things are heading, and giving a direction (Ni). Helping people or a group move forward (Fe). Having quiet time to let an idea mature.
+- What costs them, in the long run: Constant urgency, noise, one surprise after another (Se). The tensions nobody names, and that you end up carrying.
+- Supporting people : psychology, guidance, mediation, nursing. You perceive what is going on behind the words.
+- Passing on : teaching, training, running workshops. You link ideas and take the group into account.
+- Designing : architecture, strategy, service design. You see the whole before the details.
+- Expressing : writing, photography, documentary. You show a meaning others had not seen.
+- The same job, teacher: They see what a pupil could become. They sense the mood of the class, and adjust the lesson so that everyone can follow.
+- Questions to ask: Do I see what my work is for? Am I carrying things that are not mine? Do I have enough quiet to think well?
+
+#### INFP, at work
+
+- What carries them: Doing something that has meaning for you (Fi). Having room to imagine and try things (Ne). Working at your own pace, with sincere people.
+- What costs them, in the long run: Numerical targets and imposed organisation (Te). Defending something you do not believe in.
+- Telling stories : writing, illustration, translation, library work. You give shape to what you feel.
+- Supporting people : special education, home care, psychology. You welcome people as they are.
+- Making by hand : arts and crafts, floristry, restoring objects. What you make looks like you.
+- Caring for living things : animal care, market gardening, nature conservation. You serve what matters to you.
+- The same job, teacher: They look for what makes each pupil unique. They go through a story or a detour, and remember the one nobody notices.
+- Questions to ask: Do I believe in what I do? What tires me: the job, or the way I am made to do it? What small part could I do my own way right now?
+
+#### INTJ, at work
+
+- What carries them: Understanding where things are heading, and giving a direction (Ni). Moving methodically towards a concrete result (Te). Having quiet time to let an idea mature.
+- What costs them, in the long run: Constant urgency, noise, one surprise after another (Se). Following a rule nobody can justify.
+- Designing : architecture, strategy, service design. You see the whole before the details.
+- Planning : project management, urban planning, energy. You foresee the steps before others do.
+- Analysing : finance, research, expert work. You look for what will really count.
+- Programming : development, data, cybersecurity. You build a system that holds together.
+- The same job, teacher: They start from the goal: what pupils will need to know in the end. They build each step to get there, and teach them to think for themselves.
+- Questions to ask: Do I see what my work is for? Do I have enough quiet to think well? Who could I ask for a view different from mine?
+
+#### INTP, at work
+
+- What carries them: Understanding in depth how things work (Ti). Having room to imagine and try things (Ne). Having autonomy, and the freedom to do things differently.
+- What costs them, in the long run: Having to spare everyone’s feelings, or always working in a group (Fe). Following a rule nobody can justify.
+- Researching : research, science, history. You dig into a question down to its root.
+- Programming : development, data, cybersecurity. You build a system that holds together.
+- Explaining : teaching, popular science, technical writing. You make clear what was confused.
+- Designing : engineering, game design, electronics. You like finding the elegant solution.
+- The same job, teacher: They want pupils to understand why, not only how. They take time for a good question, even if it means straying from the curriculum.
+- Questions to ask: Am I still learning something? Do I have enough quiet to think well? What tires me: the job, or the way I am made to do it?
+
+#### ISFJ, at work
+
+- What carries them: Knowing exactly what is expected, and doing it well (Si). Helping people or a group move forward (Fe). Feeling that your help is useful, and that it is noticed.
+- What costs them, in the long run: Unexplained changes, and vagueness that lasts (Ne). The tensions nobody names, and that you end up carrying.
+- Nursing people : nursing, pharmacy, home care. You notice the small details that bring relief.
+- Watching over : early childhood, school, care of older people. You remember what each person needs.
+- Assisting : secretarial work, administration, event organisation. With you, little gets forgotten.
+- Preserving : archives, documentation, heritage. You keep a record of what matters.
+- The same job, teacher: They remember what helped each pupil. They reassure, go over the instructions again, and notice the one who is falling behind.
+- Questions to ask: Am I carrying things that are not mine? Do I know how to ask for help too? What do I keep out of habit, and not by choice?
+
+#### ISFP, at work
+
+- What carries them: Doing something that has meaning for you (Fi). Working with your hands, your eyes, real materials (Se). Working at your own pace, with sincere people.
+- What costs them, in the long run: Numerical targets and imposed organisation (Te). Defending something you do not believe in.
+- Making by hand : arts and crafts, floristry, restoring objects. What you make looks like you.
+- Caring for living things : animal care, market gardening, nature conservation. You serve what matters to you.
+- Creating : photography, music, cooking, decoration. You feel what rings true, and you show it.
+- Caring : massage, personal care, early childhood. You help by being there, without big speeches.
+- The same job, teacher: They let everyone express themselves in their own way. They encourage quietly, and go through drawing, music or gesture.
+- Questions to ask: Do I believe in what I do? What small part could I do my own way right now? Do I move enough, and do I see concrete things?
+
+#### ISTJ, at work
+
+- What carries them: Knowing exactly what is expected, and doing it well (Si). Moving methodically towards a concrete result (Te). Having a clear framework, and rules that hold.
+- What costs them, in the long run: Unexplained changes, and vagueness that lasts (Ne). Sloppy work, and broken commitments.
+- Managing : accounting, banking, property management. You like it when the accounts are clear.
+- Upholding rules : security, quality control, justice. You apply the rules the same way to everyone.
+- Keeping things running : maintenance, transport, laboratory work. Others can count on you.
+- Preserving : archives, documentation, heritage. You keep a record of what matters.
+- The same job, teacher: They prepare a solid lesson, with clear rules from day one. Everyone knows where they stand, and what to revise.
+- Questions to ask: What do I keep out of habit, and not by choice? Who could I ask for a view different from mine? What tires me: the job, or the way I am made to do it?
+
+#### ISTP, at work
+
+- What carries them: Understanding in depth how things work (Ti). Working with your hands, your eyes, real materials (Se). Having autonomy, and the freedom to do things differently.
+- What costs them, in the long run: Having to spare everyone’s feelings, or always working in a group (Fe). Meetings that lead nowhere.
+- Repairing : mechanics, electrical work, maintenance, computing. You understand the fault by getting your hands in.
+- Making : joinery, metalwork, prototyping. You like a precise gesture and a well-chosen tool.
+- Stepping in : rescue, piloting, security. You keep a cool head when things get moving.
+- Checking : technical inspection, software testing, expert assessment. You see what is off.
+- The same job, teacher: They say little and show a lot. Pupils take things apart, test, and understand by doing.
+- Questions to ask: Do I move enough, and do I see concrete things? What small part could I do my own way right now? What tires me: the job, or the way I am made to do it?

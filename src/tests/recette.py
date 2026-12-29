@@ -98,7 +98,7 @@ with sync_playwright() as p:
     if CAP: g.screenshot(path=str(CAP/'dec0.png'),full_page=True)
     g.click('[data-c=prendre][data-v=INTP]'); ok('type choisi',ty()=='INTP' and 'INTP' in g.inner_text('[data-etat=portrait]'))
     if CAP: g.screenshot(path=str(CAP/'dec1.png'),full_page=True)
-    g.goto(U+DE+'portrait/'); ok('portrait du type choisi','L’INTP' in g.inner_text('#portrait') and g.locator('.pli').count()==11)
+    g.goto(U+DE+'portrait/'); ok('portrait du type choisi','L’INTP' in g.inner_text('#portrait') and g.locator('.pli').count()==12)
     vues=[]
     def jouer(cible):
         pl=piles[cible]
@@ -233,6 +233,14 @@ with sync_playwright() as p:
     # Une seule entrée pour les types et le laboratoire
     for z in ('','comprendre/'): g.goto(U+'/'+z); ok('une seule porte vers les types '+z,g.locator('main .liste a[href*="laboratoire"]').count()==1 and 'Le laboratoire des 16 types' in g.inner_text('main'))
     g.click('main .liste a[href*="laboratoire"]'); g.wait_for_selector('.grille.types button'); ok('les 16 types d’abord',g.locator('.grille.types button').count()==16 and g.get_attribute('[data-a=mode][data-v=type]','aria-pressed')=='true')
+    # Au travail : seize contenus, et le même métier vu par les seize types
+    vt=set()
+    for t in piles:
+        g.goto(U+DE+'portrait/'); g.evaluate("t=>localStorage.setItem('mtm-v2-voyage',JSON.stringify({v:1,type:t,origine:'choisi',vus:[],histoire:[]}))",t); g.reload(); g.click('#travail summary'); x=g.inner_text('#travail')
+        ok('travail '+t,f'comment un {t} l’exercerait' in x and g.locator('#travail .metiers div').count()==4 and g.locator('#travail li').count()==8 and 'undefined' not in x); vt.add(x)
+    ok('seize contenus différents',len(vt)==16); ok('comparaison repliée',not g.is_visible('#autres')); g.click('[data-a=comparer]'); vp=set()
+    for z in piles: g.click(f'#autres [data-v={z}]'); vp.add(g.inner_text('.exprof')); ok('enseignant '+z,f'comment un {z} l’exercerait' in g.inner_text('#prof'))
+    ok('seize enseignants',len(vp)==16)
     # Consigne et passage d'une fonction à la suivante
     g.goto(U+L+'?type=INFJ'); ok('consigne du schéma','Touche une fonction du schéma' in g.inner_text('.consigne'))
     ok('pas de précédente au début',g.locator('.precedente').count()==0)

@@ -1379,3 +1379,185 @@ Nella teoria, il tipo non cambia nel corso della vita: la tua funzione primaria 
 - Se : La tua presenza nel momento e nei tuoi sensi (Se) c’è sempre stata? eri già nell’azione, attratto da tutto ciò che si vedeva e si toccava?
 
 Se non è così, vale la pena farsi due domande. Perché hai dovuto sviluppare questo tratto: un ruolo da tenere, un ambiente che lo esigeva, un bisogno di proteggerti o di ritrovarti? E che cosa veniva per primo, prima? È solo un indizio: anche i ricordi d’infanzia si ricompongono.
+
+### A.12 At work: leads for each type
+
+Nessun mestiere è riservato a un tipo. Ecco solo ciò che spesso richiede meno sforzo. Sono piste, non regole. Queste piste sono scritte a partire dalle funzioni. Non sono statistiche.
+
+_Part of the portrait. Never present a job as reserved for a type or closed to it: start from what the person experiences._
+
+#### ENFJ, at work
+
+- What carries them: Creare legami, e sentire che il gruppo sta bene (Fe). Vedere oltre il compito del giorno (Ni). Vedere le persone crescere intorno a te.
+- What costs them, in the long run: Le critiche fredde, e i dibattiti senza fine (Ti). Le tensioni che nessuno nomina, e che finisci per portare tu.
+- Trasmettere : insegnamento, formazione, conduzione di laboratori. Colleghi le idee e tieni conto del gruppo.
+- Accompagnare : orientamento, coaching, lavoro sociale. Vedi il potenziale di ognuno.
+- Mobilitare : associazioni, progetti civici, risorse umane. Fai venire voglia di andare avanti insieme.
+- Prendere la parola : teatro, radio, conduzione di conferenze. Senti la sala e ti adatti.
+- The same job, teacher: Crede nei suoi allievi e glielo dice. Sente quando lo slancio cala, e rilancia il gruppo.
+- Questions to ask: Sto portando cose che non sono mie? So chiedere aiuto anch’io? Vedo a cosa serve ciò che faccio?
+
+#### ENFP, at work
+
+- What carries them: Aprire piste, e collegare ciò che sembrava senza rapporto (Ne). Restare fedele a ciò che conta per te (Fi). Avere giornate varie, e persone da incontrare.
+- What costs them, in the long run: La routine, le procedure e i dettagli da tenere (Si). Passare lunghe giornate senza vedere nessuno.
+- Comunicare : giornalismo, comunicazione, creazione di contenuti. Racconti ciò che ti entusiasma.
+- Accompagnare : orientamento, coaching, lavoro sociale. Vedi il potenziale di ognuno.
+- Lanciare : creazione d’impresa, associazioni, progetti culturali. Apri la strada e fai venire voglia di seguirti.
+- Immaginare : teatro, scrittura, ideazione di giochi. Un’idea tira l’altra.
+- The same job, teacher: Arriva con un’idea nuova e la prova subito. Un allievo fa una domanda, e la lezione prende una direzione inattesa.
+- Questions to ask: Ho ancora spazio per provare? Che cosa ho voglia di portare fino in fondo? Credo in ciò che faccio?
+
+#### ENTJ, at work
+
+- What carries them: Fissare una rotta, organizzare, e vedere il risultato (Te). Vedere oltre il compito del giorno (Ni). Avere vere responsabilità, e modo di crescere.
+- What costs them, in the long run: I momenti in cui bisogna parlare di ciò che senti (Fi). Le riunioni che non portano a nulla.
+- Dirigere : direzione di squadre, gestione d’impresa, ristorazione. Dai una rotta e distribuisci i ruoli.
+- Sviluppare : creazione d’impresa, commercio, consulenza. Vedi in grande e passi all’azione.
+- Difendere : diritto, negoziazione, acquisti. Vai dritto al punto.
+- Pianificare : gestione di progetti, urbanistica, energia. Prevedi le tappe prima degli altri.
+- The same job, teacher: Fissa un obiettivo ambizioso e spinge ognuno a puntarvi. Fa della classe una squadra che va avanti.
+- Questions to ask: Mi lascio del tempo per qualcosa che non sia il risultato? A chi potrei chiedere un parere diverso dal mio? Vedo a cosa serve ciò che faccio?
+
+#### ENTP, at work
+
+- What carries them: Aprire piste, e collegare ciò che sembrava senza rapporto (Ne). Smontare un problema, e trovare dove si inceppa (Ti). Avere autonomia, e la libertà di fare diversamente.
+- What costs them, in the long run: La routine, le procedure e i dettagli da tenere (Si). Seguire una regola che nessuno sa giustificare.
+- Inventare : innovazione, creazione d’impresa, ricerca applicata. Provi ciò che nessuno ha tentato.
+- Convincere : consulenza, diritto, comunicazione. Vedi i due lati di un argomento.
+- Risolvere : informatica, ingegneria, gestione delle crisi. Un problema nuovo ti risveglia.
+- Immaginare : teatro, scrittura, ideazione di giochi. Un’idea tira l’altra.
+- The same job, teacher: Scuote le idee e lancia il dibattito. A volte difende il contrario di ciò che pensa, per vedere che cosa rispondono gli allievi.
+- Questions to ask: Sto ancora imparando qualcosa? Che cosa ho voglia di portare fino in fondo? Ho ancora spazio per provare?
+
+#### ESFJ, at work
+
+- What carries them: Creare legami, e sentire che il gruppo sta bene (Fe). Appoggiarti a ciò che ha dato buona prova (Si). Sentire che il tuo aiuto è utile, e che viene notato.
+- What costs them, in the long run: Le critiche fredde, e i dibattiti senza fine (Ti). Passare lunghe giornate senza vedere nessuno.
+- Accogliere : ristorazione, alberghi, commercio. Metti le persone a loro agio.
+- Vegliare : prima infanzia, scuola, accoglienza degli anziani. Ricordi ciò di cui ognuno ha bisogno.
+- Coordinare : vita scolastica, risorse umane, associazioni. Fai da legame tra le persone.
+- Festeggiare : eventi, matrimoni, feste locali. Pensi a ognuno.
+- The same job, teacher: Fa della classe un gruppo unito. Festeggia i successi, tiene il legame con le famiglie, e bada che nessuno resti solo.
+- Questions to ask: Sto portando cose che non sono mie? So chiedere aiuto anch’io? Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare?
+
+#### ESFP, at work
+
+- What carries them: Agire subito, nel concreto (Se). Restare fedele a ciò che conta per te (Fi). Avere giornate varie, e persone da incontrare.
+- What costs them, in the long run: Le lunghe proiezioni in un futuro astratto (Ni). Passare lunghe giornate senza vedere nessuno.
+- Allenare : sport, danza, attività all’aperto. Fai venire voglia di muoversi.
+- Animare : spettacolo, eventi, turismo. Porti vita dove passi.
+- Accogliere : ristorazione, alberghi, commercio. Metti le persone a loro agio.
+- Fare del bene : parrucchiere, estetica, prima infanzia. L’effetto si vede subito, davvero.
+- The same job, teacher: Fa vivere la lezione come uno spettacolo. Gli allievi ridono, partecipano, e ricordano ciò che hanno vissuto.
+- Questions to ask: Mi muovo abbastanza, e vedo cose concrete? Dove mi vedo tra qualche anno, anche vagamente? Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare?
+
+#### ESTJ, at work
+
+- What carries them: Fissare una rotta, organizzare, e vedere il risultato (Te). Appoggiarti a ciò che ha dato buona prova (Si). Avere un quadro chiaro, e regole che reggono.
+- What costs them, in the long run: I momenti in cui bisogna parlare di ciò che senti (Fi). Le riunioni che non portano a nulla.
+- Organizzare : logistica, amministrazione, direzione lavori. Con te, le cose si fanno nei tempi.
+- Guidare una squadra : direzione di squadre, commercio, esercito. Ognuno sa che cosa deve fare.
+- Far rispettare : sicurezza, controllo qualità, giustizia. Applichi le regole allo stesso modo per ognuno.
+- Gestire : contabilità, banca, gestione di immobili. Ti piace quando i conti sono chiari.
+- The same job, teacher: Dà un quadro solido e obiettivi chiari. Il programma va avanti, e gli allievi sanno che cosa ci si aspetta da loro.
+- Questions to ask: A chi potrei chiedere un parere diverso dal mio? Mi lascio del tempo per qualcosa che non sia il risultato? Che cosa mantengo per abitudine, e non per scelta?
+
+#### ESTP, at work
+
+- What carries them: Agire subito, nel concreto (Se). Smontare un problema, e trovare dove si inceppa (Ti). Avere giornate varie, e persone da incontrare.
+- What costs them, in the long run: Le lunghe proiezioni in un futuro astratto (Ni). Le riunioni che non portano a nulla.
+- Intervenire : soccorso, pilotaggio, sicurezza. Mantieni il sangue freddo quando le cose si muovono.
+- Negoziare : vendita, commercio, immobiliare. Senti il momento giusto, e lo cogli.
+- Guidare un cantiere : edilizia, logistica, regia di spettacoli. Risolvi i problemi man mano.
+- Allenare : sport, danza, attività all’aperto. Fai venire voglia di muoversi.
+- The same job, teacher: Fa lezione in piedi, con sfide ed esempi presi dal vivo. Sente subito quando l’attenzione cala.
+- Questions to ask: Mi muovo abbastanza, e vedo cose concrete? Dove mi vedo tra qualche anno, anche vagamente? Che cosa ho voglia di portare fino in fondo?
+
+#### INFJ, at work
+
+- What carries them: Capire dove vanno le cose, e dare una direzione (Ni). Aiutare persone o un gruppo ad andare avanti (Fe). Avere tempo e calma per lasciar maturare un’idea.
+- What costs them, in the long run: L’urgenza permanente, il rumore, gli imprevisti a catena (Se). Le tensioni che nessuno nomina, e che finisci per portare tu.
+- Accompagnare : psicologia, orientamento, mediazione, infermieristica. Percepisci ciò che accade dietro le parole.
+- Trasmettere : insegnamento, formazione, conduzione di laboratori. Colleghi le idee e tieni conto del gruppo.
+- Progettare : architettura, strategia, progettazione di servizi. Vedi l’insieme prima dei dettagli.
+- Esprimere : scrittura, fotografia, documentario. Mostri un senso che gli altri non avevano visto.
+- The same job, teacher: Vede ciò che un allievo potrebbe diventare. Sente l’atmosfera della classe, e adatta la lezione perché ognuno possa seguire.
+- Questions to ask: Vedo a cosa serve ciò che faccio? Sto portando cose che non sono mie? Ho abbastanza calma per pensare bene?
+
+#### INFP, at work
+
+- What carries them: Fare qualcosa che ha senso per te (Fi). Avere spazio per immaginare e provare (Ne). Lavorare al tuo ritmo, con persone sincere.
+- What costs them, in the long run: Gli obiettivi in cifre e l’organizzazione imposta (Te). Difendere una cosa in cui non credi.
+- Raccontare : scrittura, illustrazione, traduzione, biblioteca. Dai forma a ciò che senti.
+- Accompagnare : educazione specializzata, assistenza domiciliare, psicologia. Accogli ognuno com’è.
+- Fare con le mani : artigianato artistico, fioreria, restauro di oggetti. Ciò che fai ti somiglia.
+- Prendersi cura del vivente : cura degli animali, orticoltura, protezione della natura. Servi ciò che conta per te.
+- The same job, teacher: Cerca ciò che rende unico ogni allievo. Passa per una storia o una deviazione, e si ricorda di quello che nessuno nota.
+- Questions to ask: Credo in ciò che faccio? Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare? Quale piccola parte potrei fare a modo mio già da ora?
+
+#### INTJ, at work
+
+- What carries them: Capire dove vanno le cose, e dare una direzione (Ni). Procedere con metodo verso un risultato concreto (Te). Avere tempo e calma per lasciar maturare un’idea.
+- What costs them, in the long run: L’urgenza permanente, il rumore, gli imprevisti a catena (Se). Seguire una regola che nessuno sa giustificare.
+- Progettare : architettura, strategia, progettazione di servizi. Vedi l’insieme prima dei dettagli.
+- Pianificare : gestione di progetti, urbanistica, energia. Prevedi le tappe prima degli altri.
+- Analizzare : finanza, ricerca, perizie. Cerchi ciò che peserà davvero.
+- Programmare : sviluppo, dati, sicurezza informatica. Costruisci un sistema che sta in piedi.
+- The same job, teacher: Parte dallo scopo: ciò che gli allievi dovranno sapere alla fine. Costruisce ogni tappa per arrivarci, e insegna loro a pensare da soli.
+- Questions to ask: Vedo a cosa serve ciò che faccio? Ho abbastanza calma per pensare bene? A chi potrei chiedere un parere diverso dal mio?
+
+#### INTP, at work
+
+- What carries them: Capire a fondo come funzionano le cose (Ti). Avere spazio per immaginare e provare (Ne). Avere autonomia, e la libertà di fare diversamente.
+- What costs them, in the long run: Dover usare riguardo con tutti, o lavorare sempre in gruppo (Fe). Seguire una regola che nessuno sa giustificare.
+- Ricercare : ricerca, scienze, storia. Scavi una domanda fino alla radice.
+- Programmare : sviluppo, dati, sicurezza informatica. Costruisci un sistema che sta in piedi.
+- Spiegare : insegnamento, divulgazione, redazione tecnica. Rendi chiaro ciò che era confuso.
+- Progettare : ingegneria, ideazione di giochi, elettronica. Ti piace trovare la soluzione elegante.
+- The same job, teacher: Vuole che gli allievi capiscano perché, non solo come. Si prende il tempo di una buona domanda, anche a costo di allontanarsi dal programma.
+- Questions to ask: Sto ancora imparando qualcosa? Ho abbastanza calma per pensare bene? Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare?
+
+#### ISFJ, at work
+
+- What carries them: Sapere con precisione ciò che è richiesto, e farlo bene (Si). Aiutare persone o un gruppo ad andare avanti (Fe). Sentire che il tuo aiuto è utile, e che viene notato.
+- What costs them, in the long run: I cambiamenti senza spiegazione, e la vaghezza che dura (Ne). Le tensioni che nessuno nomina, e che finisci per portare tu.
+- Curare : infermieristica, farmacia, assistenza domiciliare. Noti i piccoli dettagli che danno sollievo.
+- Vegliare : prima infanzia, scuola, accoglienza degli anziani. Ricordi ciò di cui ognuno ha bisogno.
+- Assistere : segreteria, gestione amministrativa, organizzazione di eventi. Con te, poche cose vengono dimenticate.
+- Conservare : archivi, documentazione, patrimonio. Conservi la traccia di ciò che conta.
+- The same job, teacher: Ricorda ciò che ha aiutato ogni allievo. Rassicura, riprende la consegna, e nota chi resta indietro.
+- Questions to ask: Sto portando cose che non sono mie? So chiedere aiuto anch’io? Che cosa mantengo per abitudine, e non per scelta?
+
+#### ISFP, at work
+
+- What carries them: Fare qualcosa che ha senso per te (Fi). Lavorare con le mani, gli occhi, la materia (Se). Lavorare al tuo ritmo, con persone sincere.
+- What costs them, in the long run: Gli obiettivi in cifre e l’organizzazione imposta (Te). Difendere una cosa in cui non credi.
+- Fare con le mani : artigianato artistico, fioreria, restauro di oggetti. Ciò che fai ti somiglia.
+- Prendersi cura del vivente : cura degli animali, orticoltura, protezione della natura. Servi ciò che conta per te.
+- Creare : fotografia, musica, cucina, arredamento. Senti ciò che suona giusto, e lo mostri.
+- Prendersi cura : massaggio, cura della persona, prima infanzia. Aiuti con la tua presenza, senza grandi discorsi.
+- The same job, teacher: Lascia che ognuno si esprima a modo suo. Incoraggia con discrezione, e passa per il disegno, la musica o il gesto.
+- Questions to ask: Credo in ciò che faccio? Quale piccola parte potrei fare a modo mio già da ora? Mi muovo abbastanza, e vedo cose concrete?
+
+#### ISTJ, at work
+
+- What carries them: Sapere con precisione ciò che è richiesto, e farlo bene (Si). Procedere con metodo verso un risultato concreto (Te). Avere un quadro chiaro, e regole che reggono.
+- What costs them, in the long run: I cambiamenti senza spiegazione, e la vaghezza che dura (Ne). Il lavoro fatto male, e gli impegni non mantenuti.
+- Gestire : contabilità, banca, gestione di immobili. Ti piace quando i conti sono chiari.
+- Far rispettare : sicurezza, controllo qualità, giustizia. Applichi le regole allo stesso modo per ognuno.
+- Assicurare : manutenzione, trasporti, laboratorio. Gli altri possono contare su di te.
+- Conservare : archivi, documentazione, patrimonio. Conservi la traccia di ciò che conta.
+- The same job, teacher: Prepara una lezione solida, con regole chiare dal primo giorno. Ognuno sa a che punto è, e che cosa deve ripassare.
+- Questions to ask: Che cosa mantengo per abitudine, e non per scelta? A chi potrei chiedere un parere diverso dal mio? Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare?
+
+#### ISTP, at work
+
+- What carries them: Capire a fondo come funzionano le cose (Ti). Lavorare con le mani, gli occhi, la materia (Se). Avere autonomia, e la libertà di fare diversamente.
+- What costs them, in the long run: Dover usare riguardo con tutti, o lavorare sempre in gruppo (Fe). Le riunioni che non portano a nulla.
+- Riparare : meccanica, elettricità, manutenzione, informatica. Capisci il guasto mettendoci le mani.
+- Fabbricare : falegnameria, carpenteria metallica, prototipi. Ti piacciono il gesto preciso e l’attrezzo ben scelto.
+- Intervenire : soccorso, pilotaggio, sicurezza. Mantieni il sangue freddo quando le cose si muovono.
+- Controllare : controllo tecnico, test di software, perizie. Vedi ciò che non va.
+- The same job, teacher: Parla poco e mostra molto. Gli allievi smontano, provano, e capiscono facendo.
+- Questions to ask: Mi muovo abbastanza, e vedo cose concrete? Quale piccola parte potrei fare a modo mio già da ora? Che cosa mi stanca: il mestiere, o il modo in cui me lo fanno fare?

@@ -81,4 +81,7 @@ def annexe(R, V2, CHAP, url, NT, NE):
     ln('\n#### Apprivoiser son ombre\n'); A=R['apprivoiser']; [ln(p+'\n') for p in A['textes']]; ln(f'{A["premiere"]} la fonction d’anti-héros, en 5e position. {A["modeles"]} les types dont c’est la fonction principale. {A["regarde"]} {A["apres"]}.\n\n{A["clin"]}')
     ln('\n#### Les places, dans le portrait\n'); [ln(f'- {k} : {v}') for k,v in P['lumiere'].items()]; ln('\nDans ces textes, le chiffre est la place, `e` ou `i` l’attitude de la primaire, `p` ou `j` sa famille. {p} est la primaire, {f} la secondaire.')
     ln('\n#### L’enfance comme indice\n'); ln(P['enfance_avant']+'\n'); [ln('- '+f+' : '+' '.join(v)) for f,v in P['enfance'].items()]; ln('\n'+P['enfance_apres'])
+    W=R['travail']; ln('\n### A.12 Au travail : des pistes par type\n'); ln(W['intro']+' '+W['note']+'\n'); ln('_Partie du portrait. Ne présente jamais un métier comme réservé ou interdit à un type : pars de ce que la personne vit._')
+    for t,x in sorted(W['types'].items()):
+        ln(f'\n#### {t}, au travail\n'); ln('- Ce qui porte : '+' '.join(x['porte'])); ln('- Ce qui coûte, à la longue : '+' '.join(x['coute'])); [ln(f'- {a} : {b}') for a,b in x['metiers']]; ln('- Le même métier, enseignant : '+x['prof']); ln('- À se demander : '+' '.join(x['questions']))
     return sansn('\n'.join(L)).strip()+'\n'

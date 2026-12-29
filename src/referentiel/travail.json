@@ -1,0 +1,634 @@
+{
+ "intro": "Aucun métier n’est réservé à un type. Voici seulement ce qui demande souvent moins d’effort. Ce sont des pistes, pas des règles.",
+ "note": "Ces pistes sont écrites à partir des fonctions. Ce ne sont pas des statistiques.",
+ "exemple": "On peut faire un même métier de 1000 façons. Pour l’illustrer, prenons le métier d’enseignant : voici comment un {t} l’exercerait probablement.",
+ "porte": {
+  "Fi1": "Faire quelque chose qui a du sens pour toi (Fi).",
+  "Ne2": "Avoir de la place pour imaginer et essayer (Ne).",
+  "ryt": "Travailler à ton rythme, avec des gens sincères.",
+  "Ni1": "Comprendre où les choses vont, et donner une direction (Ni).",
+  "Fe2": "Aider des personnes ou un groupe à avancer (Fe).",
+  "cal": "Avoir du temps au calme pour laisser mûrir une idée.",
+  "Te1": "Fixer un cap, organiser, et voir le résultat (Te).",
+  "Te2": "Avancer avec méthode vers un résultat concret (Te).",
+  "Si1": "Savoir précisément ce qui est attendu, et le faire bien (Si).",
+  "Si2": "T’appuyer sur ce qui a fait ses preuves (Si).",
+  "Fe1": "Créer du lien, et sentir que le groupe va bien (Fe).",
+  "Ni2": "Voir plus loin que la tâche du jour (Ni).",
+  "Se1": "Agir tout de suite, dans le réel (Se).",
+  "Se2": "Travailler avec tes mains, tes yeux, la matière (Se).",
+  "Ti1": "Comprendre en profondeur comment ça marche (Ti).",
+  "Ti2": "Démonter un problème, et trouver où ça coince (Ti).",
+  "Fi2": "Rester fidèle à ce qui compte pour toi (Fi).",
+  "Ne1": "Ouvrir des pistes, et relier ce qui semblait sans rapport (Ne).",
+  "aut": "Avoir de l’autonomie, et la liberté de faire autrement.",
+  "var": "Avoir des journées variées, et des gens à rencontrer.",
+  "cad": "Avoir un cadre clair, et des règles qui tiennent.",
+  "rec": "Sentir que ton aide est utile, et qu’elle est remarquée.",
+  "res": "Avoir de vraies responsabilités, et de quoi progresser.",
+  "evo": "Voir des personnes grandir autour de toi."
+ },
+ "coute": {
+  "Te": "Les objectifs chiffrés et l’organisation imposée (Te).",
+  "cro": "Défendre une chose à laquelle tu ne crois pas.",
+  "Se": "L’urgence permanente, le bruit, les imprévus à la chaîne (Se).",
+  "ten": "Les tensions que personne ne nomme, et que tu finis par porter.",
+  "Ne": "Les changements sans explication, et le flou qui dure (Ne).",
+  "Ni": "Les longues projections dans un avenir abstrait (Ni).",
+  "Si": "La routine, les procédures et les détails à tenir (Si).",
+  "Fe": "Devoir ménager tout le monde, ou travailler toujours en groupe (Fe).",
+  "Fi": "Les moments où il faut parler de ce que tu ressens (Fi).",
+  "Ti": "Les critiques froides, et les débats sans fin (Ti).",
+  "abs": "Suivre une règle que personne ne sait justifier.",
+  "reu": "Les réunions qui n’aboutissent à rien.",
+  "seu": "Passer de longues journées sans voir personne.",
+  "bac": "Le travail bâclé, et les engagements non tenus."
+ },
+ "questions": {
+  "fi": "Est-ce que je crois à ce que je fais ?",
+  "fat": "Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ?",
+  "pet": "Quelle petite part pourrais-je faire à ma manière dès maintenant ?",
+  "ni": "Est-ce que je vois à quoi sert ce que je fais ?",
+  "por": "Est-ce que je porte des choses qui ne sont pas à moi ?",
+  "cal": "Ai-je assez de calme pour bien penser ?",
+  "app": "Est-ce que j’apprends encore quelque chose ?",
+  "fin": "Qu’est-ce que j’ai envie de mener jusqu’au bout ?",
+  "lib": "Ai-je encore de la place pour essayer ?",
+  "tps": "Est-ce que je me laisse du temps pour autre chose que le résultat ?",
+  "eco": "À qui pourrais-je demander un avis différent du mien ?",
+  "chg": "Qu’est-ce que je garde par habitude, et pas par choix ?",
+  "dem": "Est-ce que je sais demander de l’aide, moi aussi ?",
+  "bou": "Est-ce que je bouge assez, et est-ce que je vois du concret ?",
+  "sui": "Où est-ce que je me vois dans quelques années, même vaguement ?"
+ },
+ "prof": {
+  "ISTJ": "Il prépare un cours solide, avec des règles claires dès le premier jour. Chacun sait où il en est, et ce qu’il doit réviser.",
+  "ISFJ": "Il se souvient de ce qui a aidé chaque élève. Il rassure, reprend la consigne, et remarque celui qui décroche.",
+  "ESTJ": "Il donne un cadre solide et des objectifs clairs. Le programme avance, et les élèves savent ce qui est attendu d’eux.",
+  "ESFJ": "Il fait de la classe un groupe soudé. Il fête les réussites, garde le lien avec les familles, et veille à ce que personne ne reste seul.",
+  "INFJ": "Il voit ce qu’un élève pourrait devenir. Il sent l’ambiance de la classe, et il ajuste son cours pour que chacun puisse suivre.",
+  "INFP": "Il cherche ce qui rend chaque élève unique. Il passe par une histoire ou un détour, et il retient celui que personne ne remarque.",
+  "INTJ": "Il part du but : ce que les élèves devront savoir à la fin. Il construit chaque étape pour y arriver, et leur apprend à penser par eux-mêmes.",
+  "ENTJ": "Il fixe un objectif ambitieux et pousse chacun à le viser. Il fait de la classe une équipe qui avance.",
+  "ENFJ": "Il croit en ses élèves et le leur dit. Il sent quand l’élan retombe, et il relance le groupe.",
+  "ENFP": "Il arrive avec une idée nouvelle et l’essaie aussitôt. Un élève pose une question, et le cours part dans une direction inattendue.",
+  "ENTP": "Il bouscule les idées et lance le débat. Il défend parfois le contraire de ce qu’il pense, pour voir ce que les élèves répondent.",
+  "INTP": "Il veut que les élèves comprennent pourquoi, pas seulement comment. Il prend le temps d’une bonne question, quitte à s’éloigner du programme.",
+  "ISTP": "Il parle peu et montre beaucoup. Les élèves démontent, testent, et comprennent en faisant.",
+  "ESTP": "Il fait cours debout, avec des défis et des exemples pris sur le vif. Il sent tout de suite quand l’attention baisse.",
+  "ISFP": "Il laisse chacun s’exprimer à sa façon. Il encourage discrètement, et passe par le dessin, la musique ou le geste.",
+  "ESFP": "Il fait vivre la leçon comme un spectacle. Les élèves rient, participent, et retiennent ce qu’ils ont vécu."
+ },
+ "metiers": {
+  "A1": [
+   "Raconter",
+   "écriture, illustration, traduction, bibliothèque. Tu donnes une forme à ce que tu ressens."
+  ],
+  "A2": [
+   "Accompagner",
+   "éducation spécialisée, aide à domicile, psychologie. Tu accueilles chacun comme il est."
+  ],
+  "A3": [
+   "Faire de ses mains",
+   "artisanat d’art, fleuristerie, restauration d’objets. Ce que tu fais te ressemble."
+  ],
+  "A4": [
+   "Prendre soin du vivant",
+   "soin aux animaux, maraîchage, protection de la nature. Tu sers ce qui compte pour toi."
+  ],
+  "B1": [
+   "Accompagner",
+   "psychologie, orientation, médiation, soins infirmiers. Tu perçois ce qui se joue derrière les mots."
+  ],
+  "B2": [
+   "Transmettre",
+   "enseignement, formation, animation d’ateliers. Tu relies les idées et tu tiens compte du groupe."
+  ],
+  "B3": [
+   "Concevoir",
+   "architecture, stratégie, conception de services. Tu vois l’ensemble avant les détails."
+  ],
+  "B4": [
+   "Exprimer",
+   "écriture, photographie, documentaire. Tu montres un sens que les autres n’avaient pas vu."
+  ],
+  "C1": [
+   "Créer",
+   "photographie, musique, cuisine, décoration. Tu sens ce qui sonne juste, et tu le montres."
+  ],
+  "C2": [
+   "Prendre soin",
+   "massage, soins à la personne, petite enfance. Tu aides par ta présence, sans grands discours."
+  ],
+  "D1": [
+   "Réparer",
+   "mécanique, électricité, maintenance, informatique. Tu comprends la panne en mettant les mains dedans."
+  ],
+  "D2": [
+   "Fabriquer",
+   "menuiserie, métallerie, prototypage. Tu aimes le geste précis et l’outil bien choisi."
+  ],
+  "D3": [
+   "Intervenir",
+   "secours, pilotage, sécurité. Tu gardes la tête froide quand ça bouge."
+  ],
+  "D4": [
+   "Contrôler",
+   "contrôle technique, test de logiciels, expertise. Tu vois ce qui cloche."
+  ],
+  "E1": [
+   "Négocier",
+   "vente, commerce, immobilier. Tu sens le bon moment, et tu le saisis."
+  ],
+  "E2": [
+   "Mener un chantier",
+   "bâtiment, logistique, régie de spectacle. Tu règles les problèmes au fur et à mesure."
+  ],
+  "E3": [
+   "Entraîner",
+   "sport, danse, activités de plein air. Tu donnes envie de bouger."
+  ],
+  "F1": [
+   "Animer",
+   "spectacle, événementiel, tourisme. Tu mets de la vie là où tu passes."
+  ],
+  "F2": [
+   "Accueillir",
+   "restauration, hôtellerie, commerce. Tu mets les gens à l’aise."
+  ],
+  "F3": [
+   "Faire du bien",
+   "coiffure, esthétique, petite enfance. L’effet se voit tout de suite, en vrai."
+  ],
+  "G1": [
+   "Communiquer",
+   "journalisme, communication, création de contenu. Tu racontes ce qui t’enthousiasme."
+  ],
+  "G2": [
+   "Accompagner",
+   "orientation, coaching, travail social. Tu vois le potentiel de chacun."
+  ],
+  "G3": [
+   "Lancer",
+   "création d’entreprise, vie associative, projets culturels. Tu ouvres la voie et tu donnes envie de suivre."
+  ],
+  "G4": [
+   "Imaginer",
+   "théâtre, écriture, conception de jeux. Une idée en appelle une autre."
+  ],
+  "H1": [
+   "Inventer",
+   "innovation, création d’entreprise, recherche appliquée. Tu testes ce que personne n’a essayé."
+  ],
+  "H2": [
+   "Convaincre",
+   "conseil, droit, communication. Tu vois les deux côtés d’un argument."
+  ],
+  "H3": [
+   "Résoudre",
+   "informatique, ingénierie, gestion de crise. Un problème nouveau te réveille."
+  ],
+  "I1": [
+   "Chercher",
+   "recherche, sciences, histoire. Tu creuses une question jusqu’à la racine."
+  ],
+  "I2": [
+   "Programmer",
+   "développement, données, sécurité informatique. Tu construis un système qui se tient."
+  ],
+  "I3": [
+   "Expliquer",
+   "enseignement, vulgarisation, rédaction technique. Tu rends clair ce qui était confus."
+  ],
+  "I4": [
+   "Concevoir",
+   "ingénierie, conception de jeux, électronique. Tu aimes trouver la solution élégante."
+  ],
+  "J1": [
+   "Planifier",
+   "gestion de projet, urbanisme, énergie. Tu prévois les étapes avant les autres."
+  ],
+  "J2": [
+   "Analyser",
+   "finance, recherche, expertise. Tu cherches ce qui va vraiment peser."
+  ],
+  "K1": [
+   "Diriger",
+   "direction d’équipe, gestion d’entreprise, restauration. Tu donnes un cap et tu répartis les rôles."
+  ],
+  "K2": [
+   "Développer",
+   "création d’entreprise, commerce, conseil. Tu vois grand et tu passes à l’action."
+  ],
+  "K3": [
+   "Défendre",
+   "droit, négociation, achats. Tu vas droit au but."
+  ],
+  "L1": [
+   "Organiser",
+   "logistique, administration, conduite de travaux. Avec toi, les choses se font dans les temps."
+  ],
+  "L2": [
+   "Encadrer",
+   "direction d’équipe, commerce, armée. Chacun sait ce qu’il a à faire."
+  ],
+  "L3": [
+   "Faire respecter",
+   "sécurité, contrôle qualité, justice. Tu appliques les règles de la même façon pour chacun."
+  ],
+  "L4": [
+   "Gérer",
+   "comptabilité, banque, gestion d’immeubles. Tu aimes quand les comptes sont clairs."
+  ],
+  "M1": [
+   "Assurer",
+   "maintenance, transport, laboratoire. Les autres peuvent compter sur toi."
+  ],
+  "M2": [
+   "Conserver",
+   "archives, documentation, patrimoine. Tu gardes la trace de ce qui compte."
+  ],
+  "N1": [
+   "Soigner",
+   "soins infirmiers, pharmacie, aide à domicile. Tu remarques les petits détails qui soulagent."
+  ],
+  "N2": [
+   "Veiller",
+   "petite enfance, école, accueil de personnes âgées. Tu te souviens de ce dont chacun a besoin."
+  ],
+  "N3": [
+   "Assister",
+   "secrétariat, gestion administrative, organisation d’événements. Avec toi, peu de choses sont oubliées."
+  ],
+  "O1": [
+   "Coordonner",
+   "vie scolaire, ressources humaines, associations. Tu fais le lien entre les gens."
+  ],
+  "O3": [
+   "Célébrer",
+   "événementiel, mariages, fêtes locales. Tu penses à chacun."
+  ],
+  "P1": [
+   "Mobiliser",
+   "vie associative, projets citoyens, ressources humaines. Tu donnes envie d’avancer ensemble."
+  ],
+  "P3": [
+   "Prendre la parole",
+   "théâtre, radio, animation de conférences. Tu sens la salle et tu t’adaptes."
+  ]
+ },
+ "types": {
+  "ISTJ": {
+   "porte": [
+    "Si1",
+    "Te2",
+    "cad"
+   ],
+   "coute": [
+    "Ne",
+    "bac"
+   ],
+   "questions": [
+    "chg",
+    "eco",
+    "fat"
+   ],
+   "metiers": [
+    "L4",
+    "L3",
+    "M1",
+    "M2"
+   ]
+  },
+  "ISFJ": {
+   "porte": [
+    "Si1",
+    "Fe2",
+    "rec"
+   ],
+   "coute": [
+    "Ne",
+    "ten"
+   ],
+   "questions": [
+    "por",
+    "dem",
+    "chg"
+   ],
+   "metiers": [
+    "N1",
+    "N2",
+    "N3",
+    "M2"
+   ]
+  },
+  "ESTJ": {
+   "porte": [
+    "Te1",
+    "Si2",
+    "cad"
+   ],
+   "coute": [
+    "Fi",
+    "reu"
+   ],
+   "questions": [
+    "eco",
+    "tps",
+    "chg"
+   ],
+   "metiers": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ]
+  },
+  "ESFJ": {
+   "porte": [
+    "Fe1",
+    "Si2",
+    "rec"
+   ],
+   "coute": [
+    "Ti",
+    "seu"
+   ],
+   "questions": [
+    "por",
+    "dem",
+    "fat"
+   ],
+   "metiers": [
+    "F2",
+    "N2",
+    "O1",
+    "O3"
+   ]
+  },
+  "INFJ": {
+   "porte": [
+    "Ni1",
+    "Fe2",
+    "cal"
+   ],
+   "coute": [
+    "Se",
+    "ten"
+   ],
+   "questions": [
+    "ni",
+    "por",
+    "cal"
+   ],
+   "metiers": [
+    "B1",
+    "B2",
+    "B3",
+    "B4"
+   ]
+  },
+  "INFP": {
+   "porte": [
+    "Fi1",
+    "Ne2",
+    "ryt"
+   ],
+   "coute": [
+    "Te",
+    "cro"
+   ],
+   "questions": [
+    "fi",
+    "fat",
+    "pet"
+   ],
+   "metiers": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+   ]
+  },
+  "ENFJ": {
+   "porte": [
+    "Fe1",
+    "Ni2",
+    "evo"
+   ],
+   "coute": [
+    "Ti",
+    "ten"
+   ],
+   "questions": [
+    "por",
+    "dem",
+    "ni"
+   ],
+   "metiers": [
+    "B2",
+    "G2",
+    "P1",
+    "P3"
+   ]
+  },
+  "ENFP": {
+   "porte": [
+    "Ne1",
+    "Fi2",
+    "var"
+   ],
+   "coute": [
+    "Si",
+    "seu"
+   ],
+   "questions": [
+    "lib",
+    "fin",
+    "fi"
+   ],
+   "metiers": [
+    "G1",
+    "G2",
+    "G3",
+    "G4"
+   ]
+  },
+  "INTJ": {
+   "porte": [
+    "Ni1",
+    "Te2",
+    "cal"
+   ],
+   "coute": [
+    "Se",
+    "abs"
+   ],
+   "questions": [
+    "ni",
+    "cal",
+    "eco"
+   ],
+   "metiers": [
+    "B3",
+    "J1",
+    "J2",
+    "I2"
+   ]
+  },
+  "INTP": {
+   "porte": [
+    "Ti1",
+    "Ne2",
+    "aut"
+   ],
+   "coute": [
+    "Fe",
+    "abs"
+   ],
+   "questions": [
+    "app",
+    "cal",
+    "fat"
+   ],
+   "metiers": [
+    "I1",
+    "I2",
+    "I3",
+    "I4"
+   ]
+  },
+  "ENTJ": {
+   "porte": [
+    "Te1",
+    "Ni2",
+    "res"
+   ],
+   "coute": [
+    "Fi",
+    "reu"
+   ],
+   "questions": [
+    "tps",
+    "eco",
+    "ni"
+   ],
+   "metiers": [
+    "K1",
+    "K2",
+    "K3",
+    "J1"
+   ]
+  },
+  "ENTP": {
+   "porte": [
+    "Ne1",
+    "Ti2",
+    "aut"
+   ],
+   "coute": [
+    "Si",
+    "abs"
+   ],
+   "questions": [
+    "app",
+    "fin",
+    "lib"
+   ],
+   "metiers": [
+    "H1",
+    "H2",
+    "H3",
+    "G4"
+   ]
+  },
+  "ISTP": {
+   "porte": [
+    "Ti1",
+    "Se2",
+    "aut"
+   ],
+   "coute": [
+    "Fe",
+    "reu"
+   ],
+   "questions": [
+    "bou",
+    "pet",
+    "fat"
+   ],
+   "metiers": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+   ]
+  },
+  "ISFP": {
+   "porte": [
+    "Fi1",
+    "Se2",
+    "ryt"
+   ],
+   "coute": [
+    "Te",
+    "cro"
+   ],
+   "questions": [
+    "fi",
+    "pet",
+    "bou"
+   ],
+   "metiers": [
+    "A3",
+    "A4",
+    "C1",
+    "C2"
+   ]
+  },
+  "ESTP": {
+   "porte": [
+    "Se1",
+    "Ti2",
+    "var"
+   ],
+   "coute": [
+    "Ni",
+    "reu"
+   ],
+   "questions": [
+    "bou",
+    "sui",
+    "fin"
+   ],
+   "metiers": [
+    "D3",
+    "E1",
+    "E2",
+    "E3"
+   ]
+  },
+  "ESFP": {
+   "porte": [
+    "Se1",
+    "Fi2",
+    "var"
+   ],
+   "coute": [
+    "Ni",
+    "seu"
+   ],
+   "questions": [
+    "bou",
+    "sui",
+    "fat"
+   ],
+   "metiers": [
+    "E3",
+    "F1",
+    "F2",
+    "F3"
+   ]
+  }
+ }
+}

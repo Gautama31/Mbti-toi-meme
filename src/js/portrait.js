@@ -5,6 +5,7 @@ import * as L from './labyrinthe.js';
 import {pile,famille,typesAvec} from './regles.js';
 import {F,sig,signer,titreF,mot} from './signes-ui.js';
 import {lire,retenir} from './voyage.js';
+import {etiquette} from './types-ui.js';
 import {monterChoix} from './choix-type.js';
 const R=JSON.parse(document.getElementById('referentiel').textContent),el=document.getElementById('portrait'),B=el.dataset.base,LAB=el.dataset.lab;
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0')),p=x=>'<p>'+ins(x)+'</p>',maj=x=>x[0].toUpperCase()+x.slice(1);
@@ -17,6 +18,14 @@ function chiffres(pl){
   return '<p>Combien de fois tu as choisi chaque fonction quand une scène te la proposait.</p>'+['S','N','F','T'].filter(k=>m4[k]).map(k=>lg(k,{S:'Sensation',N:'iNtuition',F:'Feeling',T:'Thinking'}[k],m4[k])).join('')+vus.map(f=>lg(f,R.fonctions[f].nom,f8[f])).join('')+
   (non.length?'<p>Jamais proposées dans tes scènes : '+non.map(F).join(' · ')+'</p>':'')+'<p class="small">Ces chiffres décrivent tes réponses, pas la force de tes fonctions.</p>';
 }
+/** Au travail : ce qui porte, ce qui coûte, des métiers, et le même métier vu par chaque type. */
+function travail(t){
+  const W=R.travail,x=W.types[t],liste=l=>'<ul>'+l.map(z=>'<li>'+ins(z)+'</li>').join('')+'</ul>';
+  return '<p>'+W.intro+'</p><h3>Ce qui te porte</h3>'+liste(x.porte)+'<h3>Ce qui te coûte, à la longue</h3>'+liste(x.coute)+'<h3>Des métiers souvent plus naturels</h3><dl class="mur metiers">'+x.metiers.map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+ins(b)+'</dd></div>').join('')+'</dl>'+
+   '<h3>Le même métier, à ta façon</h3><div id="prof">'+prof(t)+'</div><button class="sec" data-a="comparer" aria-expanded="false">Voir comment un autre type l’exercerait</button><div class="grille types" id="autres" hidden>'+Object.keys(R.types).map(z=>'<button data-a="prof" data-v="'+z+'" aria-pressed="'+(z===t)+'">'+etiquette(z)+'</button>').join('')+'</div>'+
+   '<h3>À te demander</h3>'+liste(x.questions)+'<p class="small">'+W.note+'</p>';
+}
+const prof=t=>'<p>'+R.travail.exemple.replace('{t}',t)+'</p><p class="exprof">'+R.travail.types[t].prof+'</p>';
 function sections(t){
   const v=lire(),X=R.types[t],Y=X.toi,pl=pile(t),alt=M.typeOf(pl[1],pl[0]),Q=R.portrait,h=M.compute(),joue=st.order.length>0,r=v.test,S=[];
   const lum=(f,i)=>{const k=i===0?'1'+f[1]:i===1?'2'+famille(pl[0]):String(i+1);return Q.lumiere[k].replace('{p}',pl[0]).replace('{f}',f)};
@@ -26,6 +35,7 @@ function sections(t){
    (pour?'<h3>Une réponse qui va dans ce sens</h3>'+rappel(pour,'C’est ce qui se rapproche le plus de '+F(pour.tok)+', ton héros dans '+t+'.'):'')+(contre?'<h3>Une réponse qui pourrait changer la lecture</h3>'+rappel(contre,'Ça ressemble plutôt à '+F(contre.tok)+', ton parent dans '+t+'.'):'')+
    (r&&r!==t?'<button class="sec" data-a="type" data-v="'+r+'">Prendre le résultat du test : '+r+'</button>':'')+(joue?'':'<a class="sec" href="'+B+'test/">Vérifier avec le test</a>')]);
   S.push(['lumiere','Mes quatre fonctions de lumière',pl.slice(0,4).map((f,i)=>bloc(f,i,R.fonctions[f].places[i].court,p(lum(f,i))+'<dl class="mur"><div><dt>Quand elle est encore jeune</dt><dd>'+ins(R.fonctions[f].places[i].jeune)+'</dd></div><div><dt>Quand elle a mûri</dt><dd>'+ins(R.fonctions[f].places[i].mur)+'</dd></div></dl>')).join('')+'<p class="small credit">Une partie de cette section s’inspire du guide de C.S. Joseph. Les textes sont de nous.</p><a class="lien" href="'+B.replace('se-decouvrir/','comprendre/inspirations/')+'">Nos inspirations</a>'+'<a class="sec" href="'+LAB+'?type='+t+'">Voir ma pile au laboratoire</a>']);
+  S.push(['travail','Et au travail ?',travail(t)]);
   S.push(['enfance','Et quand j’étais enfant ?','<h3>'+ins(Q.enfance[pl[0]][0])+'</h3>'+'<p>'+mot(ins(Q.enfance_avant))+' '+mot(ins(Q.enfance[pl[0]][1]))+'</p>'+p(Q.enfance_apres)]);
   S.push(['alternative','L’hypothèse la plus proche\u00a0: '+alt,'<p>Mêmes deux premières fonctions, dans l’ordre inverse. '+t+' commence par '+F(pl[0])+', '+alt+' par '+F(pl[1])+'.</p><p><b>'+t+' :</b> '+mot(ins(R.fonctions[pl[0]].places[0].court))+', puis '+mot(ins(R.fonctions[pl[1]].places[1].court))+'.</p><p><b>'+alt+' :</b> '+mot(ins(R.fonctions[pl[1]].places[0].court))+', puis '+mot(ins(R.fonctions[pl[0]].places[1].court))+'.</p><button class="sec" data-a="type" data-v="'+alt+'">Je me reconnais plutôt dans '+alt+'</button>']);
   S.push(['exces','Quand ma lumière en fait trop','<h3>Ta force, quand plus rien ne la tempère</h3>'+p(Y.exces.force)+'<h3>La boucle</h3>'+p(Y.exces.boucle)+'<h3>La sortie</h3>'+p(Y.exces.sortie)]);
@@ -47,6 +57,11 @@ function vue(ouvert){
    S.map(([id,n,c],k)=>'<details class="pli" id="'+id+'"'+(ouvert===id?' open':'')+'><summary><span>'+(k+1)+'</span>'+n+'</summary><div>'+c+'</div></details>').join('')+'</div><section class="card" id="sakinorva"><h2>Mesurer mes 8 fonctions</h2>'+sakinorva()+'</section>';
   monterChoix(document.getElementById('ct'),()=>vue());
 }
+el.addEventListener('click',e=>{
+  const c=e.target.closest('[data-a=comparer]'),q=e.target.closest('[data-a=prof]');
+  if(c){const g=document.getElementById('autres');g.hidden=!g.hidden;c.setAttribute('aria-expanded',!g.hidden)}
+  if(q){document.getElementById('prof').innerHTML=prof(q.dataset.v);el.querySelectorAll('[data-a=prof]').forEach(b=>b.setAttribute('aria-pressed',b===q));document.getElementById('prof').scrollIntoView({block:'nearest'})}
+});
 el.addEventListener('click',e=>{const b=e.target.closest('button[data-a=type]');if(!b)return;retenir(b.dataset.v,b.dataset.v===lire().test?'test':'choisi');vue();scrollTo(0,0)});
 addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
 vue(location.hash.slice(1));

@@ -1379,3 +1379,185 @@ Dans la théorie, le type ne change pas au cours de la vie : ta fonction primair
 - Se : Ta présence à l’instant et à tes sens (Se) a-t-elle toujours été là ? étais-tu déjà dans l’action, attiré par tout ce qui se voyait et se touchait ?
 
 Si ce n’est pas le cas, deux questions méritent d’être posées. Pourquoi as-tu dû développer ce trait : un rôle à tenir, un milieu qui l’exigeait, un besoin de te protéger ou de te retrouver ? Et qu’est-ce qui venait en premier, avant ? Ce n’est qu’un indice : les souvenirs d’enfance se recomposent aussi.
+
+### A.12 Au travail : des pistes par type
+
+Aucun métier n’est réservé à un type. Voici seulement ce qui demande souvent moins d’effort. Ce sont des pistes, pas des règles. Ces pistes sont écrites à partir des fonctions. Ce ne sont pas des statistiques.
+
+_Partie du portrait. Ne présente jamais un métier comme réservé ou interdit à un type : pars de ce que la personne vit._
+
+#### ENFJ, au travail
+
+- Ce qui porte : Créer du lien, et sentir que le groupe va bien (Fe). Voir plus loin que la tâche du jour (Ni). Voir des personnes grandir autour de toi.
+- Ce qui coûte, à la longue : Les critiques froides, et les débats sans fin (Ti). Les tensions que personne ne nomme, et que tu finis par porter.
+- Transmettre : enseignement, formation, animation d’ateliers. Tu relies les idées et tu tiens compte du groupe.
+- Accompagner : orientation, coaching, travail social. Tu vois le potentiel de chacun.
+- Mobiliser : vie associative, projets citoyens, ressources humaines. Tu donnes envie d’avancer ensemble.
+- Prendre la parole : théâtre, radio, animation de conférences. Tu sens la salle et tu t’adaptes.
+- Le même métier, enseignant : Il croit en ses élèves et le leur dit. Il sent quand l’élan retombe, et il relance le groupe.
+- À se demander : Est-ce que je porte des choses qui ne sont pas à moi ? Est-ce que je sais demander de l’aide, moi aussi ? Est-ce que je vois à quoi sert ce que je fais ?
+
+#### ENFP, au travail
+
+- Ce qui porte : Ouvrir des pistes, et relier ce qui semblait sans rapport (Ne). Rester fidèle à ce qui compte pour toi (Fi). Avoir des journées variées, et des gens à rencontrer.
+- Ce qui coûte, à la longue : La routine, les procédures et les détails à tenir (Si). Passer de longues journées sans voir personne.
+- Communiquer : journalisme, communication, création de contenu. Tu racontes ce qui t’enthousiasme.
+- Accompagner : orientation, coaching, travail social. Tu vois le potentiel de chacun.
+- Lancer : création d’entreprise, vie associative, projets culturels. Tu ouvres la voie et tu donnes envie de suivre.
+- Imaginer : théâtre, écriture, conception de jeux. Une idée en appelle une autre.
+- Le même métier, enseignant : Il arrive avec une idée nouvelle et l’essaie aussitôt. Un élève pose une question, et le cours part dans une direction inattendue.
+- À se demander : Ai-je encore de la place pour essayer ? Qu’est-ce que j’ai envie de mener jusqu’au bout ? Est-ce que je crois à ce que je fais ?
+
+#### ENTJ, au travail
+
+- Ce qui porte : Fixer un cap, organiser, et voir le résultat (Te). Voir plus loin que la tâche du jour (Ni). Avoir de vraies responsabilités, et de quoi progresser.
+- Ce qui coûte, à la longue : Les moments où il faut parler de ce que tu ressens (Fi). Les réunions qui n’aboutissent à rien.
+- Diriger : direction d’équipe, gestion d’entreprise, restauration. Tu donnes un cap et tu répartis les rôles.
+- Développer : création d’entreprise, commerce, conseil. Tu vois grand et tu passes à l’action.
+- Défendre : droit, négociation, achats. Tu vas droit au but.
+- Planifier : gestion de projet, urbanisme, énergie. Tu prévois les étapes avant les autres.
+- Le même métier, enseignant : Il fixe un objectif ambitieux et pousse chacun à le viser. Il fait de la classe une équipe qui avance.
+- À se demander : Est-ce que je me laisse du temps pour autre chose que le résultat ? À qui pourrais-je demander un avis différent du mien ? Est-ce que je vois à quoi sert ce que je fais ?
+
+#### ENTP, au travail
+
+- Ce qui porte : Ouvrir des pistes, et relier ce qui semblait sans rapport (Ne). Démonter un problème, et trouver où ça coince (Ti). Avoir de l’autonomie, et la liberté de faire autrement.
+- Ce qui coûte, à la longue : La routine, les procédures et les détails à tenir (Si). Suivre une règle que personne ne sait justifier.
+- Inventer : innovation, création d’entreprise, recherche appliquée. Tu testes ce que personne n’a essayé.
+- Convaincre : conseil, droit, communication. Tu vois les deux côtés d’un argument.
+- Résoudre : informatique, ingénierie, gestion de crise. Un problème nouveau te réveille.
+- Imaginer : théâtre, écriture, conception de jeux. Une idée en appelle une autre.
+- Le même métier, enseignant : Il bouscule les idées et lance le débat. Il défend parfois le contraire de ce qu’il pense, pour voir ce que les élèves répondent.
+- À se demander : Est-ce que j’apprends encore quelque chose ? Qu’est-ce que j’ai envie de mener jusqu’au bout ? Ai-je encore de la place pour essayer ?
+
+#### ESFJ, au travail
+
+- Ce qui porte : Créer du lien, et sentir que le groupe va bien (Fe). T’appuyer sur ce qui a fait ses preuves (Si). Sentir que ton aide est utile, et qu’elle est remarquée.
+- Ce qui coûte, à la longue : Les critiques froides, et les débats sans fin (Ti). Passer de longues journées sans voir personne.
+- Accueillir : restauration, hôtellerie, commerce. Tu mets les gens à l’aise.
+- Veiller : petite enfance, école, accueil de personnes âgées. Tu te souviens de ce dont chacun a besoin.
+- Coordonner : vie scolaire, ressources humaines, associations. Tu fais le lien entre les gens.
+- Célébrer : événementiel, mariages, fêtes locales. Tu penses à chacun.
+- Le même métier, enseignant : Il fait de la classe un groupe soudé. Il fête les réussites, garde le lien avec les familles, et veille à ce que personne ne reste seul.
+- À se demander : Est-ce que je porte des choses qui ne sont pas à moi ? Est-ce que je sais demander de l’aide, moi aussi ? Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ?
+
+#### ESFP, au travail
+
+- Ce qui porte : Agir tout de suite, dans le réel (Se). Rester fidèle à ce qui compte pour toi (Fi). Avoir des journées variées, et des gens à rencontrer.
+- Ce qui coûte, à la longue : Les longues projections dans un avenir abstrait (Ni). Passer de longues journées sans voir personne.
+- Entraîner : sport, danse, activités de plein air. Tu donnes envie de bouger.
+- Animer : spectacle, événementiel, tourisme. Tu mets de la vie là où tu passes.
+- Accueillir : restauration, hôtellerie, commerce. Tu mets les gens à l’aise.
+- Faire du bien : coiffure, esthétique, petite enfance. L’effet se voit tout de suite, en vrai.
+- Le même métier, enseignant : Il fait vivre la leçon comme un spectacle. Les élèves rient, participent, et retiennent ce qu’ils ont vécu.
+- À se demander : Est-ce que je bouge assez, et est-ce que je vois du concret ? Où est-ce que je me vois dans quelques années, même vaguement ? Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ?
+
+#### ESTJ, au travail
+
+- Ce qui porte : Fixer un cap, organiser, et voir le résultat (Te). T’appuyer sur ce qui a fait ses preuves (Si). Avoir un cadre clair, et des règles qui tiennent.
+- Ce qui coûte, à la longue : Les moments où il faut parler de ce que tu ressens (Fi). Les réunions qui n’aboutissent à rien.
+- Organiser : logistique, administration, conduite de travaux. Avec toi, les choses se font dans les temps.
+- Encadrer : direction d’équipe, commerce, armée. Chacun sait ce qu’il a à faire.
+- Faire respecter : sécurité, contrôle qualité, justice. Tu appliques les règles de la même façon pour chacun.
+- Gérer : comptabilité, banque, gestion d’immeubles. Tu aimes quand les comptes sont clairs.
+- Le même métier, enseignant : Il donne un cadre solide et des objectifs clairs. Le programme avance, et les élèves savent ce qui est attendu d’eux.
+- À se demander : À qui pourrais-je demander un avis différent du mien ? Est-ce que je me laisse du temps pour autre chose que le résultat ? Qu’est-ce que je garde par habitude, et pas par choix ?
+
+#### ESTP, au travail
+
+- Ce qui porte : Agir tout de suite, dans le réel (Se). Démonter un problème, et trouver où ça coince (Ti). Avoir des journées variées, et des gens à rencontrer.
+- Ce qui coûte, à la longue : Les longues projections dans un avenir abstrait (Ni). Les réunions qui n’aboutissent à rien.
+- Intervenir : secours, pilotage, sécurité. Tu gardes la tête froide quand ça bouge.
+- Négocier : vente, commerce, immobilier. Tu sens le bon moment, et tu le saisis.
+- Mener un chantier : bâtiment, logistique, régie de spectacle. Tu règles les problèmes au fur et à mesure.
+- Entraîner : sport, danse, activités de plein air. Tu donnes envie de bouger.
+- Le même métier, enseignant : Il fait cours debout, avec des défis et des exemples pris sur le vif. Il sent tout de suite quand l’attention baisse.
+- À se demander : Est-ce que je bouge assez, et est-ce que je vois du concret ? Où est-ce que je me vois dans quelques années, même vaguement ? Qu’est-ce que j’ai envie de mener jusqu’au bout ?
+
+#### INFJ, au travail
+
+- Ce qui porte : Comprendre où les choses vont, et donner une direction (Ni). Aider des personnes ou un groupe à avancer (Fe). Avoir du temps au calme pour laisser mûrir une idée.
+- Ce qui coûte, à la longue : L’urgence permanente, le bruit, les imprévus à la chaîne (Se). Les tensions que personne ne nomme, et que tu finis par porter.
+- Accompagner : psychologie, orientation, médiation, soins infirmiers. Tu perçois ce qui se joue derrière les mots.
+- Transmettre : enseignement, formation, animation d’ateliers. Tu relies les idées et tu tiens compte du groupe.
+- Concevoir : architecture, stratégie, conception de services. Tu vois l’ensemble avant les détails.
+- Exprimer : écriture, photographie, documentaire. Tu montres un sens que les autres n’avaient pas vu.
+- Le même métier, enseignant : Il voit ce qu’un élève pourrait devenir. Il sent l’ambiance de la classe, et il ajuste son cours pour que chacun puisse suivre.
+- À se demander : Est-ce que je vois à quoi sert ce que je fais ? Est-ce que je porte des choses qui ne sont pas à moi ? Ai-je assez de calme pour bien penser ?
+
+#### INFP, au travail
+
+- Ce qui porte : Faire quelque chose qui a du sens pour toi (Fi). Avoir de la place pour imaginer et essayer (Ne). Travailler à ton rythme, avec des gens sincères.
+- Ce qui coûte, à la longue : Les objectifs chiffrés et l’organisation imposée (Te). Défendre une chose à laquelle tu ne crois pas.
+- Raconter : écriture, illustration, traduction, bibliothèque. Tu donnes une forme à ce que tu ressens.
+- Accompagner : éducation spécialisée, aide à domicile, psychologie. Tu accueilles chacun comme il est.
+- Faire de ses mains : artisanat d’art, fleuristerie, restauration d’objets. Ce que tu fais te ressemble.
+- Prendre soin du vivant : soin aux animaux, maraîchage, protection de la nature. Tu sers ce qui compte pour toi.
+- Le même métier, enseignant : Il cherche ce qui rend chaque élève unique. Il passe par une histoire ou un détour, et il retient celui que personne ne remarque.
+- À se demander : Est-ce que je crois à ce que je fais ? Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ? Quelle petite part pourrais-je faire à ma manière dès maintenant ?
+
+#### INTJ, au travail
+
+- Ce qui porte : Comprendre où les choses vont, et donner une direction (Ni). Avancer avec méthode vers un résultat concret (Te). Avoir du temps au calme pour laisser mûrir une idée.
+- Ce qui coûte, à la longue : L’urgence permanente, le bruit, les imprévus à la chaîne (Se). Suivre une règle que personne ne sait justifier.
+- Concevoir : architecture, stratégie, conception de services. Tu vois l’ensemble avant les détails.
+- Planifier : gestion de projet, urbanisme, énergie. Tu prévois les étapes avant les autres.
+- Analyser : finance, recherche, expertise. Tu cherches ce qui va vraiment peser.
+- Programmer : développement, données, sécurité informatique. Tu construis un système qui se tient.
+- Le même métier, enseignant : Il part du but : ce que les élèves devront savoir à la fin. Il construit chaque étape pour y arriver, et leur apprend à penser par eux-mêmes.
+- À se demander : Est-ce que je vois à quoi sert ce que je fais ? Ai-je assez de calme pour bien penser ? À qui pourrais-je demander un avis différent du mien ?
+
+#### INTP, au travail
+
+- Ce qui porte : Comprendre en profondeur comment ça marche (Ti). Avoir de la place pour imaginer et essayer (Ne). Avoir de l’autonomie, et la liberté de faire autrement.
+- Ce qui coûte, à la longue : Devoir ménager tout le monde, ou travailler toujours en groupe (Fe). Suivre une règle que personne ne sait justifier.
+- Chercher : recherche, sciences, histoire. Tu creuses une question jusqu’à la racine.
+- Programmer : développement, données, sécurité informatique. Tu construis un système qui se tient.
+- Expliquer : enseignement, vulgarisation, rédaction technique. Tu rends clair ce qui était confus.
+- Concevoir : ingénierie, conception de jeux, électronique. Tu aimes trouver la solution élégante.
+- Le même métier, enseignant : Il veut que les élèves comprennent pourquoi, pas seulement comment. Il prend le temps d’une bonne question, quitte à s’éloigner du programme.
+- À se demander : Est-ce que j’apprends encore quelque chose ? Ai-je assez de calme pour bien penser ? Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ?
+
+#### ISFJ, au travail
+
+- Ce qui porte : Savoir précisément ce qui est attendu, et le faire bien (Si). Aider des personnes ou un groupe à avancer (Fe). Sentir que ton aide est utile, et qu’elle est remarquée.
+- Ce qui coûte, à la longue : Les changements sans explication, et le flou qui dure (Ne). Les tensions que personne ne nomme, et que tu finis par porter.
+- Soigner : soins infirmiers, pharmacie, aide à domicile. Tu remarques les petits détails qui soulagent.
+- Veiller : petite enfance, école, accueil de personnes âgées. Tu te souviens de ce dont chacun a besoin.
+- Assister : secrétariat, gestion administrative, organisation d’événements. Avec toi, peu de choses sont oubliées.
+- Conserver : archives, documentation, patrimoine. Tu gardes la trace de ce qui compte.
+- Le même métier, enseignant : Il se souvient de ce qui a aidé chaque élève. Il rassure, reprend la consigne, et remarque celui qui décroche.
+- À se demander : Est-ce que je porte des choses qui ne sont pas à moi ? Est-ce que je sais demander de l’aide, moi aussi ? Qu’est-ce que je garde par habitude, et pas par choix ?
+
+#### ISFP, au travail
+
+- Ce qui porte : Faire quelque chose qui a du sens pour toi (Fi). Travailler avec tes mains, tes yeux, la matière (Se). Travailler à ton rythme, avec des gens sincères.
+- Ce qui coûte, à la longue : Les objectifs chiffrés et l’organisation imposée (Te). Défendre une chose à laquelle tu ne crois pas.
+- Faire de ses mains : artisanat d’art, fleuristerie, restauration d’objets. Ce que tu fais te ressemble.
+- Prendre soin du vivant : soin aux animaux, maraîchage, protection de la nature. Tu sers ce qui compte pour toi.
+- Créer : photographie, musique, cuisine, décoration. Tu sens ce qui sonne juste, et tu le montres.
+- Prendre soin : massage, soins à la personne, petite enfance. Tu aides par ta présence, sans grands discours.
+- Le même métier, enseignant : Il laisse chacun s’exprimer à sa façon. Il encourage discrètement, et passe par le dessin, la musique ou le geste.
+- À se demander : Est-ce que je crois à ce que je fais ? Quelle petite part pourrais-je faire à ma manière dès maintenant ? Est-ce que je bouge assez, et est-ce que je vois du concret ?
+
+#### ISTJ, au travail
+
+- Ce qui porte : Savoir précisément ce qui est attendu, et le faire bien (Si). Avancer avec méthode vers un résultat concret (Te). Avoir un cadre clair, et des règles qui tiennent.
+- Ce qui coûte, à la longue : Les changements sans explication, et le flou qui dure (Ne). Le travail bâclé, et les engagements non tenus.
+- Gérer : comptabilité, banque, gestion d’immeubles. Tu aimes quand les comptes sont clairs.
+- Faire respecter : sécurité, contrôle qualité, justice. Tu appliques les règles de la même façon pour chacun.
+- Assurer : maintenance, transport, laboratoire. Les autres peuvent compter sur toi.
+- Conserver : archives, documentation, patrimoine. Tu gardes la trace de ce qui compte.
+- Le même métier, enseignant : Il prépare un cours solide, avec des règles claires dès le premier jour. Chacun sait où il en est, et ce qu’il doit réviser.
+- À se demander : Qu’est-ce que je garde par habitude, et pas par choix ? À qui pourrais-je demander un avis différent du mien ? Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ?
+
+#### ISTP, au travail
+
+- Ce qui porte : Comprendre en profondeur comment ça marche (Ti). Travailler avec tes mains, tes yeux, la matière (Se). Avoir de l’autonomie, et la liberté de faire autrement.
+- Ce qui coûte, à la longue : Devoir ménager tout le monde, ou travailler toujours en groupe (Fe). Les réunions qui n’aboutissent à rien.
+- Réparer : mécanique, électricité, maintenance, informatique. Tu comprends la panne en mettant les mains dedans.
+- Fabriquer : menuiserie, métallerie, prototypage. Tu aimes le geste précis et l’outil bien choisi.
+- Intervenir : secours, pilotage, sécurité. Tu gardes la tête froide quand ça bouge.
+- Contrôler : contrôle technique, test de logiciels, expertise. Tu vois ce qui cloche.
+- Le même métier, enseignant : Il parle peu et montre beaucoup. Les élèves démontent, testent, et comprennent en faisant.
+- À se demander : Est-ce que je bouge assez, et est-ce que je vois du concret ? Quelle petite part pourrais-je faire à ma manière dès maintenant ? Qu’est-ce qui me fatigue : le métier, ou la façon dont on me le fait faire ?

@@ -12,6 +12,9 @@ A0 = '/assets/'
 B = '/' + ('' if LG=='fr' else LG+'/')
 SORTIE = V2 if LG=='fr' else V2/LG
 R = json.loads((SRC/'referentiel/fr.json').read_text('utf-8'))
+# Au travail : chaque phrase est écrite une seule fois dans travail.json, chaque type pioche dedans.
+TV = json.loads((SRC/'referentiel/travail.json').read_text('utf-8'))
+R['travail'] = {'intro':TV['intro'],'note':TV['note'],'exemple':TV['exemple'],'types':{t:{'prof':TV['prof'][t],**{k:[TV[k][i] for i in x[k]] for k in ('porte','coute','questions','metiers')}} for t,x in TV['types'].items()}}
 SIG = json.loads((SRC/'images/signes.json').read_text('utf-8'))
 E = html.escape
 LANGUES = [('fr','FR','Français'),('en','EN','English'),('es','ES','Español'),('it','IT','Italiano'),('pt','PT','Português'),('ru','RU','Русский'),('zh','中文','中文'),('ko','한국어','한국어'),('ar','عربي','العربية')]
@@ -146,7 +149,7 @@ fd = [('Se découvrir',DEC)]
 page(DEC+'test/','Trouver mon type · MBTI Toi-même','Un échauffement, puis le labyrinthe.',f'<div id="test" class="pilev etroit" data-base="{B}{DEC}"><noscript>Le test a besoin de JavaScript.</noscript></div>','se-decouvrir',fd,['test.js'])
 page(DEC+'contre-validation/','La contre-validation · MBTI Toi-même','Mettre ton type à l’épreuve en six questions.',f'<h1>La contre-validation</h1><div id="contre" class="pilev etroit" data-base="{B}{DEC}"></div>','se-decouvrir',fd,['contre.js'])
 page(DEC+'portrait/','Mon portrait · MBTI Toi-même','Ton type en détail.',f'<div id="portrait" data-voyage="{B}mon-voyage/" class="pilev etroit" data-base="{B}{DEC}" data-lab="{B}{LABO}"></div>'
- f'<script type="application/json" id="referentiel">{js({k:R[k] for k in ("fonctions","positions","types","apprivoiser","portrait")})}</script>','se-decouvrir',fd,['portrait.js'])
+ f'<script type="application/json" id="referentiel">{js({k:R[k] for k in ("fonctions","positions","types","apprivoiser","portrait","travail")})}</script>','se-decouvrir',fd,['portrait.js'])
 
 # ---------- Le conte ----------
 MAN = {m['id']:[(i,x) for i,x in enumerate(m['items']) if not x.get('nouveau')] for m in R['jeux']['debutant']['manches']}

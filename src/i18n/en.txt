@@ -852,3 +852,177 @@ P654|Yes.
 1002|“Type Grid Companion”, {0}.
 1003|Next function: {0}
 1004|Previous function: {0}
+1005|And at work?
+1006|No job is reserved for one type. This is only what often takes less effort. These are leads, not rules.
+1007|What carries you
+1008|What costs you, in the long run
+1009|Jobs that often come more naturally
+1010|The same job, your way
+1011|The same job can be done in {0} ways. To illustrate this, let’s take teaching: here is how an {1} would probably do it.
+1012|See how another type would do it
+1013|Questions to ask yourself
+1014|These leads are written from the functions. They are not statistics.
+1015|Doing something that has meaning for you ({0}).
+1016|Having room to imagine and try things ({0}).
+1017|Working at your own pace, with sincere people.
+1018|Understanding where things are heading, and giving a direction ({0}).
+1019|Helping people or a group move forward ({0}).
+1020|Having quiet time to let an idea mature.
+1021|Setting a course, organising, and seeing the result ({0}).
+1022|Moving methodically towards a concrete result ({0}).
+1023|Knowing exactly what is expected, and doing it well ({0}).
+1024|Relying on what has proved itself ({0}).
+1025|Creating bonds, and feeling that the group is doing well ({0}).
+1026|Seeing further than today’s task ({0}).
+1027|Acting right away, in the real world ({0}).
+1028|Working with your hands, your eyes, real materials ({0}).
+1029|Understanding in depth how things work ({0}).
+1030|Taking a problem apart, and finding where it is stuck ({0}).
+1031|Staying true to what matters to you ({0}).
+1032|Opening paths, and linking what seemed unrelated ({0}).
+1033|Having autonomy, and the freedom to do things differently.
+1034|Having varied days, and people to meet.
+1035|Having a clear framework, and rules that hold.
+1036|Feeling that your help is useful, and that it is noticed.
+1037|Having real responsibilities, and room to progress.
+1038|Seeing people grow around you.
+1039|Numerical targets and imposed organisation ({0}).
+1040|Defending something you do not believe in.
+1041|Constant urgency, noise, one surprise after another ({0}).
+1042|The tensions nobody names, and that you end up carrying.
+1043|Unexplained changes, and vagueness that lasts ({0}).
+1044|Long projections into an abstract future ({0}).
+1045|Routine, procedures and details to keep track of ({0}).
+1046|Having to spare everyone’s feelings, or always working in a group ({0}).
+1047|The moments when you have to talk about what you feel ({0}).
+1048|Cold criticism, and endless debates ({0}).
+1049|Following a rule nobody can justify.
+1050|Meetings that lead nowhere.
+1051|Spending long days without seeing anyone.
+1052|Sloppy work, and broken commitments.
+1053|Do I believe in what I do?
+1054|What tires me: the job, or the way I am made to do it?
+1055|What small part could I do my own way right now?
+1056|Do I see what my work is for?
+1057|Am I carrying things that are not mine?
+1058|Do I have enough quiet to think well?
+1059|Am I still learning something?
+1060|What do I want to see through to the end?
+1061|Do I still have room to try things?
+1062|Do I leave myself time for something other than results?
+1063|Who could I ask for a view different from mine?
+1064|What do I keep out of habit, and not by choice?
+1065|Do I know how to ask for help too?
+1066|Do I move enough, and do I see concrete things?
+1067|Where do I see myself in a few years, even vaguely?
+1068|They prepare a solid lesson, with clear rules from day one. Everyone knows where they stand, and what to revise.
+1069|They remember what helped each pupil. They reassure, go over the instructions again, and notice the one who is falling behind.
+1070|They give a solid framework and clear goals. The curriculum moves forward, and pupils know what is expected of them.
+1071|They turn the class into a close-knit group. They celebrate successes, keep in touch with families, and see to it that nobody is left alone.
+1072|They see what a pupil could become. They sense the mood of the class, and adjust the lesson so that everyone can follow.
+1073|They look for what makes each pupil unique. They go through a story or a detour, and remember the one nobody notices.
+1074|They start from the goal: what pupils will need to know in the end. They build each step to get there, and teach them to think for themselves.
+1075|They set an ambitious goal and push everyone to aim for it. They turn the class into a team that moves forward.
+1076|They believe in their pupils and tell them so. They sense when the energy drops, and get the group going again.
+1077|They arrive with a new idea and try it at once. A pupil asks a question, and the lesson takes an unexpected turn.
+1078|They shake up ideas and start a debate. They sometimes defend the opposite of what they think, to see how pupils respond.
+1079|They want pupils to understand why, not only how. They take time for a good question, even if it means straying from the curriculum.
+1080|They say little and show a lot. Pupils take things apart, test, and understand by doing.
+1081|They teach on their feet, with challenges and examples taken from life. They sense right away when attention drops.
+1082|They let everyone express themselves in their own way. They encourage quietly, and go through drawing, music or gesture.
+1083|They bring the lesson to life like a show. Pupils laugh, take part, and remember what they experienced.
+1084|Telling stories
+1085|Supporting people
+1086|Making by hand
+1087|Caring for living things
+1088|Passing on
+1089|Designing
+1090|Expressing
+1091|Creating
+1092|Caring
+1093|Repairing
+1094|Making
+1095|Stepping in
+1096|Checking
+1097|Negotiating
+1098|Running a site
+1099|Coaching sport
+1100|Entertaining
+1101|Welcoming
+1102|Making people feel good
+1103|Communicating
+1104|Launching
+1105|Imagining
+1106|Inventing
+1107|Persuading
+1108|Solving
+1109|Researching
+1110|Programming
+1111|Explaining
+1112|Planning
+1113|Analysing
+1114|Leading
+1115|Growing a business
+1116|Defending
+1117|Organising
+1118|Supervising
+1119|Upholding rules
+1120|Managing
+1121|Keeping things running
+1122|Preserving
+1123|Nursing people
+1124|Watching over
+1125|Assisting
+1126|Coordinating
+1127|Celebrating
+1128|Mobilising
+1129|Speaking up
+1130|writing, illustration, translation, library work. You give shape to what you feel.
+1131|special education, home care, psychology. You welcome people as they are.
+1132|arts and crafts, floristry, restoring objects. What you make looks like you.
+1133|animal care, market gardening, nature conservation. You serve what matters to you.
+1134|psychology, guidance, mediation, nursing. You perceive what is going on behind the words.
+1135|teaching, training, running workshops. You link ideas and take the group into account.
+1136|architecture, strategy, service design. You see the whole before the details.
+1137|writing, photography, documentary. You show a meaning others had not seen.
+1138|photography, music, cooking, decoration. You feel what rings true, and you show it.
+1139|massage, personal care, early childhood. You help by being there, without big speeches.
+1140|mechanics, electrical work, maintenance, computing. You understand the fault by getting your hands in.
+1141|joinery, metalwork, prototyping. You like a precise gesture and a well-chosen tool.
+1142|rescue, piloting, security. You keep a cool head when things get moving.
+1143|technical inspection, software testing, expert assessment. You see what is off.
+1144|sales, trade, property. You sense the right moment, and you seize it.
+1145|construction, logistics, stage management. You solve problems as they come.
+1146|sport, dance, outdoor activities. You make people want to move.
+1147|shows, events, tourism. You bring life wherever you go.
+1148|catering, hotels, retail. You put people at ease.
+1149|hairdressing, beauty care, early childhood. The effect shows right away, for real.
+1150|journalism, communications, content creation. You talk about what excites you.
+1151|guidance, coaching, social work. You see each person’s potential.
+1152|starting a business, community groups, cultural projects. You open the way and make others want to follow.
+1153|theatre, writing, game design. One idea leads to another.
+1154|innovation, starting a business, applied research. You test what nobody has tried.
+1155|consulting, law, communications. You see both sides of an argument.
+1156|computing, engineering, crisis management. A new problem wakes you up.
+1157|research, science, history. You dig into a question down to its root.
+1158|development, data, cybersecurity. You build a system that holds together.
+1159|teaching, popular science, technical writing. You make clear what was confused.
+1160|engineering, game design, electronics. You like finding the elegant solution.
+1161|project management, urban planning, energy. You foresee the steps before others do.
+1162|finance, research, expert work. You look for what will really count.
+1163|team leadership, business management, catering. You set a course and share out the roles.
+1164|starting a business, trade, consulting. You think big and take action.
+1165|law, negotiation, purchasing. You go straight to the point.
+1166|logistics, administration, site supervision. With you, things get done on time.
+1167|team leadership, retail, armed forces. Everyone knows what they have to do.
+1168|security, quality control, justice. You apply the rules the same way to everyone.
+1169|accounting, banking, property management. You like it when the accounts are clear.
+1170|maintenance, transport, laboratory work. Others can count on you.
+1171|archives, documentation, heritage. You keep a record of what matters.
+1172|nursing, pharmacy, home care. You notice the small details that bring relief.
+1173|early childhood, school, care of older people. You remember what each person needs.
+1174|secretarial work, administration, event organisation. With you, little gets forgotten.
+1175|school life, human resources, community groups. You connect people.
+1176|events, weddings, local festivals. You think of everyone.
+1177|community groups, civic projects, human resources. You make people want to move forward together.
+1178|theatre, radio, hosting talks. You sense the room and adapt.

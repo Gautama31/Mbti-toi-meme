@@ -1379,3 +1379,185 @@ Na teoria, o tipo não muda ao longo da vida: sua função primária já está p
 - Se : Sua presença no instante e nos seus sentidos (Se) sempre esteve presente? você já estava na ação, atraído por tudo o que se via e se tocava?
 
 Se não for o caso, vale a pena fazer duas perguntas. Por que você precisou desenvolver esse traço: um papel a cumprir, um meio que exigia isso, uma necessidade de se proteger ou de se reencontrar? E o que vinha primeiro, antes? É só um indício: as lembranças de infância também se recompõem.
+
+### A.12 At work: leads for each type
+
+Nenhuma profissão é reservada a um tipo. Aqui está apenas o que costuma pedir menos esforço. São pistas, não regras. Estas pistas foram escritas a partir das funções. Não são estatísticas.
+
+_Part of the portrait. Never present a job as reserved for a type or closed to it: start from what the person experiences._
+
+#### ENFJ, at work
+
+- What carries them: Criar vínculos, e sentir que o grupo está bem (Fe). Enxergar além da tarefa do dia (Ni). Ver pessoas crescerem à sua volta.
+- What costs them, in the long run: As críticas frias, e os debates sem fim (Ti). As tensões que ninguém nomeia, e que você acaba carregando.
+- Transmitir : ensino, formação, condução de oficinas. Você liga as ideias e leva o grupo em conta.
+- Acompanhar : orientação, coaching, serviço social. Você vê o potencial de cada um.
+- Mobilizar : associações, projetos cidadãos, recursos humanos. Você dá vontade de avançar juntos.
+- Tomar a palavra : teatro, rádio, condução de palestras. Você sente a sala e se adapta.
+- The same job, teacher: Ele acredita nos seus alunos e diz isso a eles. Sente quando o ânimo cai, e reanima o grupo.
+- Questions to ask: Estou carregando coisas que não são minhas? Eu também sei pedir ajuda? Eu vejo para que serve o que faço?
+
+#### ENFP, at work
+
+- What carries them: Abrir caminhos, e ligar o que parecia sem relação (Ne). Manter-se fiel ao que conta para você (Fi). Ter dias variados, e gente para conhecer.
+- What costs them, in the long run: A rotina, os procedimentos e os detalhes a manter (Si). Passar longos dias sem ver ninguém.
+- Comunicar : jornalismo, comunicação, criação de conteúdo. Você conta o que entusiasma você.
+- Acompanhar : orientação, coaching, serviço social. Você vê o potencial de cada um.
+- Lançar : criação de empresas, associações, projetos culturais. Você abre caminho e dá vontade de acompanhar.
+- Imaginar : teatro, escrita, criação de jogos. Uma ideia puxa outra.
+- The same job, teacher: Ele chega com uma ideia nova e logo a experimenta. Um aluno faz uma pergunta, e a aula toma um rumo inesperado.
+- Questions to ask: Ainda tenho espaço para experimentar? O que tenho vontade de levar até o fim? Eu acredito no que faço?
+
+#### ENTJ, at work
+
+- What carries them: Definir um rumo, organizar, e ver o resultado (Te). Enxergar além da tarefa do dia (Ni). Ter responsabilidades de verdade, e como progredir.
+- What costs them, in the long run: Os momentos em que é preciso falar do que você sente (Fi). As reuniões que não levam a nada.
+- Dirigir : direção de equipes, gestão de empresas, restaurantes. Você dá um rumo e distribui os papéis.
+- Desenvolver : criação de empresas, comércio, consultoria. Você pensa grande e parte para a ação.
+- Defender : direito, negociação, compras. Você vai direto ao ponto.
+- Planejar : gestão de projetos, urbanismo, energia. Você prevê as etapas antes dos outros.
+- The same job, teacher: Ele define um objetivo ambicioso e incentiva cada um a mirá-lo. Faz da turma uma equipe que avança.
+- Questions to ask: Eu me dou tempo para algo além do resultado? A quem eu poderia pedir uma opinião diferente da minha? Eu vejo para que serve o que faço?
+
+#### ENTP, at work
+
+- What carries them: Abrir caminhos, e ligar o que parecia sem relação (Ne). Desmontar um problema, e achar onde ele trava (Ti). Ter autonomia, e liberdade para fazer de outro jeito.
+- What costs them, in the long run: A rotina, os procedimentos e os detalhes a manter (Si). Seguir uma regra que ninguém sabe justificar.
+- Inventar : inovação, criação de empresas, pesquisa aplicada. Você testa o que ninguém experimentou.
+- Convencer : consultoria, direito, comunicação. Você vê os dois lados de um argumento.
+- Resolver : informática, engenharia, gestão de crises. Um problema novo desperta você.
+- Imaginar : teatro, escrita, criação de jogos. Uma ideia puxa outra.
+- The same job, teacher: Ele sacode as ideias e lança o debate. Às vezes defende o contrário do que pensa, para ver o que os alunos respondem.
+- Questions to ask: Ainda estou aprendendo alguma coisa? O que tenho vontade de levar até o fim? Ainda tenho espaço para experimentar?
+
+#### ESFJ, at work
+
+- What carries them: Criar vínculos, e sentir que o grupo está bem (Fe). Apoiar-se no que já deu provas (Si). Sentir que a sua ajuda é útil, e que é notada.
+- What costs them, in the long run: As críticas frias, e os debates sem fim (Ti). Passar longos dias sem ver ninguém.
+- Acolher : restaurantes, hotelaria, comércio. Você deixa as pessoas à vontade.
+- Zelar : primeira infância, escola, acolhimento de idosos. Você se lembra do que cada um precisa.
+- Coordenar : vida escolar, recursos humanos, associações. Você faz a ligação entre as pessoas.
+- Celebrar : eventos, casamentos, festas locais. Você pensa em cada um.
+- The same job, teacher: Ele faz da turma um grupo unido. Comemora as conquistas, mantém o vínculo com as famílias, e cuida para que ninguém fique sozinho.
+- Questions to ask: Estou carregando coisas que não são minhas? Eu também sei pedir ajuda? O que me cansa: a profissão, ou o jeito como me fazem exercê-la?
+
+#### ESFP, at work
+
+- What carries them: Agir logo, no mundo real (Se). Manter-se fiel ao que conta para você (Fi). Ter dias variados, e gente para conhecer.
+- What costs them, in the long run: As longas projeções num futuro abstrato (Ni). Passar longos dias sem ver ninguém.
+- Treinar : esporte, dança, atividades ao ar livre. Você dá vontade de se mexer.
+- Animar : espetáculo, eventos, turismo. Você põe vida por onde passa.
+- Acolher : restaurantes, hotelaria, comércio. Você deixa as pessoas à vontade.
+- Fazer bem : cabeleireiro, estética, primeira infância. O efeito aparece na hora, de verdade.
+- The same job, teacher: Ele dá vida à lição como a um espetáculo. Os alunos riem, participam, e guardam o que viveram.
+- Questions to ask: Eu me movimento o suficiente, e vejo coisas concretas? Onde eu me vejo daqui a alguns anos, mesmo vagamente? O que me cansa: a profissão, ou o jeito como me fazem exercê-la?
+
+#### ESTJ, at work
+
+- What carries them: Definir um rumo, organizar, e ver o resultado (Te). Apoiar-se no que já deu provas (Si). Ter um quadro claro, e regras que se mantêm.
+- What costs them, in the long run: Os momentos em que é preciso falar do que você sente (Fi). As reuniões que não levam a nada.
+- Organizar : logística, administração, condução de obras. Com você, as coisas saem no prazo.
+- Liderar equipes : direção de equipes, comércio, forças armadas. Cada um sabe o que tem de fazer.
+- Fazer respeitar : segurança, controle de qualidade, justiça. Você aplica as regras do mesmo jeito para cada um.
+- Gerir : contabilidade, banco, gestão de imóveis. Você gosta quando as contas estão claras.
+- The same job, teacher: Ele dá um quadro sólido e objetivos claros. O programa avança, e os alunos sabem o que se espera deles.
+- Questions to ask: A quem eu poderia pedir uma opinião diferente da minha? Eu me dou tempo para algo além do resultado? O que eu mantenho por hábito, e não por escolha?
+
+#### ESTP, at work
+
+- What carries them: Agir logo, no mundo real (Se). Desmontar um problema, e achar onde ele trava (Ti). Ter dias variados, e gente para conhecer.
+- What costs them, in the long run: As longas projeções num futuro abstrato (Ni). As reuniões que não levam a nada.
+- Intervir : resgate, pilotagem, segurança. Você mantém a cabeça fria quando as coisas se agitam.
+- Negociar : vendas, comércio, imóveis. Você sente o momento certo, e o aproveita.
+- Conduzir uma obra : construção, logística, produção de palco. Você resolve os problemas à medida que surgem.
+- Treinar : esporte, dança, atividades ao ar livre. Você dá vontade de se mexer.
+- The same job, teacher: Ele dá aula de pé, com desafios e exemplos tirados da vida. Sente na hora quando a atenção cai.
+- Questions to ask: Eu me movimento o suficiente, e vejo coisas concretas? Onde eu me vejo daqui a alguns anos, mesmo vagamente? O que tenho vontade de levar até o fim?
+
+#### INFJ, at work
+
+- What carries them: Entender para onde as coisas vão, e dar uma direção (Ni). Ajudar pessoas ou um grupo a avançar (Fe). Ter tempo e calma para deixar uma ideia amadurecer.
+- What costs them, in the long run: A urgência permanente, o barulho, os imprevistos em série (Se). As tensões que ninguém nomeia, e que você acaba carregando.
+- Acompanhar : psicologia, orientação, mediação, enfermagem. Você percebe o que acontece por trás das palavras.
+- Transmitir : ensino, formação, condução de oficinas. Você liga as ideias e leva o grupo em conta.
+- Conceber : arquitetura, estratégia, concepção de serviços. Você vê o conjunto antes dos detalhes.
+- Expressar : escrita, fotografia, documentário. Você mostra um sentido que os outros não tinham visto.
+- The same job, teacher: Ele vê o que um aluno poderia se tornar. Sente o clima da turma, e ajusta a aula para que cada um possa acompanhar.
+- Questions to ask: Eu vejo para que serve o que faço? Estou carregando coisas que não são minhas? Tenho calma suficiente para pensar bem?
+
+#### INFP, at work
+
+- What carries them: Fazer algo que tenha sentido para você (Fi). Ter espaço para imaginar e experimentar (Ne). Trabalhar no seu ritmo, com pessoas sinceras.
+- What costs them, in the long run: As metas em números e a organização imposta (Te). Defender algo em que você não acredita.
+- Contar histórias : escrita, ilustração, tradução, biblioteca. Você dá forma ao que sente.
+- Acompanhar : educação especial, cuidado em domicílio, psicologia. Você acolhe cada um como é.
+- Fazer com as mãos : artesanato, floricultura, restauração de objetos. O que você faz se parece com você.
+- Cuidar do que é vivo : cuidado de animais, horticultura, proteção da natureza. Você serve ao que conta para você.
+- The same job, teacher: Ele procura o que torna cada aluno único. Passa por uma história ou um desvio, e se lembra daquele que ninguém nota.
+- Questions to ask: Eu acredito no que faço? O que me cansa: a profissão, ou o jeito como me fazem exercê-la? Que pequena parte eu poderia fazer do meu jeito desde já?
+
+#### INTJ, at work
+
+- What carries them: Entender para onde as coisas vão, e dar uma direção (Ni). Avançar com método rumo a um resultado concreto (Te). Ter tempo e calma para deixar uma ideia amadurecer.
+- What costs them, in the long run: A urgência permanente, o barulho, os imprevistos em série (Se). Seguir uma regra que ninguém sabe justificar.
+- Conceber : arquitetura, estratégia, concepção de serviços. Você vê o conjunto antes dos detalhes.
+- Planejar : gestão de projetos, urbanismo, energia. Você prevê as etapas antes dos outros.
+- Analisar : finanças, pesquisa, perícia. Você procura o que vai realmente pesar.
+- Programar : desenvolvimento, dados, segurança da informação. Você constrói um sistema que se sustenta.
+- The same job, teacher: Ele parte do objetivo: o que os alunos deverão saber no final. Constrói cada etapa para chegar lá, e ensina a pensar por conta própria.
+- Questions to ask: Eu vejo para que serve o que faço? Tenho calma suficiente para pensar bem? A quem eu poderia pedir uma opinião diferente da minha?
+
+#### INTP, at work
+
+- What carries them: Entender a fundo como as coisas funcionam (Ti). Ter espaço para imaginar e experimentar (Ne). Ter autonomia, e liberdade para fazer de outro jeito.
+- What costs them, in the long run: Ter de poupar todo mundo, ou trabalhar sempre em grupo (Fe). Seguir uma regra que ninguém sabe justificar.
+- Pesquisar : pesquisa, ciências, história. Você cava uma questão até a raiz.
+- Programar : desenvolvimento, dados, segurança da informação. Você constrói um sistema que se sustenta.
+- Explicar : ensino, divulgação, redação técnica. Você torna claro o que era confuso.
+- Conceber : engenharia, criação de jogos, eletrônica. Você gosta de achar a solução elegante.
+- The same job, teacher: Ele quer que os alunos entendam por quê, não só como. Dedica tempo a uma boa pergunta, mesmo que se afaste do programa.
+- Questions to ask: Ainda estou aprendendo alguma coisa? Tenho calma suficiente para pensar bem? O que me cansa: a profissão, ou o jeito como me fazem exercê-la?
+
+#### ISFJ, at work
+
+- What carries them: Saber com precisão o que é esperado, e fazer bem feito (Si). Ajudar pessoas ou um grupo a avançar (Fe). Sentir que a sua ajuda é útil, e que é notada.
+- What costs them, in the long run: As mudanças sem explicação, e a indefinição que se prolonga (Ne). As tensões que ninguém nomeia, e que você acaba carregando.
+- Tratar : enfermagem, farmácia, cuidado em domicílio. Você nota os pequenos detalhes que aliviam.
+- Zelar : primeira infância, escola, acolhimento de idosos. Você se lembra do que cada um precisa.
+- Dar apoio : secretariado, gestão administrativa, organização de eventos. Com você, pouca coisa é esquecida.
+- Conservar : arquivos, documentação, patrimônio. Você guarda o registro do que conta.
+- The same job, teacher: Ele se lembra do que ajudou cada aluno. Tranquiliza, retoma a instrução, e repara em quem está ficando para trás.
+- Questions to ask: Estou carregando coisas que não são minhas? Eu também sei pedir ajuda? O que eu mantenho por hábito, e não por escolha?
+
+#### ISFP, at work
+
+- What carries them: Fazer algo que tenha sentido para você (Fi). Trabalhar com as mãos, os olhos, a matéria (Se). Trabalhar no seu ritmo, com pessoas sinceras.
+- What costs them, in the long run: As metas em números e a organização imposta (Te). Defender algo em que você não acredita.
+- Fazer com as mãos : artesanato, floricultura, restauração de objetos. O que você faz se parece com você.
+- Cuidar do que é vivo : cuidado de animais, horticultura, proteção da natureza. Você serve ao que conta para você.
+- Criar : fotografia, música, cozinha, decoração. Você sente o que soa verdadeiro, e mostra.
+- Cuidar : massagem, cuidados pessoais, primeira infância. Você ajuda com a sua presença, sem grandes discursos.
+- The same job, teacher: Ele deixa cada um se expressar do seu jeito. Incentiva com discrição, e passa pelo desenho, pela música ou pelo gesto.
+- Questions to ask: Eu acredito no que faço? Que pequena parte eu poderia fazer do meu jeito desde já? Eu me movimento o suficiente, e vejo coisas concretas?
+
+#### ISTJ, at work
+
+- What carries them: Saber com precisão o que é esperado, e fazer bem feito (Si). Avançar com método rumo a um resultado concreto (Te). Ter um quadro claro, e regras que se mantêm.
+- What costs them, in the long run: As mudanças sem explicação, e a indefinição que se prolonga (Ne). O trabalho malfeito, e os compromissos não cumpridos.
+- Gerir : contabilidade, banco, gestão de imóveis. Você gosta quando as contas estão claras.
+- Fazer respeitar : segurança, controle de qualidade, justiça. Você aplica as regras do mesmo jeito para cada um.
+- Garantir : manutenção, transporte, laboratório. Os outros podem contar com você.
+- Conservar : arquivos, documentação, patrimônio. Você guarda o registro do que conta.
+- The same job, teacher: Ele prepara uma aula sólida, com regras claras desde o primeiro dia. Cada um sabe em que ponto está, e o que precisa revisar.
+- Questions to ask: O que eu mantenho por hábito, e não por escolha? A quem eu poderia pedir uma opinião diferente da minha? O que me cansa: a profissão, ou o jeito como me fazem exercê-la?
+
+#### ISTP, at work
+
+- What carries them: Entender a fundo como as coisas funcionam (Ti). Trabalhar com as mãos, os olhos, a matéria (Se). Ter autonomia, e liberdade para fazer de outro jeito.
+- What costs them, in the long run: Ter de poupar todo mundo, ou trabalhar sempre em grupo (Fe). As reuniões que não levam a nada.
+- Consertar : mecânica, eletricidade, manutenção, informática. Você entende a pane pondo a mão na massa.
+- Fabricar : marcenaria, serralheria, prototipagem. Você gosta do gesto preciso e da ferramenta bem escolhida.
+- Intervir : resgate, pilotagem, segurança. Você mantém a cabeça fria quando as coisas se agitam.
+- Controlar : inspeção técnica, teste de software, perícia. Você vê o que está errado.
+- The same job, teacher: Ele fala pouco e mostra muito. Os alunos desmontam, testam, e entendem fazendo.
+- Questions to ask: Eu me movimento o suficiente, e vejo coisas concretas? Que pequena parte eu poderia fazer do meu jeito desde já? O que me cansa: a profissão, ou o jeito como me fazem exercê-la?

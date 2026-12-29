@@ -860,3 +860,177 @@ P654|Sim.
 1002|“Type Grid Companion”, {0}.
 1003|Próxima função: {0}
 1004|Função anterior: {0}
+1005|E no trabalho?
+1006|Nenhuma profissão é reservada a um tipo. Aqui está apenas o que costuma pedir menos esforço. São pistas, não regras.
+1007|O que impulsiona você
+1008|O que pesa, com o tempo
+1009|Profissões muitas vezes mais naturais
+1010|A mesma profissão, do seu jeito
+1011|Uma mesma profissão pode ser exercida de {0} maneiras. Para ilustrar, vamos pegar a profissão de professor: veja como um {1} provavelmente a exerceria.
+1012|Ver como outro tipo a exerceria
+1013|Para se perguntar
+1014|Estas pistas foram escritas a partir das funções. Não são estatísticas.
+1015|Fazer algo que tenha sentido para você ({0}).
+1016|Ter espaço para imaginar e experimentar ({0}).
+1017|Trabalhar no seu ritmo, com pessoas sinceras.
+1018|Entender para onde as coisas vão, e dar uma direção ({0}).
+1019|Ajudar pessoas ou um grupo a avançar ({0}).
+1020|Ter tempo e calma para deixar uma ideia amadurecer.
+1021|Definir um rumo, organizar, e ver o resultado ({0}).
+1022|Avançar com método rumo a um resultado concreto ({0}).
+1023|Saber com precisão o que é esperado, e fazer bem feito ({0}).
+1024|Apoiar-se no que já deu provas ({0}).
+1025|Criar vínculos, e sentir que o grupo está bem ({0}).
+1026|Enxergar além da tarefa do dia ({0}).
+1027|Agir logo, no mundo real ({0}).
+1028|Trabalhar com as mãos, os olhos, a matéria ({0}).
+1029|Entender a fundo como as coisas funcionam ({0}).
+1030|Desmontar um problema, e achar onde ele trava ({0}).
+1031|Manter-se fiel ao que conta para você ({0}).
+1032|Abrir caminhos, e ligar o que parecia sem relação ({0}).
+1033|Ter autonomia, e liberdade para fazer de outro jeito.
+1034|Ter dias variados, e gente para conhecer.
+1035|Ter um quadro claro, e regras que se mantêm.
+1036|Sentir que a sua ajuda é útil, e que é notada.
+1037|Ter responsabilidades de verdade, e como progredir.
+1038|Ver pessoas crescerem à sua volta.
+1039|As metas em números e a organização imposta ({0}).
+1040|Defender algo em que você não acredita.
+1041|A urgência permanente, o barulho, os imprevistos em série ({0}).
+1042|As tensões que ninguém nomeia, e que você acaba carregando.
+1043|As mudanças sem explicação, e a indefinição que se prolonga ({0}).
+1044|As longas projeções num futuro abstrato ({0}).
+1045|A rotina, os procedimentos e os detalhes a manter ({0}).
+1046|Ter de poupar todo mundo, ou trabalhar sempre em grupo ({0}).
+1047|Os momentos em que é preciso falar do que você sente ({0}).
+1048|As críticas frias, e os debates sem fim ({0}).
+1049|Seguir uma regra que ninguém sabe justificar.
+1050|As reuniões que não levam a nada.
+1051|Passar longos dias sem ver ninguém.
+1052|O trabalho malfeito, e os compromissos não cumpridos.
+1053|Eu acredito no que faço?
+1054|O que me cansa: a profissão, ou o jeito como me fazem exercê-la?
+1055|Que pequena parte eu poderia fazer do meu jeito desde já?
+1056|Eu vejo para que serve o que faço?
+1057|Estou carregando coisas que não são minhas?
+1058|Tenho calma suficiente para pensar bem?
+1059|Ainda estou aprendendo alguma coisa?
+1060|O que tenho vontade de levar até o fim?
+1061|Ainda tenho espaço para experimentar?
+1062|Eu me dou tempo para algo além do resultado?
+1063|A quem eu poderia pedir uma opinião diferente da minha?
+1064|O que eu mantenho por hábito, e não por escolha?
+1065|Eu também sei pedir ajuda?
+1066|Eu me movimento o suficiente, e vejo coisas concretas?
+1067|Onde eu me vejo daqui a alguns anos, mesmo vagamente?
+1068|Ele prepara uma aula sólida, com regras claras desde o primeiro dia. Cada um sabe em que ponto está, e o que precisa revisar.
+1069|Ele se lembra do que ajudou cada aluno. Tranquiliza, retoma a instrução, e repara em quem está ficando para trás.
+1070|Ele dá um quadro sólido e objetivos claros. O programa avança, e os alunos sabem o que se espera deles.
+1071|Ele faz da turma um grupo unido. Comemora as conquistas, mantém o vínculo com as famílias, e cuida para que ninguém fique sozinho.
+1072|Ele vê o que um aluno poderia se tornar. Sente o clima da turma, e ajusta a aula para que cada um possa acompanhar.
+1073|Ele procura o que torna cada aluno único. Passa por uma história ou um desvio, e se lembra daquele que ninguém nota.
+1074|Ele parte do objetivo: o que os alunos deverão saber no final. Constrói cada etapa para chegar lá, e ensina a pensar por conta própria.
+1075|Ele define um objetivo ambicioso e incentiva cada um a mirá-lo. Faz da turma uma equipe que avança.
+1076|Ele acredita nos seus alunos e diz isso a eles. Sente quando o ânimo cai, e reanima o grupo.
+1077|Ele chega com uma ideia nova e logo a experimenta. Um aluno faz uma pergunta, e a aula toma um rumo inesperado.
+1078|Ele sacode as ideias e lança o debate. Às vezes defende o contrário do que pensa, para ver o que os alunos respondem.
+1079|Ele quer que os alunos entendam por quê, não só como. Dedica tempo a uma boa pergunta, mesmo que se afaste do programa.
+1080|Ele fala pouco e mostra muito. Os alunos desmontam, testam, e entendem fazendo.
+1081|Ele dá aula de pé, com desafios e exemplos tirados da vida. Sente na hora quando a atenção cai.
+1082|Ele deixa cada um se expressar do seu jeito. Incentiva com discrição, e passa pelo desenho, pela música ou pelo gesto.
+1083|Ele dá vida à lição como a um espetáculo. Os alunos riem, participam, e guardam o que viveram.
+1084|Contar histórias
+1085|Acompanhar
+1086|Fazer com as mãos
+1087|Cuidar do que é vivo
+1088|Transmitir
+1089|Conceber
+1090|Expressar
+1091|Criar
+1092|Cuidar
+1093|Consertar
+1094|Fabricar
+1095|Intervir
+1096|Controlar
+1097|Negociar
+1098|Conduzir uma obra
+1099|Treinar
+1100|Animar
+1101|Acolher
+1102|Fazer bem
+1103|Comunicar
+1104|Lançar
+1105|Imaginar
+1106|Inventar
+1107|Convencer
+1108|Resolver
+1109|Pesquisar
+1110|Programar
+1111|Explicar
+1112|Planejar
+1113|Analisar
+1114|Dirigir
+1115|Desenvolver
+1116|Defender
+1117|Organizar
+1118|Liderar equipes
+1119|Fazer respeitar
+1120|Gerir
+1121|Garantir
+1122|Conservar
+1123|Tratar
+1124|Zelar
+1125|Dar apoio
+1126|Coordenar
+1127|Celebrar
+1128|Mobilizar
+1129|Tomar a palavra
+1130|escrita, ilustração, tradução, biblioteca. Você dá forma ao que sente.
+1131|educação especial, cuidado em domicílio, psicologia. Você acolhe cada um como é.
+1132|artesanato, floricultura, restauração de objetos. O que você faz se parece com você.
+1133|cuidado de animais, horticultura, proteção da natureza. Você serve ao que conta para você.
+1134|psicologia, orientação, mediação, enfermagem. Você percebe o que acontece por trás das palavras.
+1135|ensino, formação, condução de oficinas. Você liga as ideias e leva o grupo em conta.
+1136|arquitetura, estratégia, concepção de serviços. Você vê o conjunto antes dos detalhes.
+1137|escrita, fotografia, documentário. Você mostra um sentido que os outros não tinham visto.
+1138|fotografia, música, cozinha, decoração. Você sente o que soa verdadeiro, e mostra.
+1139|massagem, cuidados pessoais, primeira infância. Você ajuda com a sua presença, sem grandes discursos.
+1140|mecânica, eletricidade, manutenção, informática. Você entende a pane pondo a mão na massa.
+1141|marcenaria, serralheria, prototipagem. Você gosta do gesto preciso e da ferramenta bem escolhida.
+1142|resgate, pilotagem, segurança. Você mantém a cabeça fria quando as coisas se agitam.
+1143|inspeção técnica, teste de software, perícia. Você vê o que está errado.
+1144|vendas, comércio, imóveis. Você sente o momento certo, e o aproveita.
+1145|construção, logística, produção de palco. Você resolve os problemas à medida que surgem.
+1146|esporte, dança, atividades ao ar livre. Você dá vontade de se mexer.
+1147|espetáculo, eventos, turismo. Você põe vida por onde passa.
+1148|restaurantes, hotelaria, comércio. Você deixa as pessoas à vontade.
+1149|cabeleireiro, estética, primeira infância. O efeito aparece na hora, de verdade.
+1150|jornalismo, comunicação, criação de conteúdo. Você conta o que entusiasma você.
+1151|orientação, coaching, serviço social. Você vê o potencial de cada um.
+1152|criação de empresas, associações, projetos culturais. Você abre caminho e dá vontade de acompanhar.
+1153|teatro, escrita, criação de jogos. Uma ideia puxa outra.
+1154|inovação, criação de empresas, pesquisa aplicada. Você testa o que ninguém experimentou.
+1155|consultoria, direito, comunicação. Você vê os dois lados de um argumento.
+1156|informática, engenharia, gestão de crises. Um problema novo desperta você.
+1157|pesquisa, ciências, história. Você cava uma questão até a raiz.
+1158|desenvolvimento, dados, segurança da informação. Você constrói um sistema que se sustenta.
+1159|ensino, divulgação, redação técnica. Você torna claro o que era confuso.
+1160|engenharia, criação de jogos, eletrônica. Você gosta de achar a solução elegante.
+1161|gestão de projetos, urbanismo, energia. Você prevê as etapas antes dos outros.
+1162|finanças, pesquisa, perícia. Você procura o que vai realmente pesar.
+1163|direção de equipes, gestão de empresas, restaurantes. Você dá um rumo e distribui os papéis.
+1164|criação de empresas, comércio, consultoria. Você pensa grande e parte para a ação.
+1165|direito, negociação, compras. Você vai direto ao ponto.
+1166|logística, administração, condução de obras. Com você, as coisas saem no prazo.
+1167|direção de equipes, comércio, forças armadas. Cada um sabe o que tem de fazer.
+1168|segurança, controle de qualidade, justiça. Você aplica as regras do mesmo jeito para cada um.
+1169|contabilidade, banco, gestão de imóveis. Você gosta quando as contas estão claras.
+1170|manutenção, transporte, laboratório. Os outros podem contar com você.
+1171|arquivos, documentação, patrimônio. Você guarda o registro do que conta.
+1172|enfermagem, farmácia, cuidado em domicílio. Você nota os pequenos detalhes que aliviam.
+1173|primeira infância, escola, acolhimento de idosos. Você se lembra do que cada um precisa.
+1174|secretariado, gestão administrativa, organização de eventos. Com você, pouca coisa é esquecida.
+1175|vida escolar, recursos humanos, associações. Você faz a ligação entre as pessoas.
+1176|eventos, casamentos, festas locais. Você pensa em cada um.
+1177|associações, projetos cidadãos, recursos humanos. Você dá vontade de avançar juntos.
+1178|teatro, rádio, condução de palestras. Você sente a sala e se adapta.
