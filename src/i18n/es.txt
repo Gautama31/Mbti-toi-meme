@@ -1052,7 +1052,7 @@ P654|Sí.
 1194|¿Tengo que justificarlo todo sin parar con la lógica?
 1195|Una función en todos sus estados
 1196|Elige una función
-1197|El lugar cambia el humor de una función, no aquello de lo que es capaz. Incluso como inferior, puede expresarse plenamente y tener momentos hermosos.
+1197|El lugar cambia el humor de una función, la frecuencia con la que se muestra y el esfuerzo que hace falta para desplegarla. Pero no aquello de lo que es capaz: incluso como inferior, puede expresarse plenamente y tener momentos hermosos.
 1198|Imagínate en la piel de un {0}.
 1199|El mismo oficio, a su manera
 1200|Tu opinión me interesa

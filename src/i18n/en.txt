@@ -1044,7 +1044,7 @@ P654|Yes.
 1194|Do I constantly have to justify everything with logic?
 1195|One function in all its states
 1196|Choose a function
-1197|The position changes a function’s mood, not what it is capable of. Even as the inferior, it can express itself fully and have beautiful moments.
+1197|The position changes a function’s mood, how often it shows up and the effort it takes to use it. But not what it is capable of: even as the inferior, it can express itself fully and have beautiful moments.
 1198|Imagine yourself in the shoes of an {0}.
 1199|The same job, their way
 1200|I’d love your feedback

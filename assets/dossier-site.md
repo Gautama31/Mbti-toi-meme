@@ -1287,7 +1287,7 @@ Au laboratoire, on assemble deux fonctions ou on choisit un type, puis on observ
 
 Une fonction ne se vit pas de la même façon selon sa place dans la pile : en 1 et en 3, elle est plutôt dans l’élan ; en 2 et en 4, plutôt dans la vigilance. Et plus elle est bas dans la pile, plus elle demande d’effort.
 
-La place change l’humeur d’une fonction, pas ce dont elle est capable. Même inférieure, elle peut s’exprimer pleinement et avoir de beaux moments.
+La place change l’humeur d’une fonction, la fréquence à laquelle elle se montre et l’effort qu’il faut pour la déployer. Mais pas ce dont elle est capable : même inférieure, elle peut s’exprimer pleinement et avoir de beaux moments.
 
 _Le module « Une fonction dans tous ses états » de la page Les 8 fonctions la montre de la place 1 à la place 4._
 

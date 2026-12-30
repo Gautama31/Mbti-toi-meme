@@ -1287,7 +1287,7 @@ In the lab, you combine two functions or choose a type, then observe the stack, 
 
 A function is not lived the same way depending on its position in the stack: in 1 and 3, it leans towards drive; in 2 and 4, towards vigilance. And the lower it sits in the stack, the more effort it takes.
 
-The position changes a function’s mood, not what it is capable of. Even as the inferior, it can express itself fully and have beautiful moments.
+The position changes a function’s mood, how often it shows up and the effort it takes to use it. But not what it is capable of: even as the inferior, it can express itself fully and have beautiful moments.
 
 _The module “One function in all its states” on the page The 8 functions shows it from position 1 to position 4._
 

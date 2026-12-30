@@ -1,8 +1,8 @@
 // « Mon type » : la personne choisit, change ou oublie son type quand elle veut. Le test ne fait que proposer.
-import {TYPES,pile} from './regles.js?v=a662373419';
-import {F} from './signes-ui.js?v=a662373419';
-import {etiquette,nom} from './types-ui.js?v=a662373419';
-import {lire,retenir,typeV1} from './voyage.js?v=a662373419';
+import {TYPES,pile} from './regles.js?v=1692447478';
+import {F} from './signes-ui.js?v=1692447478';
+import {etiquette,nom} from './types-ui.js?v=1692447478';
+import {lire,retenir,typeV1} from './voyage.js?v=1692447478';
 const ORIGINE={choisi:'C’est toi qui l’as choisi.',test:'C’est le test qui te l’a proposé.',v1:'Repris de ton résultat à un test précédent.'};
 const ORIGINES_NOMS=(document.documentElement.dataset.base||'/')+'comprendre/inspirations/';
 export function monterChoix(el,change){

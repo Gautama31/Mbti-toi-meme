@@ -1053,7 +1053,7 @@ P654|Sì.
 1194|Devo giustificare di continuo tutto con la logica?
 1195|Una funzione in tutti i suoi stati
 1196|Scegli una funzione
-1197|Il posto cambia l’umore di una funzione, non ciò di cui è capace. Anche da inferiore, può esprimersi pienamente e avere dei bei momenti.
+1197|Il posto cambia l’umore di una funzione, la frequenza con cui si mostra e lo sforzo che serve per usarla. Ma non ciò di cui è capace: anche da inferiore, può esprimersi pienamente e avere dei bei momenti.
 1198|Immaginati nei panni di un {0}.
 1199|Lo stesso mestiere, a modo suo
 1200|La tua opinione mi interessa
