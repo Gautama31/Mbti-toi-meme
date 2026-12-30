@@ -1,13 +1,13 @@
 // Le portrait suit toujours le type retenu : choisi par la personne ou proposé par le test.
-import {partagent,sakinorva} from './ailleurs.js?v=e7103c6bcb';
-import {avisPortrait} from './ecrire.js?v=e7103c6bcb';
-import * as M from './moteur.js?v=e7103c6bcb';
-import * as L from './labyrinthe.js?v=e7103c6bcb';
-import {pile,famille,typesAvec} from './regles.js?v=e7103c6bcb';
-import {F,sig,signer,titreF,mot} from './signes-ui.js?v=e7103c6bcb';
-import {lire,retenir} from './voyage.js?v=e7103c6bcb';
-import {travail,ecouterTravail} from './travail.js?v=e7103c6bcb';
-import {monterChoix} from './choix-type.js?v=e7103c6bcb';
+import {partagent,sakinorva} from './ailleurs.js?v=a662373419';
+import {avisPortrait} from './ecrire.js?v=a662373419';
+import * as M from './moteur.js?v=a662373419';
+import * as L from './labyrinthe.js?v=a662373419';
+import {pile,famille,typesAvec} from './regles.js?v=a662373419';
+import {F,sig,signer,titreF,mot} from './signes-ui.js?v=a662373419';
+import {lire,retenir} from './voyage.js?v=a662373419';
+import {travail,ecouterTravail} from './travail.js?v=a662373419';
+import {monterChoix} from './choix-type.js?v=a662373419';
 const R=JSON.parse(document.getElementById('referentiel').textContent),el=document.getElementById('portrait'),B=el.dataset.base,LAB=el.dataset.lab;
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0')),p=x=>'<p>'+ins(x)+'</p>',maj=x=>x[0].toUpperCase()+x.slice(1);
 const st=L.charger();

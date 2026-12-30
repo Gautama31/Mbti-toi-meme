@@ -1,11 +1,11 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js?v=e7103c6bcb';
-import {etiquette,nom} from './types-ui.js?v=e7103c6bcb';
-import {travail,ecouterTravail} from './travail.js?v=e7103c6bcb';
-import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=e7103c6bcb';
-import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=e7103c6bcb';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js?v=a662373419';
+import {etiquette,nom} from './types-ui.js?v=a662373419';
+import {travail,ecouterTravail} from './travail.js?v=a662373419';
+import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=a662373419';
+import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=a662373419';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
-import {SIGNES as SIG} from './signes.js?v=e7103c6bcb';
+import {SIGNES as SIG} from './signes.js?v=a662373419';
 const el=document.getElementById('labo');
 const q=new URLSearchParams(location.search),s0=lire();
 const demande=(q.get('type')||'').toUpperCase();

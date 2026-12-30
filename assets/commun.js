@@ -1,9 +1,9 @@
 // Présent sur toutes les pages : pastilles de langue, bouton de reprise, Mon voyage.
-import {avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte,lireJournal} from './voyage.js?v=e7103c6bcb';
-import {compter} from './compteur.js?v=e7103c6bcb';
-import {partagent,sakinorva} from './ailleurs.js?v=e7103c6bcb';
-import {avis} from './ecrire.js?v=e7103c6bcb';
-import {monterChoix} from './choix-type.js?v=e7103c6bcb';
+import {avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte,lireJournal} from './voyage.js?v=a662373419';
+import {compter} from './compteur.js?v=a662373419';
+import {partagent,sakinorva} from './ailleurs.js?v=a662373419';
+import {avis} from './ecrire.js?v=a662373419';
+import {monterChoix} from './choix-type.js?v=a662373419';
 const $=s=>document.querySelector(s);
 // Changer de langue garde la page, ce qu'elle montre (?type=…) et tout le voyage.
 document.querySelectorAll('.lch').forEach(b=>b.addEventListener('click',()=>{compter('langue-'+b.dataset.l);b.href=b.href.split(/[?#]/)[0]+location.search+location.hash}));
