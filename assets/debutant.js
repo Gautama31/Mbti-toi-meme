@@ -1,7 +1,7 @@
 // Jeu débutant : les questions du conte à la suite, avec le contexte et les deux choix expliqués à chaque fois.
-import {F,sig,signer,titreF} from './signes-ui.js?v=18b1aac5e3';
-import {enchainer} from './auto.js?v=18b1aac5e3';
-import {lireConte,lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=18b1aac5e3';
+import {F,sig,signer,titreF} from './signes-ui.js?v=4ff3c474e5';
+import {enchainer} from './auto.js?v=4ff3c474e5';
+import {lireConte,lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=4ff3c474e5';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie');
 const Q=D.manches.flatMap((m,k)=>m.items.map((x,j)=>({...x,m,k,j,id:m.id+j})));
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'));
@@ -41,7 +41,7 @@ function vueQuestion(){
     const et=r?(k===q.a?' juste':k===r?' faux':' reste'):'';
     return '<button class="choixr '+(huit?fam(q.outil):fam(k))+et+'" data-a="rep" data-v="'+k+'"'+(r?' disabled':'')+'><b>'+c[0]+(r&&k===q.a?' <span class="ok">Bonne réponse</span>':r&&k===r?' <span class="ko">Ton choix</span>':'')+'</b>'+(r&&huit?titreF(k,D.noms[k]):'')+'<span>'+ins(c[1])+'</span></button>'}).join('')+'</div>'+
   '<div role="status">'+(r?'<div class="retour '+(juste?'oui':'non')+'"><b>'+(juste?'Oui, c’est ça.':'Pas tout à fait.')+'</b><p>'+ins(huit?explique(q):q.x)+'</p></div>':'')+'</div>'+
-  (r?'<button class="cta" id="suite" data-a="suite">'+(P.file.some(i=>!P.rep[i])?'Continuer':'Voir mon résultat')+'</button>':'');
+  (r?'<button class="cta" id="suite" data-a="suite">'+(P.file.some(i=>!P.rep[i])?'Continuer':'Voir mon résultat')+'</button>':P.file.filter(i=>!P.rep[i]).length>1?'<button class="sec" id="passer" data-a="passer">Passer, elle reviendra à la fin</button>':'<button class="cta" disabled>Voir mon résultat</button>');
 }
 function explique(q){const e=q.o.find(k=>k[1]==='e'),i=q.o.find(k=>k[1]==='i');return D.noms[e]+' ('+e+') : regarde ce qui se présente dehors. '+D.noms[i]+' ('+i+') : s’appuie sur des repères intérieurs.'}
 function vueFin(){
@@ -54,6 +54,7 @@ function vueFin(){
 function rendre(f){el.innerHTML=accueil?vueAccueil():P.i>=P.file.length?vueFin():vueQuestion();const n=f&&document.getElementById(f);if(n)n.focus({preventScroll:f!=='suite'})}
 el.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
   if(a==='rep'){const q=cur();if(P.rep[q.id])return;P.rep[q.id]=b.dataset.v;P.le=moment();save();rendre('suite');const s=document.getElementById('suite');if(P.rep[q.id]===q.a)enchainer(s,el.querySelector('.retour').innerText);(s.nextElementSibling||s).scrollIntoView({block:'nearest'});return}
+  if(a==='passer'){P.file.push(...P.file.splice(P.i,1));avancer(P)}
   if(a==='suite'){avancer(P);if(P.i>=P.file.length&&complet()){P.fini=true;consigner('Jeu débutant : partie terminée');(P.parties=P.parties||[]).push({le:moment(),ok:bons(),sur:Q.length});P.parties=P.parties.slice(-20);P.meilleur=Math.max(P.meilleur,bons())}}
   if(a==='suivre'){accueil=false;consigner('Jeu débutant : partie commencée');P=neuf();reprendre(P);avancer(P)}
   if(a==='neuf'){accueil=false;consigner('Jeu débutant : partie commencée');P=neuf();P.ignore=vusConte.slice()}

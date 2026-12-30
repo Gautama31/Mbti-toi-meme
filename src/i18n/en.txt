@@ -1073,3 +1073,4 @@ P654|Yes.
 1223|Had you already answered in your browser?
 1224|Restore my answers
 1225|On iPhone and iPad, your answers do not move into the app by themselves.
+1226|Skip, it will come back at the end

@@ -1081,3 +1081,4 @@ P654|Sim.
 1223|Você já tinha respondido no seu navegador?
 1224|Recuperar as minhas respostas
 1225|No iPhone e no iPad, as suas respostas não passam sozinhas para o aplicativo.
+1226|Pular, ela voltará no final

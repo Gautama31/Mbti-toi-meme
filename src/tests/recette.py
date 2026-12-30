@@ -242,6 +242,14 @@ with sync_playwright() as p:
     ok('seize contenus différents',len(vt)==16); ok('comparaison repliée',not g.is_visible('#autres')); g.click('[data-w=comparer]'); vp=set()
     for z in piles: g.click(f'#autres [data-v={z}]'); vp.add(g.inner_text('.exprof')); ok('enseignant '+z,f'comment un {z} l’exercerait' in g.inner_text('#prof'))
     ok('seize enseignants',len(vp)==16)
+    # Un bouton toujours présent : passer avant de répondre, continuer après
+    g.evaluate('localStorage.clear()'); g.goto(U+'/jeu/debutant/'); g.click('[data-a=neuf]'); q1=g.inner_text('blockquote'); ok('bouton dès l’arrivée',g.is_visible('#passer') and not g.locator('#suite').count()); g.click('#passer'); ok('question passée',g.inner_text('blockquote')!=q1)
+    IT={x['m']+str(j):x['a'] for m in json.loads((V2/'src/referentiel/fr.json').read_text())['jeux']['debutant']['manches'] for j,x in enumerate([{**y,'m':m['id']} for y in m['items']])}
+    for z in range(20):
+        d=g.evaluate("()=>{const p=JSON.parse(localStorage.getItem('mtm-v2-jeux')).debutant;return p.file[p.i]}")
+        if z==19: ok('la question passée revient à la fin',d=='gestes0' and g.inner_text('blockquote')==q1 and not g.locator('#passer').count() and g.locator('#partie > .cta:disabled').count()==1)
+        g.click(f'.choixr[data-v={IT[d]}]'); ok('un seul bouton après réponse',g.is_visible('#suite') and not g.locator('#passer').count()); g.click('#suite')
+    ok('partie complète malgré le passage','20 sur 20' in g.inner_text('#partie'))
     # Passage automatique : seulement si la réponse est trouvée, et annulé par un toucher
     g.evaluate('localStorage.clear()'); g.goto(U+'/jeu/debutant/'); g.click('[data-a=neuf]'); av=lambda:g.inner_text('.avance .ligne span')
     g.click('.choixr[data-v=r]'); ok('annonce du passage',g.is_visible('.rester') and g.locator('#suite.auto').count()==1); g.wait_for_function("document.querySelector('.avance .ligne span').innerText.startsWith('2')",timeout=9000); ok('trouvé : question suivante',av()=='2 / 20')
