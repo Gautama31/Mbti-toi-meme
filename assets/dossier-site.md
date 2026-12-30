@@ -579,7 +579,7 @@ Notre esprit fait deux choses : il prend des informations, puis il prend des dé
 Question posée : Que se passe-t-il dans cette pensée ?
 
 - gestes0 · « La lumière est douce près de la fenêtre. » Réponse : Prise d’information. Une information arrive, rien n’est encore décidé. C’est de la perception.
-- gestes1 · « Je prends cette table : on y sera tranquilles. » Réponse : Prise de décision. Il s’appuie sur quelque chose pour trancher. C’est du jugement.
+- gestes1 · « C’est décidé, on prend cette table. » Réponse : Prise de décision. Il tranche : le choix est fait. C’est du jugement.
 - gestes2 · « Je commande la soupe, c’est plus raisonnable ce soir. » Réponse : Prise de décision. Il pèse, puis il tranche. C’est du jugement.
 - gestes3 · « Cette salle me rappelle l’auberge de mon village. » Réponse : Prise d’information. Un souvenir lui revient, il ne décide de rien. C’est de la perception.
 

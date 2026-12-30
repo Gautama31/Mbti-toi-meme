@@ -1062,3 +1062,7 @@ P654|Sim.
 1204|Este retrato se parece com você, ou nem um pouco?
 1205|Diga o que soa certo e o que soa falso, mesmo em duas linhas, na sua língua. Leio tudo.
 1206|Toque na tela para ficar aqui.
+1207|Está decidido, ficamos com esta mesa.
+1208|“Está decidido, ficamos com esta mesa.”
+1209|Ele decide: a escolha está feita. É julgamento.
+1210|<x1>Sim.</x1> Ele decide: a escolha está feita. É julgamento.

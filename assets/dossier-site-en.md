@@ -579,7 +579,7 @@ Our mind does two things: it takes in information, then it makes decisions. Jung
 Question asked: What’s happening in this thought?
 
 - gestes0 · « The light is soft by the window. » Answer: Information gathering. Information arrives, nothing is decided yet. That’s perception.
-- gestes1 · « I’ll take this table: we’ll be left in peace. » Answer: Decision making. He relies on something to settle the matter. That’s judgment.
+- gestes1 · « It’s decided, we’re taking this table. » Answer: Decision making. He settles it: the choice is made. That’s judgment.
 - gestes2 · « I’ll order the soup, it’s more sensible tonight. » Answer: Decision making. He weighs, then he settles. That’s judgment.
 - gestes3 · « This room reminds me of the inn in my village. » Answer: Information gathering. A memory comes back to him, he decides nothing. That’s perception.
 

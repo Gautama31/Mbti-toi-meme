@@ -1,6 +1,6 @@
 // État du voyage. Les clés « mtm-v2-… » ne changent pas de nom : les gens y perdraient leur progression. Celle de l'ancienne version est seulement lue.
-import {compterEtape} from './compteur.js?v=0e89ba7ba2';
-import {estType} from './regles.js?v=0e89ba7ba2';
+import {compterEtape} from './compteur.js?v=e7103c6bcb';
+import {estType} from './regles.js?v=e7103c6bcb';
 const CLE='mtm-v2-voyage';
 const vide=()=>({v:1,type:null,origine:null,test:null,vus:[],labo:null,histoire:[]});
 /** Date du jour, AAAA-MM-JJ, à l’heure de la personne. */

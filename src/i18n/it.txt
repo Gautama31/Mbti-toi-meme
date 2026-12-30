@@ -1063,3 +1063,7 @@ P654|Sì.
 1204|Questo ritratto ti somiglia, o per niente?
 1205|Dimmi che cosa suona giusto e che cosa suona falso, anche in due righe, nella tua lingua. Leggo tutto.
 1206|Tocca lo schermo per restare qui.
+1207|Deciso, prendiamo questo tavolo.
+1208|«Deciso, prendiamo questo tavolo.»
+1209|Decide: la scelta è fatta. È giudizio.
+1210|<x1>Sì.</x1> Decide: la scelta è fatta. È giudizio.

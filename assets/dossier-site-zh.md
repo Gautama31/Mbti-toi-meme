@@ -579,7 +579,7 @@ The choices offered, as they are explained:
 Question asked: 这个念头里发生了什么？
 
 - gestes0 · « 窗边的光线很柔和。 » Answer: 信息获取. 信息来了，什么都还没决定。这是感知。
-- gestes1 · « 我坐这张桌子：这里清静。 » Answer: 做出决定. 他依据某样东西来定夺。这是判断。
+- gestes1 · « 决定了，就坐这张桌子。 » Answer: 做出决定. 他做出定夺：选择已经做好。这是判断。
 - gestes2 · « 我点汤吧，今晚这样更理智。 » Answer: 做出决定. 他权衡，然后决定。这是判断。
 - gestes3 · « 这个大厅让我想起村里的那家客栈。 » Answer: 信息获取. 他想起一段记忆，什么都没有决定。这是感知。
 

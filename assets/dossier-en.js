@@ -1,7 +1,7 @@
 // Dossier pour une IA : repris de la V1 (sections 0 à 11), complété avec tout le parcours V2 (8.4 à 8.6, 10.8).
-import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=0e89ba7ba2';
-import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=0e89ba7ba2';
-import {NOMS} from './noms.js?v=0e89ba7ba2';
+import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=e7103c6bcb';
+import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=e7103c6bcb';
+import {NOMS} from './noms.js?v=e7103c6bcb';
 // T : traduit un texte du site dans la langue de la personne ; J : un événement du journal. En français, rien ne change.
 let T=x=>x,J=x=>x;export const parler=(t,j)=>{T=t;J=j};
 const SUITE=x=>{const m=x.match(/\b[SNFT][ie]?(?: ou |, puis )[SNFT][ie]?\b/g)||[],q=m.map(y=>y.replace(' ou ',' or ')).join(', then ');return /^Une question/.test(x)?'A question is settled at 3 answers with a lead of 2, or 4 answers (7 scenes at most): '+q+'.':/^Même/.test(x)?'Same rule for the attitude: '+q+'. In the model, the two functions have opposite attitudes.':/^Laquelle/.test(x)?'Which of '+q+' comes first: it will be the primary function. First to 3.':'The clues converge.'};

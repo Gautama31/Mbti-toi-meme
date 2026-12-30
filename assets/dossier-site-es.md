@@ -579,7 +579,7 @@ Nuestra mente hace dos cosas: toma información y luego toma decisiones. Jung ha
 Question asked: ¿Qué ocurre en este pensamiento?
 
 - gestes0 · « La luz es suave junto a la ventana. » Answer: Captación de información. Llega una información, todavía no se decide nada. Es percepción.
-- gestes1 · « Me quedo con esta mesa: aquí estaremos tranquilos. » Answer: Toma de decisiones. Se apoya en algo para decidir. Es juicio.
+- gestes1 · « Decidido, nos quedamos con esta mesa. » Answer: Toma de decisiones. Decide: la elección está hecha. Es juicio.
 - gestes2 · « Pido la sopa, es lo más sensato esta noche. » Answer: Toma de decisiones. Sopesa y luego decide. Es juicio.
 - gestes3 · « Esta sala me recuerda a la posada de mi pueblo. » Answer: Captación de información. Le viene un recuerdo, no decide nada. Es percepción.
 

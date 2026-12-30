@@ -1054,3 +1054,7 @@ P654|Yes.
 1204|Does this portrait sound like you, or not at all?
 1205|Tell me what rings true and what rings false, even in two lines, in your own language. I read everything.
 1206|Tap the screen to stay here.
+1207|It’s decided, we’re taking this table.
+1208|“It’s decided, we’re taking this table.”
+1209|He settles it: the choice is made. That’s judgment.
+1210|<x1>Yes.</x1> He settles it: the choice is made. That’s judgment.

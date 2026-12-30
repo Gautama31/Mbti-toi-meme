@@ -1080,13 +1080,13 @@
               "x": "Une information arrive, rien n’est encore décidé. C’est de la perception."
             },
             {
-              "t": "Je prends cette table : on y sera tranquilles.",
+              "t": "C’est décidé, on prend cette table.",
               "o": [
                 "c",
                 "r"
               ],
               "a": "c",
-              "x": "Il s’appuie sur quelque chose pour trancher. C’est du jugement."
+              "x": "Il tranche : le choix est fait. C’est du jugement."
             },
             {
               "t": "Je commande la soupe, c’est plus raisonnable ce soir.",

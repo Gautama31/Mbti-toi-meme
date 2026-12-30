@@ -579,7 +579,7 @@ Nossa mente faz duas coisas: recebe informações, depois toma decisões. Jung f
 Question asked: O que acontece neste pensamento?
 
 - gestes0 · « A luz é suave perto da janela. » Answer: Coleta de informação. Uma informação chega, nada está decidido ainda. É percepção.
-- gestes1 · « Fico com esta mesa: aqui vamos ficar tranquilos. » Answer: Tomada de decisão. Ele se apoia em algo para decidir. É julgamento.
+- gestes1 · « Está decidido, ficamos com esta mesa. » Answer: Tomada de decisão. Ele decide: a escolha está feita. É julgamento.
 - gestes2 · « Vou pedir a sopa, é mais sensato esta noite. » Answer: Tomada de decisão. Ele pesa, depois decide. É julgamento.
 - gestes3 · « Esta sala me lembra a pousada da minha aldeia. » Answer: Coleta de informação. Uma lembrança volta a ele, ele não decide nada. É percepção.
 

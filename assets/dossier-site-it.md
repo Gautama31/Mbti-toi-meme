@@ -579,7 +579,7 @@ La nostra mente fa due cose: raccoglie informazioni, poi prende decisioni. Jung 
 Question asked: Che cosa succede in questo pensiero?
 
 - gestes0 · « La luce è morbida vicino alla finestra. » Answer: Raccolta di informazioni. Arriva un’informazione, niente è ancora deciso. È percezione.
-- gestes1 · « Prendo questo tavolo: qui staremo tranquilli. » Answer: Presa di decisione. Si appoggia a qualcosa per decidere. È giudizio.
+- gestes1 · « Deciso, prendiamo questo tavolo. » Answer: Presa di decisione. Decide: la scelta è fatta. È giudizio.
 - gestes2 · « Ordino la zuppa, stasera è più ragionevole. » Answer: Presa di decisione. Soppesa, poi decide. È giudizio.
 - gestes3 · « Questa sala mi ricorda la locanda del mio paese. » Answer: Raccolta di informazioni. Gli torna un ricordo, non decide nulla. È percezione.
 

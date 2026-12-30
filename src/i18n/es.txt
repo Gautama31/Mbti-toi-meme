@@ -1062,3 +1062,7 @@ P654|Sí.
 1204|¿Este retrato se parece a ti, o nada en absoluto?
 1205|Dime qué suena acertado y qué suena falso, aunque sea en dos líneas, en tu idioma. Lo leo todo.
 1206|Toca la pantalla para quedarte aquí.
+1207|Decidido, nos quedamos con esta mesa.
+1208|«Decidido, nos quedamos con esta mesa.»
+1209|Decide: la elección está hecha. Es juicio.
+1210|<x1>Sí.</x1> Decide: la elección está hecha. Es juicio.
