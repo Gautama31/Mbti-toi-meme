@@ -19,3 +19,6 @@ export function ecouterTravail(el,W){
     if(q){const z=document.getElementById('prof');z.innerHTML=prof(W,q.dataset.v);el.querySelectorAll('[data-w=prof]').forEach(b=>b.setAttribute('aria-pressed',b===q));z.scrollIntoView({block:'nearest'})}
   });
 }
+/** Les deux encarts d'une fonction à sa place, les mêmes au laboratoire et dans le portrait : jeune / mûrie en lumière, non apprivoisée / apprivoisée en ombre. */
+export function encarts(R,f,i){const D=R.fonctions[f],A=R.apprivoiser,o=i>3&&D.ombre[i-4],q=(n,x)=>'<div><dt>'+n+'</dt><dd>'+ins(x)+'</dd></div>';
+  return '<dl class="mur">'+(o?q(A.subie,o.subie)+q(A.outil,o.outil):q('Quand elle est encore jeune',D.places[i].jeune)+q('Quand elle a mûri',D.places[i].mur))+'</dl>'}
