@@ -35,7 +35,10 @@ async function chercher(x){
     const c=await caches.open(k),r=await c.match(x,{ignoreVary:true});
     if(r)t.push([(await c.match('/complet')?2:0)+(k.endsWith('-'+V)?1:0),r]);
   }
-  return t.sort((a,b)=>b[0]-a[0]).map(z=>z[1])[0];
+  const r=t.sort((a,b)=>b[0]-a[0]).map(z=>z[1])[0];if(!r)return;
+  // Le contenu est lu en entier avant d'être donné à la page : servi au fil de l'eau, Chrome abandonne parfois un script (vu une fois sur 750).
+  const h=new Headers(r.headers);h.delete('content-encoding');h.delete('content-length');
+  return new Response(await r.arrayBuffer(),{status:200,headers:h});
 }
 const MOTS=@MOTS@;
 function absente(p){

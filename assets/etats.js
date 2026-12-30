@@ -1,7 +1,7 @@
 // « Une fonction dans tous ses états » : on choisit une fonction et on la suit de la place 1 à la place 4.
-import {FONCTIONS,pile,famille,typesAvec} from './regles.js?v=ad860871d0';
-import {sig,signer,mot} from './signes-ui.js?v=ad860871d0';
-import {lire} from './voyage.js?v=ad860871d0';
+import {FONCTIONS,pile,famille,typesAvec} from './regles.js?v=18b1aac5e3';
+import {sig,signer,mot} from './signes-ui.js?v=18b1aac5e3';
+import {lire} from './voyage.js?v=18b1aac5e3';
 const el=document.getElementById('etats'),D=JSON.parse(document.getElementById('places').textContent),moi=lire().type,lum=moi?pile(moi).slice(0,4):[];
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'));
 let f=lum[0]||'Ne';

@@ -72,6 +72,13 @@ with sync_playwright() as p:
     for x in (n1,n2,n3,n4): x.context.close()
     if err: print(err[:4])
     err.clear()
+    # Un script qui n'arrive pas : la page se recharge une seule fois, sans boucle
+    x=b.new_context(service_workers='block'); y=x.new_page(); vu={'n':0,'pages':0}
+    def panne(r):
+        vu['n']+=1; r.abort() if vu['n']<=vu['max'] else r.continue_()
+    x.route(re.compile('goatcounter|zgo.at'),lambda r:r.abort()); x.route(re.compile(r'/regles\.js'),panne); y.on('request',lambda r:vu.update(pages=vu['pages']+1) if r.is_navigation_request() else None)
+    vu['max']=1; y.goto(U+'/comprendre/laboratoire/?type=INFJ'); y.wait_for_selector('.eq strong',timeout=9000); ok('script perdu : la page se répare',vu['pages']==2)
+    y.evaluate('sessionStorage.clear()'); vu.update(n=0,pages=0,max=99); y.goto(U+'/comprendre/laboratoire/?type=INFJ'); y.wait_for_timeout(2500); ok('pas de rechargement en boucle',vu['pages']==2); x.close()
     # Avion : serveur éteint, toutes les pages en français
     eteindre(s)
     for u in fr:

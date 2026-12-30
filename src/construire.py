@@ -63,7 +63,7 @@ def page(chemin, titre, desc, corps, univers=None, fil=(), scripts=()):
 <meta name="description" content="{desc}">
 <meta name="theme-color" content="#F5EFE4">
 <link rel="icon" href="/icons/icon-32.png"><link rel="apple-touch-icon" href="/icons/icon-180.png"><link rel="manifest" href="{B}manifest.webmanifest">
-<script>addEventListener('beforeinstallprompt',function(e){{e.preventDefault();window.invite=e}})</script>
+<script>addEventListener('beforeinstallprompt',function(e){{e.preventDefault();window.invite=e}});addEventListener('error',function(e){{var t=e.target;if(t&&t.tagName==='SCRIPT'&&t.type==='module')try{{var k='mtm-recharge',d=+sessionStorage.getItem(k)||0;if(Date.now()-d>30000){{sessionStorage.setItem(k,Date.now());location.reload()}}}}catch(x){{}}}},true)</script>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/nunito-latin.woff2" crossorigin>
 <link rel="stylesheet" href="{A0}style.css?v={version}">
 </head>
