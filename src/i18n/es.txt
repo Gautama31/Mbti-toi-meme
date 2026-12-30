@@ -647,7 +647,7 @@
 697|el Pensamiento introvertido
 698|la Sensación introvertida
 699|la Sensación extravertida
-700|Busca el icono de instalación en la barra de direcciones, o «Instalar» en el menú del navegador. Necesita internet para funcionar.
+700|Busca el icono de instalación en la barra de direcciones, o «Instalar» en el menú del navegador. Después también funciona sin internet.
 701|Repasar mis {0} errores
 702|Ya has visto esta pregunta en el cuento.
 703|Pista: aquí se trata más bien de captar información (percepción).
@@ -719,8 +719,8 @@
 778|Contiene {0} escenas del test, además de todo lo que explica el sitio.
 779|Contiene {0} escena del test, además de todo lo que explica el sitio.
 780|Contiene {0} escena del test y tu tipo, {1}, además de todo lo que explica el sitio.
-781|Toca el botón Compartir de tu navegador y luego «Añadir a pantalla de inicio». Necesita internet para funcionar.
-782|Abre el menú de tu navegador (los tres puntos) y luego «Instalar aplicación» o «Añadir a pantalla de inicio». Necesita internet para funcionar.
+781|Toca el botón Compartir de tu navegador y luego «Añadir a pantalla de inicio». Después también funciona sin internet.
+782|Abre el menú de tu navegador (los tres puntos) y luego «Instalar aplicación» o «Añadir a pantalla de inicio». Después también funciona sin internet.
 783|Las mismas cuatro funciones de luz, en orden inverso: el héroe de uno es la inferior del otro.
 784|Los mismos modos en los mismos lugares, con la actitud invertida. Es la pila de sombra de {0}.
 785|Comparten {0} de sus cuatro funciones de luz.
@@ -1066,3 +1066,18 @@ P654|Sí.
 1208|«Decidido, nos quedamos con esta mesa.»
 1209|Decide: la elección está hecha. Es juicio.
 1210|<x1>Sí.</x1> Decide: la elección está hecha. Es juicio.
+1211|Listo para usarse sin conexión: el cuento, los juegos, el laboratorio y tu retrato también funcionan sin internet en este dispositivo.
+1212|Llevar mis respuestas a otro lugar
+1213|En Android, si instalas la aplicación desde el navegador en el que respondiste, tus respuestas ya están ahí. En iPhone, o para cambiar de dispositivo o de navegador: copia tus respuestas aquí, luego abre esta página allí y recupéralas.
+1214|Copiar mis respuestas
+1215|Recuperar respuestas copiadas
+1216|Pega aquí tus respuestas copiadas y confirma.
+1217|Recuperar estas respuestas
+1218|Este texto no contiene respuestas del sitio. Cópialas de nuevo y vuelve a intentarlo.
+1219|Este dispositivo ya tiene respuestas. Toca «Recuperar estas respuestas» para sustituirlas.
+1220|Copiado. Ahora abre la aplicación, luego Mi viaje, y toca «Recuperar respuestas copiadas».
+1221|Aún no hay respuestas que copiar en este dispositivo.
+1222|Listo: tus respuestas están aquí.
+1223|¿Ya habías respondido en tu navegador?
+1224|Recuperar mis respuestas
+1225|En iPhone y iPad, tus respuestas no pasan solas a la aplicación.

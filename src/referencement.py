@@ -52,3 +52,4 @@ if __name__=='__main__':
     for u in P: renvoi('v2/'+u,'/'+u,u.split('/')[0] if u.split('/')[0] in LG[1:] else 'fr')
     for a,u in [('jouer/'+c,'/jeu/'+c) for c in ('','debutant/','intermediaire/','confirme/')]+[('voyage/','/comprendre/conte/')]: renvoi('v2/'+a,u)
     print(len(P),'pages,',len(plan),'dans le plan du site')
+    import horsligne; horsligne.main()

@@ -162,6 +162,7 @@ with sync_playwright() as p:
     g.goto(U+'/comprendre/'); g.click('main a[href$="/conte/"]'); q=0
     for k in range(6):
         ok(f'chapitre {k}',g.locator('.image svg').count()==1 and g.locator('.cps a').count()==6 and 'None' not in g.inner_text('main'))
+        g.wait_for_function(f"(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{{}}').lus||[]).length==={k+1}",timeout=8000) # la page a fini de se charger
         for m in g.locator('.mini').all():
             q+=1; r=m.get_attribute('data-r'); f=[b.get_attribute('data-v') for b in m.locator('[data-v]').all() if b.get_attribute('data-v')!=r][0]
             m.locator(f'[data-v={f}]').click(); ok('conte erreur','Pas tout' in m.inner_text()); m.locator(f'[data-v={r}]').click(); ok('conte juste','Oui.' in m.inner_text())
@@ -297,7 +298,7 @@ with sync_playwright() as p:
     if CAP: g.screenshot(path=str(CAP/'inst.png'))
     g.click('#installer'); ok('aide refermée',not g.is_visible('#aide-installer'))
     g.evaluate("()=>{const e=new Event('beforeinstallprompt',{cancelable:true});e.prompt=()=>{window.vu=1};e.userChoice=Promise.resolve({});dispatchEvent(e)}"); g.click('#installer'); ok('invite du navigateur',g.evaluate('window.vu===1') and not g.is_visible('#aide-installer'))
-    g.evaluate("dispatchEvent(new Event('appinstalled'))"); ok('bouton retiré une fois installée',not g.is_visible('#installer')); ok('aucun service worker ajouté',not any('serviceWorker' in q.read_text() for q in (V2/'assets').glob('*.js')))
+    g.evaluate("dispatchEvent(new Event('appinstalled'))"); ok('bouton retiré une fois installée',not g.is_visible('#installer')); ok('police servie par le site','googleapis' not in g.content())
     g.goto(U+'/comprendre/inspirations/'); x=g.inner_text('main'); ok('toutes les sources citées',all(n in x for n in ('Jung','Myers','Harold Grant','John Beebe','Naomi Quenk','David Keirsey')))
     if CAP: g.screenshot(path=str(CAP/'insp.png'),full_page=True)
     # Aucune mention de version, nulle part sauf dans l'adresse
@@ -452,7 +453,7 @@ with sync_playwright() as p:
     # Isolation : la clé V1 est lue sur demande et reste identique
     g.evaluate("v=>localStorage.setItem('mbti-toi-meme-v1',v)",V1); g.goto(U+L); ok('V1 proposée, pas imposée',T()=='ENFP'); g.click('[data-a=v1]'); g.goto(U+L); ok('résultat V1 repris',T()=='INFJ')
     ok('clé V1 intacte',g.evaluate("localStorage.getItem('mbti-toi-meme-v1')")==V1); ok('clés',set(g.evaluate('Object.keys(localStorage)'))<={'mbti-toi-meme-v1','mtm-v2-voyage','mtm-v2-jeux','mtm-v2-test','mtm-v2-conte','mtm-v2-journal','mtm-v2-langue'})
-    ok('pas de service worker',g.evaluate("async()=>(await navigator.serviceWorker.getRegistrations()).length")==0)
+    ok('mode hors connexion en place',g.evaluate("async()=>(await navigator.serviceWorker.getRegistrations()).length")==1)
     g.click('[data-a=etat][data-v=ombre]'); ok('apprivoiser','La première à rencontrer ici, c’est Ne. Elle est au premier plan chez ENFP et ENTP' in ' '.join(g.inner_text('#reactions').split()))
     g.evaluate("document.querySelector('.clin').scrollIntoView({block:'center'})"); g.wait_for_timeout(200); y=g.locator('.colle').bounding_box()['y']; ok('boutons toujours visibles',-1<=y<=2)
     if CAP: g.screenshot(path=str(CAP/'ombre_bas.png'))

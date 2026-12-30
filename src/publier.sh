@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")/.."; J=$(mktemp)
 [ -n "$SANS_FABRIQUER" ] || { python3 src/construire.py; python3 src/traduire.py | grep -v " : 0" || true; python3 src/referencement.py; }
-[ -n "$SANS_CONTROLE" ] || { python3 src/tests/recette.py > $J 2>&1 || { grep ÉCHEC $J | head -20; tail -5 $J; echo "NON PUBLIÉ"; exit 1; }; tail -1 $J; }
+[ -n "$SANS_CONTROLE" ] || { python3 src/tests/recette.py > $J 2>&1 || { grep ÉCHEC $J | head -20; tail -5 $J; echo "NON PUBLIÉ"; exit 1; }; tail -1 $J; python3 src/tests/horsligne.py > $J 2>&1 || { grep ÉCHEC $J | head -20; tail -5 $J; echo "NON PUBLIÉ"; exit 1; }; tail -1 $J; }
 find src -name __pycache__ -prune -exec rm -rf {} +
 git add -A
 # Intouchables : dossier personnel, preuve Google, domaine, automatismes.

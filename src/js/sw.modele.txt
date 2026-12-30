@@ -1,0 +1,70 @@
+// Mode hors connexion. Fichier fabriqué par src/horsligne.py à partir de src/js/sw.modele.txt : ne pas le modifier à la main.
+// Avec du réseau, les pages viennent toujours d'internet, donc à jour. Sans réseau, ou s'il est trop lent, la copie du téléphone prend le relais.
+const V='@V@',A='@A@',LANGUES=@LANGUES@,PAGES=@PAGES@,COMMUN=@COMMUN@,ATTENTE=4000;
+const racine=l=>l==='fr'?'/':'/'+l+'/',nom=l=>'mtm-'+l+'-'+V;
+const pages=l=>PAGES.map(p=>racine(l)+p);
+// Les pages en dernier : une copie interrompue n'a jamais une page sans ses scripts.
+const liste=l=>[...COMMUN,racine(l)+'manifest.webmanifest',...(l==='fr'?['/assets/dossier.js?v='+A,'/assets/dossier-donnees.json?v='+A,'/assets/dossier-site.md?v='+A]:['/assets/langue-'+l+'.js?v='+A,'/assets/dossier-en.js?v='+A,'/assets/dossier-donnees-'+l+'.json?v='+A,'/assets/dossier-site-'+l+'.md?v='+A]),...pages(l)];
+const CHEMINS=new Set(LANGUES.flatMap(pages)),FICHIERS=new Set(LANGUES.flatMap(liste).filter(x=>!CHEMINS.has(x)).map(x=>x.split('?')[0]));
+const enCours={};
+/** Garde toute une langue. L'ancienne copie n'est retirée qu'une fois la nouvelle complète. */
+function garder(l){
+  if(!LANGUES.includes(l))return Promise.resolve(false);
+  return enCours[l]=enCours[l]||(async()=>{
+    const c=await caches.open(nom(l));
+    if(!await c.match('/complet')){
+      const u=liste(l);
+      while(u.length)await Promise.all(u.splice(0,6).map(async x=>{
+        if(await c.match(x))return;
+        const r=await fetch(x,{cache:x.includes('?v=')?'default':'no-cache'});
+        if(!r.ok)throw new Error(r.status+' '+x);
+        // Une page plus récente que ce fichier demanderait des scripts absents de la copie : on réessaiera à la prochaine visite.
+        if(CHEMINS.has(x)&&!(await r.clone().text()).includes('?v='+A))throw new Error('version '+x);
+        await c.put(x,r);
+      }));
+      await c.put('/complet',new Response('1'));
+    }
+    for(const k of await caches.keys())if(k.startsWith('mtm-'+l+'-')&&k!==nom(l))await caches.delete(k);
+    return true;
+  })().finally(()=>{delete enCours[l]});
+}
+/** Cherche dans la copie : d'abord une copie complète, la plus récente en premier. */
+async function chercher(x){
+  const t=[];
+  for(const k of await caches.keys())if(k.startsWith('mtm-')){
+    const c=await caches.open(k),r=await c.match(x,{ignoreVary:true});
+    if(r)t.push([(await c.match('/complet')?2:0)+(k.endsWith('-'+V)?1:0),r]);
+  }
+  return t.sort((a,b)=>b[0]-a[0]).map(z=>z[1])[0];
+}
+const MOTS=@MOTS@;
+function absente(p){
+  const l=LANGUES.find(x=>x!=='fr'&&p.startsWith('/'+x+'/'))||'fr',m=MOTS[l];
+  return new Response('<!DOCTYPE html><html lang="'+l+'"'+(l==='ar'?' dir="rtl"':'')+'><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+m[0]+'</title><body style="margin:0;padding:48px 24px;background:#F5EFE4;color:#2A2A2A;font:18px/1.5 system-ui,sans-serif"><h1>'+m[0]+'</h1><p>'+m[1]+'</p><p><a style="color:#5A4390;font-weight:700" href="javascript:history.back()">'+m[2]+'</a></p>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
+}
+/** Le réseau d'abord ; la copie s'il échoue ou s'il met plus de quatre secondes. */
+function reseauPuisCopie(req,x,sinon){
+  const copie=chercher(x),net=fetch(req);
+  return new Promise((oui,non)=>{
+    const t=setTimeout(()=>copie.then(c=>c&&oui(c)),ATTENTE);
+    net.then(async r=>{clearTimeout(t);oui(r.status>=500&&await copie||r)},async e=>{clearTimeout(t);const c=await copie;c?oui(c):sinon?oui(sinon()):non(e)});
+  });
+}
+self.addEventListener('install',()=>self.skipWaiting());
+self.addEventListener('activate',e=>e.waitUntil((async()=>{
+  const k=await caches.keys();
+  await Promise.all(k.filter(x=>x.startsWith('mbti-')).map(x=>caches.delete(x))); // copie de la toute première version du site
+  await self.clients.claim();
+  // Les langues déjà gardées sont mises à jour ; en cas d'échec, l'ancienne copie reste.
+  await Promise.all(LANGUES.filter(l=>k.some(x=>x.startsWith('mtm-'+l+'-'))).map(l=>garder(l).catch(()=>{})));
+})()));
+self.addEventListener('message',e=>{if(!e.data||!e.data.garder)return;const p=garder(e.data.garder).catch(()=>false);e.waitUntil(p.then(r=>e.ports[0]&&e.ports[0].postMessage(r)))});
+self.addEventListener('fetch',e=>{
+  const r=e.request,u=new URL(r.url);
+  if(r.method!=='GET'||u.origin!==self.location.origin)return;
+  const p=u.pathname.replace(/index\.html$/,'');
+  if(CHEMINS.has(p)){if(r.mode==='navigate')e.respondWith(reseauPuisCopie(r,p,()=>absente(p)));return}
+  if(!FICHIERS.has(p))return;
+  if(u.search.startsWith('?v='))e.respondWith(chercher(p+u.search).then(c=>c||fetch(r)));
+  else e.respondWith(reseauPuisCopie(r,p));
+});

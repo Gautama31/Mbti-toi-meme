@@ -3,6 +3,8 @@ import {avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte,lireJournal
 import {compter} from './compteur.js';
 import {partagent,sakinorva} from './ailleurs.js';
 import {avis} from './ecrire.js';
+import {quandPret} from './horsligne.js';
+import {carteTransfert,ecouterTransfert,dejaRepondu} from './transfert.js';
 import {monterChoix} from './choix-type.js';
 const $=s=>document.querySelector(s);
 // Changer de langue garde la page, ce qu'elle montre (?type=…) et tout le voyage.
@@ -35,10 +37,12 @@ if(mv){
     const j2=lireJeu('intermediaire'),j3=lireJeu('confirme'),nb=x=>Number.isInteger(x)?x:0,best=[j&&j.meilleur?'débutant '+nb(j.meilleur)+' / 20':'',j2&&j2.meilleur?'intermédiaire '+nb(j2.meilleur)+' / 32':'',j3&&nb(j3.ok)?'confirmé '+j3.ok+' / '+j3.n:''].filter(Boolean);
     const lus=lireConte().lus.length;h+='<div class="card"><div class="ligne"><b>Le conte</b><b>'+lus+' / 6</b></div><a class="sec" href="'+mv.dataset.conte+'">'+(lus&&lus<6?'Reprendre le conte':'Lire le conte')+'</a></div>';
     h+='<div class="card"><h2>Mes jeux</h2>'+[['Débutant',av.debutant],['Intermédiaire',av.intermediaire],['Confirmé',av.confirme]].map(([n,x])=>[n,x.commence?x.n+' / '+x.sur:'À découvrir']).concat([]).map(([n,x])=>'<div class="ligne"><span>'+n+'</span><b>'+x+'</b></div>').join('')+(best.length?'<p class="small">Du premier coup : '+best.map(x=>'<span class="nw" data-m>'+x+'</span>').join(', ')+'.</p>':'')+'<a class="sec" href="'+mv.dataset.jeu+'">Jouer</a></div>';
+    h+=carteTransfert();
     h+='<div class="card" id="ailleurs"><h2>Voir ailleurs</h2>'+(s.type?'<b>Ils partagent mon type</b>'+partagent(s.type)+'<b>Mesurer mes 8 fonctions</b>':'')+sakinorva()+'</div>'+avis(s.type);
     if(s.type||s.vus.length||j||j2||j3||t||lus)h+='<button class="link" data-a="effacer">Effacer mon voyage</button>';
     $('#mv-portrait').innerHTML=s.type?'<a class="cta" href="'+mv.dataset.portrait+'">Voir mon portrait : '+s.type+'</a>':'<a class="cta" href="'+mv.dataset.test+'">Trouver mon type</a>';
-    reste.innerHTML=h;
+    reste.innerHTML=h+'<p class="small pret" id="hors-ligne" hidden>Prêt pour le mode hors connexion : le conte, les jeux, le laboratoire et ton portrait marchent aussi sans internet sur cet appareil.</p>';
+    quandPret(()=>{const z=$('#hors-ligne');if(z)z.hidden=false});
   };
   const monter=()=>monterChoix($('#mv-type'),vue);
   reste.addEventListener('click',e=>{const b=e.target.closest('[data-a=effacer]');if(!b)return;
@@ -46,7 +50,12 @@ if(mv){
     effacer();location.reload()});
   monter();vue();
   const dos=$('#dossier');if(dos){$('#mv-portrait').after(dos);if(location.hash==='#dossier')dos.scrollIntoView()}
+  ecouterTransfert(mv);
 }
+
+// Application ouverte sans aucune réponse : proposer de reprendre celles du navigateur.
+const nd=document.getElementById('debut-note');
+if(nd&&(matchMedia('(display-mode: standalone)').matches||navigator.standalone===true)&&!dejaRepondu())nd.insertAdjacentHTML('afterend','<div class="card" id="app-reprendre"><p><b>Tu avais déjà répondu dans ton navigateur ?</b></p><a class="sec" href="'+(document.documentElement.dataset.base||'/')+'mon-voyage/#reprendre">Reprendre mes réponses</a></div>');
 
 // Retour en arrière : le navigateur peut ressortir l’ancienne page telle quelle. On la recharge pour que l’avancement soit à jour.
 addEventListener('pageshow',e=>{if(e.persisted)location.reload()});

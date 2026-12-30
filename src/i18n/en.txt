@@ -639,7 +639,7 @@
 691|Your best score: {0} out of {1} on the first try.
 692|Play again
 695|outward
-700|Look for the install icon in the address bar, or “Install” in the browser menu. It needs the internet to work.
+700|Look for the install icon in the address bar, or “Install” in the browser menu. It then works without internet too.
 701|Review my {0} mistakes
 702|You’ve already seen this question in the tale.
 703|Hint: this is more about gathering information (perception).
@@ -711,8 +711,8 @@
 778|It contains {0} test scenes, plus everything the site explains.
 779|It contains {0} test scene, plus everything the site explains.
 780|It contains {0} test scene and your type, {1}, plus everything the site explains.
-781|Tap your browser’s Share button, then “Add to Home Screen”. It needs the internet to work.
-782|Open your browser menu (the three dots), then “Install app” or “Add to Home screen”. It needs the internet to work.
+781|Tap your browser’s Share button, then “Add to Home Screen”. It then works without internet too.
+782|Open your browser menu (the three dots), then “Install app” or “Add to Home screen”. It then works without internet too.
 783|The same four functions in the light, in reverse order: one’s hero is the other’s inferior.
 784|The same modes in the same positions, with the attitude reversed. This is the shadow stack of {0}.
 785|They share {0} of their four functions in the light.
@@ -1058,3 +1058,18 @@ P654|Yes.
 1208|“It’s decided, we’re taking this table.”
 1209|He settles it: the choice is made. That’s judgment.
 1210|<x1>Yes.</x1> He settles it: the choice is made. That’s judgment.
+1211|Ready for offline use: the story, the games, the lab and your portrait also work without internet on this device.
+1212|Take my answers elsewhere
+1213|On Android, if you install the app from the browser where you answered, your answers are already there. On iPhone, or to change device or browser: copy your answers here, then open this page over there and restore them.
+1214|Copy my answers
+1215|Restore copied answers
+1216|Paste your copied answers here, then confirm.
+1217|Restore these answers
+1218|This text does not contain answers from the site. Copy them again, then retry.
+1219|This device already has answers. Tap “Restore these answers” to replace them.
+1220|Copied. Now open the app, then My journey, and tap “Restore copied answers”.
+1221|There are no answers to copy on this device yet.
+1222|Done: your answers are here.
+1223|Had you already answered in your browser?
+1224|Restore my answers
+1225|On iPhone and iPad, your answers do not move into the app by themselves.

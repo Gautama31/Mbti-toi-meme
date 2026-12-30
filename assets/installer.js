@@ -1,5 +1,6 @@
 // Bouton « Télécharger l'application », présent sur toutes les pages. Il disparaît quand on est déjà dans l'application.
-import {compter} from './compteur.js?v=1692447478';
+import {compter} from './compteur.js?v=ad860871d0';
+import {dejaRepondu} from './transfert.js?v=ad860871d0';
 const b=document.getElementById('installer'),aide=document.getElementById('aide-installer');
 const dedans=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 if(dedans())b.hidden=true;
@@ -10,6 +11,7 @@ b.addEventListener('click',async()=>{
   const p=window.invite;
   if(p){window.invite=null;aide.hidden=true;b.setAttribute('aria-expanded','false');p.prompt();try{await p.userChoice}catch(e){}return}
   aide.hidden=!aide.hidden;b.setAttribute('aria-expanded',String(!aide.hidden));
-  if(!aide.hidden)aide.textContent=TXT.replace(/« /g,'«\u00a0').replace(/ »/g,'\u00a0»')+' Elle a besoin d’internet pour fonctionner.';
+  if(!aide.hidden)aide.textContent=TXT.replace(/« /g,'«\u00a0').replace(/ »/g,'\u00a0»')+' Elle marche ensuite aussi sans internet.';
+  if(!aide.hidden&&ios&&dejaRepondu())aide.insertAdjacentHTML('beforeend','<span class="apart"><span data-m>Sur iPhone et iPad, tes réponses ne passent pas toutes seules dans l’application.</span> <a data-m href="'+(document.documentElement.dataset.base||'/')+'mon-voyage/#reprendre">Copier mes réponses</a></span>');
 });
 addEventListener('appinstalled',()=>{compter('app-installee',1);b.hidden=true;aide.hidden=true});

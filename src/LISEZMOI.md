@@ -4,7 +4,7 @@
 - Fabriquer, dans cet ordre : `python3 src/construire.py`, `python3 src/traduire.py`, `python3 src/referencement.py`. Tester : `python3 src/tests/recette.py` et `python3 src/tests/langues.py`.
 - Ne pas modifier à la main les dossiers fabriqués (`assets/`, `jeu/`, `comprendre/`, `en/`, etc.).
 - Stockage : clé `mtm-v2-voyage`. La clé de la V1 est seulement lue, jamais écrite.
-- Pas de mode hors connexion : `sw.js` sert seulement à retirer l'ancien.
+- Mode hors connexion : `sw.js` est fabriqué par `horsligne.py` (lancé par `referencement.py`) à partir de `js/sw.modele.txt`. Réseau d'abord, copie du téléphone ensuite. Contrôle : `python3 src/tests/horsligne.py`.
 - Statistiques : GoatCounter (`js/compteur.js`). Seulement des noms d'étapes et des types, jamais une réponse.
 - `referencement.py` écrit aussi `sitemap.xml` et les renvois des anciennes adresses (`/v2/…`, `/jeu/en/`…).
 - Ancienne version du site : branche `archive-v1`. Ne plus lancer `site/build_site.py` ni `site/langpages.py` : ils écraseraient ce site.

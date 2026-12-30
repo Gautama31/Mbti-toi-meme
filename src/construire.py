@@ -64,8 +64,7 @@ def page(chemin, titre, desc, corps, univers=None, fil=(), scripts=()):
 <meta name="theme-color" content="#F5EFE4">
 <link rel="icon" href="/icons/icon-32.png"><link rel="apple-touch-icon" href="/icons/icon-180.png"><link rel="manifest" href="{B}manifest.webmanifest">
 <script>addEventListener('beforeinstallprompt',function(e){{e.preventDefault();window.invite=e}})</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/nunito-latin.woff2" crossorigin>
 <link rel="stylesheet" href="{A0}style.css?v={version}">
 </head>
 <body data-titre="{fr_titre}">
@@ -223,7 +222,7 @@ page(INSP,'Nos inspirations · MBTI Toi-même','Qui a apporté quoi au modèle.'
 
 if LG != 'fr': print(LG,len(PAGES),'pages'); raise SystemExit
 A = V2/'assets'; A.mkdir(exist_ok=True)
-# Application installable. Pas de service worker : pas de mode hors connexion.
+# Application installable. Le mode hors connexion est fabriqué par horsligne.py.
 (V2/'manifest.webmanifest').write_text(json.dumps({'id':B,'name':'MBTI Toi-même','short_name':'MBTI Toi-même','description':'Joue, comprends, découvre-toi et les autres.','start_url':B,'scope':B,'display':'standalone','background_color':'#F5EFE4','theme_color':'#F5EFE4','lang':'fr','icons':[{'src':f'/icons/icon-{n}.png','sizes':f'{n}x{n}','type':'image/png','purpose':u} for n,u in ((192,'any'),(512,'any'),(512,'maskable'))]},ensure_ascii=False,indent=1),'utf-8')
 (A/'style.css').write_text((SRC/'css/style.css').read_text('utf-8'),'utf-8')
 for p in (SRC/'js').glob('*.js'):

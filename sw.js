@@ -1,3 +1,70 @@
-// L'ancienne version du site gardait une copie hors connexion. Ce fichier la retire chez les personnes qui l'avaient, puis s'efface.
+// Mode hors connexion. Fichier fabriqué par src/horsligne.py à partir de src/js/sw.modele.txt : ne pas le modifier à la main.
+// Avec du réseau, les pages viennent toujours d'internet, donc à jour. Sans réseau, ou s'il est trop lent, la copie du téléphone prend le relais.
+const V='2f465fbbab',A='ad860871d0',LANGUES=["fr","en","es","it","pt","ru","zh","ko","ar"],PAGES=["","comprendre/conte/attitudes/","comprendre/conte/epilogue/","comprendre/conte/familles/","comprendre/conte/huit-fonctions/","comprendre/conte/","comprendre/conte/quatre-fonctions/","comprendre/fonctions/","comprendre/fondamentaux/","comprendre/","comprendre/inspirations/","comprendre/laboratoire/","comprendre/positions/","comprendre/quatre-lettres/","jeu/confirme/","jeu/debutant/","jeu/","jeu/intermediaire/","se-decouvrir/contre-validation/","se-decouvrir/","se-decouvrir/portrait/","se-decouvrir/test/","mon-voyage/"],COMMUN=["/assets/ailleurs.js?v=ad860871d0","/assets/auto.js?v=ad860871d0","/assets/choix-type.js?v=ad860871d0","/assets/commun.js?v=ad860871d0","/assets/compteur.js?v=ad860871d0","/assets/confirme.js?v=ad860871d0","/assets/conte.js?v=ad860871d0","/assets/contre.js?v=ad860871d0","/assets/debutant.js?v=ad860871d0","/assets/dossier-page.js?v=ad860871d0","/assets/ecrire.js?v=ad860871d0","/assets/etats.js?v=ad860871d0","/assets/exemple.js?v=ad860871d0","/assets/horsligne.js?v=ad860871d0","/assets/installer.js?v=ad860871d0","/assets/intermediaire.js?v=ad860871d0","/assets/labo.js?v=ad860871d0","/assets/labyrinthe.js?v=ad860871d0","/assets/langue.js?v=ad860871d0","/assets/moteur.js?v=ad860871d0","/assets/noms.js?v=ad860871d0","/assets/portrait.js?v=ad860871d0","/assets/regles.js?v=ad860871d0","/assets/signes-ui.js?v=ad860871d0","/assets/signes.js?v=ad860871d0","/assets/style.css?v=ad860871d0","/assets/test.js?v=ad860871d0","/assets/transfert.js?v=ad860871d0","/assets/travail.js?v=ad860871d0","/assets/types-ui.js?v=ad860871d0","/assets/voyage.js?v=ad860871d0","/icons/icon-180.png","/icons/icon-192.png","/icons/icon-32.png","/icons/icon-512.png","/fonts/nunito-cyrillic.woff2","/fonts/nunito-latin-ext.woff2","/fonts/nunito-latin.woff2"],ATTENTE=4000;
+const racine=l=>l==='fr'?'/':'/'+l+'/',nom=l=>'mtm-'+l+'-'+V;
+const pages=l=>PAGES.map(p=>racine(l)+p);
+// Les pages en dernier : une copie interrompue n'a jamais une page sans ses scripts.
+const liste=l=>[...COMMUN,racine(l)+'manifest.webmanifest',...(l==='fr'?['/assets/dossier.js?v='+A,'/assets/dossier-donnees.json?v='+A,'/assets/dossier-site.md?v='+A]:['/assets/langue-'+l+'.js?v='+A,'/assets/dossier-en.js?v='+A,'/assets/dossier-donnees-'+l+'.json?v='+A,'/assets/dossier-site-'+l+'.md?v='+A]),...pages(l)];
+const CHEMINS=new Set(LANGUES.flatMap(pages)),FICHIERS=new Set(LANGUES.flatMap(liste).filter(x=>!CHEMINS.has(x)).map(x=>x.split('?')[0]));
+const enCours={};
+/** Garde toute une langue. L'ancienne copie n'est retirée qu'une fois la nouvelle complète. */
+function garder(l){
+  if(!LANGUES.includes(l))return Promise.resolve(false);
+  return enCours[l]=enCours[l]||(async()=>{
+    const c=await caches.open(nom(l));
+    if(!await c.match('/complet')){
+      const u=liste(l);
+      while(u.length)await Promise.all(u.splice(0,6).map(async x=>{
+        if(await c.match(x))return;
+        const r=await fetch(x,{cache:x.includes('?v=')?'default':'no-cache'});
+        if(!r.ok)throw new Error(r.status+' '+x);
+        // Une page plus récente que ce fichier demanderait des scripts absents de la copie : on réessaiera à la prochaine visite.
+        if(CHEMINS.has(x)&&!(await r.clone().text()).includes('?v='+A))throw new Error('version '+x);
+        await c.put(x,r);
+      }));
+      await c.put('/complet',new Response('1'));
+    }
+    for(const k of await caches.keys())if(k.startsWith('mtm-'+l+'-')&&k!==nom(l))await caches.delete(k);
+    return true;
+  })().finally(()=>{delete enCours[l]});
+}
+/** Cherche dans la copie : d'abord une copie complète, la plus récente en premier. */
+async function chercher(x){
+  const t=[];
+  for(const k of await caches.keys())if(k.startsWith('mtm-')){
+    const c=await caches.open(k),r=await c.match(x,{ignoreVary:true});
+    if(r)t.push([(await c.match('/complet')?2:0)+(k.endsWith('-'+V)?1:0),r]);
+  }
+  return t.sort((a,b)=>b[0]-a[0]).map(z=>z[1])[0];
+}
+const MOTS={"fr":["Pas de connexion","Cette page n’est pas encore enregistrée sur ton appareil. Ouvre-la une fois avec internet, et elle marchera ensuite partout.","Retour"],"en":["No connection","This page is not saved on your device yet. Open it once with internet, and it will then work anywhere.","Back"],"es":["Sin conexión","Esta página aún no está guardada en tu dispositivo. Ábrela una vez con internet y después funcionará en todas partes.","Volver"],"it":["Nessuna connessione","Questa pagina non è ancora salvata sul tuo dispositivo. Aprila una volta con internet e poi funzionerà ovunque.","Indietro"],"pt":["Sem conexão","Esta página ainda não está salva no seu aparelho. Abra-a uma vez com internet e depois ela funcionará em qualquer lugar.","Voltar"],"ru":["Нет соединения","Эта страница ещё не сохранена на твоём устройстве. Открой её один раз с интернетом, и потом она будет работать везде.","Назад"],"zh":["没有网络","这个页面还没有保存到你的设备上。联网打开一次，之后在哪里都能用。","返回"],"ko":["연결 없음","이 페이지는 아직 기기에 저장되지 않았어요. 인터넷에 연결해 한 번 열면 그다음부터 어디서나 쓸 수 있어요.","돌아가기"],"ar":["لا يوجد اتصال","لم تُحفظ هذه الصفحة على جهازك بعد. افتحها مرة واحدة مع الإنترنت، وستعمل بعدها في كل مكان.","رجوع"]};
+function absente(p){
+  const l=LANGUES.find(x=>x!=='fr'&&p.startsWith('/'+x+'/'))||'fr',m=MOTS[l];
+  return new Response('<!DOCTYPE html><html lang="'+l+'"'+(l==='ar'?' dir="rtl"':'')+'><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+m[0]+'</title><body style="margin:0;padding:48px 24px;background:#F5EFE4;color:#2A2A2A;font:18px/1.5 system-ui,sans-serif"><h1>'+m[0]+'</h1><p>'+m[1]+'</p><p><a style="color:#5A4390;font-weight:700" href="javascript:history.back()">'+m[2]+'</a></p>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
+}
+/** Le réseau d'abord ; la copie s'il échoue ou s'il met plus de quatre secondes. */
+function reseauPuisCopie(req,x,sinon){
+  const copie=chercher(x),net=fetch(req);
+  return new Promise((oui,non)=>{
+    const t=setTimeout(()=>copie.then(c=>c&&oui(c)),ATTENTE);
+    net.then(async r=>{clearTimeout(t);oui(r.status>=500&&await copie||r)},async e=>{clearTimeout(t);const c=await copie;c?oui(c):sinon?oui(sinon()):non(e)});
+  });
+}
 self.addEventListener('install',()=>self.skipWaiting());
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('mbti-')).map(x=>caches.delete(x)))).then(()=>self.registration.unregister())));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{
+  const k=await caches.keys();
+  await Promise.all(k.filter(x=>x.startsWith('mbti-')).map(x=>caches.delete(x))); // copie de la toute première version du site
+  await self.clients.claim();
+  // Les langues déjà gardées sont mises à jour ; en cas d'échec, l'ancienne copie reste.
+  await Promise.all(LANGUES.filter(l=>k.some(x=>x.startsWith('mtm-'+l+'-'))).map(l=>garder(l).catch(()=>{})));
+})()));
+self.addEventListener('message',e=>{if(!e.data||!e.data.garder)return;const p=garder(e.data.garder).catch(()=>false);e.waitUntil(p.then(r=>e.ports[0]&&e.ports[0].postMessage(r)))});
+self.addEventListener('fetch',e=>{
+  const r=e.request,u=new URL(r.url);
+  if(r.method!=='GET'||u.origin!==self.location.origin)return;
+  const p=u.pathname.replace(/index\.html$/,'');
+  if(CHEMINS.has(p)){if(r.mode==='navigate')e.respondWith(reseauPuisCopie(r,p,()=>absente(p)));return}
+  if(!FICHIERS.has(p))return;
+  if(u.search.startsWith('?v='))e.respondWith(chercher(p+u.search).then(c=>c||fetch(r)));
+  else e.respondWith(reseauPuisCopie(r,p));
+});
