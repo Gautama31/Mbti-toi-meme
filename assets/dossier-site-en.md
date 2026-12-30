@@ -1337,6 +1337,43 @@ _Idea inspired by C.S. Joseph’s “Type Grid Companion” (2022), texts by the
 - Ti, position 3. Still young: You take it badly when others do not follow your reasoning. Matured: You enjoy taking an idea apart, even your own.
 - Ti, position 4. Still young: You are afraid of looking stupid, so you avoid the debate. Matured: You ask your questions without shame, and learn gladly.
 
+#### The shadow functions, untamed or tamed, depending on their position
+
+Refusing your shadow means letting it act in your place. Accepting it means being able to use it.
+
+- Se, position 5. Untamed, it rules you : At the end of your rope, you react abruptly, or you throw yourself into excess. Tamed, it is one more tool : You improvise when needed, and you savour the moment.
+- Se, position 6. Untamed, it rules you : At the end of your rope, you react harshly, or you go looking for excess. Tamed, it is one more tool : You let go, you adapt to the unexpected, and you enjoy the moment.
+- Se, position 7. Untamed, it rules you : You escape into excess, or into the immediate. Tamed, it is one more tool : You anchor yourself in the present: the body, nature, the simple pleasure of the moment.
+- Se, position 8. Untamed, it rules you : You let yourself be swept into excess, restlessness or escape. Tamed, it is one more tool : You live what is there: the moment, and the pleasure of the body.
+- Si, position 5. Untamed, it rules you : At the end of your rope, you retreat into your habits or memories, or you worry about your health. Tamed, it is one more tool : You learn from experience, and you listen to your body.
+- Si, position 6. Untamed, it rules you : You brood over a mistake, or a painful memory. Tamed, it is one more tool : You rely on your experience, with sure gestures and reliable landmarks.
+- Si, position 7. Untamed, it rules you : You keep comparing with “before”, or you repeat methods that have had their day. Tamed, it is one more tool : You return to familiar things that restore you, and you respect your limits.
+- Si, position 8. Untamed, it rules you : You keep going over a mistake, or what went wrong. Tamed, it is one more tool : You keep the lessons learned, and the habits that soothe you.
+- Ne, position 5. Untamed, it rules you : You imagine every scenario, often the worst ones, and you lose your course. Tamed, it is one more tool : You consider other paths, and you stay open to the unexpected.
+- Ne, position 6. Untamed, it rules you : You doubt everything, and you pile up scenarios that go wrong. Tamed, it is one more tool : You open up to paths other than your own.
+- Ne, position 7. Untamed, it rules you : You see complications everywhere, and a thousand reasons to doubt. Tamed, it is one more tool : You find other ways of doing things, ones you would not have thought of.
+- Ne, position 8. Untamed, it rules you : You see threats everywhere. Tamed, it is one more tool : You open up to possibilities, beyond what is already there.
+- Ni, position 5. Untamed, it rules you : You cling to a single idea of the future, often a dark one. Tamed, it is one more tool : You choose a path, and you follow it to the end.
+- Ni, position 6. Untamed, it rules you : You lose heart, and you convince yourself that everything is already decided. Tamed, it is one more tool : You choose one direction among your possibilities, and you stick to it.
+- Ni, position 7. Untamed, it rules you : You imagine the worst, or you suspect hidden intentions. Tamed, it is one more tool : You step back, and you see what is really at stake.
+- Ni, position 8. Untamed, it rules you : You see the future as a threat, convinced that misfortune is on its way. Tamed, it is one more tool : You see further than tomorrow, and you accept change more easily.
+- Fe, position 5. Untamed, it rules you : You feel crushed by what “people” expect, or you blame them for not seeing what matters. Tamed, it is one more tool : You share what matters to you, with words that bring people together.
+- Fe, position 6. Untamed, it rules you : When hurt, you blame others for being heartless, or you feel rejected. Tamed, it is one more tool : You bring others along with you, and you build bonds that last.
+- Fe, position 7. Untamed, it rules you : You feel obliged to please, or you feel guilty and rejected. Tamed, it is one more tool : You say that you care, and you bring people along, not just your ideas.
+- Fe, position 8. Untamed, it rules you : Emotions spill over, or you suddenly need approval. Tamed, it is one more tool : You take care of people, and of the atmosphere.
+- Fi, position 5. Untamed, it rules you : When hurt, you feel misunderstood, and you cut yourself off from others. Tamed, it is one more tool : You know what you want for yourself, beyond what others expect.
+- Fi, position 6. Untamed, it rules you : You feel betrayed, and you shut the door for good. Tamed, it is one more tool : You set a limit, without waiting until you are worn out.
+- Fi, position 7. Untamed, it rules you : You become touchy, and you take things personally. Tamed, it is one more tool : You know what truly matters to you.
+- Fi, position 8. Untamed, it rules you : A hurt surfaces, and you suddenly start judging others. Tamed, it is one more tool : You know what matters to you, beyond what is logical or efficient.
+- Te, position 5. Untamed, it rules you : Pushed to the limit, you become curt and bossy, and you demand results. Tamed, it is one more tool : You make your ideas concrete, and you see them through.
+- Te, position 6. Untamed, it rules you : You impose your solution, without listening. Tamed, it is one more tool : You turn your ideas into results that last.
+- Te, position 7. Untamed, it rules you : You decide too fast and too coldly, or you impose “the right way to do it”. Tamed, it is one more tool : You get organised, you decide, and you set a framework when one is needed.
+- Te, position 8. Untamed, it rules you : You want to control everything, and you decide without consideration. Tamed, it is one more tool : You see your projects through, and you set a clear framework, without guilt.
+- Ti, position 5. Untamed, it rules you : You lock yourself into endless debates, to prove you are right. Tamed, it is one more tool : You take the time to understand before deciding.
+- Ti, position 6. Untamed, it rules you : You take other people’s reasoning apart, detail by detail. Tamed, it is one more tool : You check your own reasoning too, and you change a method that no longer works.
+- Ti, position 7. Untamed, it rules you : You justify your choices afterwards, with cold reasoning. Tamed, it is one more tool : You step back, and you check that it holds up before diving in.
+- Ti, position 8. Untamed, it rules you : You take apart, point by point, everything you hold dear. Tamed, it is one more tool : You clarify your ideas, and you defend your values with solid arguments.
+
 The lab also shows, for each type, the three other types that have the same four functions in the light in a different order (ENFJ, ISTP and ESTP for INFJ). This does not replace the SJ, SP, NF and NT families.
 
 #### The eight positions, in the lab

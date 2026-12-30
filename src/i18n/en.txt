@@ -1074,3 +1074,72 @@ P654|Yes.
 1224|Restore my answers
 1225|On iPhone and iPad, your answers do not move into the app by themselves.
 1226|Skip, it will come back at the end
+1227|Untamed, it rules you
+1228|Tamed, it is one more tool
+1229|Refusing your shadow means letting it act in your place. Accepting it means being able to use it.
+1230|Pushed to the limit, you become curt and bossy, and you demand results.
+1231|You make your ideas concrete, and you see them through.
+1232|You lock yourself into endless debates, to prove you are right.
+1233|You take the time to understand before deciding.
+1234|You feel crushed by what “people” expect, or you blame them for not seeing what matters.
+1235|You share what matters to you, with words that bring people together.
+1236|When hurt, you feel misunderstood, and you cut yourself off from others.
+1237|You know what you want for yourself, beyond what others expect.
+1238|You imagine every scenario, often the worst ones, and you lose your course.
+1239|You consider other paths, and you stay open to the unexpected.
+1240|You cling to a single idea of the future, often a dark one.
+1241|You choose a path, and you follow it to the end.
+1242|At the end of your rope, you react abruptly, or you throw yourself into excess.
+1243|You improvise when needed, and you savour the moment.
+1244|At the end of your rope, you retreat into your habits or memories, or you worry about your health.
+1245|You learn from experience, and you listen to your body.
+1246|You impose your solution, without listening.
+1247|You turn your ideas into results that last.
+1248|You take other people’s reasoning apart, detail by detail.
+1249|You check your own reasoning too, and you change a method that no longer works.
+1250|When hurt, you blame others for being heartless, or you feel rejected.
+1251|You bring others along with you, and you build bonds that last.
+1252|You feel betrayed, and you shut the door for good.
+1253|You set a limit, without waiting until you are worn out.
+1254|You doubt everything, and you pile up scenarios that go wrong.
+1255|You open up to paths other than your own.
+1256|You lose heart, and you convince yourself that everything is already decided.
+1257|You choose one direction among your possibilities, and you stick to it.
+1258|At the end of your rope, you react harshly, or you go looking for excess.
+1259|You let go, you adapt to the unexpected, and you enjoy the moment.
+1260|You brood over a mistake, or a painful memory.
+1261|You rely on your experience, with sure gestures and reliable landmarks.
+1262|You decide too fast and too coldly, or you impose “the right way to do it”.
+1263|You get organised, you decide, and you set a framework when one is needed.
+1264|You justify your choices afterwards, with cold reasoning.
+1265|You step back, and you check that it holds up before diving in.
+1266|You feel obliged to please, or you feel guilty and rejected.
+1267|You say that you care, and you bring people along, not just your ideas.
+1268|You become touchy, and you take things personally.
+1269|You know what truly matters to you.
+1270|You see complications everywhere, and a thousand reasons to doubt.
+1271|You find other ways of doing things, ones you would not have thought of.
+1272|You imagine the worst, or you suspect hidden intentions.
+1273|You step back, and you see what is really at stake.
+1274|You escape into excess, or into the immediate.
+1275|You anchor yourself in the present: the body, nature, the simple pleasure of the moment.
+1276|You keep comparing with “before”, or you repeat methods that have had their day.
+1277|You return to familiar things that restore you, and you respect your limits.
+1278|You want to control everything, and you decide without consideration.
+1279|You see your projects through, and you set a clear framework, without guilt.
+1280|You take apart, point by point, everything you hold dear.
+1281|You clarify your ideas, and you defend your values with solid arguments.
+1282|Emotions spill over, or you suddenly need approval.
+1283|You take care of people, and of the atmosphere.
+1284|A hurt surfaces, and you suddenly start judging others.
+1285|You know what matters to you, beyond what is logical or efficient.
+1286|You see threats everywhere.
+1287|You open up to possibilities, beyond what is already there.
+1288|You see the future as a threat, convinced that misfortune is on its way.
+1289|You see further than tomorrow, and you accept change more easily.
+1290|You let yourself be swept into excess, restlessness or escape.
+1291|You live what is there: the moment, and the pleasure of the body.
+1292|You keep going over a mistake, or what went wrong.
+1293|You keep the lessons learned, and the habits that soothe you.
+1294|Discover another type
+1295|The lab of the {0} types.

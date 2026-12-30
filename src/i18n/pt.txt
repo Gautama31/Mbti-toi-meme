@@ -1082,3 +1082,72 @@ P654|Sim.
 1224|Recuperar as minhas respostas
 1225|No iPhone e no iPad, as suas respostas não passam sozinhas para o aplicativo.
 1226|Pular, ela voltará no final
+1227|Não domada, ela domina você
+1228|Domada, é uma ferramenta a mais
+1229|Recusar a própria sombra é deixar que ela aja em nosso lugar. Aceitá-la é poder usá-la.
+1230|Levado ao limite, você fica seco e autoritário, e exige resultados.
+1231|Você concretiza suas ideias, e as leva até o fim.
+1232|Você se fecha em debates sem fim, para provar que tem razão.
+1233|Você dedica tempo a compreender antes de decidir.
+1234|Você se sente esmagado pelo que “as pessoas” esperam, ou as acusa de não ver o que importa.
+1235|Você compartilha o que importa para você, com palavras que unem.
+1236|Ferido, você se sente incompreendido, e se afasta dos outros.
+1237|Você sabe o que você mesmo quer, além do que os outros esperam.
+1238|Você imagina todos os cenários, muitas vezes os piores, e perde o rumo.
+1239|Você considera outros caminhos, e continua aberto ao imprevisto.
+1240|Você se agarra a uma única ideia do futuro, muitas vezes sombria.
+1241|Você escolhe um caminho, e o segue até o fim.
+1242|No limite, você reage de forma brusca, ou se joga no excesso.
+1243|Você improvisa quando é preciso, e saboreia o instante.
+1244|No limite, você se refugia em seus hábitos ou lembranças, ou se preocupa com a saúde.
+1245|Você aprende com a experiência, e escuta o seu corpo.
+1246|Você impõe sua solução, sem escutar.
+1247|Você transforma suas ideias em resultados que duram.
+1248|Você desmonta o raciocínio dos outros, detalhe por detalhe.
+1249|Você também verifica seus próprios raciocínios, e muda um método que já não funciona.
+1250|Ferido, você acusa os outros de falta de coração, ou se sente rejeitado.
+1251|Você leva os outros com você, e cria laços que duram.
+1252|Você se sente traído, e fecha a porta de vez.
+1253|Você põe um limite, sem esperar chegar ao esgotamento.
+1254|Você duvida de tudo, e multiplica os cenários que acabam mal.
+1255|Você se abre a caminhos diferentes do seu.
+1256|Você desanima, e se convence de que tudo já está decidido.
+1257|Você escolhe uma direção entre suas possibilidades, e se mantém nela.
+1258|No limite, você reage com dureza, ou busca o excesso.
+1259|Você se solta, se adapta ao imprevisto, e aproveita o instante.
+1260|Você fica remoendo um erro, ou uma lembrança dolorosa.
+1261|Você se apoia na sua experiência, com gestos e referências seguras.
+1262|Você decide rápido demais e com frieza demais, ou impõe “o jeito certo de fazer”.
+1263|Você se organiza, decide, e estabelece um limite claro quando é preciso.
+1264|Você justifica suas escolhas depois, com raciocínios frios.
+1265|Você toma distância, e verifica se aquilo se sustenta antes de se lançar.
+1266|Você se sente obrigado a agradar, ou se sente culpado e rejeitado.
+1267|Você expressa seu afeto, e envolve as pessoas, não só suas ideias.
+1268|Você fica suscetível, e leva as coisas para o lado pessoal.
+1269|Você sabe o que realmente importa para você.
+1270|Você vê complicações em toda parte, e mil razões para duvidar.
+1271|Você encontra outras maneiras de fazer, nas quais não teria pensado.
+1272|Você imagina o pior, ou suspeita de intenções ocultas.
+1273|Você toma distância, e vê o que realmente está em jogo.
+1274|Você foge para o excesso, ou para o imediato.
+1275|Você se ancora no presente: o corpo, a natureza, o prazer simples do instante.
+1276|Você compara sem parar com “antes”, ou repete métodos que já tiveram seu tempo.
+1277|Você reencontra referências que o renovam, e respeita seus limites.
+1278|Você quer controlar tudo, e decide sem consideração.
+1279|Você leva seus projetos até o fim, e estabelece regras claras, sem culpa.
+1280|Você desmonta, ponto por ponto, tudo o que lhe é caro.
+1281|Você esclarece suas ideias, e defende seus valores com argumentos sólidos.
+1282|As emoções transbordam, ou de repente você precisa de aprovação.
+1283|Você cuida das pessoas, e do ambiente.
+1284|Uma ferida vem à tona, e de repente você começa a julgar os outros.
+1285|Você sabe o que importa para você, além do que é lógico ou eficaz.
+1286|Você vê ameaças em toda parte.
+1287|Você se abre a possibilidades, além do que está aí.
+1288|Você vê o futuro como uma ameaça, convencido de que uma desgraça se aproxima.
+1289|Você vê mais longe do que amanhã, e aceita melhor a mudança.
+1290|Você se deixa levar pelo excesso, pela agitação ou pela fuga.
+1291|Você vive o que está aí: o instante, e o prazer do corpo.
+1292|Você fica repassando um erro, ou o que deu errado.
+1293|Você guarda as lições aprendidas, e os hábitos que acalmam.
+1294|Descobrir outro tipo
+1295|O laboratório dos {0} tipos.

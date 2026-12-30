@@ -35,7 +35,7 @@ def annexe_langue(l,D):
     class V(ast.NodeTransformer):
         def visit_Constant(s,n): return ast.copy_location(ast.Constant(EN['py'][n.value]),n) if isinstance(n.value,str) and n.value in EN['py'] else n
     ns={}; exec(compile(ast.fix_missing_locations(V().visit(arbre)),'dossier_site_en','exec'),ns)
-    T=d.Traducteur(D); T.D=D; R,CHAP,U,NT,NE=ANNEXE; R={k:T.tout(v) for k,v in {**R,'travail':{k:v for k,v in R['travail'].items() if k!='exemple'},'apprivoiser':{k:v for k,v in R['apprivoiser'].items() if k in ('textes','clin')}}.items() if k in ('jeux','conte','fonctions','types','portrait','positions','apprivoiser','travail')}
+    T=d.Traducteur(D); T.D=D; R,CHAP,U,NT,NE=ANNEXE; R={k:T.tout(v) for k,v in {**R,'travail':{k:v for k,v in R['travail'].items() if k!='exemple'},'apprivoiser':{k:v for k,v in R['apprivoiser'].items() if k in ('textes','clin','subie','outil','synthese')}}.items() if k in ('jeux','conte','fonctions','types','portrait','positions','apprivoiser','travail')}
     R['apprivoiser'].update(premiere='The first to meet here is',modeles='It is in the foreground in',regarde='Notice the moments when',apres='their way of doing things is spot on')
     x=ns['annexe'](R,V2/l,CHAP,lambda c:U[c],{k:T.tr(v) for k,v in NT.items()},NE)
     if l=='en': x=re.sub(r'(?m)^(#### \w{4} · [^(\n]+?) \([^)\n]*\)$',r'\1',x)

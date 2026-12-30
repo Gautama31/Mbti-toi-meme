@@ -1337,6 +1337,43 @@ _Idea inspired by C.S. Joseph’s “Type Grid Companion” (2022), texts by the
 - Ti, position 3. Still young: Te molestas cuando los demás no siguen tu razonamiento. Matured: Te diviertes desmontando una idea, incluso la tuya.
 - Ti, position 4. Still young: Te da miedo parecer tonto, así que evitas el debate. Matured: Haces tus preguntas sin vergüenza, y aprendes con gusto.
 
+#### The shadow functions, untamed or tamed, depending on their position
+
+Rechazar tu sombra es dejar que actúe en tu lugar. Aceptarla es poder servirte de ella.
+
+- Se, position 5. Sin domesticar, la sufres : Al límite de tus fuerzas, reaccionas con brusquedad, o te lanzas al exceso. Domesticada, es una herramienta más : Improvisas cuando hace falta, y saboreas el instante.
+- Se, position 6. Sin domesticar, la sufres : Al límite de tus fuerzas, reaccionas con dureza, o buscas el exceso. Domesticada, es una herramienta más : Te sueltas, te adaptas a lo imprevisto, y disfrutas del instante.
+- Se, position 7. Sin domesticar, la sufres : Huyes hacia el exceso, o hacia lo inmediato. Domesticada, es una herramienta más : Te anclas en el presente: el cuerpo, la naturaleza, el placer sencillo del instante.
+- Se, position 8. Sin domesticar, la sufres : Te dejas arrastrar al exceso, la agitación o la huida. Domesticada, es una herramienta más : Vives lo que hay: el instante, y el placer del cuerpo.
+- Si, position 5. Sin domesticar, la sufres : Al límite de tus fuerzas, te refugias en tus costumbres o tus recuerdos, o te preocupas por tu salud. Domesticada, es una herramienta más : Aprendes de la experiencia, y escuchas a tu cuerpo.
+- Si, position 6. Sin domesticar, la sufres : Le das vueltas a un error, o a un recuerdo doloroso. Domesticada, es una herramienta más : Te apoyas en tu experiencia, con gestos y referencias seguras.
+- Si, position 7. Sin domesticar, la sufres : Comparas sin cesar con «antes», o repites métodos que ya han pasado a la historia. Domesticada, es una herramienta más : Recuperas referencias que te renuevan, y respetas tus límites.
+- Si, position 8. Sin domesticar, la sufres : Le das vueltas y más vueltas a un error, o a lo que salió mal. Domesticada, es una herramienta más : Conservas las lecciones aprendidas, y las costumbres que te calman.
+- Ne, position 5. Sin domesticar, la sufres : Imaginas todos los escenarios, a menudo los peores, y pierdes el rumbo. Domesticada, es una herramienta más : Contemplas otros caminos, y sigues abierto a lo imprevisto.
+- Ne, position 6. Sin domesticar, la sufres : Dudas de todo, y multiplicas los escenarios que acaban mal. Domesticada, es una herramienta más : Te abres a caminos distintos del tuyo.
+- Ne, position 7. Sin domesticar, la sufres : Ves complicaciones por todas partes, y mil razones para dudar. Domesticada, es una herramienta más : Encuentras otras maneras de hacer, en las que no habrías pensado.
+- Ne, position 8. Sin domesticar, la sufres : Ves amenazas por todas partes. Domesticada, es una herramienta más : Te abres a posibilidades, más allá de lo que hay.
+- Ni, position 5. Sin domesticar, la sufres : Te aferras a una sola idea del futuro, a menudo sombría. Domesticada, es una herramienta más : Eliges un camino, y lo recorres hasta el final.
+- Ni, position 6. Sin domesticar, la sufres : Te desanimas, y te convences de que todo está decidido de antemano. Domesticada, es una herramienta más : Eliges una dirección entre tus posibilidades, y te mantienes en ella.
+- Ni, position 7. Sin domesticar, la sufres : Imaginas lo peor, o sospechas intenciones ocultas. Domesticada, es una herramienta más : Tomas distancia, y ves lo que de verdad está en juego.
+- Ni, position 8. Sin domesticar, la sufres : Ves el futuro como una amenaza, convencido de que se avecina una desgracia. Domesticada, es una herramienta más : Ves más allá de mañana, y aceptas mejor el cambio.
+- Fe, position 5. Sin domesticar, la sufres : Te sientes aplastado por lo que espera «la gente», o le reprochas que no vea lo que importa. Domesticada, es una herramienta más : Compartes lo que te importa, con palabras que unen.
+- Fe, position 6. Sin domesticar, la sufres : Herido, reprochas a los demás su falta de corazón, o te sientes rechazado. Domesticada, es una herramienta más : Llevas a los demás contigo, y creas lazos que duran.
+- Fe, position 7. Sin domesticar, la sufres : Te crees obligado a agradar, o te sientes culpable y rechazado. Domesticada, es una herramienta más : Expresas tu cariño, y te llevas contigo a la gente, no solo tus ideas.
+- Fe, position 8. Sin domesticar, la sufres : Las emociones se desbordan, o de pronto necesitas aprobación. Domesticada, es una herramienta más : Cuidas de las personas, y del ambiente.
+- Fi, position 5. Sin domesticar, la sufres : Herido, te sientes incomprendido, y te aíslas de los demás. Domesticada, es una herramienta más : Sabes lo que quieres tú, más allá de lo que esperan los demás.
+- Fi, position 6. Sin domesticar, la sufres : Te sientes traicionado, y cierras la puerta para siempre. Domesticada, es una herramienta más : Pones un límite, sin esperar a no poder más.
+- Fi, position 7. Sin domesticar, la sufres : Te vuelves susceptible, y te tomas las cosas como algo personal. Domesticada, es una herramienta más : Sabes lo que de verdad te importa.
+- Fi, position 8. Sin domesticar, la sufres : Aflora una herida, y de pronto te pones a juzgar a los demás. Domesticada, es una herramienta más : Sabes lo que te importa, más allá de lo lógico o lo eficaz.
+- Te, position 5. Sin domesticar, la sufres : Llevado al límite, te vuelves seco y autoritario, y exiges resultados. Domesticada, es una herramienta más : Concretas tus ideas, y las llevas hasta el final.
+- Te, position 6. Sin domesticar, la sufres : Impones tu solución, sin escuchar. Domesticada, es una herramienta más : Transformas tus ideas en resultados que duran.
+- Te, position 7. Sin domesticar, la sufres : Decides demasiado rápido y con demasiada frialdad, o impones «la manera correcta de hacerlo». Domesticada, es una herramienta más : Te organizas, decides, y pones un marco cuando hace falta.
+- Te, position 8. Sin domesticar, la sufres : Quieres controlarlo todo, y decides sin miramientos. Domesticada, es una herramienta más : Llevas tus proyectos hasta el final, y pones un marco claro, sin culpa.
+- Ti, position 5. Sin domesticar, la sufres : Te encierras en debates sin fin, para demostrar que tienes razón. Domesticada, es una herramienta más : Te tomas el tiempo de comprender antes de decidir.
+- Ti, position 6. Sin domesticar, la sufres : Desmontas el razonamiento de los demás, detalle a detalle. Domesticada, es una herramienta más : También compruebas tus propios razonamientos, y cambias un método que ya no funciona.
+- Ti, position 7. Sin domesticar, la sufres : Justificas tus decisiones a posteriori, con razonamientos fríos. Domesticada, es una herramienta más : Tomas distancia, y compruebas que se sostiene antes de lanzarte.
+- Ti, position 8. Sin domesticar, la sufres : Desmontas, punto por punto, todo aquello que valoras. Domesticada, es una herramienta más : Aclaras tus ideas, y defiendes tus valores con argumentos sólidos.
+
 The lab also shows, for each type, the three other types that have the same four functions in the light in a different order (ENFJ, ISTP and ESTP for INFJ). This does not replace the SJ, SP, NF and NT families.
 
 #### The eight positions, in the lab

@@ -131,6 +131,7 @@ with sync_playwright() as p:
             g.goto(U+DE+u); g.evaluate("document.querySelectorAll('details').forEach(d=>d.open=true)"); ok(f'largeur {w} {u}',g.evaluate('document.documentElement.scrollWidth<=innerWidth')); x=g.inner_text('main'); ok(f'texte {u}','undefined' not in x and '{' not in x and 'NaN' not in x)
             if CAP and w==390: g.screenshot(path=str(CAP/('d_'+(u.strip('/') or 'accueil')+'.png')),full_page=True)
     g.set_viewport_size({'width':390,'height':844})
+    g.goto(U+DE); ok('lien vers le laboratoire',g.locator('.liste a').last.get_attribute('href')=='/comprendre/laboratoire/')
     g.goto(U+DE+'contre-validation/')
     for k in range(6): g.click('.choixr[data-v=A]')
     ok('tension sans changer le type','Une tension' in g.inner_text('#contre') and ty()=='INFJ')
@@ -281,8 +282,8 @@ with sync_playwright() as p:
     for t in piles:
         g.goto(U+L+'?type='+t); m=g.evaluate("[...document.querySelectorAll('#memes [data-v]')].map(b=>b.dataset.v)"); ok('mêmes fonctions '+t,sorted(m)==sorted(x for x in piles if x!=t and set(piles[x][:4])==set(piles[t][:4])) and len(m)==3)
         for i in range(8):
-            g.locator('.noeud').nth(i).dispatch_event('click'); d=g.locator('.detail .mur dd').all_inner_texts(); ok(f'maturité {t} {i}',len(d)==(2 if i<4 else 0)); tx|=set(d)
-    ok('64 textes de maturité',len(tx)==64)
+            g.locator('.noeud').nth(i).dispatch_event('click'); d=[x.replace('\u00a0',' ') for x in g.locator('.detail .mur dd').all_inner_texts()]; w=RF[g.inner_text('.detail h3').strip()[:2]]; ok(f'maturité {t} {i}',d==([w['places'][i]['jeune'],w['places'][i]['mur']] if i<4 else [w['ombre'][i-4]['subie'],w['ombre'][i-4]['outil']])); tx|=set(d)
+    ok('128 textes de maturité et d’ombre',len(tx)==128)
     g.click('#memes [data-v]'); ok('ouvre le type voisin',g.inner_text('.eq strong')!=t)
     # Liens vers les autres sites
     LK="()=>[...document.querySelectorAll('[data-ailleurs]')].map(a=>a.dataset.ailleurs+' '+a.href)"

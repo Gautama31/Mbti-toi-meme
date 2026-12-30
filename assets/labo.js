@@ -1,11 +1,11 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js?v=4ff3c474e5';
-import {etiquette,nom} from './types-ui.js?v=4ff3c474e5';
-import {travail,ecouterTravail} from './travail.js?v=4ff3c474e5';
-import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=4ff3c474e5';
-import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=4ff3c474e5';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js?v=9047bb4cc4';
+import {etiquette,nom} from './types-ui.js?v=9047bb4cc4';
+import {travail,ecouterTravail} from './travail.js?v=9047bb4cc4';
+import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=9047bb4cc4';
+import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=9047bb4cc4';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
-import {SIGNES as SIG} from './signes.js?v=4ff3c474e5';
+import {SIGNES as SIG} from './signes.js?v=9047bb4cc4';
 const el=document.getElementById('labo');
 const q=new URLSearchParams(location.search),s0=lire();
 const demande=(q.get('type')||'').toUpperCase();
@@ -33,7 +33,7 @@ function schema(pl){
 function detail(pl){
   const f=pl[place],P=R.positions[place],D=R.fonctions[f],c=famille(f),lum=place<4,ts=typesAvec(f,place).filter(t=>t!==T);
   return '<div class="detail '+c+'" aria-live="polite"><p class="k">'+(place+1)+' · '+mot(P.nom)+' · '+mot(P.repere)+'</p><h3 class="'+c+'">'+sig(f,24)+' '+f+' <small data-m>'+D.nom+'</small></h3><p class="ess">'+ins(D.essence)+'</p>'+
-   (lum?'<p class="court"><span class="small">À cette place :</span> '+mot(ins(D.places[place].court))+'</p>'+p(D.places[place].manifestation)+'<p><span class="reg">'+(place%2?'Vigilance':'Élan')+'</span> <span class="small">: c’est le registre le plus fréquent à cette place</span></p>'+'<dl class="mur"><div><dt>Quand elle est encore jeune</dt><dd>'+ins(D.places[place].jeune)+'</dd></div><div><dt>Quand elle a mûri</dt><dd>'+ins(D.places[place].mur)+'</dd></div></dl>':'')+
+   (lum?'<p class="court"><span class="small">À cette place :</span> '+mot(ins(D.places[place].court))+'</p>'+p(D.places[place].manifestation)+'<p><span class="reg">'+(place%2?'Vigilance':'Élan')+'</span> <span class="small">: c’est le registre le plus fréquent à cette place</span></p>'+'<dl class="mur"><div><dt>Quand elle est encore jeune</dt><dd>'+ins(D.places[place].jeune)+'</dd></div><div><dt>Quand elle a mûri</dt><dd>'+ins(D.places[place].mur)+'</dd></div></dl>':'<dl class="mur"><div><dt>'+R.apprivoiser.subie+'</dt><dd>'+ins(D.ombre[place-4].subie)+'</dd></div><div><dt>'+R.apprivoiser.outil+'</dt><dd>'+ins(D.ombre[place-4].outil)+'</dd></div></dl><p class="court">'+R.apprivoiser.synthese+'</p>')+
    p(P.texte)+(ts.length?'<p class="small">Même place chez '+ts.map(t=>'<button class="tlien" data-a="type" data-v="'+t+'">'+t+'</button>').join(', ')+'</p>':'')+'<div class="defile">'+(place>0?'<button class="sec precedente" data-a="place" data-v="'+(place-1)+'">Fonction précédente\u00a0: '+pl[place-1]+'</button>':'')+(place<7?'<button class="sec suivante" data-a="place" data-v="'+(place+1)+'">Fonction suivante\u00a0: '+pl[place+1]+'</button>':'')+'</div></div>';
 }
 const ETATS=[['naturel','Au naturel'],['exces','En excès'],['stress','Sous stress'],['ombre','Son ombre']];

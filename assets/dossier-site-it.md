@@ -1337,6 +1337,43 @@ _Idea inspired by C.S. Joseph’s “Type Grid Companion” (2022), texts by the
 - Ti, position 3. Still young: Te la prendi quando gli altri non seguono il tuo ragionamento. Matured: Ti diverti a smontare un’idea, anche la tua.
 - Ti, position 4. Still young: Hai paura di passare per stupido, e allora eviti il dibattito. Matured: Fai le tue domande senza vergogna, e impari volentieri.
 
+#### The shadow functions, untamed or tamed, depending on their position
+
+Rifiutare la propria ombra è lasciarla agire al nostro posto. Accettarla è potersene servire.
+
+- Se, position 5. Non addomesticata, la subisci : Allo stremo, reagisci bruscamente, o ti butti negli eccessi. Addomesticata, è uno strumento in più : Improvvisi quando serve, e assapori l’istante.
+- Se, position 6. Non addomesticata, la subisci : Allo stremo, reagisci con durezza, o cerchi l’eccesso. Addomesticata, è uno strumento in più : Lasci andare, ti adatti all’imprevisto, e ti godi l’istante.
+- Se, position 7. Non addomesticata, la subisci : Fuggi nell’eccesso, o nell’immediato. Addomesticata, è uno strumento in più : Ti ancori al presente: il corpo, la natura, il piacere semplice dell’istante.
+- Se, position 8. Non addomesticata, la subisci : Ti lasci trascinare nell’eccesso, nell’agitazione o nella fuga. Addomesticata, è uno strumento in più : Vivi ciò che c’è: l’istante, e il piacere del corpo.
+- Si, position 5. Non addomesticata, la subisci : Allo stremo, ti rifugi nelle abitudini o nei ricordi, o ti preoccupi per la tua salute. Addomesticata, è uno strumento in più : Impari dall’esperienza, e ascolti il tuo corpo.
+- Si, position 6. Non addomesticata, la subisci : Rimugini su un errore, o su un ricordo doloroso. Addomesticata, è uno strumento in più : Ti appoggi alla tua esperienza, con gesti e riferimenti sicuri.
+- Si, position 7. Non addomesticata, la subisci : Fai continui confronti con «prima», o ripeti metodi che hanno fatto il loro tempo. Addomesticata, è uno strumento in più : Ritrovi riferimenti che ti rigenerano, e rispetti i tuoi limiti.
+- Si, position 8. Non addomesticata, la subisci : Continui a ripensare a un errore, o a ciò che è andato storto. Addomesticata, è uno strumento in più : Conservi le lezioni imparate, e le abitudini che ti calmano.
+- Ne, position 5. Non addomesticata, la subisci : Immagini tutti gli scenari, spesso i peggiori, e perdi la rotta. Addomesticata, è uno strumento in più : Prendi in considerazione altre strade, e resti aperto all’imprevisto.
+- Ne, position 6. Non addomesticata, la subisci : Dubiti di tutto, e moltiplichi gli scenari che finiscono male. Addomesticata, è uno strumento in più : Ti apri a strade diverse dalla tua.
+- Ne, position 7. Non addomesticata, la subisci : Vedi complicazioni ovunque, e mille ragioni per dubitare. Addomesticata, è uno strumento in più : Trovi altri modi di fare, a cui non avresti pensato.
+- Ne, position 8. Non addomesticata, la subisci : Vedi minacce ovunque. Addomesticata, è uno strumento in più : Ti apri a possibilità, al di là di ciò che c’è.
+- Ni, position 5. Non addomesticata, la subisci : Ti aggrappi a una sola idea del futuro, spesso cupa. Addomesticata, è uno strumento in più : Scegli una strada, e la percorri fino in fondo.
+- Ni, position 6. Non addomesticata, la subisci : Ti scoraggi, e ti convinci che tutto sia già deciso. Addomesticata, è uno strumento in più : Scegli una direzione tra le tue possibilità, e la mantieni.
+- Ni, position 7. Non addomesticata, la subisci : Immagini il peggio, o sospetti intenzioni nascoste. Addomesticata, è uno strumento in più : Prendi distanza, e vedi che cosa è davvero in gioco.
+- Ni, position 8. Non addomesticata, la subisci : Vedi il futuro come una minaccia, convinto che stia per accadere una disgrazia. Addomesticata, è uno strumento in più : Vedi più lontano di domani, e accetti meglio il cambiamento.
+- Fe, position 5. Non addomesticata, la subisci : Ti senti schiacciato da ciò che «la gente» si aspetta, o le rimproveri di non vedere ciò che conta. Addomesticata, è uno strumento in più : Condividi ciò che conta per te, con parole che uniscono.
+- Fe, position 6. Non addomesticata, la subisci : Ferito, rimproveri agli altri di non avere cuore, o ti senti rifiutato. Addomesticata, è uno strumento in più : Porti gli altri con te, e crei legami che durano.
+- Fe, position 7. Non addomesticata, la subisci : Ti credi obbligato a piacere, o ti senti in colpa e rifiutato. Addomesticata, è uno strumento in più : Esprimi il tuo affetto, e coinvolgi le persone, non solo le tue idee.
+- Fe, position 8. Non addomesticata, la subisci : Le emozioni traboccano, o all’improvviso hai bisogno di approvazione. Addomesticata, è uno strumento in più : Ti prendi cura delle persone, e dell’atmosfera.
+- Fi, position 5. Non addomesticata, la subisci : Ferito, ti senti incompreso, e ti isoli dagli altri. Addomesticata, è uno strumento in più : Sai che cosa vuoi tu, al di là delle attese degli altri.
+- Fi, position 6. Non addomesticata, la subisci : Ti senti tradito, e chiudi la porta senza appello. Addomesticata, è uno strumento in più : Metti un limite, senza aspettare di essere allo stremo.
+- Fi, position 7. Non addomesticata, la subisci : Diventi permaloso, e prendi le cose sul personale. Addomesticata, è uno strumento in più : Sai che cosa conta davvero per te.
+- Fi, position 8. Non addomesticata, la subisci : Una ferita riemerge, e all’improvviso ti metti a giudicare gli altri. Addomesticata, è uno strumento in più : Sai che cosa conta per te, al di là di ciò che è logico o efficace.
+- Te, position 5. Non addomesticata, la subisci : Portato al limite, diventi secco e autoritario, e pretendi risultati. Addomesticata, è uno strumento in più : Concretizzi le tue idee, e le porti fino in fondo.
+- Te, position 6. Non addomesticata, la subisci : Imponi la tua soluzione, senza ascoltare. Addomesticata, è uno strumento in più : Trasformi le tue idee in risultati che durano.
+- Te, position 7. Non addomesticata, la subisci : Decidi troppo in fretta e troppo freddamente, o imponi «il modo giusto di fare». Addomesticata, è uno strumento in più : Ti organizzi, decidi, e metti una cornice quando serve.
+- Te, position 8. Non addomesticata, la subisci : Vuoi controllare tutto, e decidi senza riguardi. Addomesticata, è uno strumento in più : Porti a termine i tuoi progetti, e metti una cornice chiara, senza sensi di colpa.
+- Ti, position 5. Non addomesticata, la subisci : Ti chiudi in dibattiti senza fine, per dimostrare che hai ragione. Addomesticata, è uno strumento in più : Ti prendi il tempo di capire prima di decidere.
+- Ti, position 6. Non addomesticata, la subisci : Smonti il ragionamento degli altri, dettaglio dopo dettaglio. Addomesticata, è uno strumento in più : Verifichi anche i tuoi ragionamenti, e cambi un metodo che non funziona più.
+- Ti, position 7. Non addomesticata, la subisci : Giustifichi le tue scelte a posteriori, con ragionamenti freddi. Addomesticata, è uno strumento in più : Prendi distanza, e verifichi che regga prima di lanciarti.
+- Ti, position 8. Non addomesticata, la subisci : Smonti, punto per punto, tutto ciò a cui tieni. Addomesticata, è uno strumento in più : Chiarisci le tue idee, e difendi i tuoi valori con argomenti solidi.
+
 The lab also shows, for each type, the three other types that have the same four functions in the light in a different order (ENFJ, ISTP and ESTP for INFJ). This does not replace the SJ, SP, NF and NT families.
 
 #### The eight positions, in the lab

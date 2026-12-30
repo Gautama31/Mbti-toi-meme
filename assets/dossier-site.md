@@ -1337,6 +1337,43 @@ _Idée inspirée du « Type Grid Companion » de C.S. Joseph (2022), textes du s
 - Ti, place 3. Encore jeune : On se vexe quand les autres ne suivent pas son raisonnement. Mûrie : On s’amuse à démonter une idée, même la sienne.
 - Ti, place 4. Encore jeune : On a peur de passer pour bête, alors on évite le débat. Mûrie : On pose ses questions sans honte, et on apprend volontiers.
 
+#### Les fonctions d’ombre, non apprivoisées ou apprivoisées, selon leur place
+
+Refuser son ombre, c’est la laisser agir à notre place. L’accepter, c’est pouvoir s’en servir.
+
+- Se, place 5. Non apprivoisée, on la subit : À bout, on réagit brusquement, ou on se jette dans l’excès. Apprivoisée, c’est un outil de plus : On improvise quand il le faut, et on goûte l’instant.
+- Se, place 6. Non apprivoisée, on la subit : À bout, on réagit brutalement, ou on cherche l’excès. Apprivoisée, c’est un outil de plus : On lâche prise, on s’adapte à l’imprévu, et on profite de l’instant.
+- Se, place 7. Non apprivoisée, on la subit : On fuit dans l’excès, ou dans l’immédiat. Apprivoisée, c’est un outil de plus : On s’ancre dans le présent : le corps, la nature, le plaisir simple de l’instant.
+- Se, place 8. Non apprivoisée, on la subit : On se laisse entraîner dans l’excès, l’agitation ou la fuite. Apprivoisée, c’est un outil de plus : On vit ce qui est là : l’instant, et le plaisir du corps.
+- Si, place 5. Non apprivoisée, on la subit : À bout, on se replie sur ses habitudes ou ses souvenirs, ou on s’inquiète pour sa santé. Apprivoisée, c’est un outil de plus : On tire les leçons de l’expérience, et on écoute son corps.
+- Si, place 6. Non apprivoisée, on la subit : On rumine une erreur, ou un souvenir douloureux. Apprivoisée, c’est un outil de plus : On s’appuie sur son expérience, avec des gestes et des repères sûrs.
+- Si, place 7. Non apprivoisée, on la subit : On compare sans cesse avec « avant », ou on répète des méthodes qui ont fait leur temps. Apprivoisée, c’est un outil de plus : On retrouve des repères qui ressourcent, et on respecte ses limites.
+- Si, place 8. Non apprivoisée, on la subit : On ressasse une erreur, ou ce qui a mal tourné. Apprivoisée, c’est un outil de plus : On garde les leçons apprises, et les habitudes qui apaisent.
+- Ne, place 5. Non apprivoisée, on la subit : On imagine tous les scénarios, souvent les pires, et on perd son cap. Apprivoisée, c’est un outil de plus : On envisage d’autres chemins, et on reste ouvert à l’imprévu.
+- Ne, place 6. Non apprivoisée, on la subit : On doute de tout, et on multiplie les scénarios qui tournent mal. Apprivoisée, c’est un outil de plus : On s’ouvre à d’autres chemins que le sien.
+- Ne, place 7. Non apprivoisée, on la subit : On voit des complications partout, et mille raisons de douter. Apprivoisée, c’est un outil de plus : On trouve d’autres façons de faire, auxquelles on n’aurait pas pensé.
+- Ne, place 8. Non apprivoisée, on la subit : On voit des menaces partout. Apprivoisée, c’est un outil de plus : On s’ouvre à des possibles, au-delà de ce qui est là.
+- Ni, place 5. Non apprivoisée, on la subit : On s’accroche à une seule idée de l’avenir, souvent sombre. Apprivoisée, c’est un outil de plus : On choisit une voie, et on la mène jusqu’au bout.
+- Ni, place 6. Non apprivoisée, on la subit : On se décourage, et on se persuade que tout est joué d’avance. Apprivoisée, c’est un outil de plus : On choisit une direction parmi ses possibles, et on s’y tient.
+- Ni, place 7. Non apprivoisée, on la subit : On imagine le pire, ou on soupçonne des intentions cachées. Apprivoisée, c’est un outil de plus : On prend du recul, et on voit ce qui se joue vraiment.
+- Ni, place 8. Non apprivoisée, on la subit : On voit l’avenir comme une menace, persuadé qu’un malheur se prépare. Apprivoisée, c’est un outil de plus : On voit plus loin que demain, et on accepte mieux le changement.
+- Fe, place 5. Non apprivoisée, on la subit : On se sent écrasé par ce que « les gens » attendent, ou on leur reproche de ne pas voir ce qui compte. Apprivoisée, c’est un outil de plus : On partage ce qui compte pour soi, avec des mots qui rassemblent.
+- Fe, place 6. Non apprivoisée, on la subit : Blessé, on reproche aux autres leur manque de cœur, ou on se sent rejeté. Apprivoisée, c’est un outil de plus : On embarque les autres avec soi, et on crée des liens qui durent.
+- Fe, place 7. Non apprivoisée, on la subit : On se croit obligé de plaire, ou on se sent coupable et rejeté. Apprivoisée, c’est un outil de plus : On dit son attachement, et on embarque les gens, pas seulement ses idées.
+- Fe, place 8. Non apprivoisée, on la subit : Les émotions débordent, ou on a soudain besoin d’être approuvé. Apprivoisée, c’est un outil de plus : On prend soin des personnes, et de l’ambiance.
+- Fi, place 5. Non apprivoisée, on la subit : Blessé, on se sent incompris, et on se coupe des autres. Apprivoisée, c’est un outil de plus : On sait ce qu’on veut, soi, au-delà des attentes des autres.
+- Fi, place 6. Non apprivoisée, on la subit : On se sent trahi, et on ferme la porte sans appel. Apprivoisée, c’est un outil de plus : On pose une limite, sans attendre d’être à bout.
+- Fi, place 7. Non apprivoisée, on la subit : On devient susceptible, et on prend les choses pour soi. Apprivoisée, c’est un outil de plus : On sait ce qui compte vraiment pour soi.
+- Fi, place 8. Non apprivoisée, on la subit : Une blessure surgit, et on se met soudain à juger les autres. Apprivoisée, c’est un outil de plus : On sait ce qui compte pour soi, au-delà de ce qui est logique ou efficace.
+- Te, place 5. Non apprivoisée, on la subit : Poussé à bout, on devient sec et autoritaire, et on exige des résultats. Apprivoisée, c’est un outil de plus : On concrétise ses idées, et on les mène jusqu’au bout.
+- Te, place 6. Non apprivoisée, on la subit : On impose sa solution, sans écouter. Apprivoisée, c’est un outil de plus : On transforme ses idées en résultats qui durent.
+- Te, place 7. Non apprivoisée, on la subit : On décide trop vite et trop froidement, ou on impose « la bonne façon de faire ». Apprivoisée, c’est un outil de plus : On s’organise, on décide, et on pose un cadre quand il en faut un.
+- Te, place 8. Non apprivoisée, on la subit : On veut tout contrôler, et on tranche sans égards. Apprivoisée, c’est un outil de plus : On mène ses projets au bout, et on pose un cadre clair, sans culpabilité.
+- Ti, place 5. Non apprivoisée, on la subit : On s’enferme dans des débats sans fin, pour prouver qu’on a raison. Apprivoisée, c’est un outil de plus : On prend le temps de comprendre avant de trancher.
+- Ti, place 6. Non apprivoisée, on la subit : On démonte le raisonnement des autres, détail après détail. Apprivoisée, c’est un outil de plus : On vérifie aussi ses propres raisonnements, et on change une méthode qui ne marche plus.
+- Ti, place 7. Non apprivoisée, on la subit : On justifie ses choix après coup, avec des raisonnements froids. Apprivoisée, c’est un outil de plus : On prend du recul, et on vérifie que ça tient avant de se lancer.
+- Ti, place 8. Non apprivoisée, on la subit : On démonte, point par point, tout ce à quoi on tient. Apprivoisée, c’est un outil de plus : On clarifie ses idées, et on défend ses valeurs avec des arguments solides.
+
 Le laboratoire montre aussi, pour chaque type, les trois autres types qui ont les mêmes quatre fonctions de lumière dans un autre ordre (ENFJ, ISTP et ESTP pour INFJ). Ce rapprochement ne remplace pas les familles SJ, SP, NF et NT.
 
 #### Les huit places, au laboratoire

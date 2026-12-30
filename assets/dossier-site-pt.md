@@ -1337,6 +1337,43 @@ _Idea inspired by C.S. Joseph’s “Type Grid Companion” (2022), texts by the
 - Ti, position 3. Still young: Você se chateia quando os outros não acompanham o seu raciocínio. Matured: Você se diverte desmontando uma ideia, até a sua.
 - Ti, position 4. Still young: Você tem medo de passar por bobo, então evita o debate. Matured: Você faz as suas perguntas sem vergonha, e aprende com gosto.
 
+#### The shadow functions, untamed or tamed, depending on their position
+
+Recusar a própria sombra é deixar que ela aja em nosso lugar. Aceitá-la é poder usá-la.
+
+- Se, position 5. Não domada, ela domina você : No limite, você reage de forma brusca, ou se joga no excesso. Domada, é uma ferramenta a mais : Você improvisa quando é preciso, e saboreia o instante.
+- Se, position 6. Não domada, ela domina você : No limite, você reage com dureza, ou busca o excesso. Domada, é uma ferramenta a mais : Você se solta, se adapta ao imprevisto, e aproveita o instante.
+- Se, position 7. Não domada, ela domina você : Você foge para o excesso, ou para o imediato. Domada, é uma ferramenta a mais : Você se ancora no presente: o corpo, a natureza, o prazer simples do instante.
+- Se, position 8. Não domada, ela domina você : Você se deixa levar pelo excesso, pela agitação ou pela fuga. Domada, é uma ferramenta a mais : Você vive o que está aí: o instante, e o prazer do corpo.
+- Si, position 5. Não domada, ela domina você : No limite, você se refugia em seus hábitos ou lembranças, ou se preocupa com a saúde. Domada, é uma ferramenta a mais : Você aprende com a experiência, e escuta o seu corpo.
+- Si, position 6. Não domada, ela domina você : Você fica remoendo um erro, ou uma lembrança dolorosa. Domada, é uma ferramenta a mais : Você se apoia na sua experiência, com gestos e referências seguras.
+- Si, position 7. Não domada, ela domina você : Você compara sem parar com “antes”, ou repete métodos que já tiveram seu tempo. Domada, é uma ferramenta a mais : Você reencontra referências que o renovam, e respeita seus limites.
+- Si, position 8. Não domada, ela domina você : Você fica repassando um erro, ou o que deu errado. Domada, é uma ferramenta a mais : Você guarda as lições aprendidas, e os hábitos que acalmam.
+- Ne, position 5. Não domada, ela domina você : Você imagina todos os cenários, muitas vezes os piores, e perde o rumo. Domada, é uma ferramenta a mais : Você considera outros caminhos, e continua aberto ao imprevisto.
+- Ne, position 6. Não domada, ela domina você : Você duvida de tudo, e multiplica os cenários que acabam mal. Domada, é uma ferramenta a mais : Você se abre a caminhos diferentes do seu.
+- Ne, position 7. Não domada, ela domina você : Você vê complicações em toda parte, e mil razões para duvidar. Domada, é uma ferramenta a mais : Você encontra outras maneiras de fazer, nas quais não teria pensado.
+- Ne, position 8. Não domada, ela domina você : Você vê ameaças em toda parte. Domada, é uma ferramenta a mais : Você se abre a possibilidades, além do que está aí.
+- Ni, position 5. Não domada, ela domina você : Você se agarra a uma única ideia do futuro, muitas vezes sombria. Domada, é uma ferramenta a mais : Você escolhe um caminho, e o segue até o fim.
+- Ni, position 6. Não domada, ela domina você : Você desanima, e se convence de que tudo já está decidido. Domada, é uma ferramenta a mais : Você escolhe uma direção entre suas possibilidades, e se mantém nela.
+- Ni, position 7. Não domada, ela domina você : Você imagina o pior, ou suspeita de intenções ocultas. Domada, é uma ferramenta a mais : Você toma distância, e vê o que realmente está em jogo.
+- Ni, position 8. Não domada, ela domina você : Você vê o futuro como uma ameaça, convencido de que uma desgraça se aproxima. Domada, é uma ferramenta a mais : Você vê mais longe do que amanhã, e aceita melhor a mudança.
+- Fe, position 5. Não domada, ela domina você : Você se sente esmagado pelo que “as pessoas” esperam, ou as acusa de não ver o que importa. Domada, é uma ferramenta a mais : Você compartilha o que importa para você, com palavras que unem.
+- Fe, position 6. Não domada, ela domina você : Ferido, você acusa os outros de falta de coração, ou se sente rejeitado. Domada, é uma ferramenta a mais : Você leva os outros com você, e cria laços que duram.
+- Fe, position 7. Não domada, ela domina você : Você se sente obrigado a agradar, ou se sente culpado e rejeitado. Domada, é uma ferramenta a mais : Você expressa seu afeto, e envolve as pessoas, não só suas ideias.
+- Fe, position 8. Não domada, ela domina você : As emoções transbordam, ou de repente você precisa de aprovação. Domada, é uma ferramenta a mais : Você cuida das pessoas, e do ambiente.
+- Fi, position 5. Não domada, ela domina você : Ferido, você se sente incompreendido, e se afasta dos outros. Domada, é uma ferramenta a mais : Você sabe o que você mesmo quer, além do que os outros esperam.
+- Fi, position 6. Não domada, ela domina você : Você se sente traído, e fecha a porta de vez. Domada, é uma ferramenta a mais : Você põe um limite, sem esperar chegar ao esgotamento.
+- Fi, position 7. Não domada, ela domina você : Você fica suscetível, e leva as coisas para o lado pessoal. Domada, é uma ferramenta a mais : Você sabe o que realmente importa para você.
+- Fi, position 8. Não domada, ela domina você : Uma ferida vem à tona, e de repente você começa a julgar os outros. Domada, é uma ferramenta a mais : Você sabe o que importa para você, além do que é lógico ou eficaz.
+- Te, position 5. Não domada, ela domina você : Levado ao limite, você fica seco e autoritário, e exige resultados. Domada, é uma ferramenta a mais : Você concretiza suas ideias, e as leva até o fim.
+- Te, position 6. Não domada, ela domina você : Você impõe sua solução, sem escutar. Domada, é uma ferramenta a mais : Você transforma suas ideias em resultados que duram.
+- Te, position 7. Não domada, ela domina você : Você decide rápido demais e com frieza demais, ou impõe “o jeito certo de fazer”. Domada, é uma ferramenta a mais : Você se organiza, decide, e estabelece um limite claro quando é preciso.
+- Te, position 8. Não domada, ela domina você : Você quer controlar tudo, e decide sem consideração. Domada, é uma ferramenta a mais : Você leva seus projetos até o fim, e estabelece regras claras, sem culpa.
+- Ti, position 5. Não domada, ela domina você : Você se fecha em debates sem fim, para provar que tem razão. Domada, é uma ferramenta a mais : Você dedica tempo a compreender antes de decidir.
+- Ti, position 6. Não domada, ela domina você : Você desmonta o raciocínio dos outros, detalhe por detalhe. Domada, é uma ferramenta a mais : Você também verifica seus próprios raciocínios, e muda um método que já não funciona.
+- Ti, position 7. Não domada, ela domina você : Você justifica suas escolhas depois, com raciocínios frios. Domada, é uma ferramenta a mais : Você toma distância, e verifica se aquilo se sustenta antes de se lançar.
+- Ti, position 8. Não domada, ela domina você : Você desmonta, ponto por ponto, tudo o que lhe é caro. Domada, é uma ferramenta a mais : Você esclarece suas ideias, e defende seus valores com argumentos sólidos.
+
 The lab also shows, for each type, the three other types that have the same four functions in the light in a different order (ENFJ, ISTP and ESTP for INFJ). This does not replace the SJ, SP, NF and NT families.
 
 #### The eight positions, in the lab

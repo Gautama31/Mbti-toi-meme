@@ -1082,3 +1082,72 @@ P654|Sí.
 1224|Recuperar mis respuestas
 1225|En iPhone y iPad, tus respuestas no pasan solas a la aplicación.
 1226|Pasar, volverá al final
+1227|Sin domesticar, la sufres
+1228|Domesticada, es una herramienta más
+1229|Rechazar tu sombra es dejar que actúe en tu lugar. Aceptarla es poder servirte de ella.
+1230|Llevado al límite, te vuelves seco y autoritario, y exiges resultados.
+1231|Concretas tus ideas, y las llevas hasta el final.
+1232|Te encierras en debates sin fin, para demostrar que tienes razón.
+1233|Te tomas el tiempo de comprender antes de decidir.
+1234|Te sientes aplastado por lo que espera «la gente», o le reprochas que no vea lo que importa.
+1235|Compartes lo que te importa, con palabras que unen.
+1236|Herido, te sientes incomprendido, y te aíslas de los demás.
+1237|Sabes lo que quieres tú, más allá de lo que esperan los demás.
+1238|Imaginas todos los escenarios, a menudo los peores, y pierdes el rumbo.
+1239|Contemplas otros caminos, y sigues abierto a lo imprevisto.
+1240|Te aferras a una sola idea del futuro, a menudo sombría.
+1241|Eliges un camino, y lo recorres hasta el final.
+1242|Al límite de tus fuerzas, reaccionas con brusquedad, o te lanzas al exceso.
+1243|Improvisas cuando hace falta, y saboreas el instante.
+1244|Al límite de tus fuerzas, te refugias en tus costumbres o tus recuerdos, o te preocupas por tu salud.
+1245|Aprendes de la experiencia, y escuchas a tu cuerpo.
+1246|Impones tu solución, sin escuchar.
+1247|Transformas tus ideas en resultados que duran.
+1248|Desmontas el razonamiento de los demás, detalle a detalle.
+1249|También compruebas tus propios razonamientos, y cambias un método que ya no funciona.
+1250|Herido, reprochas a los demás su falta de corazón, o te sientes rechazado.
+1251|Llevas a los demás contigo, y creas lazos que duran.
+1252|Te sientes traicionado, y cierras la puerta para siempre.
+1253|Pones un límite, sin esperar a no poder más.
+1254|Dudas de todo, y multiplicas los escenarios que acaban mal.
+1255|Te abres a caminos distintos del tuyo.
+1256|Te desanimas, y te convences de que todo está decidido de antemano.
+1257|Eliges una dirección entre tus posibilidades, y te mantienes en ella.
+1258|Al límite de tus fuerzas, reaccionas con dureza, o buscas el exceso.
+1259|Te sueltas, te adaptas a lo imprevisto, y disfrutas del instante.
+1260|Le das vueltas a un error, o a un recuerdo doloroso.
+1261|Te apoyas en tu experiencia, con gestos y referencias seguras.
+1262|Decides demasiado rápido y con demasiada frialdad, o impones «la manera correcta de hacerlo».
+1263|Te organizas, decides, y pones un marco cuando hace falta.
+1264|Justificas tus decisiones a posteriori, con razonamientos fríos.
+1265|Tomas distancia, y compruebas que se sostiene antes de lanzarte.
+1266|Te crees obligado a agradar, o te sientes culpable y rechazado.
+1267|Expresas tu cariño, y te llevas contigo a la gente, no solo tus ideas.
+1268|Te vuelves susceptible, y te tomas las cosas como algo personal.
+1269|Sabes lo que de verdad te importa.
+1270|Ves complicaciones por todas partes, y mil razones para dudar.
+1271|Encuentras otras maneras de hacer, en las que no habrías pensado.
+1272|Imaginas lo peor, o sospechas intenciones ocultas.
+1273|Tomas distancia, y ves lo que de verdad está en juego.
+1274|Huyes hacia el exceso, o hacia lo inmediato.
+1275|Te anclas en el presente: el cuerpo, la naturaleza, el placer sencillo del instante.
+1276|Comparas sin cesar con «antes», o repites métodos que ya han pasado a la historia.
+1277|Recuperas referencias que te renuevan, y respetas tus límites.
+1278|Quieres controlarlo todo, y decides sin miramientos.
+1279|Llevas tus proyectos hasta el final, y pones un marco claro, sin culpa.
+1280|Desmontas, punto por punto, todo aquello que valoras.
+1281|Aclaras tus ideas, y defiendes tus valores con argumentos sólidos.
+1282|Las emociones se desbordan, o de pronto necesitas aprobación.
+1283|Cuidas de las personas, y del ambiente.
+1284|Aflora una herida, y de pronto te pones a juzgar a los demás.
+1285|Sabes lo que te importa, más allá de lo lógico o lo eficaz.
+1286|Ves amenazas por todas partes.
+1287|Te abres a posibilidades, más allá de lo que hay.
+1288|Ves el futuro como una amenaza, convencido de que se avecina una desgracia.
+1289|Ves más allá de mañana, y aceptas mejor el cambio.
+1290|Te dejas arrastrar al exceso, la agitación o la huida.
+1291|Vives lo que hay: el instante, y el placer del cuerpo.
+1292|Le das vueltas y más vueltas a un error, o a lo que salió mal.
+1293|Conservas las lecciones aprendidas, y las costumbres que te calman.
+1294|Descubrir otro tipo
+1295|El laboratorio de los {0} tipos.

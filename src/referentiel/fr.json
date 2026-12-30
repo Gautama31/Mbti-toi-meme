@@ -32,7 +32,25 @@
         }
       ],
       "debordement": "le monde concret envahit : excès de nourriture, d’achats, d’écrans, de sensations, ou obsession d’un détail extérieur.",
-      "appui": "bouger, faire quelque chose de concret avec tes mains, sortir"
+      "appui": "bouger, faire quelque chose de concret avec tes mains, sortir",
+      "ombre": [
+        {
+          "subie": "À bout, on réagit brusquement, ou on se jette dans l’excès.",
+          "outil": "On improvise quand il le faut, et on goûte l’instant."
+        },
+        {
+          "subie": "À bout, on réagit brutalement, ou on cherche l’excès.",
+          "outil": "On lâche prise, on s’adapte à l’imprévu, et on profite de l’instant."
+        },
+        {
+          "subie": "On fuit dans l’excès, ou dans l’immédiat.",
+          "outil": "On s’ancre dans le présent : le corps, la nature, le plaisir simple de l’instant."
+        },
+        {
+          "subie": "On se laisse entraîner dans l’excès, l’agitation ou la fuite.",
+          "outil": "On vit ce qui est là : l’instant, et le plaisir du corps."
+        }
+      ]
     },
     "Si": {
       "nom": "Sensation introvertie",
@@ -65,7 +83,25 @@
         }
       ],
       "debordement": "repli sur le corps et le passé : petits maux grossis, ressassement, rigidité inhabituelle.",
-      "appui": "retrouver tes repères, tes routines, des lieux familiers"
+      "appui": "retrouver tes repères, tes routines, des lieux familiers",
+      "ombre": [
+        {
+          "subie": "À bout, on se replie sur ses habitudes ou ses souvenirs, ou on s’inquiète pour sa santé.",
+          "outil": "On tire les leçons de l’expérience, et on écoute son corps."
+        },
+        {
+          "subie": "On rumine une erreur, ou un souvenir douloureux.",
+          "outil": "On s’appuie sur son expérience, avec des gestes et des repères sûrs."
+        },
+        {
+          "subie": "On compare sans cesse avec « avant », ou on répète des méthodes qui ont fait leur temps.",
+          "outil": "On retrouve des repères qui ressourcent, et on respecte ses limites."
+        },
+        {
+          "subie": "On ressasse une erreur, ou ce qui a mal tourné.",
+          "outil": "On garde les leçons apprises, et les habitudes qui apaisent."
+        }
+      ]
     },
     "Ne": {
       "nom": "iNtuition extravertie",
@@ -98,7 +134,25 @@
         }
       ],
       "debordement": "l’imaginaire s’emballe en noir : scénarios catastrophes, tout ce qui pourrait mal tourner.",
-      "appui": "ouvrir des possibles, parler d’idées, changer d’air"
+      "appui": "ouvrir des possibles, parler d’idées, changer d’air",
+      "ombre": [
+        {
+          "subie": "On imagine tous les scénarios, souvent les pires, et on perd son cap.",
+          "outil": "On envisage d’autres chemins, et on reste ouvert à l’imprévu."
+        },
+        {
+          "subie": "On doute de tout, et on multiplie les scénarios qui tournent mal.",
+          "outil": "On s’ouvre à d’autres chemins que le sien."
+        },
+        {
+          "subie": "On voit des complications partout, et mille raisons de douter.",
+          "outil": "On trouve d’autres façons de faire, auxquelles on n’aurait pas pensé."
+        },
+        {
+          "subie": "On voit des menaces partout.",
+          "outil": "On s’ouvre à des possibles, au-delà de ce qui est là."
+        }
+      ]
     },
     "Ni": {
       "nom": "iNtuition introvertie",
@@ -131,7 +185,25 @@
         }
       ],
       "debordement": "des pressentiments sombres, l’impression qu’un sens caché et menaçant se cache derrière les choses.",
-      "appui": "prendre du recul seul, laisser une vue d’ensemble se reformer"
+      "appui": "prendre du recul seul, laisser une vue d’ensemble se reformer",
+      "ombre": [
+        {
+          "subie": "On s’accroche à une seule idée de l’avenir, souvent sombre.",
+          "outil": "On choisit une voie, et on la mène jusqu’au bout."
+        },
+        {
+          "subie": "On se décourage, et on se persuade que tout est joué d’avance.",
+          "outil": "On choisit une direction parmi ses possibles, et on s’y tient."
+        },
+        {
+          "subie": "On imagine le pire, ou on soupçonne des intentions cachées.",
+          "outil": "On prend du recul, et on voit ce qui se joue vraiment."
+        },
+        {
+          "subie": "On voit l’avenir comme une menace, persuadé qu’un malheur se prépare.",
+          "outil": "On voit plus loin que demain, et on accepte mieux le changement."
+        }
+      ]
     },
     "Fe": {
       "nom": "Feeling extraverti",
@@ -164,7 +236,25 @@
         }
       ],
       "debordement": "le débordement émotionnel : hypersensibilité au regard des autres, impression de ne pas être aimé.",
-      "appui": "parler à quelqu’un de confiance, retrouver du lien"
+      "appui": "parler à quelqu’un de confiance, retrouver du lien",
+      "ombre": [
+        {
+          "subie": "On se sent écrasé par ce que « les gens » attendent, ou on leur reproche de ne pas voir ce qui compte.",
+          "outil": "On partage ce qui compte pour soi, avec des mots qui rassemblent."
+        },
+        {
+          "subie": "Blessé, on reproche aux autres leur manque de cœur, ou on se sent rejeté.",
+          "outil": "On embarque les autres avec soi, et on crée des liens qui durent."
+        },
+        {
+          "subie": "On se croit obligé de plaire, ou on se sent coupable et rejeté.",
+          "outil": "On dit son attachement, et on embarque les gens, pas seulement ses idées."
+        },
+        {
+          "subie": "Les émotions débordent, ou on a soudain besoin d’être approuvé.",
+          "outil": "On prend soin des personnes, et de l’ambiance."
+        }
+      ]
     },
     "Fi": {
       "nom": "Feeling introverti",
@@ -197,7 +287,25 @@
         }
       ],
       "debordement": "les émotions intimes prennent le dessus : sentiment d’être incompris, vulnérabilité inhabituelle.",
-      "appui": "reprendre contact avec ce qui compte pour toi, écrire"
+      "appui": "reprendre contact avec ce qui compte pour toi, écrire",
+      "ombre": [
+        {
+          "subie": "Blessé, on se sent incompris, et on se coupe des autres.",
+          "outil": "On sait ce qu’on veut, soi, au-delà des attentes des autres."
+        },
+        {
+          "subie": "On se sent trahi, et on ferme la porte sans appel.",
+          "outil": "On pose une limite, sans attendre d’être à bout."
+        },
+        {
+          "subie": "On devient susceptible, et on prend les choses pour soi.",
+          "outil": "On sait ce qui compte vraiment pour soi."
+        },
+        {
+          "subie": "Une blessure surgit, et on se met soudain à juger les autres.",
+          "outil": "On sait ce qui compte pour soi, au-delà de ce qui est logique ou efficace."
+        }
+      ]
     },
     "Te": {
       "nom": "Thinking extraverti",
@@ -230,7 +338,25 @@
         }
       ],
       "debordement": "la rage d’organiser : des reproches d’incompétence, des décisions hâtives et tranchantes.",
-      "appui": "remettre un plan d’action simple, avancer d’un pas mesurable"
+      "appui": "remettre un plan d’action simple, avancer d’un pas mesurable",
+      "ombre": [
+        {
+          "subie": "Poussé à bout, on devient sec et autoritaire, et on exige des résultats.",
+          "outil": "On concrétise ses idées, et on les mène jusqu’au bout."
+        },
+        {
+          "subie": "On impose sa solution, sans écouter.",
+          "outil": "On transforme ses idées en résultats qui durent."
+        },
+        {
+          "subie": "On décide trop vite et trop froidement, ou on impose « la bonne façon de faire ».",
+          "outil": "On s’organise, on décide, et on pose un cadre quand il en faut un."
+        },
+        {
+          "subie": "On veut tout contrôler, et on tranche sans égards.",
+          "outil": "On mène ses projets au bout, et on pose un cadre clair, sans culpabilité."
+        }
+      ]
     },
     "Ti": {
       "nom": "Thinking introverti",
@@ -263,7 +389,25 @@
         }
       ],
       "debordement": "la critique froide : des jugements logiques cassants, et un sentiment d’incompétence.",
-      "appui": "comprendre ce qui s’est passé, remettre de la logique"
+      "appui": "comprendre ce qui s’est passé, remettre de la logique",
+      "ombre": [
+        {
+          "subie": "On s’enferme dans des débats sans fin, pour prouver qu’on a raison.",
+          "outil": "On prend le temps de comprendre avant de trancher."
+        },
+        {
+          "subie": "On démonte le raisonnement des autres, détail après détail.",
+          "outil": "On vérifie aussi ses propres raisonnements, et on change une méthode qui ne marche plus."
+        },
+        {
+          "subie": "On justifie ses choix après coup, avec des raisonnements froids.",
+          "outil": "On prend du recul, et on vérifie que ça tient avant de se lancer."
+        },
+        {
+          "subie": "On démonte, point par point, tout ce à quoi on tient.",
+          "outil": "On clarifie ses idées, et on défend ses valeurs avec des arguments solides."
+        }
+      ]
     }
   },
   "positions": [
@@ -1025,7 +1169,10 @@
     "modeles": "Elle est au premier plan chez",
     "regarde": "Observe les moments où leur manière de faire tombe juste.",
     "apres": "Une fois travaillée, elle devient une vraie fonction",
-    "clin": "Et si tu es là, en train de lire tout ça, tu as déjà commencé : tu prends du recul sur tes forces, tes faiblesses et les défauts de tes qualités 😉"
+    "clin": "Et si tu es là, en train de lire tout ça, tu as déjà commencé : tu prends du recul sur tes forces, tes faiblesses et les défauts de tes qualités 😉",
+    "subie": "Non apprivoisée, on la subit",
+    "outil": "Apprivoisée, c’est un outil de plus",
+    "synthese": "Refuser son ombre, c’est la laisser agir à notre place. L’accepter, c’est pouvoir s’en servir."
   },
   "jeux": {
     "debutant": {

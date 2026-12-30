@@ -1083,3 +1083,72 @@ P654|Sì.
 1224|Riprendere le mie risposte
 1225|Su iPhone e iPad, le tue risposte non passano da sole nell’applicazione.
 1226|Salta, tornerà alla fine
+1227|Non addomesticata, la subisci
+1228|Addomesticata, è uno strumento in più
+1229|Rifiutare la propria ombra è lasciarla agire al nostro posto. Accettarla è potersene servire.
+1230|Portato al limite, diventi secco e autoritario, e pretendi risultati.
+1231|Concretizzi le tue idee, e le porti fino in fondo.
+1232|Ti chiudi in dibattiti senza fine, per dimostrare che hai ragione.
+1233|Ti prendi il tempo di capire prima di decidere.
+1234|Ti senti schiacciato da ciò che «la gente» si aspetta, o le rimproveri di non vedere ciò che conta.
+1235|Condividi ciò che conta per te, con parole che uniscono.
+1236|Ferito, ti senti incompreso, e ti isoli dagli altri.
+1237|Sai che cosa vuoi tu, al di là delle attese degli altri.
+1238|Immagini tutti gli scenari, spesso i peggiori, e perdi la rotta.
+1239|Prendi in considerazione altre strade, e resti aperto all’imprevisto.
+1240|Ti aggrappi a una sola idea del futuro, spesso cupa.
+1241|Scegli una strada, e la percorri fino in fondo.
+1242|Allo stremo, reagisci bruscamente, o ti butti negli eccessi.
+1243|Improvvisi quando serve, e assapori l’istante.
+1244|Allo stremo, ti rifugi nelle abitudini o nei ricordi, o ti preoccupi per la tua salute.
+1245|Impari dall’esperienza, e ascolti il tuo corpo.
+1246|Imponi la tua soluzione, senza ascoltare.
+1247|Trasformi le tue idee in risultati che durano.
+1248|Smonti il ragionamento degli altri, dettaglio dopo dettaglio.
+1249|Verifichi anche i tuoi ragionamenti, e cambi un metodo che non funziona più.
+1250|Ferito, rimproveri agli altri di non avere cuore, o ti senti rifiutato.
+1251|Porti gli altri con te, e crei legami che durano.
+1252|Ti senti tradito, e chiudi la porta senza appello.
+1253|Metti un limite, senza aspettare di essere allo stremo.
+1254|Dubiti di tutto, e moltiplichi gli scenari che finiscono male.
+1255|Ti apri a strade diverse dalla tua.
+1256|Ti scoraggi, e ti convinci che tutto sia già deciso.
+1257|Scegli una direzione tra le tue possibilità, e la mantieni.
+1258|Allo stremo, reagisci con durezza, o cerchi l’eccesso.
+1259|Lasci andare, ti adatti all’imprevisto, e ti godi l’istante.
+1260|Rimugini su un errore, o su un ricordo doloroso.
+1261|Ti appoggi alla tua esperienza, con gesti e riferimenti sicuri.
+1262|Decidi troppo in fretta e troppo freddamente, o imponi «il modo giusto di fare».
+1263|Ti organizzi, decidi, e metti una cornice quando serve.
+1264|Giustifichi le tue scelte a posteriori, con ragionamenti freddi.
+1265|Prendi distanza, e verifichi che regga prima di lanciarti.
+1266|Ti credi obbligato a piacere, o ti senti in colpa e rifiutato.
+1267|Esprimi il tuo affetto, e coinvolgi le persone, non solo le tue idee.
+1268|Diventi permaloso, e prendi le cose sul personale.
+1269|Sai che cosa conta davvero per te.
+1270|Vedi complicazioni ovunque, e mille ragioni per dubitare.
+1271|Trovi altri modi di fare, a cui non avresti pensato.
+1272|Immagini il peggio, o sospetti intenzioni nascoste.
+1273|Prendi distanza, e vedi che cosa è davvero in gioco.
+1274|Fuggi nell’eccesso, o nell’immediato.
+1275|Ti ancori al presente: il corpo, la natura, il piacere semplice dell’istante.
+1276|Fai continui confronti con «prima», o ripeti metodi che hanno fatto il loro tempo.
+1277|Ritrovi riferimenti che ti rigenerano, e rispetti i tuoi limiti.
+1278|Vuoi controllare tutto, e decidi senza riguardi.
+1279|Porti a termine i tuoi progetti, e metti una cornice chiara, senza sensi di colpa.
+1280|Smonti, punto per punto, tutto ciò a cui tieni.
+1281|Chiarisci le tue idee, e difendi i tuoi valori con argomenti solidi.
+1282|Le emozioni traboccano, o all’improvviso hai bisogno di approvazione.
+1283|Ti prendi cura delle persone, e dell’atmosfera.
+1284|Una ferita riemerge, e all’improvviso ti metti a giudicare gli altri.
+1285|Sai che cosa conta per te, al di là di ciò che è logico o efficace.
+1286|Vedi minacce ovunque.
+1287|Ti apri a possibilità, al di là di ciò che c’è.
+1288|Vedi il futuro come una minaccia, convinto che stia per accadere una disgrazia.
+1289|Vedi più lontano di domani, e accetti meglio il cambiamento.
+1290|Ti lasci trascinare nell’eccesso, nell’agitazione o nella fuga.
+1291|Vivi ciò che c’è: l’istante, e il piacere del corpo.
+1292|Continui a ripensare a un errore, o a ciò che è andato storto.
+1293|Conservi le lezioni imparate, e le abitudini che ti calmano.
+1294|Scoprire un altro tipo
+1295|Il laboratorio dei {0} tipi.
