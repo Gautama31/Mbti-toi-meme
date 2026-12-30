@@ -80,7 +80,8 @@ function rendre(foc){
    '<p class="small">Des tendances dans le cadre du modèle, pas des certitudes sur une personne.</p></div>';
   if(foc){const n=el.querySelector('[data-a="'+foc[0]+'"][data-v="'+foc[1]+'"]');if(n)n.focus({preventScroll:true})}
 }
-function choisir(t){if(!estType(t))return;T=t;autre=null;consigner('Laboratoire : '+t+' observé');const s=lire();ecrire({labo:t,vus:s.vus.includes(t)?s.vus:s.vus.concat(t)});history.replaceState(null,'','?type='+t)}
+// Nouveau type : la lecture repart de sa première fonction.
+function choisir(t){if(!estType(t))return;T=t;autre=null;place=0;consigner('Laboratoire : '+t+' observé');const s=lire();ecrire({labo:t,vus:s.vus.includes(t)?s.vus:s.vus.concat(t)});history.replaceState(null,'','?type='+t)}
 function agir(a,v,n){
   const y=n.closest('.obs')&&a==='type';
   if(a==='type')choisir(v);

@@ -1,11 +1,11 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
-import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js?v=430c2182e9';
-import {etiquette,nom} from './types-ui.js?v=430c2182e9';
-import {travail,ecouterTravail,encarts} from './travail.js?v=430c2182e9';
-import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=430c2182e9';
-import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=430c2182e9';
+import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js?v=a83b1bf95b';
+import {etiquette,nom} from './types-ui.js?v=a83b1bf95b';
+import {travail,ecouterTravail,encarts} from './travail.js?v=a83b1bf95b';
+import {F,sig,signer,titreF,mot,motA} from './signes-ui.js?v=a83b1bf95b';
+import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js?v=a83b1bf95b';
 const R=JSON.parse(document.getElementById('referentiel').textContent);
-import {SIGNES as SIG} from './signes.js?v=430c2182e9';
+import {SIGNES as SIG} from './signes.js?v=a83b1bf95b';
 const el=document.getElementById('labo');
 const q=new URLSearchParams(location.search),s0=lire();
 const demande=(q.get('type')||'').toUpperCase();
@@ -80,7 +80,8 @@ function rendre(foc){
    '<p class="small">Des tendances dans le cadre du modèle, pas des certitudes sur une personne.</p></div>';
   if(foc){const n=el.querySelector('[data-a="'+foc[0]+'"][data-v="'+foc[1]+'"]');if(n)n.focus({preventScroll:true})}
 }
-function choisir(t){if(!estType(t))return;T=t;autre=null;consigner('Laboratoire : '+t+' observé');const s=lire();ecrire({labo:t,vus:s.vus.includes(t)?s.vus:s.vus.concat(t)});history.replaceState(null,'','?type='+t)}
+// Nouveau type : la lecture repart de sa première fonction.
+function choisir(t){if(!estType(t))return;T=t;autre=null;place=0;consigner('Laboratoire : '+t+' observé');const s=lire();ecrire({labo:t,vus:s.vus.includes(t)?s.vus:s.vus.concat(t)});history.replaceState(null,'','?type='+t)}
 function agir(a,v,n){
   const y=n.closest('.obs')&&a==='type';
   if(a==='type')choisir(v);

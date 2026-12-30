@@ -46,6 +46,7 @@ with sync_playwright() as p:
         g.click(f'.grille [data-a=type][data-v={t}]'); ok('type '+t,T()==t and g.evaluate("[...document.querySelectorAll('.noeud .f')].map(e=>e.textContent)")==pl)
         for e in('exces','stress','ombre','naturel'):
             g.click(f'[data-a=etat][data-v={e}]'); x=g.inner_text('.obs'); ok(f'texte {t} {e}',len(x)>300 and 'undefined' not in x)
+        ok(f'première fonction {t}',g.get_attribute('.noeud.on','data-v')=='0')
         for q in range(8): g.click(f'.noeud[data-v="{q}"]'); ok(f'place {t} {q}',pl[q] in g.inner_text('.detail h3'))
     g.click('[data-a=mode][data-v=fonctions]')
     for t,pl in piles.items():
