@@ -1,6 +1,6 @@
 // FICHIER GÉNÉRÉ par outils/extraire_moteur.py : moteur de typage de la V1, recopié sans modification.
 // Ne pas modifier à la main. Tout changement de calcul doit être validé par Cyril.
-import {TYPES,pile,famille as famCls} from './regles.js?v=a83b1bf95b';
+import {TYPES,pile,famille as famCls} from './regles.js?v=de6c8e2f3d';
 const P=Object.fromEntries(TYPES.map(t=>[t,pile(t)])),T=P;
 let st={};
 export const neuf=()=>({sw:{},si:0,ans:{},order:[],cur:null,edit:false,fin:null,draft:null,pre:null,auto:true,cv:null,v:'intro'});
