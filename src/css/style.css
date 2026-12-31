@@ -152,13 +152,13 @@ button.cta{border:none}.cta:disabled{opacity:.4;cursor:default}.cta.auto{positio
 @media (max-width:350px){.cps a{font-size:9.6px}.grille.types{grid-template-columns:repeat(3,1fr)}.rep.duo{grid-template-columns:1fr}}
 @media (max-width:879px){.enjeu .haut,.enjeu .fil{display:none}.enjeu main{padding-top:18px}}
 
+/* Grand écran : une seule colonne centrée, dans le même ordre que sur téléphone. Environ 70 % de l'écran, 1000 px au plus. */
 @media (min-width:880px){
- .niveaux{grid-template-columns:1fr 1fr}
- body{padding-bottom:0}.nav{position:static;border:none;background:none;padding:6px 16px 0}.nav ul{max-width:1050px;background:var(--chip);border-radius:16px;padding:4px}
+ :root{--col:clamp(720px,70vw,1000px)}
+ body{padding-bottom:0}.haut,main,.nav ul{max-width:var(--col)}.nav{position:static;border:none;background:none;padding:6px 0 0}.nav ul{max-width:calc(var(--col) - 40px);background:var(--chip);border-radius:16px;padding:4px}
  .nav a{flex-direction:row;font-size:15px;min-height:46px;gap:8px;border:none;border-radius:12px}.nav a[aria-current]{background:var(--ink);color:var(--bg)}
- main{padding-top:24px;gap:24px}h1{font-size:40px}.tete{grid-template-columns:1.1fr 1fr;align-items:center;gap:36px}.image{height:auto;aspect-ratio:320/170}.tete .actions{flex-direction:column;align-items:flex-start}.univers{grid-template-columns:repeat(4,1fr);gap:14px}.univers a{padding:22px 18px}
- #dossier .actions{flex-direction:column} .liste{grid-template-columns:1fr 1fr}.actions{flex-direction:row}.actions>*{min-width:260px}.fonctions{grid-template-columns:1fr 1fr;align-items:start}
- #labo{grid-template-columns:380px 1fr;align-items:start;gap:32px}.paillasse{position:sticky;top:16px}#mon-voyage{grid-template-columns:1fr 1fr;align-items:start}
+ main{padding-top:24px;gap:24px}h1{font-size:40px}.etroit,#partie,.texte{max-width:none}
+ .image{height:auto;aspect-ratio:320/130}.univers{gap:14px}.univers a{padding:22px 18px}.eq{justify-content:center;gap:28px}.paillasse .droite{text-align:center;margin-top:0}
 }
 @media (max-width:350px){.eq strong{font-size:27px}.nav a{font-size:10.5px;white-space:normal;padding:0 2px}.nav ul{display:flex}.tube{padding:6px}}
 @media (prefers-reduced-motion:no-preference){.schema .noeud>rect,.grille button{transition:background .15s,stroke .15s}}
