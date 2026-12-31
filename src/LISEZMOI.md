@@ -13,3 +13,7 @@
 - `python3 src/construire.py` puis `python3 src/traduire.py` : pages françaises, puis les 8 autres langues dans `/{langue}/`. Toujours les deux.
 - Traductions : `i18n/liste.json` (phrases françaises numérotées), `i18n/{langue}.txt` (« numéro|traduction », ou « =phrase française|traduction » pour remplacer une traduction reprise de la V1), `i18n/v1.json` (reprises de la V1), `i18n/dossier-en.json` (cadre du dossier pour l’IA).
 - Une phrase française modifiée ou ajoutée est signalée par `traduire.py` (« non traduites ») et par `python3 src/tests/langues.py`.
+
+## Copie pour l’artefact Claude
+
+`python3 src/artefact.py /dossier/de/sortie` fabrique la même chose que le site, avec des adresses relatives, pour l’artefact public partagé avant l’ouverture du site (même lien, plusieurs fichiers). À publier sur ce même artefact, `index.html` en dernier. Sans installation, hors connexion, compteur ni téléchargement : l’artefact ne les permet pas.
