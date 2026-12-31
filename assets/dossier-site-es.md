@@ -152,8 +152,6 @@ Primaria
 
 Es de donde sacamos nuestra energía: el primer reflejo, lo que hacemos sin esfuerzo.
 
-«Soy yo, sencillamente.»
-
 Cuándo aparece, cómo evoluciona
 - **Cuándo aparece** : Durante la infancia y la adolescencia, más o menos entre los 6 y los 18 años. Suele ser lo que los allegados ya notaban en el niño.
 - **Con el tiempo** : Es aquella con la que nos sentimos más cómodos. Poco a poco aprendemos a no resolverlo todo con ella.
@@ -165,8 +163,6 @@ En Beebe: el héroe o la heroína
 Secundaria
 
 Equilibra la primaria. Si la primera es una percepción, la segunda es un juicio, y a la inversa; su actitud también se invierte.
-
-«Deja, yo me ocupo.»
 
 Cuándo aparece, cómo evoluciona
 - **Cuándo aparece** : También empieza en la infancia y la adolescencia, pero pide más tiempo. Suele completarse al principio de la edad adulta, hacia los 18 a 25 años.
@@ -180,8 +176,6 @@ Terciaria
 
 Responde a la segunda: su misma familia, pero la otra función y la otra actitud. Más lúdica, menos dominada.
 
-«¡Mira lo que sé hacer!»
-
 Cuándo aparece, cómo evoluciona
 - **Cuándo aparece** : Más tarde, a menudo después de los 25 años, cuando exploramos otras facetas de nosotros mismos y otros intereses.
 - **Con el tiempo** : Madura sin perder su lado juguetón.
@@ -193,8 +187,6 @@ En Beebe: el niño eterno (puer, puella)
 El espejo
 
 Es el espejo de la primaria: misma familia, función opuesta, actitud opuesta. Cuanto más fuerte es la primaria, más cuesta esta, sobre todo bajo estrés.
-
-«Esto no es lo mío.» Y sin embargo, atrae.
 
 Cuándo aparece, cómo evoluciona
 - **Cuándo aparece** : A veces no antes del final de la veintena o el principio de la treintena. Primero nos la cruzamos con el cansancio o el estrés, y nos decimos: «Ese no era yo.»
@@ -222,8 +214,6 @@ Reflejo de la primaria
 
 Misma función que la primaria, actitud invertida. Se accede a ella casi con la misma facilidad, pero a la defensiva: sale cuando uno se siente contradicho o presionado.
 
-«Ah, no, ahí no estoy de acuerdo.»
-
 Cuándo aparece, cómo evoluciona
 - **Cuándo aparece** : A cualquier edad, sobre todo en épocas de estrés o de grandes cambios, o cuando nos sentimos contradichos.
 - **Con el tiempo** : Una vez reconocida, ofrece un segundo ángulo sobre lo que creíamos conocer ya bien.
@@ -235,8 +225,6 @@ En Beebe: la personalidad opositora
 Reflejo de la secundaria
 
 Misma función que la secundaria, actitud invertida. Juzga y critica, vuelta contra uno mismo o proyectada sobre los demás.
-
-«Debería darte vergüenza.»
 
 Cuándo aparece, cómo evoluciona
 - **Cuándo aparece** : Cuando una situación choca con nuestra personalidad o nuestros valores. El estrés y los conflictos la hacen más accesible.
@@ -250,8 +238,6 @@ Reflejo de la terciaria
 
 Misma función que la terciaria, actitud invertida. Astuta y rebelde, protege al «niño» cuando se siente atacado.
 
-«¿Quieres jugar a eso? Pues juguemos.»
-
 Cuándo aparece, cómo evoluciona
 - **Cuándo aparece** : A menudo permanece escondida. Sale con el estrés o el cambio, o cuando nos sentimos acorralados.
 - **Con el tiempo** : Hace falta una exploración más profunda de uno mismo para integrarla. Entonces puede volverse humor y ayudar a tomar distancia.
@@ -263,8 +249,6 @@ En Beebe: el embaucador (trickster)
 Reflejo de la inferior
 
 Misma función que la inferior, actitud invertida. La más ajena: destructiva en las grandes crisis, fuente de transformación una vez domada.
-
-«Pues si es así, lo rompo todo.»
 
 Cuándo aparece, cómo evoluciona
 - **Cuándo aparece** : Es la menos desarrollada. Puede no verse en el día a día y aun así influir en nuestras decisiones, discretamente. Las grandes crisis la dejan al desnudo.
@@ -306,6 +290,17 @@ Hay que rozarse con lo que no se nos parece: alguien que lo hace todo al revés 
 Al principio, irrita. Luego, un día, comprendemos por qué, en esa situación concreta, la otra manera de hacer era la buena. A partir de ahí, podemos probarla nosotros mismos, primero con torpeza, luego por elección. A eso se le llama crecer.
 
 Fuentes: John Beebe, «Evolving the eight-function model», 2006; el cuaderno «MBTI Toi-même» del autor del sitio, Harold Grant y la Myers & Briggs Foundation para las edades; Naomi Quenk, «Was That Really Me?», 2002, para el estrés. El impulso y la prudencia, y la manera de domesticar la sombra, vienen también del autor del sitio. Los nombres en español de los lugares son una adaptación, y las frases cortas entre comillas son nuestras. Es una clave de lectura, no una teoría validada.
+
+On this page, you choose a type, and each position shows a sentence its function might say. These sentences were written by the site as examples. By function, from position 1 to position 8:
+
+- Se : 1. «¡Vamos, ahora mismo!» / 2. «Aquí estoy. Dime qué hay que hacer.» / 3. «¡Prueba esto! ¡Y sube la música!» / 4. «Vivir el momento es mi sueño. Pero me da miedo hacer el ridículo.» / 5. «Deja de hablar. ¡Mira, lo tienes delante de las narices!» / 6. «Ni siquiera ves lo que tienes delante.» / 7. «Hablas y hablas... ¡Venga, a que no saltas!» / 8. «Lo quiero todo, ya, y lo que venga después me da igual.»
+- Si : 1. «Siempre lo hemos hecho así, y funciona.» / 2. «Llevo la cuenta, para no repetir el mismo error.» / 3. «¿Te acuerdas? ¡Cómo nos reímos!» / 4. «Las rutinas me ahogan. Y, sin embargo, me darían calma.» / 5. «Eso no es lo que dijiste la última vez.» / 6. «Ya fallaste en esto una vez. Y vuelves a hacerlo.» / 7. «¿Yo dije eso? Qué curioso, no me acuerdo de nada.» / 8. «Nada ha cambiado nunca, y nada cambiará jamás.»
+- Ne : 1. «¿Y si probamos esto? ¿Y esto? ¿Y esto?» / 2. «Espera, hay otra solución. La vamos a encontrar.» / 3. «¡Tengo una idea! No sirve para nada, pero es divertida.» / 4. «¿Y si todo sale mal? Ya tengo un montón de escenarios.» / 5. «¿Y si quien se equivoca eres tú? ¿Has pensado en eso?» / 6. «No viste venir nada. Había mil maneras más de hacerlo.» / 7. «Sí, no, quizás, otra cosa... ¡A ver si me pillas!» / 8. «Todo puede derrumbarse, por todas partes a la vez.»
+- Ni : 1. «No sé explicarlo, pero sé adónde va esto.» / 2. «Veo venir el problema. Déjame avisarte.» / 3. «¡Esta vez tengo un buen presentimiento!» / 4. «Tengo un mal presentimiento, y no me suelta.» / 5. «Sé muy bien adónde quieres llegar.» / 6. «Sabía cómo iba a acabar. Y es culpa tuya.» / 7. «He visto tu futuro. No, no te diré nada.» / 8. «Está escrito. Todo ha acabado de antemano.»
+- Fe : 1. «¡Qué bien estamos aquí, todos juntos!» / 2. «¿Estás bien? Ya veo que no.» / 3. «¡Venga, una sonrisa! ¡Yo pongo el ambiente!» / 4. «¿Al menos les caigo bien?» / 5. «¿Y los demás? ¿Piensas un poco en ellos?» / 6. «Mira lo que les has hecho. Debería darte vergüenza.» / 7. «Claro que te adoro. Como a todo el mundo, por cierto.» / 8. «Nadie me quiere. Pues que se vayan todos.»
+- Fi : 1. «Para mí es lo correcto. No necesito otra razón.» / 2. «Aquí digo no. Esto no se toca.» / 3. «¡Me encanta! No sé por qué, ¡pero me encanta!» / 4. «Me dolió, pero no te lo diré.» / 5. «Yo, al menos, soy fiel a lo que creo.» / 6. «Lo haces para que te quieran. ¿Y tú, qué piensas en realidad?» / 7. «¿Mala cara, yo? Para nada. La mala cara la pones tú.» / 8. «Es una traición. Para mí, ya no existes.»
+- Te : 1. «Este es el plan. Empezamos el lunes.» / 2. «No te preocupes, yo me encargo de organizarlo.» / 3. «¡He hecho una tabla! ¡Con colores!» / 4. «Nunca lo conseguiré. O si no, tengo que controlarlo todo.» / 5. «Hechos. Dame hechos.» / 6. «No has terminado nada, y sigues perdiendo el tiempo.» / 7. «Muy bien. Rellena el formulario y lo hablamos dentro de seis meses.» / 8. «Se acabó hablar. Yo decido, y me da igual lo que se rompa.»
+- Ti : 1. «Espera, ya entendí cómo funciona.» / 2. «Hay un fallo. Prefiero enseñártelo ahora.» / 3. «¿Y si lo desmontamos todo, solo para ver?» / 4. «¿Y si me he equivocado desde el principio?» / 5. «Lo que dices no se sostiene.» / 6. «Piensa un poco. Si es muy sencillo.» / 7. «Técnicamente, no mentí. Elegí mis palabras.» / 8. «Ya nada tiene sentido. Ni tú, ni yo, ni lo demás.»
 
 ### A.5 “Our inspirations” page: who contributed what
 

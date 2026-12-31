@@ -152,8 +152,6 @@ Primary
 
 This is where we draw our energy: the first reflex, what we do effortlessly.
 
-“That’s simply me.”
-
 When it appears, how it evolves
 - **When it appears** : During childhood and adolescence, between about 6 and 18. It’s often what family and friends already noticed in the child.
 - **Over time** : It’s the one we feel most at ease with. Little by little, we learn not to solve everything with it.
@@ -165,8 +163,6 @@ In Beebe: the hero or heroine
 Secondary
 
 It balances the primary. If the first is a perception function, the second is a judgment function, and vice versa; its attitude is also reversed.
-
-“Leave it, I’ll take care of it.”
 
 When it appears, how it evolves
 - **When it appears** : It also starts in childhood and adolescence, but needs more time. It’s often completed in early adulthood, around 18 to 25.
@@ -180,8 +176,6 @@ Tertiary
 
 It answers the second: same family, but the other function and the other attitude. More playful, less mastered.
 
-“Look what I can do!”
-
 When it appears, how it evolves
 - **When it appears** : Later, often after 25, when we explore other sides of ourselves and other interests.
 - **Over time** : It matures without losing its playful side.
@@ -193,8 +187,6 @@ In Beebe: the eternal child (puer, puella)
 The mirror
 
 It’s the mirror of the primary: same family, opposite function, opposite attitude. The stronger the primary, the more this one costs, especially under stress.
-
-“That’s really not my thing.” And yet it attracts us.
 
 When it appears, how it evolves
 - **When it appears** : Sometimes not before the late twenties or early thirties. We first meet it through tiredness or stress, and we think: “That wasn’t me.”
@@ -222,8 +214,6 @@ Reflection of the primary
 
 Same function as the primary, opposite attitude. You reach it almost as easily, but defensively: it comes out when you feel contradicted or pushed.
 
-“No, I don’t agree with that at all.”
-
 When it appears, how it evolves
 - **When it appears** : At any age, especially in times of stress or great change, or when we feel contradicted.
 - **Over time** : Once recognized, it offers a second angle on what we thought we already knew well.
@@ -235,8 +225,6 @@ In Beebe: the opposing personality
 Reflection of the secondary
 
 Same function as the secondary, opposite attitude. It judges and criticizes, turned against oneself or projected onto others.
-
-“You should be ashamed.”
 
 When it appears, how it evolves
 - **When it appears** : When a situation clashes with our personality or our values. Stress and conflict make it easier to reach.
@@ -250,8 +238,6 @@ Reflection of the tertiary
 
 Same function as the tertiary, opposite attitude. Cunning and defiant, it protects the “child” when it feels attacked.
 
-“You want to play that game? Let’s play.”
-
 When it appears, how it evolves
 - **When it appears** : It often stays hidden. It comes out in stress or change, or when we feel cornered.
 - **Over time** : It takes a deeper exploration of oneself to integrate it. It can then turn into humour, and help us step back.
@@ -263,8 +249,6 @@ In Beebe: the trickster
 Reflection of the inferior
 
 Same function as the inferior, opposite attitude. The most foreign: destructive in major crises, a source of transformation once tamed.
-
-“If that’s how it is, I’ll smash everything.”
 
 When it appears, how it evolves
 - **When it appears** : It’s the least developed. It may not show in everyday life, and still quietly influence our choices. Major crises lay it bare.
@@ -306,6 +290,17 @@ You have to rub up against what isn’t like you: someone who does everything th
 At first, it’s irritating. Then one day you understand why, in that precise situation, the other way was the right one. From there, you can try it yourself, clumsily at first, then by choice. That’s called growing up.
 
 Sources: John Beebe, “Evolving the eight-function model”, 2006; the site author’s “MBTI Toi-même” workbook, Harold Grant and the Myers & Briggs Foundation for the ages; Naomi Quenk, “Was That Really Me?”, 2002, for stress. Momentum and caution, and the way to tame the shadow, also come from the site’s author. The names of the positions are adapted, and the short sentences in quotation marks are ours. This is a lens, not a validated theory.
+
+On this page, you choose a type, and each position shows a sentence its function might say. These sentences were written by the site as examples. By function, from position 1 to position 8:
+
+- Se : 1. “Let’s go, right now!” / 2. “I’m here. Tell me what needs doing.” / 3. “Taste this! And turn up the music!” / 4. “Living in the moment is my dream. But I’m afraid of looking silly.” / 5. “Stop talking. Look, it’s right under your nose!” / 6. “You don’t even see what’s in front of you.” / 7. “Talk, talk, talk... Go on, I dare you, jump!” / 8. “I’ll take it all, right now, and never mind what comes next.”
+- Si : 1. “We’ve always done it this way, and it works.” / 2. “I keep track, so we don’t make the same mistake again.” / 3. “Remember? We laughed so much!” / 4. “Routines stifle me. And yet they would reassure me.” / 5. “That’s not what you said last time.” / 6. “You already got this wrong once. And here you go again.” / 7. “Did I say that? Funny, I don’t remember it at all.” / 8. “Nothing has ever changed, and nothing ever will.”
+- Ne : 1. “What if we tried this? And this? And this?” / 2. “Wait, there’s another way. We’ll find it.” / 3. “I’ve got an idea! It’s useless, but it’s funny.” / 4. “What if it all goes wrong? I’ve already got a dozen scenarios.” / 5. “What if you’re the one who’s wrong? Have you thought of that?” / 6. “You didn’t see any of it coming. There were a thousand other ways.” / 7. “Yes, no, maybe, something else... Catch me if you can!” / 8. “Everything could collapse, from all sides at once.”
+- Ni : 1. “I can’t explain it, but I know where this is going.” / 2. “I can see the problem coming. Let me warn you.” / 3. “I’ve got a good feeling about this one!” / 4. “I have a bad feeling, and it won’t let go of me.” / 5. “I know exactly what you’re getting at.” / 6. “I knew how this would end. And it’s your fault.” / 7. “I’ve seen your future. No, I won’t tell you a thing.” / 8. “It’s written. It’s all over before it starts.”
+- Fe : 1. “It’s so good, all of us together!” / 2. “Are you okay? I can see you’re not.” / 3. “Come on, smile! I’ll liven things up!” / 4. “Do they even like me?” / 5. “And what about everyone else, do you ever think of them?” / 6. “Look what you’ve done to them. You should be ashamed.” / 7. “Of course I adore you. Just like I adore everybody.” / 8. “Nobody loves me. So let them all go.”
+- Fi : 1. “It feels right to me. I don’t need another reason.” / 2. “That’s a no. This is not up for discussion.” / 3. “I love it! I don’t know why, but I love it!” / 4. “That hurt me, but I won’t tell you.” / 5. “I, at least, stay true to what I believe.” / 6. “You’re doing it so people will love you. But what do you actually think?” / 7. “Me, sulking? Not at all. You’re the one sulking.” / 8. “This is a betrayal. To me, you no longer exist.”
+- Te : 1. “Here’s the plan. We start on Monday.” / 2. “Don’t worry, I’ll take care of organizing it.” / 3. “I made a spreadsheet! With colors!” / 4. “I’ll never manage. Or else I have to control everything.” / 5. “Facts. Give me facts.” / 6. “You haven’t finished anything, and you’re still wasting time.” / 7. “Very well. Fill in the form, and we’ll talk again in six months.” / 8. “No more talk. I’m deciding, and never mind the damage.”
+- Ti : 1. “Wait, I’ve figured out how it works.” / 2. “There’s a flaw. I’d rather show you now.” / 3. “What if we took it all apart, just to see?” / 4. “What if I’ve been wrong from the start?” / 5. “What you’re saying doesn’t hold up.” / 6. “Think a little. It’s simple enough.” / 7. “Technically, I didn’t lie. I chose my words.” / 8. “Nothing makes sense anymore. Not you, not me, not the rest.”
 
 ### A.5 “Our inspirations” page: who contributed what
 

@@ -1152,3 +1152,67 @@ P654|Sì.
 1293|Conservi le lezioni imparate, e le abitudini che ti calmano.
 1294|Scoprire un altro tipo
 1295|Il laboratorio dei {0} tipi.
+1296|«Andiamo, subito, adesso!»
+1297|«Sono qui. Dimmi cosa c’è da fare.»
+1298|«Assaggia questo! E alza la musica!»
+1299|«Vivere l’attimo è il mio sogno. Ma ho paura del ridicolo.»
+1300|«Smetti di parlare. Guarda, ce l’hai sotto il naso!»
+1301|«Non vedi neanche quello che hai davanti.»
+1302|«Parli, parli... Dai, scommetto che non salti!»
+1303|«Prendo tutto, subito, e pazienza per il dopo.»
+1304|«Abbiamo sempre fatto così, e funziona.»
+1305|«Ne tengo traccia, così non rifacciamo lo stesso errore.»
+1306|«Ti ricordi? Quanto abbiamo riso!»
+1307|«Le abitudini mi soffocano. Eppure mi rassicurerebbero.»
+1308|«Non è quello che avevi detto l’ultima volta.»
+1309|«Hai già sbagliato una volta. E ci ricaschi.»
+1310|«L’ho detto io? Che strano, non me lo ricordo affatto.»
+1311|«Niente è mai cambiato, e niente cambierà mai.»
+1312|«E se provassimo questo? E questo? E questo?»
+1313|«Aspetta, c’è un’altra soluzione. La troveremo.»
+1314|«Ho un’idea! Non serve a niente, ma è divertente.»
+1315|«E se andasse tutto storto? Ho già una decina di scenari.»
+1316|«E se fossi tu a sbagliarti? Ci hai pensato, a questo?»
+1317|«Non hai visto arrivare niente. C’erano mille altri modi di fare.»
+1318|«Sì, no, forse, altro ancora... Prendimi se ci riesci!»
+1319|«Tutto può crollare, da ogni parte insieme.»
+1320|«Non so spiegarlo, ma so dove porta.»
+1321|«Vedo arrivare il problema. Lascia che ti avverta.»
+1322|«Questa volta me la sento buona!»
+1323|«Ho un brutto presentimento, e non mi lascia più.»
+1324|«So benissimo dove vuoi arrivare.»
+1325|«Sapevo come sarebbe finita. Ed è colpa tua.»
+1326|«Ho visto il tuo futuro. No, non ti dirò niente.»
+1327|«È scritto. È già tutto finito in partenza.»
+1328|«Si sta bene, qui, tutti insieme!»
+1329|«Come stai? Vedo bene che non va.»
+1330|«Dai, un sorriso! All’atmosfera ci penso io!»
+1331|«Ma almeno mi vogliono bene?»
+1332|«E agli altri, ci pensi, ogni tanto?»
+1333|«Guarda cosa hai fatto loro. Dovresti vergognarti.»
+1334|«Ma certo che ti adoro. Come adoro tutti, del resto.»
+1335|«Nessuno mi vuole bene. E allora se ne vadano tutti.»
+1336|«Per me è giusto. Non mi serve un’altra ragione.»
+1337|«Qui dico no. Questo non si tocca.»
+1338|«Lo adoro! Non so perché, ma lo adoro!»
+1339|«Mi ha fatto male, ma non te lo dirò.»
+1340|«Io, almeno, resto fedele a ciò in cui credo.»
+1341|«Lo fai perché ti vogliano bene. E tu, cosa pensi davvero?»
+1342|«Io, il broncio? Per niente. Sei tu che hai il broncio.»
+1343|«È un tradimento. Per me, non esisti più.»
+1344|«Ecco il piano. Si comincia lunedì.»
+1345|«Non preoccuparti, all’organizzazione ci penso io.»
+1346|«Ho fatto una tabella! Con i colori!»
+1347|«Non ce la farò mai. Oppure devo controllare tutto.»
+1348|«Fatti. Dammi dei fatti.»
+1349|«Non hai finito niente, e perdi ancora tempo.»
+1350|«Benissimo. Compila il modulo, e ne riparliamo fra sei mesi.»
+1351|«Basta discorsi. Decido io, e pazienza per i danni.»
+1352|«Aspetta, ho capito come funziona.»
+1353|«C’è una falla. Preferisco mostrartela adesso.»
+1354|«E se smontassimo tutto, giusto per vedere?»
+1355|«E se avessi sbagliato tutto fin dall’inizio?»
+1356|«Quello che dici non sta in piedi.»
+1357|«Rifletti un po’. Eppure è semplice.»
+1358|«Tecnicamente, non ho mentito. Ho scelto le parole.»
+1359|«Niente ha più senso. Né tu, né io, né il resto.»

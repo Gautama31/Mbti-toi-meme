@@ -1,7 +1,7 @@
 // Dossier pour une IA : repris de la V1 (sections 0 à 11), complété avec tout le parcours V2 (8.4 à 8.6, 10.8).
-import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=de6c8e2f3d';
-import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=de6c8e2f3d';
-import {NOMS} from './noms.js?v=de6c8e2f3d';
+import {SW,CTX,CVS,CVF,CVN,CVV,SC,OSC,GSC,AXSC,PREQ,FAMS,ORIENT,ORDS,WIN,MAXQ,PRIOR,CAP,CVW,axOf,compute,poser,missing,getScene,typeOf,stats,cvInfo,cvScore,ceState,axMd,flipJP,fmt} from './moteur.js?v=3fb6301222';
+import {FONCTIONS,TYPES,pile,famille} from './regles.js?v=3fb6301222';
+import {NOMS} from './noms.js?v=3fb6301222';
 // T : traduit un texte du site dans la langue de la personne ; J : un événement du journal. En français, rien ne change.
 let T=x=>x,J=x=>x;export const parler=(t,j)=>{T=t;J=j};
 const PILES=Object.fromEntries(TYPES.map(t=>[t,pile(t)]));

@@ -152,8 +152,6 @@ Primaire
 
 C’est là qu’on puise son énergie : le réflexe premier, ce qu’on fait sans effort.
 
-« C’est moi, tout simplement. »
-
 Quand elle apparaît, comment elle évolue
 - **Quand elle apparaît** : Pendant l’enfance et l’adolescence, entre 6 et 18 ans environ. C’est souvent ce que les proches remarquaient déjà chez l’enfant.
 - **Avec le temps** : C’est celle avec laquelle on se sent le plus à l’aise. On apprend peu à peu à ne pas tout régler avec elle.
@@ -165,8 +163,6 @@ Chez Beebe : Le héros ou l’héroïne
 Secondaire
 
 Elle contrebalance la primaire. Si la première est une perception, la seconde est un jugement, et inversement ; son attitude est aussi inversée.
-
-« Laisse, je m’en occupe. »
 
 Quand elle apparaît, comment elle évolue
 - **Quand elle apparaît** : Elle commence aussi dans l’enfance et l’adolescence, mais elle demande plus de temps. Elle se complète souvent au début de l’âge adulte, vers 18 à 25 ans.
@@ -180,8 +176,6 @@ Tertiaire
 
 Elle répond à la deuxième : même famille qu’elle, mais l’autre fonction et l’autre attitude. Plus ludique, moins maîtrisée.
 
-« Regarde ce que je sais faire ! »
-
 Quand elle apparaît, comment elle évolue
 - **Quand elle apparaît** : Plus tard, souvent après 25 ans, quand on explore d’autres facettes de soi et d’autres centres d’intérêt.
 - **Avec le temps** : Elle mûrit sans perdre son côté joueur.
@@ -193,8 +187,6 @@ Chez Beebe : L’enfant éternel (puer, puella)
 Le miroir
 
 Elle est le miroir de la primaire : même famille, fonction opposée, attitude opposée. Plus la primaire est forte, plus celle-ci coûte, surtout sous stress.
-
-« Ça, ce n’est pas mon truc. » Et pourtant, ça attire.
 
 Quand elle apparaît, comment elle évolue
 - **Quand elle apparaît** : Parfois pas avant la fin de la vingtaine ou le début de la trentaine. On la croise d’abord sous la fatigue ou le stress, et on se dit : « Ce n’était pas moi, ça. »
@@ -222,8 +214,6 @@ Reflet de la primaire
 
 Même fonction que la primaire, attitude inversée. On y accède presque aussi facilement, mais sur la défensive : elle sort quand on se sent contredit ou poussé.
 
-« Ah non, là, je ne suis pas d’accord. »
-
 Quand elle apparaît, comment elle évolue
 - **Quand elle apparaît** : À tout âge, surtout dans les périodes de stress ou de grand changement, ou quand on se sent contredit.
 - **Avec le temps** : Reconnue, elle offre un deuxième angle sur ce qu’on croyait déjà bien connaître.
@@ -235,8 +225,6 @@ Chez Beebe : La personnalité opposante
 Reflet de la secondaire
 
 Même fonction que la secondaire, attitude inversée. Elle juge et critique, tournée contre soi ou projetée sur les autres.
-
-« Tu devrais avoir honte. »
 
 Quand elle apparaît, comment elle évolue
 - **Quand elle apparaît** : Quand une situation heurte notre personnalité ou nos valeurs. Le stress et les conflits la rendent plus accessible.
@@ -250,8 +238,6 @@ Reflet de la tertiaire
 
 Même fonction que la tertiaire, attitude inversée. Rusée et frondeuse, elle protège l’« enfant » quand il se sent attaqué.
 
-« Tu veux jouer à ça ? On va jouer. »
-
 Quand elle apparaît, comment elle évolue
 - **Quand elle apparaît** : Elle reste souvent cachée. Elle sort dans le stress ou le changement, ou quand on se sent coincé.
 - **Avec le temps** : Il faut une exploration plus profonde de soi pour l’intégrer. Elle peut alors tourner en humour, et aider à prendre du recul.
@@ -263,8 +249,6 @@ Chez Beebe : Le filou (trickster)
 Reflet de l’inférieure
 
 Même fonction que l’inférieure, attitude inversée. La plus étrangère : destructrice dans les grandes crises, source de transformation une fois apprivoisée.
-
-« Puisque c’est comme ça, je casse tout. »
 
 Quand elle apparaît, comment elle évolue
 - **Quand elle apparaît** : C’est la moins développée. Elle peut ne pas se voir au quotidien, et influencer quand même nos choix, discrètement. Les grandes crises la mettent à nu.
@@ -306,6 +290,17 @@ Il faut se frotter à ce qui ne nous ressemble pas : quelqu’un qui fait tout �
 Au début, ça agace. Puis un jour, on comprend pourquoi, dans cette situation précise, l’autre façon de faire était la bonne. À partir de là, on peut l’essayer soi-même, maladroitement d’abord, puis par choix. Ça s’appelle grandir.
 
 Sources : John Beebe, « Evolving the eight-function model », 2006 ; le classeur « MBTI Toi-même » de l’auteur du site, Harold Grant et la Myers & Briggs Foundation pour les âges ; Naomi Quenk, « Was That Really Me? », 2002, pour le stress. L’élan et la prudence, et la façon d’apprivoiser l’ombre, viennent aussi de l’auteur du site. Les noms français des places sont une adaptation, et les petites phrases entre guillemets sont de nous. C’est une grille de lecture, pas une théorie validée.
+
+Sur cette page, on choisit un type, et chaque place montre une phrase que sa fonction pourrait dire. Ces phrases sont écrites par le site, à titre d’exemple. Par fonction, de la place 1 à la place 8 :
+
+- Se : 1. « On y va, là, maintenant ! » / 2. « Je suis là. Dis-moi ce qu’il faut faire. » / 3. « Goûte-moi ça ! Et monte le son ! » / 4. « Vivre l’instant, j’en rêve. Mais j’ai peur du ridicule. » / 5. « Arrête de parler. Regarde, c’est sous ton nez ! » / 6. « Tu ne vois même pas ce qui est devant toi. » / 7. « Tu parles, tu parles... Allez, chiche, saute ! » / 8. « Je prends tout, tout de suite, et tant pis pour la suite. »
+- Si : 1. « On a toujours fait comme ça, et ça marche. » / 2. « Je garde la trace, pour qu’on ne refasse pas la même erreur. » / 3. « Tu te souviens ? On avait tellement ri ! » / 4. « Les habitudes, ça m’étouffe. Et pourtant, ça me rassurerait. » / 5. « Ce n’est pas ce que tu avais dit la dernière fois. » / 6. « Tu as déjà raté ça une fois. Et tu recommences. » / 7. « J’ai dit ça, moi ? Tiens, je ne m’en souviens pas du tout. » / 8. « Rien n’a jamais changé, et rien ne changera jamais. »
+- Ne : 1. « Et si on essayait ça ? Et ça ? Et ça ? » / 2. « Attends, il y a une autre solution. On va la trouver. » / 3. « J’ai une idée ! Elle ne sert à rien, mais elle est drôle. » / 4. « Et si tout tournait mal ? J’ai déjà dix scénarios. » / 5. « Et si c’était toi qui te trompais ? Tu y as pensé, à ça ? » / 6. « Tu n’as rien vu venir. Il y avait mille autres façons de faire. » / 7. « Oui, non, peut-être, autre chose... Attrape-moi si tu peux ! » / 8. « Tout peut s’écrouler, de partout à la fois. »
+- Ni : 1. « Je ne peux pas l’expliquer, mais je sais où ça va. » / 2. « Je vois venir le problème. Laisse-moi te prévenir. » / 3. « Je le sens bien, ce coup-là ! » / 4. « J’ai un mauvais pressentiment, et il ne me lâche plus. » / 5. « Je sais très bien où tu veux en venir. » / 6. « Je savais comment ça finirait. Et c’est ta faute. » / 7. « J’ai vu ton avenir. Non, je ne te dirai rien. » / 8. « C’est écrit. Tout est fini d’avance. »
+- Fe : 1. « On est bien, là, tous ensemble ! » / 2. « Ça va, toi ? Je vois bien que non. » / 3. « Allez, un sourire ! Je mets l’ambiance ! » / 4. « Est-ce qu’ils m’aiment, au moins ? » / 5. « Et les autres, tu y penses, un peu ? » / 6. « Regarde ce que tu leur as fait. Tu devrais avoir honte. » / 7. « Mais oui, je t’adore. Comme tout le monde, d’ailleurs. » / 8. « Personne ne m’aime. Alors qu’ils s’en aillent tous. »
+- Fi : 1. « C’est juste pour moi. Je n’ai pas besoin d’une autre raison. » / 2. « Là, c’est non. On ne touche pas à ça. » / 3. « J’adore ! Je ne sais pas pourquoi, mais j’adore ! » / 4. « Ça m’a fait mal, mais je ne te le dirai pas. » / 5. « Moi, au moins, je reste fidèle à ce que je crois. » / 6. « Tu fais ça pour qu’on t’aime. Et toi, tu penses quoi, au juste ? » / 7. « Moi, je boude ? Pas du tout. C’est toi qui boudes. » / 8. « C’est une trahison. Pour moi, tu n’existes plus. »
+- Te : 1. « Voilà le plan. On commence lundi. » / 2. « Pas d’inquiétude, je m’occupe de l’organisation. » / 3. « J’ai fait un tableau ! Avec des couleurs ! » / 4. « Je n’y arriverai jamais. Ou alors, il faut que je contrôle tout. » / 5. « Des faits. Donne-moi des faits. » / 6. « Tu n’as rien fini, et tu perds encore du temps. » / 7. « Très bien. Remplis le formulaire, et on en reparle dans six mois. » / 8. « Fini les discours. Je tranche, et tant pis pour la casse. »
+- Ti : 1. « Attends, j’ai compris comment ça marche. » / 2. « Il y a une faille. Je préfère te la montrer maintenant. » / 3. « Et si on démontait tout, juste pour voir ? » / 4. « Et si j’avais tout faux depuis le début ? » / 5. « Ce que tu dis ne tient pas debout. » / 6. « Réfléchis un peu. C’est pourtant simple. » / 7. « Techniquement, je n’ai pas menti. J’ai choisi mes mots. » / 8. « Plus rien n’a de sens : toi, moi, tout le reste. »
 
 ### A.5 Page « Nos inspirations » : qui a apporté quoi
 

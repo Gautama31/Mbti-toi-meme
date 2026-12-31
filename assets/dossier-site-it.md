@@ -152,8 +152,6 @@ Primaria
 
 È lì che si attinge la propria energia: il riflesso primario, ciò che si fa senza sforzo.
 
-«Sono io, semplicemente.»
-
 Quando compare, come evolve
 - **Quando compare** : Durante l’infanzia e l’adolescenza, tra i 6 e i 18 anni circa. Spesso è ciò che i familiari notavano già nel bambino.
 - **Con il tempo** : È quella con cui ci sentiamo più a nostro agio. Poco a poco impariamo a non risolvere tutto con lei.
@@ -165,8 +163,6 @@ In Beebe: l’eroe o l’eroina
 Secondaria
 
 Controbilancia la primaria. Se la prima è una percezione, la seconda è un giudizio, e viceversa; anche il suo atteggiamento è invertito.
-
-«Lascia, ci penso io.»
 
 Quando compare, come evolve
 - **Quando compare** : Comincia anche lei nell’infanzia e nell’adolescenza, ma chiede più tempo. Spesso si completa all’inizio dell’età adulta, verso i 18-25 anni.
@@ -180,8 +176,6 @@ Terziaria
 
 Risponde alla seconda: stessa famiglia, ma l’altra funzione e l’altro atteggiamento. Più giocosa, meno padroneggiata.
 
-«Guarda cosa so fare!»
-
 Quando compare, come evolve
 - **Quando compare** : Più tardi, spesso dopo i 25 anni, quando esploriamo altri lati di noi e altri interessi.
 - **Con il tempo** : Matura senza perdere il suo lato giocoso.
@@ -193,8 +187,6 @@ In Beebe: l’eterno fanciullo (puer, puella)
 Lo specchio
 
 È lo specchio della primaria: stessa famiglia, funzione opposta, atteggiamento opposto. Più la primaria è forte, più questa costa, soprattutto sotto stress.
-
-«Questo non fa per me.» Eppure attira.
 
 Quando compare, come evolve
 - **Quando compare** : A volte non prima della fine dei vent’anni o dell’inizio dei trenta. La incrociamo prima nella stanchezza o nello stress, e ci diciamo: «Quello non ero io.»
@@ -222,8 +214,6 @@ Riflesso della primaria
 
 Stessa funzione della primaria, atteggiamento invertito. Vi si accede quasi altrettanto facilmente, ma sulla difensiva: esce quando ci si sente contraddetti o spinti.
 
-«Ah no, su questo non sono d’accordo.»
-
 Quando compare, come evolve
 - **Quando compare** : A ogni età, soprattutto nei periodi di stress o di grande cambiamento, o quando ci sentiamo contraddetti.
 - **Con il tempo** : Una volta riconosciuta, offre un secondo punto di vista su ciò che credevamo di conoscere già bene.
@@ -235,8 +225,6 @@ In Beebe: la personalità oppositiva
 Riflesso della secondaria
 
 Stessa funzione della secondaria, atteggiamento invertito. Giudica e critica, rivolta contro di sé o proiettata sugli altri.
-
-«Dovresti vergognarti.»
 
 Quando compare, come evolve
 - **Quando compare** : Quando una situazione urta la nostra personalità o i nostri valori. Lo stress e i conflitti la rendono più accessibile.
@@ -250,8 +238,6 @@ Riflesso della terziaria
 
 Stessa funzione della terziaria, atteggiamento invertito. Astuta e ribelle, protegge il «bambino» quando si sente attaccato.
 
-«Vuoi giocare a questo gioco? Giochiamo.»
-
 Quando compare, come evolve
 - **Quando compare** : Resta spesso nascosta. Esce nello stress o nel cambiamento, o quando ci sentiamo in trappola.
 - **Con il tempo** : Serve un’esplorazione più profonda di sé per integrarla. Allora può diventare umorismo, e aiutare a prendere distanza.
@@ -263,8 +249,6 @@ In Beebe: il briccone (trickster)
 Riflesso dell’inferiore
 
 Stessa funzione dell’inferiore, atteggiamento invertito. La più estranea: distruttiva nelle grandi crisi, fonte di trasformazione una volta addomesticata.
-
-«Se è così, spacco tutto.»
 
 Quando compare, come evolve
 - **Quando compare** : È la meno sviluppata. Può non vedersi nel quotidiano e influenzare comunque le nostre scelte, con discrezione. Le grandi crisi la mettono a nudo.
@@ -306,6 +290,17 @@ Bisogna confrontarsi con ciò che non ci somiglia: qualcuno che fa tutto al cont
 All’inizio irrita. Poi, un giorno, capiamo perché, in quella situazione precisa, l’altro modo di fare era quello giusto. Da lì possiamo provarlo anche noi, goffamente all’inizio, poi per scelta. Si chiama crescere.
 
 Fonti: John Beebe, «Evolving the eight-function model», 2006; il raccoglitore «MBTI Toi-même» dell’autore del sito, Harold Grant e la Myers & Briggs Foundation per le età; Naomi Quenk, «Was That Really Me?», 2002, per lo stress. Anche lo slancio e la prudenza, e il modo di addomesticare l’ombra, vengono dall’autore del sito. I nomi italiani dei posti sono un adattamento, e le brevi frasi tra virgolette sono nostre. È una chiave di lettura, non una teoria validata.
+
+On this page, you choose a type, and each position shows a sentence its function might say. These sentences were written by the site as examples. By function, from position 1 to position 8:
+
+- Se : 1. «Andiamo, subito, adesso!» / 2. «Sono qui. Dimmi cosa c’è da fare.» / 3. «Assaggia questo! E alza la musica!» / 4. «Vivere l’attimo è il mio sogno. Ma ho paura del ridicolo.» / 5. «Smetti di parlare. Guarda, ce l’hai sotto il naso!» / 6. «Non vedi neanche quello che hai davanti.» / 7. «Parli, parli... Dai, scommetto che non salti!» / 8. «Prendo tutto, subito, e pazienza per il dopo.»
+- Si : 1. «Abbiamo sempre fatto così, e funziona.» / 2. «Ne tengo traccia, così non rifacciamo lo stesso errore.» / 3. «Ti ricordi? Quanto abbiamo riso!» / 4. «Le abitudini mi soffocano. Eppure mi rassicurerebbero.» / 5. «Non è quello che avevi detto l’ultima volta.» / 6. «Hai già sbagliato una volta. E ci ricaschi.» / 7. «L’ho detto io? Che strano, non me lo ricordo affatto.» / 8. «Niente è mai cambiato, e niente cambierà mai.»
+- Ne : 1. «E se provassimo questo? E questo? E questo?» / 2. «Aspetta, c’è un’altra soluzione. La troveremo.» / 3. «Ho un’idea! Non serve a niente, ma è divertente.» / 4. «E se andasse tutto storto? Ho già una decina di scenari.» / 5. «E se fossi tu a sbagliarti? Ci hai pensato, a questo?» / 6. «Non hai visto arrivare niente. C’erano mille altri modi di fare.» / 7. «Sì, no, forse, altro ancora... Prendimi se ci riesci!» / 8. «Tutto può crollare, da ogni parte insieme.»
+- Ni : 1. «Non so spiegarlo, ma so dove porta.» / 2. «Vedo arrivare il problema. Lascia che ti avverta.» / 3. «Questa volta me la sento buona!» / 4. «Ho un brutto presentimento, e non mi lascia più.» / 5. «So benissimo dove vuoi arrivare.» / 6. «Sapevo come sarebbe finita. Ed è colpa tua.» / 7. «Ho visto il tuo futuro. No, non ti dirò niente.» / 8. «È scritto. È già tutto finito in partenza.»
+- Fe : 1. «Si sta bene, qui, tutti insieme!» / 2. «Come stai? Vedo bene che non va.» / 3. «Dai, un sorriso! All’atmosfera ci penso io!» / 4. «Ma almeno mi vogliono bene?» / 5. «E agli altri, ci pensi, ogni tanto?» / 6. «Guarda cosa hai fatto loro. Dovresti vergognarti.» / 7. «Ma certo che ti adoro. Come adoro tutti, del resto.» / 8. «Nessuno mi vuole bene. E allora se ne vadano tutti.»
+- Fi : 1. «Per me è giusto. Non mi serve un’altra ragione.» / 2. «Qui dico no. Questo non si tocca.» / 3. «Lo adoro! Non so perché, ma lo adoro!» / 4. «Mi ha fatto male, ma non te lo dirò.» / 5. «Io, almeno, resto fedele a ciò in cui credo.» / 6. «Lo fai perché ti vogliano bene. E tu, cosa pensi davvero?» / 7. «Io, il broncio? Per niente. Sei tu che hai il broncio.» / 8. «È un tradimento. Per me, non esisti più.»
+- Te : 1. «Ecco il piano. Si comincia lunedì.» / 2. «Non preoccuparti, all’organizzazione ci penso io.» / 3. «Ho fatto una tabella! Con i colori!» / 4. «Non ce la farò mai. Oppure devo controllare tutto.» / 5. «Fatti. Dammi dei fatti.» / 6. «Non hai finito niente, e perdi ancora tempo.» / 7. «Benissimo. Compila il modulo, e ne riparliamo fra sei mesi.» / 8. «Basta discorsi. Decido io, e pazienza per i danni.»
+- Ti : 1. «Aspetta, ho capito come funziona.» / 2. «C’è una falla. Preferisco mostrartela adesso.» / 3. «E se smontassimo tutto, giusto per vedere?» / 4. «E se avessi sbagliato tutto fin dall’inizio?» / 5. «Quello che dici non sta in piedi.» / 6. «Rifletti un po’. Eppure è semplice.» / 7. «Tecnicamente, non ho mentito. Ho scelto le parole.» / 8. «Niente ha più senso. Né tu, né io, né il resto.»
 
 ### A.5 “Our inspirations” page: who contributed what
 

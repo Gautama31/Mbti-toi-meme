@@ -230,6 +230,11 @@ with sync_playwright() as p:
         g.goto(U+'/comprendre/quatre-lettres/'); g.select_option('#ex-type',t9); x=[' '.join(z.split()) for z in g.locator('#decode li').all_inner_texts()]
         ok('décodage '+t9,p9[0] in x[2].split(', et ')[0] and p9[1] in x[2].split(', et ')[1] and re.findall('[NSFT][ei]',x[3])==p9[:4] and re.findall(r'\(([NSFT][ei])\)',x[1])==([p9[0],p9[1]] if t9[0]=='E' else [p9[1],p9[0]]))
         g.goto(U+'/comprendre/positions/'); g.select_option('#ex-type',t9); ok('positions '+t9,g.locator('.exf .revf b').all_inner_texts()==p9 and g.get_attribute('#ex-labo','href').endswith('type='+t9))
+    # La phrase de chaque place dépend de la fonction et de la place
+    PH={k:v['phrases'] for k,v in json.loads((Path(__file__).resolve().parents[1]/'referentiel/fr.json').read_text('utf-8'))['fonctions'].items()}; esp=lambda z:' '.join(z.split())
+    ok('64 phrases différentes',len({z for v in PH.values() for z in v})==64)
+    g.goto(U+'/comprendre/positions/')
+    for t9 in ('INFP','ESTJ'): g.select_option('#ex-type',t9); ok('phrases des places '+t9,[esp(z) for z in g.locator('[data-voix] .qj').all_inner_texts()]==[PH[f][i] for i,f in enumerate(PIL[t9])])
     ok('exemple sans effet sur le type',g.evaluate("JSON.parse(localStorage.getItem('mtm-v2-voyage')||'{}').type||null") is None)
     g.goto(U+'/se-decouvrir/test/'); x=g.inner_text('main'); ok('état d’esprit avant le test',all(z in x for z in ('Avant de commencer','trouve ton réflexe premier','ni ce que tu as fait la dernière fois','pas le moi du travail','des tendances et des préférences, jamais des capacités')))
     if CAP: g.set_viewport_size({'width':367,'height':844}); g.screenshot(path=str(CAP/'intro.png'),full_page=True)

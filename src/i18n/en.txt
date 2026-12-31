@@ -1143,3 +1143,67 @@ P654|Yes.
 1293|You keep the lessons learned, and the habits that soothe you.
 1294|Discover another type
 1295|The lab of the {0} types.
+1296|“Let’s go, right now!”
+1297|“I’m here. Tell me what needs doing.”
+1298|“Taste this! And turn up the music!”
+1299|“Living in the moment is my dream. But I’m afraid of looking silly.”
+1300|“Stop talking. Look, it’s right under your nose!”
+1301|“You don’t even see what’s in front of you.”
+1302|“Talk, talk, talk... Go on, I dare you, jump!”
+1303|“I’ll take it all, right now, and never mind what comes next.”
+1304|“We’ve always done it this way, and it works.”
+1305|“I keep track, so we don’t make the same mistake again.”
+1306|“Remember? We laughed so much!”
+1307|“Routines stifle me. And yet they would reassure me.”
+1308|“That’s not what you said last time.”
+1309|“You already got this wrong once. And here you go again.”
+1310|“Did I say that? Funny, I don’t remember it at all.”
+1311|“Nothing has ever changed, and nothing ever will.”
+1312|“What if we tried this? And this? And this?”
+1313|“Wait, there’s another way. We’ll find it.”
+1314|“I’ve got an idea! It’s useless, but it’s funny.”
+1315|“What if it all goes wrong? I’ve already got a dozen scenarios.”
+1316|“What if you’re the one who’s wrong? Have you thought of that?”
+1317|“You didn’t see any of it coming. There were a thousand other ways.”
+1318|“Yes, no, maybe, something else... Catch me if you can!”
+1319|“Everything could collapse, from all sides at once.”
+1320|“I can’t explain it, but I know where this is going.”
+1321|“I can see the problem coming. Let me warn you.”
+1322|“I’ve got a good feeling about this one!”
+1323|“I have a bad feeling, and it won’t let go of me.”
+1324|“I know exactly what you’re getting at.”
+1325|“I knew how this would end. And it’s your fault.”
+1326|“I’ve seen your future. No, I won’t tell you a thing.”
+1327|“It’s written. It’s all over before it starts.”
+1328|“It’s so good, all of us together!”
+1329|“Are you okay? I can see you’re not.”
+1330|“Come on, smile! I’ll liven things up!”
+1331|“Do they even like me?”
+1332|“And what about everyone else, do you ever think of them?”
+1333|“Look what you’ve done to them. You should be ashamed.”
+1334|“Of course I adore you. Just like I adore everybody.”
+1335|“Nobody loves me. So let them all go.”
+1336|“It feels right to me. I don’t need another reason.”
+1337|“That’s a no. This is not up for discussion.”
+1338|“I love it! I don’t know why, but I love it!”
+1339|“That hurt me, but I won’t tell you.”
+1340|“I, at least, stay true to what I believe.”
+1341|“You’re doing it so people will love you. But what do you actually think?”
+1342|“Me, sulking? Not at all. You’re the one sulking.”
+1343|“This is a betrayal. To me, you no longer exist.”
+1344|“Here’s the plan. We start on Monday.”
+1345|“Don’t worry, I’ll take care of organizing it.”
+1346|“I made a spreadsheet! With colors!”
+1347|“I’ll never manage. Or else I have to control everything.”
+1348|“Facts. Give me facts.”
+1349|“You haven’t finished anything, and you’re still wasting time.”
+1350|“Very well. Fill in the form, and we’ll talk again in six months.”
+1351|“No more talk. I’m deciding, and never mind the damage.”
+1352|“Wait, I’ve figured out how it works.”
+1353|“There’s a flaw. I’d rather show you now.”
+1354|“What if we took it all apart, just to see?”
+1355|“What if I’ve been wrong from the start?”
+1356|“What you’re saying doesn’t hold up.”
+1357|“Think a little. It’s simple enough.”
+1358|“Technically, I didn’t lie. I chose my words.”
+1359|“Nothing makes sense anymore. Not you, not me, not the rest.”

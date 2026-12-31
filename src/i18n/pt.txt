@@ -1151,3 +1151,67 @@ P654|Sim.
 1293|Você guarda as lições aprendidas, e os hábitos que acalmam.
 1294|Descobrir outro tipo
 1295|O laboratório dos {0} tipos.
+1296|“Vamos, agora mesmo!”
+1297|“Estou aqui. Me diz o que precisa ser feito.”
+1298|“Prova isso! E aumenta o som!”
+1299|“Viver o momento é o meu sonho. Mas tenho medo do ridículo.”
+1300|“Para de falar. Olha, está debaixo do seu nariz!”
+1301|“Você nem vê o que está na sua frente.”
+1302|“Você fala, fala... Vai, duvido que você pule!”
+1303|“Quero tudo, agora, e o depois que se dane.”
+1304|“A gente sempre fez assim, e funciona.”
+1305|“Eu guardo o registro, para a gente não repetir o mesmo erro.”
+1306|“Lembra? A gente riu tanto!”
+1307|“A rotina me sufoca. E, mesmo assim, ela me daria segurança.”
+1308|“Não foi isso que você disse da última vez.”
+1309|“Você já errou nisso uma vez. E está errando de novo.”
+1310|“Eu disse isso? Engraçado, não me lembro de nada.”
+1311|“Nada nunca mudou, e nada nunca vai mudar.”
+1312|“E se a gente tentasse isso? E isso? E isso?”
+1313|“Espera, tem outra solução. A gente vai achar.”
+1314|“Tive uma ideia! Não serve para nada, mas é divertida.”
+1315|“E se tudo der errado? Já tenho uma porção de cenários.”
+1316|“E se quem está errando for você? Já pensou nisso?”
+1317|“Você não viu nada chegando. Havia mil outros jeitos de fazer.”
+1318|“Sim, não, talvez, outra coisa... Me pegue se for capaz!”
+1319|“Tudo pode desabar, por todos os lados ao mesmo tempo.”
+1320|“Não sei explicar, mas sei para onde isso vai.”
+1321|“Estou vendo o problema chegar. Deixa eu te avisar.”
+1322|“Desta vez estou com um bom pressentimento!”
+1323|“Estou com um mau pressentimento, e ele não me larga.”
+1324|“Sei muito bem aonde você quer chegar.”
+1325|“Eu sabia como ia acabar. E a culpa é sua.”
+1326|“Eu vi o seu futuro. Não, não vou contar nada.”
+1327|“Está escrito. Tudo já acabou antes de começar.”
+1328|“Que bom, a gente aqui, todo mundo junto!”
+1329|“Você está bem? Estou vendo que não.”
+1330|“Vamos, um sorriso! Eu animo a festa!”
+1331|“Será que eles gostam de mim, pelo menos?”
+1332|“E os outros, você pensa um pouco neles?”
+1333|“Olha o que você fez com eles. Você devia ter vergonha.”
+1334|“Claro que eu te adoro. Como adoro todo mundo, aliás.”
+1335|“Ninguém gosta de mim. Então que vão todos embora.”
+1336|“Para mim, é o certo. Não preciso de outro motivo.”
+1337|“Aqui é não. Nisso ninguém mexe.”
+1338|“Adoro! Não sei por quê, mas adoro!”
+1339|“Isso me machucou, mas não vou te contar.”
+1340|“Eu, pelo menos, sou fiel ao que acredito.”
+1341|“Você faz isso para que gostem de você. E você, o que pensa de verdade?”
+1342|“Eu, de bico? De jeito nenhum. Quem está de bico é você.”
+1343|“É uma traição. Para mim, você não existe mais.”
+1344|“O plano é este. A gente começa segunda-feira.”
+1345|“Não se preocupe, eu cuido da organização.”
+1346|“Fiz uma tabela! Com cores!”
+1347|“Nunca vou conseguir. Ou então preciso controlar tudo.”
+1348|“Fatos. Me dê fatos.”
+1349|“Você não terminou nada, e ainda está perdendo tempo.”
+1350|“Muito bem. Preencha o formulário, e a gente conversa daqui a seis meses.”
+1351|“Chega de conversa. Eu decido, e azar do que quebrar.”
+1352|“Espera, entendi como funciona.”
+1353|“Tem uma falha. Prefiro te mostrar agora.”
+1354|“E se a gente desmontasse tudo, só para ver?”
+1355|“E se eu estiver errando desde o começo?”
+1356|“O que você está dizendo não se sustenta.”
+1357|“Pense um pouco. É tão simples.”
+1358|“Tecnicamente, eu não menti. Escolhi as palavras.”
+1359|“Nada mais faz sentido. Nem você, nem eu, nem o resto.”

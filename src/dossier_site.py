@@ -43,6 +43,7 @@ def annexe(R, V2, CHAP, url, NT, NE):
     bloc(2,'Page « Les fondamentaux » : perception et jugement selon Jung',texte(lis('comprendre/fondamentaux')))
     bloc(3,'Page « Les quatre lettres »',texte(lis('comprendre/quatre-lettres'))+'\n\nPour décoder un type : les lettres 2 et 3 donnent les deux premières fonctions ; J tourne le jugement vers le dehors, P tourne la perception vers le dehors, et l’autre va vers le dedans ; E ou I dit laquelle des deux est la principale ; les deux suivantes en sont les miroirs. Les seize piles sont en section 7.')
     bloc(4,'Page « Les 8 positions » : rôle, apparition, évolution, face à la vie',texte(lis('comprendre/positions')))
+    ln('\nSur cette page, on choisit un type, et chaque place montre une phrase que sa fonction pourrait dire. Ces phrases sont écrites par le site, à titre d’exemple. Par fonction, de la place 1 à la place 8 :\n'); [ln(f'- {f} : '+' / '.join(f'{i+1}. {t}' for i,t in enumerate(v['phrases']))) for f,v in R['fonctions'].items()]
     bloc(5,'Page « Nos inspirations » : qui a apporté quoi',texte(lis('comprendre/inspirations')))
     ln('\n### A.6 Le conte : Le voyageur aux huit outils\n'); ln('_Les questions posées dans chaque chapitre sont celles du jeu débutant (A.7)._')
     for i,c in enumerate(CHAP):
