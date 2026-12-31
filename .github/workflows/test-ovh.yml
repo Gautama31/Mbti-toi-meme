@@ -1,5 +1,5 @@
-# Copie de test sur mbtiyourself.com. Ne concerne que la branche ovh-test ; mbtitoimeme.com n'est pas touché.
-name: Copie de test chez OVH
+# Renvoi de mbtiyourself.com vers mbtitoimeme.com/en/. Ne concerne que la branche ovh-test ; mbtitoimeme.com n'est pas touché.
+name: Renvoi de mbtiyourself.com
 on:
   push:
     branches: [ovh-test]
@@ -31,4 +31,4 @@ jobs:
           mkdir -p ~/.ssh; ssh-keyscan -T 15 -p 22 "$H" >> ~/.ssh/known_hosts 2>/dev/null || true
           [ -s ~/.ssh/known_hosts ] || { echo "::error::Le serveur ne répond pas en SFTP."; exit 1; }
           ssh-keygen -lf ~/.ssh/known_hosts | awk '{print $1,$2,$NF}'
-          lftp -c "set net:max-retries 2; set net:timeout 20; set sftp:auto-confirm no; set cmd:fail-exit yes; open --env-password -u '$U' -p 22 'sftp://$H'; cd www; mirror -R --parallel=3 --verbose=0 site .; cls -1 -a"
+          lftp -c "set net:max-retries 2; set net:timeout 20; set sftp:auto-confirm no; set cmd:fail-exit yes; open --env-password -u '$U' -p 22 'sftp://$H'; cd www; mirror -R --delete --parallel=3 --verbose=0 site .; cls -1 -a"

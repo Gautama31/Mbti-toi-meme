@@ -1,2 +1,0 @@
-export const NOMS={"INTP": "Architecte", "INTJ": "Stratège", "ENTP": "Inventeur", "ENTJ": "Maréchal", "INFJ": "Conseiller", "INFP": "Guérisseur", "ENFJ": "Enseignant", "ENFP": "Champion", "ISTJ": "Inspecteur", "ISFJ": "Protecteur", "ESTJ": "Superviseur", "ESFJ": "Pourvoyeur", "ISTP": "Façonneur", "ISFP": "Compositeur", "ESTP": "Promoteur", "ESFP": "Artiste de scène"};
-export const PDB={"ISTJ": 1, "ESTJ": 2, "ISFJ": 3, "ESFJ": 4, "ESFP": 5, "ISFP": 6, "ESTP": 7, "ISTP": 8, "INFJ": 9, "ENFJ": 10, "INFP": 11, "ENFP": 12, "INTP": 13, "ENTP": 14, "INTJ": 15, "ENTJ": 16};
