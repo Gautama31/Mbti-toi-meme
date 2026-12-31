@@ -1,0 +1,32 @@
+{
+ "id": "/it/",
+ "name": "MBTI Te stesso",
+ "short_name": "MBTI Te stesso",
+ "description": "Gioca, comprendi, scopri te stesso e gli altri.",
+ "start_url": "/it/",
+ "scope": "/it/",
+ "display": "standalone",
+ "background_color": "#F5EFE4",
+ "theme_color": "#F5EFE4",
+ "lang": "it",
+ "icons": [
+  {
+   "src": "/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

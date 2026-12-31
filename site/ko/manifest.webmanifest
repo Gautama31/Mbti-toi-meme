@@ -1,0 +1,32 @@
+{
+ "id": "/ko/",
+ "name": "MBTI 나 자신",
+ "short_name": "MBTI 나 자신",
+ "description": "놀고, 이해하고, 나와 다른 사람을 발견해 보세요.",
+ "start_url": "/ko/",
+ "scope": "/ko/",
+ "display": "standalone",
+ "background_color": "#F5EFE4",
+ "theme_color": "#F5EFE4",
+ "lang": "ko",
+ "icons": [
+  {
+   "src": "/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
