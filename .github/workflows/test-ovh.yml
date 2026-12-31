@@ -3,6 +3,7 @@ name: Copie de test chez OVH
 on:
   push:
     branches: [ovh-test]
+    paths: ['site/**', '.github/workflows/test-ovh.yml']
 permissions:
   contents: read
 concurrency: ovh-test

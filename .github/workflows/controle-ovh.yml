@@ -1,0 +1,20 @@
+# Vérifie de l'extérieur que la copie de test répond. Ne modifie rien.
+name: Contrôle de mbtiyourself.com
+on:
+  push:
+    branches: [ovh-test]
+    paths: ['.github/workflows/controle-ovh.yml', 'controle.txt']
+permissions:
+  contents: read
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          for d in mbtiyourself.com www.mbtiyourself.com; do echo "DNS $d A: $(dig +short A $d @1.1.1.1 | tr '\n' ' ') AAAA: $(dig +short AAAA $d @1.1.1.1 | tr '\n' ' ') google: $(dig +short A $d @8.8.8.8 | tr '\n' ' ')"; done
+          v(){ echo "$1 -> $(curl -4 -s -o /tmp/o -m 25 -w '%{http_code} %{redirect_url} ip=%{remote_ip} ssl=%{ssl_verify_result} %{time_total}s %{content_type}' "$1" 2>&1) $(curl -4 -sS -o /dev/null -m 25 "$1" 2>&1 | head -c 200)"; }
+          v http://mbtiyourself.com/; v https://mbtiyourself.com/; v https://www.mbtiyourself.com/; v https://mbtiyourself.com/en/; v https://mbtiyourself.com/ar/jeu/confirme/; v https://mbtiyourself.com/sw.js; v https://mbtiyourself.com/manifest.webmanifest; v https://mbtiyourself.com/fonts/nunito-latin.woff2; v https://mbtiyourself.com/assets/langue-ru.js; v https://mbtiyourself.com/rien/
+          curl -4 -sI -m 25 https://mbtiyourself.com/ | head -20; grep -o '<title>[^<]*' /tmp/o || true; curl -4 -s -m 25 https://mbtiyourself.com/ | grep -o '<title>[^<]*' || true
+          echo | openssl s_client -connect mbtiyourself.com:443 -servername mbtiyourself.com 2>/dev/null | openssl x509 -noout -subject -issuer -dates -ext subjectAltName || true
+          for i in 1 2 3; do curl -4 -s -o /dev/null -m 25 -w 'nouveau %{time_starttransfer}s\n' https://mbtiyourself.com/; curl -4 -s -o /dev/null -m 25 -w 'actuel %{time_starttransfer}s\n' https://mbtitoimeme.com/; done
