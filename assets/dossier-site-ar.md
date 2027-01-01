@@ -4,7 +4,7 @@ _What the person can read and play on the site, word for word or nearly so, in t
 
 ### A.1 Site map
 
-- **Play**: four levels. Beginner (A.7), intermediate (A.8), advanced (A.9). The expert level is in preparation.
+- **Play**: four levels. Beginner (A.7), intermediate (A.8), advanced (A.9). The expert level is in preparation. Below the levels, a small game asks you to guess the type of the site’s author.
 - **Understand**: the tale (A.6), the fundamentals (A.2), the 8 functions (section 4), the four letters (A.3), the 8 positions (A.4), the lab (A.11), the 16 types (A.10), our inspirations (A.5).
 - **Self-discovery**: finding one’s type with the test (sections 8 to 10, bank of scenes in A.13), choosing one’s type oneself, reading one’s portrait (A.10, A.11 and A.12), putting it to the test with the cross-check.
 - **My journey**: progress, and this file. Everything stays on the person’s device.

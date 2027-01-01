@@ -1217,3 +1217,32 @@ P654|Sim.
 1359|“Nada mais faz sentido. Nem você, nem eu, nem o resto.”
 1360|Passar longos dias sem poder trocar com os outros ({0}).
 1361|Ver as coisas se arrastarem, sem poder decidir ({0}).
+1362|E o autor, qual é o tipo dele?
+1363|Você viu o site dele. Agora é com você desmascará-lo.
+1364|A doçura, sim. Mas parto mais vezes do que toca você do que do que toca a mim.
+1365|Ideias não faltam. Mas olhe o conto: um só viajante, uma só lanterna, do começo ao fim.
+1366|Está quente! São as ferramentas certas, mas não na ordem certa. Antes de ir até você, passei muito tempo olhando aonde tudo isso levava.
+1367|A visão, você viu bem. Mas um {0} teria dado a conclusão. Eu pergunto o tempo todo se isso faz sentido para você.
+1368|Tudo precisa se encaixar, é verdade. Mas, para mim, isso vem depois. Primeiro, quero que você se sinta bem aqui.
+1369|Há um plano, tudo bem. Mas procure a meta a atingir. Aqui, a gente viaja.
+1370|Gosto de brincar com as ideias, sim. Mas um {0} teria aberto dez sites. Eu fui cavando o mesmo.
+1371|Cuidar de você, sim. Mas eu me apoio menos no que já deu certo do que no que se esconde por trás.
+1372|Está tudo arrumado, obrigado! Mas um {0} teria começado pelo manual de instruções. Eu comecei por um conto.
+1373|A acolhida é calorosa, aceito o elogio! Mas falo com você mais vezes da sua sombra do que do tempo lá fora.
+1374|Eficiente? Obrigado! Mas, para achar o seu tipo, faço você atravessar um labirinto. Um {0} teria dado um formulário.
+1375|As cores são escolhidas com cuidado, é verdade. Mas aqui quase tudo é um símbolo.
+1376|Desmontar para entender, adoro. Só que são as pessoas que eu desmonto. Quer dizer, que eu tento entender.
+1377|Bem que eu gostaria! Mas não há música nem confete. Só um viajante, e muita calma.
+1378|Procure algo que se mexa ou que pisque. Sem pressa. Um {0} já teria apertado todos os botões.
+1379|Uma só imagem para ligar tudo: é o meu {0}. A vontade de que você se sinta bem aqui: é o meu {1}. Tudo precisa se encaixar, e isso me diverte: é o meu {2}. E se nada pisca, é que o meu {3} prefere a calma.
+1380|Desmascarado!
+1381|Você achou o tipo do autor?
+1382|Ainda não procurou. Ele finge que não ficou chateado.
+1383|Uma pista, e ele continua à solta.
+1384|{0} pistas, e ele continua à solta.
+1385|Desmascarado de primeira. Ele pede revanche.
+1386|Desmascarado em {0} tentativas. Ele achava que se escondia melhor.
+1387|Desmascarado em {0} tentativas. Ele quase achou que ia escapar.
+1388|Começar a investigação
+1389|Continuar a investigação
+1390|Rever a confissão dele

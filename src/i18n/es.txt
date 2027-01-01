@@ -1217,3 +1217,32 @@ P654|Sí.
 1359|«Ya nada tiene sentido. Ni tú, ni yo, ni lo demás.»
 1360|Pasar días largos sin poder intercambiar con nadie ({0}).
 1361|Ver que las cosas se alargan, sin poder decidir ({0}).
+1362|¿Y el autor, qué tipo es?
+1363|Ya has visto su sitio. Te toca desenmascararlo.
+1364|La dulzura, sí. Pero parto más a menudo de lo que te conmueve a ti que de lo que me conmueve a mí.
+1365|Ideas hay. Pero mira el cuento: un solo viajero, una sola linterna, de principio a fin.
+1366|¡Caliente, caliente! Son las herramientas correctas, pero no en el orden correcto. Antes de ir hacia ti, miré durante mucho tiempo adónde llevaba todo esto.
+1367|La visión, la has visto bien. Pero un {0} te habría dado la conclusión. Yo te pregunto sin parar si te dice algo.
+1368|Todo tiene que encajar, es verdad. Pero en mí eso viene después. Primero quiero que te sientas bien aquí.
+1369|Hay un plan, de acuerdo. Pero busca el objetivo que alcanzar. Aquí se viaja.
+1370|Me gusta jugar con las ideas, sí. Pero un {0} habría abierto diez sitios. Yo he cavado siempre en el mismo.
+1371|Cuidarte, sí. Pero me apoyo menos en lo que ha dado resultado que en lo que se esconde detrás.
+1372|¡Está bien ordenado, gracias! Pero un {0} habría empezado por el manual de instrucciones. Yo empecé por un cuento.
+1373|La acogida es cálida, ¡me lo quedo! Pero te hablo más a menudo de tu sombra que del tiempo que hace.
+1374|¿Eficaz? ¡Gracias! Pero para encontrar tu tipo, te hago cruzar un laberinto. Un {0} te habría dado un formulario.
+1375|Los colores están elegidos con cuidado, es verdad. Pero aquí casi todo es un símbolo.
+1376|Desmontar para entender, me encanta. Solo que lo que desmonto son personas. Bueno, intento entenderlas.
+1377|¡Ya me gustaría! Pero no hay ni música ni confeti. Solo un viajero, y mucha calma.
+1378|Busca algo que se mueva o que parpadee. Tómate tu tiempo. Un {0} ya habría pulsado todos los botones.
+1379|Una sola imagen para unirlo todo: es mi {0}. Las ganas de que te sientas bien aquí: es mi {1}. Todo tiene que encajar, y eso me divierte: es mi {2}. Y si nada parpadea, es que mi {3} prefiere la calma.
+1380|¡Desenmascarado!
+1381|¿Has encontrado el tipo del autor?
+1382|Aún no lo has buscado. Él finge que no le importa.
+1383|Una pista, y sigue suelto.
+1384|{0} pistas, y sigue suelto.
+1385|Desenmascarado a la primera. Pide la revancha.
+1386|Desenmascarado en {0} intentos. Creía esconderse mejor.
+1387|Desenmascarado en {0} intentos. Casi creyó que se salvaba.
+1388|Empezar la investigación
+1389|Seguir la investigación
+1390|Releer su confesión

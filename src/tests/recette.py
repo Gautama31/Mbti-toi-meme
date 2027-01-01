@@ -182,6 +182,13 @@ with sync_playwright() as p:
     # Le conte en premier : l'invitation suit la lecture
     g.evaluate('localStorage.clear()'); g.goto(U+'/'); ok('accueil vers le conte',g.inner_text('#debut')=='Commencer par le conte' and 'bases des fonctions cognitives' in g.inner_text('#debut-note'))
     if CAP: g.screenshot(path=str(CAP/'ac0.png'),full_page=True)
+    # Le type de l'auteur : chaque réponse a sa phrase, et Mon voyage suit l'enquête
+    AU=json.loads((Path(__file__).resolve().parents[1]/'referentiel/auteur.json').read_text('utf-8')); gard=g.evaluate("localStorage.getItem('mtm-v2-jeux')"); g.evaluate("localStorage.removeItem('mtm-v2-jeux')"); g.goto(U+'/mon-voyage/'); ok('auteur pas cherché','Pas encore cherché' in g.inner_text('#mv-auteur')); g.goto(U+'/jeu/'); esp9=lambda z:' '.join(z.split())
+    ok('seize types pour l’auteur',g.locator('#auteur-jeu button').count()==16 and set(AU['phrases'])==set(x.inner_text().split()[0] for x in g.locator('#auteur-jeu button').all()))
+    for z in [t for t in AU['phrases'] if t!=AU['reponse']]:
+        g.click(f'#auteur-jeu [data-v={z}]'); ok('auteur, '+z,AU['phrases'][z] in esp9(g.inner_text('#auteur-mot')) and g.is_disabled(f'#auteur-jeu [data-v={z}]'))
+    g.reload(); g.click('#auteur-jeu [data-v=INFJ]'); ok('auteur démasqué','Démasqué !' in esp9(g.inner_text('#auteur-mot')) and '16 essais' in g.inner_text('#auteur-mot')); g.goto(U+'/mon-voyage/'); ok('auteur au voyage','Démasqué en 16 essais' in g.inner_text('#mv-auteur') and g.get_attribute('#mv-auteur a','href')=='/jeu/#auteur')
+    g.evaluate("v=>v?localStorage.setItem('mtm-v2-jeux',v):localStorage.removeItem('mtm-v2-jeux')",gard)
     g.goto(U+'/jeu/'); ok('invitation au niveau 1',g.is_visible('[data-invite]'))
     if CAP: g.screenshot(path=str(CAP/'ac1.png'),full_page=True)
     g.goto(U+'/'); g.click('#debut'); ok('prologue annoncé','bases des fonctions cognitives' in g.inner_text('main')); g.wait_for_function("(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{}').lus||[]).length===1"); g.click('text=Tourner la page'); g.wait_for_url('**/familles/'); g.wait_for_function("(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{}').lus||[]).length===2")

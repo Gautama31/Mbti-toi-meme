@@ -31,6 +31,9 @@ function a20(j){
 }
 export const lireJeu=n=>{const j=jeux()[n];return j&&typeof j==='object'?n==='debutant'?a20(j):j:null};
 export function ecrireJeu(n,v){try{localStorage.setItem(JEUX,JSON.stringify(Object.assign(jeux(),{[n]:v})))}catch(e){}}
+/** Le jeu « Et l'auteur ? » : les types essayés, dans l'ordre, et s'il est démasqué. */
+export const lireAuteur=()=>{const o=lireJeu('auteur')||{};return {essais:(Array.isArray(o.essais)?o.essais:[]).filter((t,i,l)=>estType(t)&&l.indexOf(t)===i),trouve:!!o.trouve}};
+export const bilanAuteur=A=>{const n=A.essais.length;return A.trouve?n<2?'Démasqué du premier coup. Il demande une revanche.':'Démasqué en '+n+' essais. '+(n<6?'Il pensait mieux se cacher.':'Il a presque cru s’en sortir.'):!n?'Pas encore cherché. Il fait semblant de ne pas être vexé.':n<2?'Une piste, et il court toujours.':n+' pistes, et il court toujours.'};
 /** Où en est chaque jeu : questions faites, total, partie finie. Les réponses du conte comptent dans le jeu débutant. */
 export function avancement(){
   const a=lireJeu('debutant'),b=lireJeu('intermediaire'),c=lireJeu('confirme'),ct=Object.keys(lireConte().rep),T=20,e=a&&a.sur===T&&a.rep&&Array.isArray(a.file)?a:null;

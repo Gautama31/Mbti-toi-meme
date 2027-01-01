@@ -1209,3 +1209,32 @@ P654|Yes.
 1359|“Nothing makes sense anymore. Not you, not me, not the rest.”
 1360|Spending long days without being able to connect with others ({0}).
 1361|Watching things drag on, without being able to decide ({0}).
+1362|So what’s the author’s type?
+1363|You’ve seen his site. Now unmask him.
+1364|The gentleness, yes. But I start from what moves you more often than from what moves me.
+1365|Ideas, there are plenty. But look at the tale: one traveler, one lantern, from beginning to end.
+1366|You’re very close! Those are the right tools, but not in the right order. Before coming to you, I spent a long time looking at where all this was going.
+1367|The vision, you spotted it. But an {0} would have handed you the conclusion. I keep asking whether it speaks to you.
+1368|Everything has to fit together, true. But for me, that comes later. First, I want you to feel good here.
+1369|There is a plan, fair enough. But look for the target to reach. Here, we travel.
+1370|I like playing with ideas, yes. But an {0} would have launched ten sites. I kept digging into the same one.
+1371|Taking care of you, yes. But I rely less on what has been proven than on what hides behind it.
+1372|It’s nice and tidy, thank you! But an {0} would have started with the user manual. I started with a tale.
+1373|A warm welcome, I’ll take it! But I talk to you about your shadow more often than about the weather.
+1374|Efficient? Thank you! But to find your type, I send you through a maze. An {0} would have given you a form.
+1375|The colors are chosen with care, true. But here, almost everything is a symbol.
+1376|Taking things apart to understand them, I love it. Except it’s people I take apart. Well, that I try to understand.
+1377|I would have loved that! But there’s no music and no confetti. Just a traveler, and a lot of calm.
+1378|Look for anything that moves or flashes. Take your time. An {0} would already have pressed every button.
+1379|One image to connect everything: that’s my {0}. Wanting you to feel good here: that’s my {1}. Everything has to fit together, and I enjoy it: that’s my {2}. And if nothing flashes, it’s because my {3} prefers calm.
+1380|Unmasked!
+1381|Have you found the author’s type?
+1382|Not tried yet. He’s pretending not to be offended.
+1383|One lead, and he’s still on the run.
+1384|{0} leads, and he’s still on the run.
+1385|Unmasked on the first try. He demands a rematch.
+1386|Unmasked in {0} tries. He thought he was hiding better than that.
+1387|Unmasked in {0} tries. He almost thought he’d get away with it.
+1388|Start the investigation
+1389|Continue the investigation
+1390|Reread his confession

@@ -205,3 +205,4 @@ button.cta{border:none}.cta:disabled{opacity:.4;cursor:default}.cta.auto{positio
 
 .pret{text-align:center;margin:0}
 .apart{display:block;margin-top:6px}#reprendre textarea{word-break:break-all;font-size:16px}#reprendre{scroll-margin-top:12px}.libre[hidden]{display:none}
+#auteur-mot{margin-top:12px;scroll-margin-bottom:96px;outline:0}#auteur-mot:empty{display:none}.grille .bon small{color:#fff}#auteur{margin-top:10px;scroll-margin-top:12px}

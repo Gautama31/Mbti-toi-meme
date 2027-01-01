@@ -1,11 +1,11 @@
 // Présent sur toutes les pages : pastilles de langue, bouton de reprise, Mon voyage.
-import {avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte,lireJournal} from './voyage.js?v=e9c12691e4';
-import {compter} from './compteur.js?v=e9c12691e4';
-import {partagent,sakinorva} from './ailleurs.js?v=e9c12691e4';
-import {avis} from './ecrire.js?v=e9c12691e4';
-import {quandPret} from './horsligne.js?v=e9c12691e4';
-import {carteTransfert,ecouterTransfert,dejaRepondu} from './transfert.js?v=e9c12691e4';
-import {monterChoix} from './choix-type.js?v=e9c12691e4';
+import {lireAuteur,bilanAuteur,avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte,lireJournal} from './voyage.js?v=94aaddf7cc';
+import {compter} from './compteur.js?v=94aaddf7cc';
+import {partagent,sakinorva} from './ailleurs.js?v=94aaddf7cc';
+import {avis} from './ecrire.js?v=94aaddf7cc';
+import {quandPret} from './horsligne.js?v=94aaddf7cc';
+import {carteTransfert,ecouterTransfert,dejaRepondu} from './transfert.js?v=94aaddf7cc';
+import {monterChoix} from './choix-type.js?v=94aaddf7cc';
 const $=s=>document.querySelector(s);
 // Changer de langue garde la page, ce qu'elle montre (?type=…) et tout le voyage.
 document.querySelectorAll('.lch').forEach(b=>b.addEventListener('click',()=>{compter('langue-'+b.dataset.l);b.href=b.href.split(/[?#]/)[0]+location.search+location.hash}));
@@ -37,9 +37,10 @@ if(mv){
     const j2=lireJeu('intermediaire'),j3=lireJeu('confirme'),nb=x=>Number.isInteger(x)?x:0,best=[j&&j.meilleur?'débutant '+nb(j.meilleur)+' / 20':'',j2&&j2.meilleur?'intermédiaire '+nb(j2.meilleur)+' / 32':'',j3&&nb(j3.ok)?'confirmé '+j3.ok+' / '+j3.n:''].filter(Boolean);
     const lus=lireConte().lus.length;h+='<div class="card"><div class="ligne"><b>Le conte</b><b>'+lus+' / 6</b></div><a class="sec" href="'+mv.dataset.conte+'">'+(lus&&lus<6?'Reprendre le conte':'Lire le conte')+'</a></div>';
     h+='<div class="card"><h2>Mes jeux</h2>'+[['Débutant',av.debutant],['Intermédiaire',av.intermediaire],['Confirmé',av.confirme]].map(([n,x])=>[n,x.commence?x.n+' / '+x.sur:'À découvrir']).concat([]).map(([n,x])=>'<div class="ligne"><span>'+n+'</span><b>'+x+'</b></div>').join('')+(best.length?'<p class="small">Du premier coup : '+best.map(x=>'<span class="nw" data-m>'+x+'</span>').join(', ')+'.</p>':'')+'<a class="sec" href="'+mv.dataset.jeu+'">Jouer</a></div>';
+    const au=lireAuteur();h+='<div class="card" id="mv-auteur"><h2>As-tu trouvé le type de l’auteur ?</h2><p>'+bilanAuteur(au)+'</p><a class="sec" href="'+mv.dataset.jeu+'#auteur">'+(au.trouve?'Revoir ses aveux':au.essais.length?'Continuer l’enquête':'Mener l’enquête')+'</a></div>';
     h+=carteTransfert();
     h+='<div class="card" id="ailleurs"><h2>Voir ailleurs</h2>'+(s.type?'<b>Ils partagent mon type</b>'+partagent(s.type)+'<b>Mesurer mes 8 fonctions</b>':'')+sakinorva()+'</div>'+avis(s.type);
-    if(s.type||s.vus.length||j||j2||j3||t||lus)h+='<button class="link" data-a="effacer">Effacer mon voyage</button>';
+    if(s.type||s.vus.length||j||j2||j3||au.essais.length||t||lus)h+='<button class="link" data-a="effacer">Effacer mon voyage</button>';
     $('#mv-portrait').innerHTML=s.type?'<a class="cta" href="'+mv.dataset.portrait+'">Voir mon portrait : '+s.type+'</a>':'<a class="cta" href="'+mv.dataset.test+'">Trouver mon type</a>';
     reste.innerHTML=h+'<p class="small pret" id="hors-ligne" hidden>Prêt pour le mode hors connexion : le conte, les jeux, le laboratoire et ton portrait marchent aussi sans internet sur cet appareil.</p>';
     quandPret(()=>{const z=$('#hors-ligne');if(z)z.hidden=false});

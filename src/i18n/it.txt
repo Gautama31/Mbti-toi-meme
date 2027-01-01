@@ -1218,3 +1218,32 @@ P654|Sì.
 1359|«Niente ha più senso. Né tu, né io, né il resto.»
 1360|Passare lunghe giornate senza poter scambiare con gli altri ({0}).
 1361|Vedere le cose trascinarsi, senza poter decidere ({0}).
+1362|E l’autore, che tipo è?
+1363|Hai visto il suo sito. Ora tocca a te smascherarlo.
+1364|La dolcezza, sì. Ma parto più spesso da ciò che tocca te che da ciò che tocca me.
+1365|Di idee ce ne sono. Ma guarda il racconto: un solo viaggiatore, una sola lanterna, dall’inizio alla fine.
+1366|Fuochino! Gli strumenti sono quelli giusti, ma non nell’ordine giusto. Prima di venire verso di te, ho guardato a lungo dove portava tutto questo.
+1367|La visione, l’hai vista bene. Ma un {0} ti avrebbe dato la conclusione. Io ti chiedo di continuo se ti dice qualcosa.
+1368|Tutto deve incastrarsi, è vero. Ma per me viene dopo. Prima voglio che tu stia bene qui.
+1369|Un piano c’è, d’accordo. Ma cerca l’obiettivo da raggiungere. Qui si viaggia.
+1370|Mi piace giocare con le idee, sì. Ma un {0} avrebbe aperto dieci siti. Io ho scavato sempre nello stesso.
+1371|Prendermi cura di te, sì. Ma mi appoggio meno a ciò che ha funzionato che a ciò che si nasconde dietro.
+1372|È tutto in ordine, grazie! Ma un {0} avrebbe cominciato dal manuale di istruzioni. Io ho cominciato da un racconto.
+1373|L’accoglienza è calorosa, me lo prendo! Ma ti parlo più spesso della tua ombra che del tempo che fa.
+1374|Efficiente? Grazie! Ma per trovare il tuo tipo ti faccio attraversare un labirinto. Un {0} ti avrebbe dato un modulo.
+1375|I colori sono scelti con cura, è vero. Ma qui quasi tutto è un simbolo.
+1376|Smontare per capire, lo adoro. Solo che sono le persone che smonto. Cioè, che cerco di capire.
+1377|Mi sarebbe piaciuto! Ma non ci sono né musica né coriandoli. Solo un viaggiatore, e tanta calma.
+1378|Cerca qualcosa che si muove o che lampeggia. Prenditi il tuo tempo. Un {0} avrebbe già premuto tutti i pulsanti.
+1379|Una sola immagine per collegare tutto: è il mio {0}. La voglia che tu stia bene qui: è il mio {1}. Tutto deve incastrarsi, e mi diverte: è il mio {2}. E se niente lampeggia, è perché il mio {3} preferisce la calma.
+1380|Smascherato!
+1381|Hai trovato il tipo dell’autore?
+1382|Non l’hai ancora cercato. Lui fa finta di non essersi offeso.
+1383|Una pista, ed è ancora in fuga.
+1384|{0} piste, ed è ancora in fuga.
+1385|Smascherato al primo colpo. Chiede la rivincita.
+1386|Smascherato in {0} tentativi. Pensava di nascondersi meglio.
+1387|Smascherato in {0} tentativi. Ha quasi creduto di farcela.
+1388|Comincia l’indagine
+1389|Continua l’indagine
+1390|Rileggi la sua confessione

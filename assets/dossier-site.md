@@ -4,7 +4,7 @@ _Ce que la personne peut lire et jouer sur le site, mot pour mot ou presque. Ce 
 
 ### A.1 Plan du site
 
-- **Jouer** : quatre niveaux. Débutant (A.7), intermédiaire (A.8), confirmé (A.9). Le niveau expert est en préparation.
+- **Jouer** : quatre niveaux. Débutant (A.7), intermédiaire (A.8), confirmé (A.9). Le niveau expert est en préparation. Sous les niveaux, un petit jeu propose de deviner le type de l’auteur du site.
 - **Comprendre** : le conte (A.6), les fondamentaux (A.2), les 8 fonctions (section 4), les quatre lettres (A.3), les 8 positions (A.4), le laboratoire (A.11), les 16 types (A.10), nos inspirations (A.5).
 - **Se découvrir** : trouver son type par le test (sections 8 à 10, banque de scènes en A.13), choisir son type soi-même, lire son portrait (A.10, A.11 et A.12), le mettre à l’épreuve avec la contre-validation.
 - **Mon voyage** : la progression, et ce dossier. Tout reste sur l’appareil de la personne.
