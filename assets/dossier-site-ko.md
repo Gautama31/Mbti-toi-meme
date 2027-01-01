@@ -1426,8 +1426,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENFJ, at work
 
-- What carries them: 유대를 만들고 모임이 잘 지낸다고 느끼는 것 (Fe). 오늘 할 일 너머를 보는 것 (Ni). 주변 사람이 성장하는 것을 보는 것.
-- What costs them, in the long run: 차가운 비판과 끝없는 토론 (Ti). 아무도 말하지 않아서 결국 내가 떠안는 긴장.
+- What carries them: 유대를 만들고 모임이 잘 지낸다고 느끼는 것 (Fe). 오늘 할 일 너머를 보는 것 (Ni). 몸을 움직이고, 직접 해 보고, 순간을 즐기는 것 (Se).
+- What costs them, in the long run: 차가운 비판과 끝없는 토론 (Ti). 누구와도 소통하지 못하는 긴 날들이 이어지는 것 (Fe).
 - 전하기 : 교육, 연수, 워크숍 진행. 생각을 잇고 모임을 헤아려요.
 - 함께하기 : 진로 상담, 코칭, 사회 복지. 각자의 가능성을 봐요.
 - 마음 모으기 : 단체 활동, 시민 프로젝트, 인사. 함께 나아가고 싶게 만들어요.
@@ -1437,8 +1437,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENFP, at work
 
-- What carries them: 길을 열고, 관련 없어 보이던 것을 잇는 것 (Ne). 나에게 중요한 것에 충실한 것 (Fi). 하루하루가 다르고 만날 사람이 있는 것.
-- What costs them, in the long run: 반복되는 일상, 절차, 챙겨야 할 세부 사항 (Si). 하루 종일 아무도 만나지 못하는 날이 이어지는 것.
+- What carries them: 길을 열고, 관련 없어 보이던 것을 잇는 것 (Ne). 나에게 중요한 것에 충실한 것 (Fi). 작은 도전을 정하고 바로 결과를 보는 것 (Te).
+- What costs them, in the long run: 반복되는 일상, 절차, 챙겨야 할 세부 사항 (Si). 모든 게 이미 정해져 있어 상상할 것이 없는 일 (Ne).
 - 소통하기 : 언론, 홍보, 콘텐츠 제작. 신나는 것을 이야기해요.
 - 함께하기 : 진로 상담, 코칭, 사회 복지. 각자의 가능성을 봐요.
 - 시작하기 : 창업, 단체 활동, 문화 사업. 길을 열고, 따라가고 싶게 만들어요.
@@ -1448,8 +1448,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENTJ, at work
 
-- What carries them: 목표를 정하고 조직해서 결과를 보는 것 (Te). 오늘 할 일 너머를 보는 것 (Ni). 진짜 책임과 성장할 기회가 있는 것.
-- What costs them, in the long run: 내가 느끼는 것을 말해야 하는 순간 (Fi). 아무 결론도 나지 않는 회의.
+- What carries them: 목표를 정하고 조직해서 결과를 보는 것 (Te). 오늘 할 일 너머를 보는 것 (Ni). 몸을 움직이고, 직접 해 보고, 순간을 즐기는 것 (Se).
+- What costs them, in the long run: 내가 느끼는 것을 말해야 하는 순간 (Fi). 결정할 수 없이 일이 늘어지는 걸 지켜보는 것 (Te).
 - 이끌기 : 팀 운영, 기업 경영, 외식업. 방향을 정하고 역할을 나눠요.
 - 키우기 : 창업, 상업, 컨설팅. 크게 보고 행동으로 옮겨요.
 - 변호하기 : 법률, 협상, 구매. 바로 핵심으로 들어가요.
@@ -1459,8 +1459,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENTP, at work
 
-- What carries them: 길을 열고, 관련 없어 보이던 것을 잇는 것 (Ne). 문제를 분해해서 막힌 곳을 찾는 것 (Ti). 자율성이 있고, 다르게 해 볼 자유가 있는 것.
-- What costs them, in the long run: 반복되는 일상, 절차, 챙겨야 할 세부 사항 (Si). 아무도 이유를 대지 못하는 규칙을 따르는 것.
+- What carries them: 길을 열고, 관련 없어 보이던 것을 잇는 것 (Ne). 문제를 분해해서 막힌 곳을 찾는 것 (Ti). 분위기를 띄우고 다른 사람들을 웃게 하는 것 (Fe).
+- What costs them, in the long run: 반복되는 일상, 절차, 챙겨야 할 세부 사항 (Si). 모든 게 이미 정해져 있어 상상할 것이 없는 일 (Ne).
 - 발명하기 : 혁신, 창업, 응용 연구. 아무도 해 보지 않은 것을 시험해요.
 - 설득하기 : 컨설팅, 법률, 홍보. 논점의 양쪽을 다 봐요.
 - 해결하기 : 정보 기술, 공학, 위기 관리. 새로운 문제가 나를 깨워요.
@@ -1470,8 +1470,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESFJ, at work
 
-- What carries them: 유대를 만들고 모임이 잘 지낸다고 느끼는 것 (Fe). 검증된 방식에 기대는 것 (Si). 내 도움이 쓸모 있고, 알아봐 준다고 느끼는 것.
-- What costs them, in the long run: 차가운 비판과 끝없는 토론 (Ti). 하루 종일 아무도 만나지 못하는 날이 이어지는 것.
+- What carries them: 유대를 만들고 모임이 잘 지낸다고 느끼는 것 (Fe). 검증된 방식에 기대는 것 (Si). 꼭 실현하지 않아도 되는 조금 엉뚱한 아이디어를 던지는 것 (Ne).
+- What costs them, in the long run: 차가운 비판과 끝없는 토론 (Ti). 누구와도 소통하지 못하는 긴 날들이 이어지는 것 (Fe).
 - 맞이하기 : 외식업, 호텔, 매장. 사람들을 편하게 해 줘요.
 - 보살피기 : 영유아 보육, 학교, 어르신 돌봄. 각자 무엇이 필요한지 기억해요.
 - 조율하기 : 학교생활 지도, 인사, 단체 활동. 사람들을 이어 줘요.
@@ -1481,8 +1481,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESFP, at work
 
-- What carries them: 현실에서 바로 움직이는 것 (Se). 나에게 중요한 것에 충실한 것 (Fi). 하루하루가 다르고 만날 사람이 있는 것.
-- What costs them, in the long run: 추상적인 미래를 길게 내다보는 일 (Ni). 하루 종일 아무도 만나지 못하는 날이 이어지는 것.
+- What carries them: 현실에서 바로 움직이는 것 (Se). 나에게 중요한 것에 충실한 것 (Fi). 작은 도전을 정하고 바로 결과를 보는 것 (Te).
+- What costs them, in the long run: 추상적인 미래를 길게 내다보는 일 (Ni). 행동하지 못한 채 오래 기다리는 것 (Se).
 - 훈련하기 : 운동, 춤, 야외 활동. 움직이고 싶게 만들어요.
 - 분위기 살리기 : 공연, 행사, 관광. 가는 곳마다 생기를 더해요.
 - 맞이하기 : 외식업, 호텔, 매장. 사람들을 편하게 해 줘요.
@@ -1492,8 +1492,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESTJ, at work
 
-- What carries them: 목표를 정하고 조직해서 결과를 보는 것 (Te). 검증된 방식에 기대는 것 (Si). 분명한 틀과 흔들리지 않는 규칙이 있는 것.
-- What costs them, in the long run: 내가 느끼는 것을 말해야 하는 순간 (Fi). 아무 결론도 나지 않는 회의.
+- What carries them: 목표를 정하고 조직해서 결과를 보는 것 (Te). 검증된 방식에 기대는 것 (Si). 꼭 실현하지 않아도 되는 조금 엉뚱한 아이디어를 던지는 것 (Ne).
+- What costs them, in the long run: 내가 느끼는 것을 말해야 하는 순간 (Fi). 결정할 수 없이 일이 늘어지는 걸 지켜보는 것 (Te).
 - 조직하기 : 물류, 행정, 공사 관리. 나와 함께라면 일이 제때 끝나요.
 - 팀 관리하기 : 팀 운영, 상업, 군대. 각자 무엇을 해야 하는지 알아요.
 - 규칙 지키기 : 보안, 품질 관리, 사법. 누구에게나 똑같이 규칙을 적용해요.
@@ -1503,8 +1503,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESTP, at work
 
-- What carries them: 현실에서 바로 움직이는 것 (Se). 문제를 분해해서 막힌 곳을 찾는 것 (Ti). 하루하루가 다르고 만날 사람이 있는 것.
-- What costs them, in the long run: 추상적인 미래를 길게 내다보는 일 (Ni). 아무 결론도 나지 않는 회의.
+- What carries them: 현실에서 바로 움직이는 것 (Se). 문제를 분해해서 막힌 곳을 찾는 것 (Ti). 분위기를 띄우고 다른 사람들을 웃게 하는 것 (Fe).
+- What costs them, in the long run: 추상적인 미래를 길게 내다보는 일 (Ni). 행동하지 못한 채 오래 기다리는 것 (Se).
 - 현장에 나서기 : 구조, 조종, 보안. 상황이 급변해도 침착해요.
 - 협상하기 : 판매, 상업, 부동산. 알맞은 때를 느끼고 잡아요.
 - 현장 이끌기 : 건설, 물류, 무대 진행. 문제가 생기는 대로 해결해요.
@@ -1514,8 +1514,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INFJ, at work
 
-- What carries them: 일이 어디로 가는지 이해하고 방향을 제시하는 것 (Ni). 사람이나 모임이 나아가도록 돕는 것 (Fe). 생각이 무르익을 조용한 시간이 있는 것.
-- What costs them, in the long run: 끊임없는 긴급함, 소음, 연달아 생기는 돌발 상황 (Se). 아무도 말하지 않아서 결국 내가 떠안는 긴장.
+- What carries them: 일이 어디로 가는지 이해하고 방향을 제시하는 것 (Ni). 사람이나 모임이 나아가도록 돕는 것 (Fe). 그저 이해하는 즐거움을 위해 수수께끼를 푸는 것 (Ti).
+- What costs them, in the long run: 끊임없는 긴급함, 소음, 연달아 생기는 돌발 상황 (Se). 어디로 가는지도 모르고, 그 뒤에 이해할 것도 없이 나아가는 것 (Ni).
 - 함께하기 : 심리학, 진로 상담, 중재, 간호. 말 뒤에서 벌어지는 일을 알아차려요.
 - 전하기 : 교육, 연수, 워크숍 진행. 생각을 잇고 모임을 헤아려요.
 - 설계하기 : 건축, 전략, 서비스 기획. 세부보다 전체를 먼저 봐요.
@@ -1525,8 +1525,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INFP, at work
 
-- What carries them: 나에게 의미 있는 일을 하는 것 (Fi). 상상하고 시도해 볼 여유가 있는 것 (Ne). 내 속도로, 진솔한 사람들과 일하는 것.
-- What costs them, in the long run: 숫자로 된 목표와 강요된 체계 (Te). 믿지 않는 것을 옹호하는 것.
+- What carries them: 나에게 의미 있는 일을 하는 것 (Fi). 상상하고 시도해 볼 여유가 있는 것 (Ne). 나만의 작은 습관과 속속들이 아는 것으로 돌아가는 것 (Si).
+- What costs them, in the long run: 숫자로 된 목표와 강요된 체계 (Te). 믿지 않는 것을 옹호하는 것 (Fi).
 - 이야기하기 : 글쓰기, 일러스트, 번역, 도서관. 느끼는 것에 모양을 줘요.
 - 함께하기 : 특수 교육, 방문 돌봄, 심리학. 사람을 있는 그대로 맞아들여요.
 - 손으로 만들기 : 공예, 플로리스트, 물건 복원. 만든 것에 내가 담겨요.
@@ -1536,8 +1536,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INTJ, at work
 
-- What carries them: 일이 어디로 가는지 이해하고 방향을 제시하는 것 (Ni). 구체적인 결과를 향해 체계적으로 나아가는 것 (Te). 생각이 무르익을 조용한 시간이 있는 것.
-- What costs them, in the long run: 끊임없는 긴급함, 소음, 연달아 생기는 돌발 상황 (Se). 아무도 이유를 대지 못하는 규칙을 따르는 것.
+- What carries them: 일이 어디로 가는지 이해하고 방향을 제시하는 것 (Ni). 구체적인 결과를 향해 체계적으로 나아가는 것 (Te). 정말 마음에 와닿는 무언가를 일에 살짝 담는 것 (Fi).
+- What costs them, in the long run: 끊임없는 긴급함, 소음, 연달아 생기는 돌발 상황 (Se). 어디로 가는지도 모르고, 그 뒤에 이해할 것도 없이 나아가는 것 (Ni).
 - 설계하기 : 건축, 전략, 서비스 기획. 세부보다 전체를 먼저 봐요.
 - 계획하기 : 프로젝트 관리, 도시 계획, 에너지. 남들보다 먼저 단계를 내다봐요.
 - 분석하기 : 금융, 연구, 전문 평가. 정말로 중요해질 것을 찾아요.
@@ -1547,8 +1547,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INTP, at work
 
-- What carries them: 어떻게 돌아가는지 깊이 이해하는 것 (Ti). 상상하고 시도해 볼 여유가 있는 것 (Ne). 자율성이 있고, 다르게 해 볼 자유가 있는 것.
-- What costs them, in the long run: 모두의 기분을 살피거나 늘 단체로 일해야 하는 것 (Fe). 아무도 이유를 대지 못하는 규칙을 따르는 것.
+- What carries them: 어떻게 돌아가는지 깊이 이해하는 것 (Ti). 상상하고 시도해 볼 여유가 있는 것 (Ne). 나만의 작은 습관과 속속들이 아는 것으로 돌아가는 것 (Si).
+- What costs them, in the long run: 끊임없이 모두의 기분을 살펴야 하는 것 (Fe). 이해하지 못한 채 따르고, 이유도 물을 수 없는 것 (Ti).
 - 탐구하기 : 연구, 과학, 역사. 질문을 뿌리까지 파고들어요.
 - 프로그래밍하기 : 개발, 데이터, 정보 보안. 짜임새 있는 시스템을 만들어요.
 - 설명하기 : 교육, 과학 대중화, 기술 문서. 헷갈리던 것을 분명하게 해요.
@@ -1558,8 +1558,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISFJ, at work
 
-- What carries them: 무엇이 필요한지 정확히 알고 잘 해내는 것 (Si). 사람이나 모임이 나아가도록 돕는 것 (Fe). 내 도움이 쓸모 있고, 알아봐 준다고 느끼는 것.
-- What costs them, in the long run: 설명 없는 변화와 오래가는 모호함 (Ne). 아무도 말하지 않아서 결국 내가 떠안는 긴장.
+- What carries them: 무엇이 필요한지 정확히 알고 잘 해내는 것 (Si). 사람이나 모임이 나아가도록 돕는 것 (Fe). 그저 이해하는 즐거움을 위해 수수께끼를 푸는 것 (Ti).
+- What costs them, in the long run: 설명 없는 변화와 오래가는 모호함 (Ne). 경험에 기댈 수 없이 늘 처음부터 다시 시작하는 것 (Si).
 - 간호하기 : 간호, 약국, 방문 돌봄. 마음을 덜어 주는 작은 부분을 알아차려요.
 - 보살피기 : 영유아 보육, 학교, 어르신 돌봄. 각자 무엇이 필요한지 기억해요.
 - 보조하기 : 비서, 행정 관리, 행사 준비. 나와 함께라면 빠뜨리는 일이 적어요.
@@ -1569,8 +1569,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISFP, at work
 
-- What carries them: 나에게 의미 있는 일을 하는 것 (Fi). 손과 눈, 재료로 일하는 것 (Se). 내 속도로, 진솔한 사람들과 일하는 것.
-- What costs them, in the long run: 숫자로 된 목표와 강요된 체계 (Te). 믿지 않는 것을 옹호하는 것.
+- What carries them: 나에게 의미 있는 일을 하는 것 (Fi). 손과 눈, 재료로 일하는 것 (Se). 어디로 이끄는지 그냥 보고 싶어서 직감을 따라가는 것 (Ni).
+- What costs them, in the long run: 숫자로 된 목표와 강요된 체계 (Te). 믿지 않는 것을 옹호하는 것 (Fi).
 - 손으로 만들기 : 공예, 플로리스트, 물건 복원. 만든 것에 내가 담겨요.
 - 생명 돌보기 : 동물 돌봄, 채소 재배, 자연 보호. 나에게 중요한 것을 위해 일해요.
 - 창작하기 : 사진, 음악, 요리, 장식. 무엇이 진짜인지 느끼고 보여 줘요.
@@ -1580,8 +1580,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISTJ, at work
 
-- What carries them: 무엇이 필요한지 정확히 알고 잘 해내는 것 (Si). 구체적인 결과를 향해 체계적으로 나아가는 것 (Te). 분명한 틀과 흔들리지 않는 규칙이 있는 것.
-- What costs them, in the long run: 설명 없는 변화와 오래가는 모호함 (Ne). 대충 한 일과 지켜지지 않은 약속.
+- What carries them: 무엇이 필요한지 정확히 알고 잘 해내는 것 (Si). 구체적인 결과를 향해 체계적으로 나아가는 것 (Te). 정말 마음에 와닿는 무언가를 일에 살짝 담는 것 (Fi).
+- What costs them, in the long run: 설명 없는 변화와 오래가는 모호함 (Ne). 경험에 기댈 수 없이 늘 처음부터 다시 시작하는 것 (Si).
 - 관리하기 : 회계, 은행, 건물 관리. 계산이 분명한 걸 좋아해요.
 - 규칙 지키기 : 보안, 품질 관리, 사법. 누구에게나 똑같이 규칙을 적용해요.
 - 든든히 받치기 : 정비, 운송, 실험실. 다른 사람들이 믿고 기댈 수 있어요.
@@ -1591,8 +1591,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISTP, at work
 
-- What carries them: 어떻게 돌아가는지 깊이 이해하는 것 (Ti). 손과 눈, 재료로 일하는 것 (Se). 자율성이 있고, 다르게 해 볼 자유가 있는 것.
-- What costs them, in the long run: 모두의 기분을 살피거나 늘 단체로 일해야 하는 것 (Fe). 아무 결론도 나지 않는 회의.
+- What carries them: 어떻게 돌아가는지 깊이 이해하는 것 (Ti). 손과 눈, 재료로 일하는 것 (Se). 어디로 이끄는지 그냥 보고 싶어서 직감을 따라가는 것 (Ni).
+- What costs them, in the long run: 끊임없이 모두의 기분을 살펴야 하는 것 (Fe). 이해하지 못한 채 따르고, 이유도 물을 수 없는 것 (Ti).
 - 고치기 : 기계, 전기, 정비, 컴퓨터. 직접 손을 대 보면서 고장을 이해해요.
 - 제작하기 : 목공, 금속 가공, 시제품 제작. 정확한 손놀림과 잘 고른 도구를 좋아해요.
 - 현장에 나서기 : 구조, 조종, 보안. 상황이 급변해도 침착해요.

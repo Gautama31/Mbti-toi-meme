@@ -864,10 +864,10 @@ P654|Yes.
 1014|These leads are written from the functions. They are not statistics.
 1015|Doing something that has meaning for you ({0}).
 1016|Having room to imagine and try things ({0}).
-1017|Working at your own pace, with sincere people.
+1017|Solving a puzzle, just for the pleasure of understanding ({0}).
 1018|Understanding where things are heading, and giving a direction ({0}).
 1019|Helping people or a group move forward ({0}).
-1020|Having quiet time to let an idea mature.
+1020|Slipping something that truly moves you into your work ({0}).
 1021|Setting a course, organising, and seeing the result ({0}).
 1022|Moving methodically towards a concrete result ({0}).
 1023|Knowing exactly what is expected, and doing it well ({0}).
@@ -880,26 +880,26 @@ P654|Yes.
 1030|Taking a problem apart, and finding where it is stuck ({0}).
 1031|Staying true to what matters to you ({0}).
 1032|Opening paths, and linking what seemed unrelated ({0}).
-1033|Having autonomy, and the freedom to do things differently.
-1034|Having varied days, and people to meet.
-1035|Having a clear framework, and rules that hold.
-1036|Feeling that your help is useful, and that it is noticed.
-1037|Having real responsibilities, and room to progress.
-1038|Seeing people grow around you.
+1033|Coming back to your little rituals, and to what you know by heart ({0}).
+1034|Following a hunch, just to see where it takes you ({0}).
+1035|Moving around, getting hands-on, enjoying the moment ({0}).
+1036|Throwing out slightly crazy ideas, without having to carry them out ({0}).
+1037|Setting yourself small challenges, and seeing the result right away ({0}).
+1038|Livening things up, and making others smile ({0}).
 1039|Numerical targets and imposed organisation ({0}).
-1040|Defending something you do not believe in.
+1040|Moving forward without knowing where it leads, with nothing deeper to understand ({0}).
 1041|Constant urgency, noise, one surprise after another ({0}).
-1042|The tensions nobody names, and that you end up carrying.
+1042|Always starting from scratch, without being able to draw on your experience ({0}).
 1043|Unexplained changes, and vagueness that lasts ({0}).
 1044|Long projections into an abstract future ({0}).
 1045|Routine, procedures and details to keep track of ({0}).
-1046|Having to spare everyone’s feelings, or always working in a group ({0}).
+1046|Having to spare everyone’s feelings, all the time ({0}).
 1047|The moments when you have to talk about what you feel ({0}).
 1048|Cold criticism, and endless debates ({0}).
-1049|Following a rule nobody can justify.
-1050|Meetings that lead nowhere.
-1051|Spending long days without seeing anyone.
-1052|Sloppy work, and broken commitments.
+1049|A job where everything is already decided, with nothing to imagine ({0}).
+1050|Waiting a long time, without being able to act ({0}).
+1051|Defending something you do not believe in ({0}).
+1052|Applying things without understanding, and without being able to ask why ({0}).
 1053|Do I believe in what I do?
 1054|Is your primary being fed?
 1055|Does your secondary have its place?
@@ -1207,3 +1207,5 @@ P654|Yes.
 1357|“Think a little. It’s simple enough.”
 1358|“Technically, I didn’t lie. I chose my words.”
 1359|“Nothing makes sense anymore. Not you, not me, not the rest.”
+1360|Spending long days without being able to connect with others ({0}).
+1361|Watching things drag on, without being able to decide ({0}).

@@ -1426,8 +1426,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### ENFJ, au travail
 
-- Ce qui porte : Créer du lien, et sentir que le groupe va bien (Fe). Voir plus loin que la tâche du jour (Ni). Voir des personnes grandir autour de toi.
-- Ce qui coûte, à la longue : Les critiques froides, et les débats sans fin (Ti). Les tensions que personne ne nomme, et que tu finis par porter.
+- Ce qui porte : Créer du lien, et sentir que le groupe va bien (Fe). Voir plus loin que la tâche du jour (Ni). Bouger, mettre la main à la pâte, profiter du moment (Se).
+- Ce qui coûte, à la longue : Les critiques froides, et les débats sans fin (Ti). Passer de longues journées sans pouvoir échanger (Fe).
 - Transmettre : enseignement, formation, animation d’ateliers. Tu relies les idées et tu tiens compte du groupe.
 - Accompagner : orientation, coaching, travail social. Tu vois le potentiel de chacun.
 - Mobiliser : vie associative, projets citoyens, ressources humaines. Tu donnes envie d’avancer ensemble.
@@ -1437,8 +1437,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### ENFP, au travail
 
-- Ce qui porte : Ouvrir des pistes, et relier ce qui semblait sans rapport (Ne). Rester fidèle à ce qui compte pour toi (Fi). Avoir des journées variées, et des gens à rencontrer.
-- Ce qui coûte, à la longue : La routine, les procédures et les détails à tenir (Si). Passer de longues journées sans voir personne.
+- Ce qui porte : Ouvrir des pistes, et relier ce qui semblait sans rapport (Ne). Rester fidèle à ce qui compte pour toi (Fi). Relever de petits défis, et voir le résultat tout de suite (Te).
+- Ce qui coûte, à la longue : La routine, les procédures et les détails à tenir (Si). Un travail où tout est déjà décidé, sans rien à imaginer (Ne).
 - Communiquer : journalisme, communication, création de contenu. Tu racontes ce qui t’enthousiasme.
 - Accompagner : orientation, coaching, travail social. Tu vois le potentiel de chacun.
 - Lancer : création d’entreprise, vie associative, projets culturels. Tu ouvres la voie et tu donnes envie de suivre.
@@ -1448,8 +1448,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### ENTJ, au travail
 
-- Ce qui porte : Fixer un cap, organiser, et voir le résultat (Te). Voir plus loin que la tâche du jour (Ni). Avoir de vraies responsabilités, et de quoi progresser.
-- Ce qui coûte, à la longue : Les moments où il faut parler de ce que tu ressens (Fi). Les réunions qui n’aboutissent à rien.
+- Ce qui porte : Fixer un cap, organiser, et voir le résultat (Te). Voir plus loin que la tâche du jour (Ni). Bouger, mettre la main à la pâte, profiter du moment (Se).
+- Ce qui coûte, à la longue : Les moments où il faut parler de ce que tu ressens (Fi). Voir les choses traîner, sans pouvoir décider (Te).
 - Diriger : direction d’équipe, gestion d’entreprise, restauration. Tu donnes un cap et tu répartis les rôles.
 - Développer : création d’entreprise, commerce, conseil. Tu vois grand et tu passes à l’action.
 - Défendre : droit, négociation, achats. Tu vas droit au but.
@@ -1459,8 +1459,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### ENTP, au travail
 
-- Ce qui porte : Ouvrir des pistes, et relier ce qui semblait sans rapport (Ne). Démonter un problème, et trouver où ça coince (Ti). Avoir de l’autonomie, et la liberté de faire autrement.
-- Ce qui coûte, à la longue : La routine, les procédures et les détails à tenir (Si). Suivre une règle que personne ne sait justifier.
+- Ce qui porte : Ouvrir des pistes, et relier ce qui semblait sans rapport (Ne). Démonter un problème, et trouver où ça coince (Ti). Mettre l’ambiance, et faire sourire les autres (Fe).
+- Ce qui coûte, à la longue : La routine, les procédures et les détails à tenir (Si). Un travail où tout est déjà décidé, sans rien à imaginer (Ne).
 - Inventer : innovation, création d’entreprise, recherche appliquée. Tu testes ce que personne n’a essayé.
 - Convaincre : conseil, droit, communication. Tu vois les deux côtés d’un argument.
 - Résoudre : informatique, ingénierie, gestion de crise. Un problème nouveau te réveille.
@@ -1470,8 +1470,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### ESFJ, au travail
 
-- Ce qui porte : Créer du lien, et sentir que le groupe va bien (Fe). T’appuyer sur ce qui a fait ses preuves (Si). Sentir que ton aide est utile, et qu’elle est remarquée.
-- Ce qui coûte, à la longue : Les critiques froides, et les débats sans fin (Ti). Passer de longues journées sans voir personne.
+- Ce qui porte : Créer du lien, et sentir que le groupe va bien (Fe). T’appuyer sur ce qui a fait ses preuves (Si). Lancer des idées un peu folles, sans devoir les réaliser (Ne).
+- Ce qui coûte, à la longue : Les critiques froides, et les débats sans fin (Ti). Passer de longues journées sans pouvoir échanger (Fe).
 - Accueillir : restauration, hôtellerie, commerce. Tu mets les gens à l’aise.
 - Veiller : petite enfance, école, accueil de personnes âgées. Tu te souviens de ce dont chacun a besoin.
 - Coordonner : vie scolaire, ressources humaines, associations. Tu fais le lien entre les gens.
@@ -1481,8 +1481,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### ESFP, au travail
 
-- Ce qui porte : Agir tout de suite, dans le réel (Se). Rester fidèle à ce qui compte pour toi (Fi). Avoir des journées variées, et des gens à rencontrer.
-- Ce qui coûte, à la longue : Les longues projections dans un avenir abstrait (Ni). Passer de longues journées sans voir personne.
+- Ce qui porte : Agir tout de suite, dans le réel (Se). Rester fidèle à ce qui compte pour toi (Fi). Relever de petits défis, et voir le résultat tout de suite (Te).
+- Ce qui coûte, à la longue : Les longues projections dans un avenir abstrait (Ni). Attendre longtemps, sans pouvoir agir (Se).
 - Entraîner : sport, danse, activités de plein air. Tu donnes envie de bouger.
 - Animer : spectacle, événementiel, tourisme. Tu mets de la vie là où tu passes.
 - Accueillir : restauration, hôtellerie, commerce. Tu mets les gens à l’aise.
@@ -1492,8 +1492,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### ESTJ, au travail
 
-- Ce qui porte : Fixer un cap, organiser, et voir le résultat (Te). T’appuyer sur ce qui a fait ses preuves (Si). Avoir un cadre clair, et des règles qui tiennent.
-- Ce qui coûte, à la longue : Les moments où il faut parler de ce que tu ressens (Fi). Les réunions qui n’aboutissent à rien.
+- Ce qui porte : Fixer un cap, organiser, et voir le résultat (Te). T’appuyer sur ce qui a fait ses preuves (Si). Lancer des idées un peu folles, sans devoir les réaliser (Ne).
+- Ce qui coûte, à la longue : Les moments où il faut parler de ce que tu ressens (Fi). Voir les choses traîner, sans pouvoir décider (Te).
 - Organiser : logistique, administration, conduite de travaux. Avec toi, les choses se font dans les temps.
 - Encadrer : direction d’équipe, commerce, armée. Chacun sait ce qu’il a à faire.
 - Faire respecter : sécurité, contrôle qualité, justice. Tu appliques les règles de la même façon pour chacun.
@@ -1503,8 +1503,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### ESTP, au travail
 
-- Ce qui porte : Agir tout de suite, dans le réel (Se). Démonter un problème, et trouver où ça coince (Ti). Avoir des journées variées, et des gens à rencontrer.
-- Ce qui coûte, à la longue : Les longues projections dans un avenir abstrait (Ni). Les réunions qui n’aboutissent à rien.
+- Ce qui porte : Agir tout de suite, dans le réel (Se). Démonter un problème, et trouver où ça coince (Ti). Mettre l’ambiance, et faire sourire les autres (Fe).
+- Ce qui coûte, à la longue : Les longues projections dans un avenir abstrait (Ni). Attendre longtemps, sans pouvoir agir (Se).
 - Intervenir : secours, pilotage, sécurité. Tu gardes la tête froide quand ça bouge.
 - Négocier : vente, commerce, immobilier. Tu sens le bon moment, et tu le saisis.
 - Mener un chantier : bâtiment, logistique, régie de spectacle. Tu règles les problèmes au fur et à mesure.
@@ -1514,8 +1514,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### INFJ, au travail
 
-- Ce qui porte : Comprendre où les choses vont, et donner une direction (Ni). Aider des personnes ou un groupe à avancer (Fe). Avoir du temps au calme pour laisser mûrir une idée.
-- Ce qui coûte, à la longue : L’urgence permanente, le bruit, les imprévus à la chaîne (Se). Les tensions que personne ne nomme, et que tu finis par porter.
+- Ce qui porte : Comprendre où les choses vont, et donner une direction (Ni). Aider des personnes ou un groupe à avancer (Fe). Résoudre une énigme, juste pour le plaisir de comprendre (Ti).
+- Ce qui coûte, à la longue : L’urgence permanente, le bruit, les imprévus à la chaîne (Se). Avancer sans savoir où ça mène, sans rien à comprendre derrière (Ni).
 - Accompagner : psychologie, orientation, médiation, soins infirmiers. Tu perçois ce qui se joue derrière les mots.
 - Transmettre : enseignement, formation, animation d’ateliers. Tu relies les idées et tu tiens compte du groupe.
 - Concevoir : architecture, stratégie, conception de services. Tu vois l’ensemble avant les détails.
@@ -1525,8 +1525,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### INFP, au travail
 
-- Ce qui porte : Faire quelque chose qui a du sens pour toi (Fi). Avoir de la place pour imaginer et essayer (Ne). Travailler à ton rythme, avec des gens sincères.
-- Ce qui coûte, à la longue : Les objectifs chiffrés et l’organisation imposée (Te). Défendre une chose à laquelle tu ne crois pas.
+- Ce qui porte : Faire quelque chose qui a du sens pour toi (Fi). Avoir de la place pour imaginer et essayer (Ne). Retrouver tes petits rituels, et ce que tu connais par cœur (Si).
+- Ce qui coûte, à la longue : Les objectifs chiffrés et l’organisation imposée (Te). Défendre une chose à laquelle tu ne crois pas (Fi).
 - Raconter : écriture, illustration, traduction, bibliothèque. Tu donnes une forme à ce que tu ressens.
 - Accompagner : éducation spécialisée, aide à domicile, psychologie. Tu accueilles chacun comme il est.
 - Faire de ses mains : artisanat d’art, fleuristerie, restauration d’objets. Ce que tu fais te ressemble.
@@ -1536,8 +1536,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### INTJ, au travail
 
-- Ce qui porte : Comprendre où les choses vont, et donner une direction (Ni). Avancer avec méthode vers un résultat concret (Te). Avoir du temps au calme pour laisser mûrir une idée.
-- Ce qui coûte, à la longue : L’urgence permanente, le bruit, les imprévus à la chaîne (Se). Suivre une règle que personne ne sait justifier.
+- Ce qui porte : Comprendre où les choses vont, et donner une direction (Ni). Avancer avec méthode vers un résultat concret (Te). Glisser dans ton travail quelque chose qui te touche vraiment (Fi).
+- Ce qui coûte, à la longue : L’urgence permanente, le bruit, les imprévus à la chaîne (Se). Avancer sans savoir où ça mène, sans rien à comprendre derrière (Ni).
 - Concevoir : architecture, stratégie, conception de services. Tu vois l’ensemble avant les détails.
 - Planifier : gestion de projet, urbanisme, énergie. Tu prévois les étapes avant les autres.
 - Analyser : finance, recherche, expertise. Tu cherches ce qui va vraiment peser.
@@ -1547,8 +1547,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### INTP, au travail
 
-- Ce qui porte : Comprendre en profondeur comment ça marche (Ti). Avoir de la place pour imaginer et essayer (Ne). Avoir de l’autonomie, et la liberté de faire autrement.
-- Ce qui coûte, à la longue : Devoir ménager tout le monde, ou travailler toujours en groupe (Fe). Suivre une règle que personne ne sait justifier.
+- Ce qui porte : Comprendre en profondeur comment ça marche (Ti). Avoir de la place pour imaginer et essayer (Ne). Retrouver tes petits rituels, et ce que tu connais par cœur (Si).
+- Ce qui coûte, à la longue : Devoir ménager tout le monde, en permanence (Fe). Appliquer sans comprendre, et sans pouvoir demander pourquoi (Ti).
 - Chercher : recherche, sciences, histoire. Tu creuses une question jusqu’à la racine.
 - Programmer : développement, données, sécurité informatique. Tu construis un système qui se tient.
 - Expliquer : enseignement, vulgarisation, rédaction technique. Tu rends clair ce qui était confus.
@@ -1558,8 +1558,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### ISFJ, au travail
 
-- Ce qui porte : Savoir précisément ce qui est attendu, et le faire bien (Si). Aider des personnes ou un groupe à avancer (Fe). Sentir que ton aide est utile, et qu’elle est remarquée.
-- Ce qui coûte, à la longue : Les changements sans explication, et le flou qui dure (Ne). Les tensions que personne ne nomme, et que tu finis par porter.
+- Ce qui porte : Savoir précisément ce qui est attendu, et le faire bien (Si). Aider des personnes ou un groupe à avancer (Fe). Résoudre une énigme, juste pour le plaisir de comprendre (Ti).
+- Ce qui coûte, à la longue : Les changements sans explication, et le flou qui dure (Ne). Repartir sans cesse de zéro, sans pouvoir t’appuyer sur ton expérience (Si).
 - Soigner : soins infirmiers, pharmacie, aide à domicile. Tu remarques les petits détails qui soulagent.
 - Veiller : petite enfance, école, accueil de personnes âgées. Tu te souviens de ce dont chacun a besoin.
 - Assister : secrétariat, gestion administrative, organisation d’événements. Avec toi, peu de choses sont oubliées.
@@ -1569,8 +1569,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### ISFP, au travail
 
-- Ce qui porte : Faire quelque chose qui a du sens pour toi (Fi). Travailler avec tes mains, tes yeux, la matière (Se). Travailler à ton rythme, avec des gens sincères.
-- Ce qui coûte, à la longue : Les objectifs chiffrés et l’organisation imposée (Te). Défendre une chose à laquelle tu ne crois pas.
+- Ce qui porte : Faire quelque chose qui a du sens pour toi (Fi). Travailler avec tes mains, tes yeux, la matière (Se). Suivre une intuition, juste pour voir où elle te mène (Ni).
+- Ce qui coûte, à la longue : Les objectifs chiffrés et l’organisation imposée (Te). Défendre une chose à laquelle tu ne crois pas (Fi).
 - Faire de ses mains : artisanat d’art, fleuristerie, restauration d’objets. Ce que tu fais te ressemble.
 - Prendre soin du vivant : soin aux animaux, maraîchage, protection de la nature. Tu sers ce qui compte pour toi.
 - Créer : photographie, musique, cuisine, décoration. Tu sens ce qui sonne juste, et tu le montres.
@@ -1580,8 +1580,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### ISTJ, au travail
 
-- Ce qui porte : Savoir précisément ce qui est attendu, et le faire bien (Si). Avancer avec méthode vers un résultat concret (Te). Avoir un cadre clair, et des règles qui tiennent.
-- Ce qui coûte, à la longue : Les changements sans explication, et le flou qui dure (Ne). Le travail bâclé, et les engagements non tenus.
+- Ce qui porte : Savoir précisément ce qui est attendu, et le faire bien (Si). Avancer avec méthode vers un résultat concret (Te). Glisser dans ton travail quelque chose qui te touche vraiment (Fi).
+- Ce qui coûte, à la longue : Les changements sans explication, et le flou qui dure (Ne). Repartir sans cesse de zéro, sans pouvoir t’appuyer sur ton expérience (Si).
 - Gérer : comptabilité, banque, gestion d’immeubles. Tu aimes quand les comptes sont clairs.
 - Faire respecter : sécurité, contrôle qualité, justice. Tu appliques les règles de la même façon pour chacun.
 - Assurer : maintenance, transport, laboratoire. Les autres peuvent compter sur toi.
@@ -1591,8 +1591,8 @@ _Partie du portrait. Ne présente jamais un métier comme réservé ou interdit 
 
 #### ISTP, au travail
 
-- Ce qui porte : Comprendre en profondeur comment ça marche (Ti). Travailler avec tes mains, tes yeux, la matière (Se). Avoir de l’autonomie, et la liberté de faire autrement.
-- Ce qui coûte, à la longue : Devoir ménager tout le monde, ou travailler toujours en groupe (Fe). Les réunions qui n’aboutissent à rien.
+- Ce qui porte : Comprendre en profondeur comment ça marche (Ti). Travailler avec tes mains, tes yeux, la matière (Se). Suivre une intuition, juste pour voir où elle te mène (Ni).
+- Ce qui coûte, à la longue : Devoir ménager tout le monde, en permanence (Fe). Appliquer sans comprendre, et sans pouvoir demander pourquoi (Ti).
 - Réparer : mécanique, électricité, maintenance, informatique. Tu comprends la panne en mettant les mains dedans.
 - Fabriquer : menuiserie, métallerie, prototypage. Tu aimes le geste précis et l’outil bien choisi.
 - Intervenir : secours, pilotage, sécurité. Tu gardes la tête froide quand ça bouge.

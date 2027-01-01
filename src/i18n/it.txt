@@ -873,10 +873,10 @@ P654|Sì.
 1014|Queste piste sono scritte a partire dalle funzioni. Non sono statistiche.
 1015|Fare qualcosa che ha senso per te ({0}).
 1016|Avere spazio per immaginare e provare ({0}).
-1017|Lavorare al tuo ritmo, con persone sincere.
+1017|Risolvere un enigma, solo per il piacere di capire ({0}).
 1018|Capire dove vanno le cose, e dare una direzione ({0}).
 1019|Aiutare persone o un gruppo ad andare avanti ({0}).
-1020|Avere tempo e calma per lasciar maturare un’idea.
+1020|Mettere nel tuo lavoro qualcosa che ti tocca davvero ({0}).
 1021|Fissare una rotta, organizzare, e vedere il risultato ({0}).
 1022|Procedere con metodo verso un risultato concreto ({0}).
 1023|Sapere con precisione ciò che è richiesto, e farlo bene ({0}).
@@ -889,26 +889,26 @@ P654|Sì.
 1030|Smontare un problema, e trovare dove si inceppa ({0}).
 1031|Restare fedele a ciò che conta per te ({0}).
 1032|Aprire piste, e collegare ciò che sembrava senza rapporto ({0}).
-1033|Avere autonomia, e la libertà di fare diversamente.
-1034|Avere giornate varie, e persone da incontrare.
-1035|Avere un quadro chiaro, e regole che reggono.
-1036|Sentire che il tuo aiuto è utile, e che viene notato.
-1037|Avere vere responsabilità, e modo di crescere.
-1038|Vedere le persone crescere intorno a te.
+1033|Ritrovare i tuoi piccoli rituali, e ciò che conosci a memoria ({0}).
+1034|Seguire un’intuizione, solo per vedere dove ti porta ({0}).
+1035|Muoverti, mettere le mani in pasta, goderti il momento ({0}).
+1036|Lanciare idee un po’ folli, senza doverle realizzare ({0}).
+1037|Lanciarti piccole sfide, e vedere subito il risultato ({0}).
+1038|Creare l’atmosfera, e far sorridere gli altri ({0}).
 1039|Gli obiettivi in cifre e l’organizzazione imposta ({0}).
-1040|Difendere una cosa in cui non credi.
+1040|Andare avanti senza sapere dove porta, senza niente da capire dietro ({0}).
 1041|L’urgenza permanente, il rumore, gli imprevisti a catena ({0}).
-1042|Le tensioni che nessuno nomina, e che finisci per portare tu.
+1042|Ripartire sempre da zero, senza poterti appoggiare alla tua esperienza ({0}).
 1043|I cambiamenti senza spiegazione, e la vaghezza che dura ({0}).
 1044|Le lunghe proiezioni in un futuro astratto ({0}).
 1045|La routine, le procedure e i dettagli da tenere ({0}).
-1046|Dover usare riguardo con tutti, o lavorare sempre in gruppo ({0}).
+1046|Dover usare riguardo con tutti, di continuo ({0}).
 1047|I momenti in cui bisogna parlare di ciò che senti ({0}).
 1048|Le critiche fredde, e i dibattiti senza fine ({0}).
-1049|Seguire una regola che nessuno sa giustificare.
-1050|Le riunioni che non portano a nulla.
-1051|Passare lunghe giornate senza vedere nessuno.
-1052|Il lavoro fatto male, e gli impegni non mantenuti.
+1049|Un lavoro dove tutto è già deciso, senza niente da immaginare ({0}).
+1050|Aspettare a lungo, senza poter agire ({0}).
+1051|Difendere una cosa in cui non credi ({0}).
+1052|Applicare senza capire, e senza poter chiedere perché ({0}).
 1053|Credo in ciò che faccio?
 1054|La tua primaria è nutrita?
 1055|La tua secondaria ha il suo posto?
@@ -1216,3 +1216,5 @@ P654|Sì.
 1357|«Rifletti un po’. Eppure è semplice.»
 1358|«Tecnicamente, non ho mentito. Ho scelto le parole.»
 1359|«Niente ha più senso. Né tu, né io, né il resto.»
+1360|Passare lunghe giornate senza poter scambiare con gli altri ({0}).
+1361|Vedere le cose trascinarsi, senza poter decidere ({0}).

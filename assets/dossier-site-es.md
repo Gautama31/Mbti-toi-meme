@@ -1426,8 +1426,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENFJ, at work
 
-- What carries them: Crear vínculos, y sentir que el grupo está bien (Fe). Ver más allá de la tarea del día (Ni). Ver crecer a las personas a tu alrededor.
-- What costs them, in the long run: Las críticas frías, y los debates sin fin (Ti). Las tensiones que nadie nombra, y que acabas cargando tú.
+- What carries them: Crear vínculos, y sentir que el grupo está bien (Fe). Ver más allá de la tarea del día (Ni). Moverte, ponerte manos a la obra, disfrutar del momento (Se).
+- What costs them, in the long run: Las críticas frías, y los debates sin fin (Ti). Pasar días largos sin poder intercambiar con nadie (Fe).
 - Transmitir : enseñanza, formación, animación de talleres. Unes las ideas y tienes en cuenta al grupo.
 - Acompañar : orientación, coaching, trabajo social. Ves el potencial de cada uno.
 - Movilizar : asociaciones, proyectos ciudadanos, recursos humanos. Das ganas de avanzar juntos.
@@ -1437,8 +1437,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENFP, at work
 
-- What carries them: Abrir caminos, y unir lo que parecía sin relación (Ne). Seguir fiel a lo que cuenta para ti (Fi). Tener días variados, y gente que conocer.
-- What costs them, in the long run: La rutina, los procedimientos y los detalles que hay que mantener (Si). Pasar días largos sin ver a nadie.
+- What carries them: Abrir caminos, y unir lo que parecía sin relación (Ne). Seguir fiel a lo que cuenta para ti (Fi). Ponerte pequeños retos, y ver el resultado enseguida (Te).
+- What costs them, in the long run: La rutina, los procedimientos y los detalles que hay que mantener (Si). Un trabajo donde todo está ya decidido, sin nada que imaginar (Ne).
 - Comunicar : periodismo, comunicación, creación de contenido. Cuentas lo que te entusiasma.
 - Acompañar : orientación, coaching, trabajo social. Ves el potencial de cada uno.
 - Lanzar : creación de empresas, asociaciones, proyectos culturales. Abres camino y das ganas de seguirte.
@@ -1448,8 +1448,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENTJ, at work
 
-- What carries them: Fijar un rumbo, organizar, y ver el resultado (Te). Ver más allá de la tarea del día (Ni). Tener responsabilidades de verdad, y margen para progresar.
-- What costs them, in the long run: Los momentos en que hay que hablar de lo que sientes (Fi). Las reuniones que no llevan a nada.
+- What carries them: Fijar un rumbo, organizar, y ver el resultado (Te). Ver más allá de la tarea del día (Ni). Moverte, ponerte manos a la obra, disfrutar del momento (Se).
+- What costs them, in the long run: Los momentos en que hay que hablar de lo que sientes (Fi). Ver que las cosas se alargan, sin poder decidir (Te).
 - Dirigir : dirección de equipos, gestión de empresas, restauración. Das un rumbo y repartes los papeles.
 - Desarrollar : creación de empresas, comercio, consultoría. Ves en grande y pasas a la acción.
 - Defender : derecho, negociación, compras. Vas directo al grano.
@@ -1459,8 +1459,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENTP, at work
 
-- What carries them: Abrir caminos, y unir lo que parecía sin relación (Ne). Desmontar un problema, y encontrar dónde se atasca (Ti). Tener autonomía, y libertad para hacerlo de otra manera.
-- What costs them, in the long run: La rutina, los procedimientos y los detalles que hay que mantener (Si). Seguir una regla que nadie sabe justificar.
+- What carries them: Abrir caminos, y unir lo que parecía sin relación (Ne). Desmontar un problema, y encontrar dónde se atasca (Ti). Animar el ambiente, y hacer sonreír a los demás (Fe).
+- What costs them, in the long run: La rutina, los procedimientos y los detalles que hay que mantener (Si). Un trabajo donde todo está ya decidido, sin nada que imaginar (Ne).
 - Inventar : innovación, creación de empresas, investigación aplicada. Pruebas lo que nadie ha intentado.
 - Convencer : consultoría, derecho, comunicación. Ves los dos lados de un argumento.
 - Resolver : informática, ingeniería, gestión de crisis. Un problema nuevo te despierta.
@@ -1470,8 +1470,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESFJ, at work
 
-- What carries them: Crear vínculos, y sentir que el grupo está bien (Fe). Apoyarte en lo que ha demostrado funcionar (Si). Sentir que tu ayuda es útil, y que se nota.
-- What costs them, in the long run: Las críticas frías, y los debates sin fin (Ti). Pasar días largos sin ver a nadie.
+- What carries them: Crear vínculos, y sentir que el grupo está bien (Fe). Apoyarte en lo que ha demostrado funcionar (Si). Lanzar ideas un poco locas, sin tener que realizarlas (Ne).
+- What costs them, in the long run: Las críticas frías, y los debates sin fin (Ti). Pasar días largos sin poder intercambiar con nadie (Fe).
 - Acoger : restauración, hostelería, comercio. Haces que la gente se sienta a gusto.
 - Velar : primera infancia, escuela, atención a personas mayores. Recuerdas lo que cada uno necesita.
 - Coordinar : vida escolar, recursos humanos, asociaciones. Unes a las personas.
@@ -1481,8 +1481,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESFP, at work
 
-- What carries them: Actuar enseguida, en lo real (Se). Seguir fiel a lo que cuenta para ti (Fi). Tener días variados, y gente que conocer.
-- What costs them, in the long run: Las largas proyecciones hacia un futuro abstracto (Ni). Pasar días largos sin ver a nadie.
+- What carries them: Actuar enseguida, en lo real (Se). Seguir fiel a lo que cuenta para ti (Fi). Ponerte pequeños retos, y ver el resultado enseguida (Te).
+- What costs them, in the long run: Las largas proyecciones hacia un futuro abstracto (Ni). Esperar mucho tiempo, sin poder actuar (Se).
 - Entrenar : deporte, danza, actividades al aire libre. Das ganas de moverse.
 - Animar : espectáculo, eventos, turismo. Pones vida por donde pasas.
 - Acoger : restauración, hostelería, comercio. Haces que la gente se sienta a gusto.
@@ -1492,8 +1492,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESTJ, at work
 
-- What carries them: Fijar un rumbo, organizar, y ver el resultado (Te). Apoyarte en lo que ha demostrado funcionar (Si). Tener un marco claro, y reglas que se mantienen.
-- What costs them, in the long run: Los momentos en que hay que hablar de lo que sientes (Fi). Las reuniones que no llevan a nada.
+- What carries them: Fijar un rumbo, organizar, y ver el resultado (Te). Apoyarte en lo que ha demostrado funcionar (Si). Lanzar ideas un poco locas, sin tener que realizarlas (Ne).
+- What costs them, in the long run: Los momentos en que hay que hablar de lo que sientes (Fi). Ver que las cosas se alargan, sin poder decidir (Te).
 - Organizar : logística, administración, dirección de obras. Contigo, las cosas se hacen a tiempo.
 - Coordinar equipos : dirección de equipos, comercio, ejército. Cada uno sabe lo que tiene que hacer.
 - Hacer respetar : seguridad, control de calidad, justicia. Aplicas las reglas igual para cada uno.
@@ -1503,8 +1503,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESTP, at work
 
-- What carries them: Actuar enseguida, en lo real (Se). Desmontar un problema, y encontrar dónde se atasca (Ti). Tener días variados, y gente que conocer.
-- What costs them, in the long run: Las largas proyecciones hacia un futuro abstracto (Ni). Las reuniones que no llevan a nada.
+- What carries them: Actuar enseguida, en lo real (Se). Desmontar un problema, y encontrar dónde se atasca (Ti). Animar el ambiente, y hacer sonreír a los demás (Fe).
+- What costs them, in the long run: Las largas proyecciones hacia un futuro abstracto (Ni). Esperar mucho tiempo, sin poder actuar (Se).
 - Intervenir : rescate, pilotaje, seguridad. Mantienes la cabeza fría cuando hay movimiento.
 - Negociar : ventas, comercio, inmobiliaria. Sientes el buen momento, y lo aprovechas.
 - Llevar una obra : construcción, logística, regiduría de espectáculos. Resuelves los problemas según llegan.
@@ -1514,8 +1514,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INFJ, at work
 
-- What carries them: Comprender adónde van las cosas, y dar una dirección (Ni). Ayudar a personas o a un grupo a avanzar (Fe). Tener tiempo tranquilo para dejar madurar una idea.
-- What costs them, in the long run: La urgencia permanente, el ruido, los imprevistos en cadena (Se). Las tensiones que nadie nombra, y que acabas cargando tú.
+- What carries them: Comprender adónde van las cosas, y dar una dirección (Ni). Ayudar a personas o a un grupo a avanzar (Fe). Resolver un enigma, solo por el placer de entender (Ti).
+- What costs them, in the long run: La urgencia permanente, el ruido, los imprevistos en cadena (Se). Avanzar sin saber adónde lleva, sin nada que entender detrás (Ni).
 - Acompañar : psicología, orientación, mediación, enfermería. Percibes lo que se juega detrás de las palabras.
 - Transmitir : enseñanza, formación, animación de talleres. Unes las ideas y tienes en cuenta al grupo.
 - Concebir : arquitectura, estrategia, diseño de servicios. Ves el conjunto antes que los detalles.
@@ -1525,8 +1525,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INFP, at work
 
-- What carries them: Hacer algo que tenga sentido para ti (Fi). Tener espacio para imaginar y probar (Ne). Trabajar a tu ritmo, con gente sincera.
-- What costs them, in the long run: Los objetivos en cifras y la organización impuesta (Te). Defender algo en lo que no crees.
+- What carries them: Hacer algo que tenga sentido para ti (Fi). Tener espacio para imaginar y probar (Ne). Volver a tus pequeños rituales, y a lo que te sabes de memoria (Si).
+- What costs them, in the long run: Los objetivos en cifras y la organización impuesta (Te). Defender algo en lo que no crees (Fi).
 - Contar : escritura, ilustración, traducción, biblioteca. Das forma a lo que sientes.
 - Acompañar : educación especial, ayuda a domicilio, psicología. Acoges a cada uno como es.
 - Hacer con las manos : artesanía, floristería, restauración de objetos. Lo que haces se parece a ti.
@@ -1536,8 +1536,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INTJ, at work
 
-- What carries them: Comprender adónde van las cosas, y dar una dirección (Ni). Avanzar con método hacia un resultado concreto (Te). Tener tiempo tranquilo para dejar madurar una idea.
-- What costs them, in the long run: La urgencia permanente, el ruido, los imprevistos en cadena (Se). Seguir una regla que nadie sabe justificar.
+- What carries them: Comprender adónde van las cosas, y dar una dirección (Ni). Avanzar con método hacia un resultado concreto (Te). Poner en tu trabajo algo que de verdad te conmueve (Fi).
+- What costs them, in the long run: La urgencia permanente, el ruido, los imprevistos en cadena (Se). Avanzar sin saber adónde lleva, sin nada que entender detrás (Ni).
 - Concebir : arquitectura, estrategia, diseño de servicios. Ves el conjunto antes que los detalles.
 - Planificar : gestión de proyectos, urbanismo, energía. Prevés las etapas antes que los demás.
 - Analizar : finanzas, investigación, peritaje. Buscas lo que de verdad va a pesar.
@@ -1547,8 +1547,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INTP, at work
 
-- What carries them: Comprender a fondo cómo funcionan las cosas (Ti). Tener espacio para imaginar y probar (Ne). Tener autonomía, y libertad para hacerlo de otra manera.
-- What costs them, in the long run: Tener que tratar a todos con tacto, o trabajar siempre en grupo (Fe). Seguir una regla que nadie sabe justificar.
+- What carries them: Comprender a fondo cómo funcionan las cosas (Ti). Tener espacio para imaginar y probar (Ne). Volver a tus pequeños rituales, y a lo que te sabes de memoria (Si).
+- What costs them, in the long run: Tener que tratar a todos con tacto, todo el tiempo (Fe). Aplicar sin entender, y sin poder preguntar por qué (Ti).
 - Investigar : investigación, ciencias, historia. Excavas una pregunta hasta la raíz.
 - Programar : desarrollo, datos, seguridad informática. Construyes un sistema que se sostiene.
 - Explicar : enseñanza, divulgación, redacción técnica. Aclaras lo que era confuso.
@@ -1558,8 +1558,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISFJ, at work
 
-- What carries them: Saber con precisión lo que se espera, y hacerlo bien (Si). Ayudar a personas o a un grupo a avanzar (Fe). Sentir que tu ayuda es útil, y que se nota.
-- What costs them, in the long run: Los cambios sin explicación, y la vaguedad que se alarga (Ne). Las tensiones que nadie nombra, y que acabas cargando tú.
+- What carries them: Saber con precisión lo que se espera, y hacerlo bien (Si). Ayudar a personas o a un grupo a avanzar (Fe). Resolver un enigma, solo por el placer de entender (Ti).
+- What costs them, in the long run: Los cambios sin explicación, y la vaguedad que se alarga (Ne). Empezar siempre de cero, sin poder apoyarte en tu experiencia (Si).
 - Curar : enfermería, farmacia, ayuda a domicilio. Te fijas en los pequeños detalles que alivian.
 - Velar : primera infancia, escuela, atención a personas mayores. Recuerdas lo que cada uno necesita.
 - Asistir : secretaría, gestión administrativa, organización de eventos. Contigo, pocas cosas se olvidan.
@@ -1569,8 +1569,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISFP, at work
 
-- What carries them: Hacer algo que tenga sentido para ti (Fi). Trabajar con las manos, los ojos, la materia (Se). Trabajar a tu ritmo, con gente sincera.
-- What costs them, in the long run: Los objetivos en cifras y la organización impuesta (Te). Defender algo en lo que no crees.
+- What carries them: Hacer algo que tenga sentido para ti (Fi). Trabajar con las manos, los ojos, la materia (Se). Seguir una intuición, solo para ver adónde te lleva (Ni).
+- What costs them, in the long run: Los objetivos en cifras y la organización impuesta (Te). Defender algo en lo que no crees (Fi).
 - Hacer con las manos : artesanía, floristería, restauración de objetos. Lo que haces se parece a ti.
 - Cuidar de lo vivo : cuidado de animales, horticultura, protección de la naturaleza. Sirves a lo que cuenta para ti.
 - Crear : fotografía, música, cocina, decoración. Sientes lo que suena auténtico, y lo muestras.
@@ -1580,8 +1580,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISTJ, at work
 
-- What carries them: Saber con precisión lo que se espera, y hacerlo bien (Si). Avanzar con método hacia un resultado concreto (Te). Tener un marco claro, y reglas que se mantienen.
-- What costs them, in the long run: Los cambios sin explicación, y la vaguedad que se alarga (Ne). El trabajo mal hecho, y los compromisos incumplidos.
+- What carries them: Saber con precisión lo que se espera, y hacerlo bien (Si). Avanzar con método hacia un resultado concreto (Te). Poner en tu trabajo algo que de verdad te conmueve (Fi).
+- What costs them, in the long run: Los cambios sin explicación, y la vaguedad que se alarga (Ne). Empezar siempre de cero, sin poder apoyarte en tu experiencia (Si).
 - Gestionar : contabilidad, banca, gestión de edificios. Te gusta que las cuentas estén claras.
 - Hacer respetar : seguridad, control de calidad, justicia. Aplicas las reglas igual para cada uno.
 - Asegurar : mantenimiento, transporte, laboratorio. Los demás pueden contar contigo.
@@ -1591,8 +1591,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISTP, at work
 
-- What carries them: Comprender a fondo cómo funcionan las cosas (Ti). Trabajar con las manos, los ojos, la materia (Se). Tener autonomía, y libertad para hacerlo de otra manera.
-- What costs them, in the long run: Tener que tratar a todos con tacto, o trabajar siempre en grupo (Fe). Las reuniones que no llevan a nada.
+- What carries them: Comprender a fondo cómo funcionan las cosas (Ti). Trabajar con las manos, los ojos, la materia (Se). Seguir una intuición, solo para ver adónde te lleva (Ni).
+- What costs them, in the long run: Tener que tratar a todos con tacto, todo el tiempo (Fe). Aplicar sin entender, y sin poder preguntar por qué (Ti).
 - Reparar : mecánica, electricidad, mantenimiento, informática. Entiendes la avería metiendo las manos.
 - Fabricar : carpintería, metalistería, prototipos. Te gustan el gesto preciso y la herramienta bien elegida.
 - Intervenir : rescate, pilotaje, seguridad. Mantienes la cabeza fría cuando hay movimiento.

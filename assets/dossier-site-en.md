@@ -1426,8 +1426,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENFJ, at work
 
-- What carries them: Creating bonds, and feeling that the group is doing well (Fe). Seeing further than today’s task (Ni). Seeing people grow around you.
-- What costs them, in the long run: Cold criticism, and endless debates (Ti). The tensions nobody names, and that you end up carrying.
+- What carries them: Creating bonds, and feeling that the group is doing well (Fe). Seeing further than today’s task (Ni). Moving around, getting hands-on, enjoying the moment (Se).
+- What costs them, in the long run: Cold criticism, and endless debates (Ti). Spending long days without being able to connect with others (Fe).
 - Passing on : teaching, training, running workshops. You link ideas and take the group into account.
 - Supporting people : guidance, coaching, social work. You see each person’s potential.
 - Mobilising : community groups, civic projects, human resources. You make people want to move forward together.
@@ -1437,8 +1437,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENFP, at work
 
-- What carries them: Opening paths, and linking what seemed unrelated (Ne). Staying true to what matters to you (Fi). Having varied days, and people to meet.
-- What costs them, in the long run: Routine, procedures and details to keep track of (Si). Spending long days without seeing anyone.
+- What carries them: Opening paths, and linking what seemed unrelated (Ne). Staying true to what matters to you (Fi). Setting yourself small challenges, and seeing the result right away (Te).
+- What costs them, in the long run: Routine, procedures and details to keep track of (Si). A job where everything is already decided, with nothing to imagine (Ne).
 - Communicating : journalism, communications, content creation. You talk about what excites you.
 - Supporting people : guidance, coaching, social work. You see each person’s potential.
 - Launching : starting a business, community groups, cultural projects. You open the way and make others want to follow.
@@ -1448,8 +1448,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENTJ, at work
 
-- What carries them: Setting a course, organising, and seeing the result (Te). Seeing further than today’s task (Ni). Having real responsibilities, and room to progress.
-- What costs them, in the long run: The moments when you have to talk about what you feel (Fi). Meetings that lead nowhere.
+- What carries them: Setting a course, organising, and seeing the result (Te). Seeing further than today’s task (Ni). Moving around, getting hands-on, enjoying the moment (Se).
+- What costs them, in the long run: The moments when you have to talk about what you feel (Fi). Watching things drag on, without being able to decide (Te).
 - Leading : team leadership, business management, catering. You set a course and share out the roles.
 - Growing a business : starting a business, trade, consulting. You think big and take action.
 - Defending : law, negotiation, purchasing. You go straight to the point.
@@ -1459,8 +1459,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENTP, at work
 
-- What carries them: Opening paths, and linking what seemed unrelated (Ne). Taking a problem apart, and finding where it is stuck (Ti). Having autonomy, and the freedom to do things differently.
-- What costs them, in the long run: Routine, procedures and details to keep track of (Si). Following a rule nobody can justify.
+- What carries them: Opening paths, and linking what seemed unrelated (Ne). Taking a problem apart, and finding where it is stuck (Ti). Livening things up, and making others smile (Fe).
+- What costs them, in the long run: Routine, procedures and details to keep track of (Si). A job where everything is already decided, with nothing to imagine (Ne).
 - Inventing : innovation, starting a business, applied research. You test what nobody has tried.
 - Persuading : consulting, law, communications. You see both sides of an argument.
 - Solving : computing, engineering, crisis management. A new problem wakes you up.
@@ -1470,8 +1470,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESFJ, at work
 
-- What carries them: Creating bonds, and feeling that the group is doing well (Fe). Relying on what has proved itself (Si). Feeling that your help is useful, and that it is noticed.
-- What costs them, in the long run: Cold criticism, and endless debates (Ti). Spending long days without seeing anyone.
+- What carries them: Creating bonds, and feeling that the group is doing well (Fe). Relying on what has proved itself (Si). Throwing out slightly crazy ideas, without having to carry them out (Ne).
+- What costs them, in the long run: Cold criticism, and endless debates (Ti). Spending long days without being able to connect with others (Fe).
 - Welcoming : catering, hotels, retail. You put people at ease.
 - Watching over : early childhood, school, care of older people. You remember what each person needs.
 - Coordinating : school life, human resources, community groups. You connect people.
@@ -1481,8 +1481,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESFP, at work
 
-- What carries them: Acting right away, in the real world (Se). Staying true to what matters to you (Fi). Having varied days, and people to meet.
-- What costs them, in the long run: Long projections into an abstract future (Ni). Spending long days without seeing anyone.
+- What carries them: Acting right away, in the real world (Se). Staying true to what matters to you (Fi). Setting yourself small challenges, and seeing the result right away (Te).
+- What costs them, in the long run: Long projections into an abstract future (Ni). Waiting a long time, without being able to act (Se).
 - Coaching sport : sport, dance, outdoor activities. You make people want to move.
 - Entertaining : shows, events, tourism. You bring life wherever you go.
 - Welcoming : catering, hotels, retail. You put people at ease.
@@ -1492,8 +1492,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESTJ, at work
 
-- What carries them: Setting a course, organising, and seeing the result (Te). Relying on what has proved itself (Si). Having a clear framework, and rules that hold.
-- What costs them, in the long run: The moments when you have to talk about what you feel (Fi). Meetings that lead nowhere.
+- What carries them: Setting a course, organising, and seeing the result (Te). Relying on what has proved itself (Si). Throwing out slightly crazy ideas, without having to carry them out (Ne).
+- What costs them, in the long run: The moments when you have to talk about what you feel (Fi). Watching things drag on, without being able to decide (Te).
 - Organising : logistics, administration, site supervision. With you, things get done on time.
 - Supervising : team leadership, retail, armed forces. Everyone knows what they have to do.
 - Upholding rules : security, quality control, justice. You apply the rules the same way to everyone.
@@ -1503,8 +1503,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESTP, at work
 
-- What carries them: Acting right away, in the real world (Se). Taking a problem apart, and finding where it is stuck (Ti). Having varied days, and people to meet.
-- What costs them, in the long run: Long projections into an abstract future (Ni). Meetings that lead nowhere.
+- What carries them: Acting right away, in the real world (Se). Taking a problem apart, and finding where it is stuck (Ti). Livening things up, and making others smile (Fe).
+- What costs them, in the long run: Long projections into an abstract future (Ni). Waiting a long time, without being able to act (Se).
 - Stepping in : rescue, piloting, security. You keep a cool head when things get moving.
 - Negotiating : sales, trade, property. You sense the right moment, and you seize it.
 - Running a site : construction, logistics, stage management. You solve problems as they come.
@@ -1514,8 +1514,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INFJ, at work
 
-- What carries them: Understanding where things are heading, and giving a direction (Ni). Helping people or a group move forward (Fe). Having quiet time to let an idea mature.
-- What costs them, in the long run: Constant urgency, noise, one surprise after another (Se). The tensions nobody names, and that you end up carrying.
+- What carries them: Understanding where things are heading, and giving a direction (Ni). Helping people or a group move forward (Fe). Solving a puzzle, just for the pleasure of understanding (Ti).
+- What costs them, in the long run: Constant urgency, noise, one surprise after another (Se). Moving forward without knowing where it leads, with nothing deeper to understand (Ni).
 - Supporting people : psychology, guidance, mediation, nursing. You perceive what is going on behind the words.
 - Passing on : teaching, training, running workshops. You link ideas and take the group into account.
 - Designing : architecture, strategy, service design. You see the whole before the details.
@@ -1525,8 +1525,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INFP, at work
 
-- What carries them: Doing something that has meaning for you (Fi). Having room to imagine and try things (Ne). Working at your own pace, with sincere people.
-- What costs them, in the long run: Numerical targets and imposed organisation (Te). Defending something you do not believe in.
+- What carries them: Doing something that has meaning for you (Fi). Having room to imagine and try things (Ne). Coming back to your little rituals, and to what you know by heart (Si).
+- What costs them, in the long run: Numerical targets and imposed organisation (Te). Defending something you do not believe in (Fi).
 - Telling stories : writing, illustration, translation, library work. You give shape to what you feel.
 - Supporting people : special education, home care, psychology. You welcome people as they are.
 - Making by hand : arts and crafts, floristry, restoring objects. What you make looks like you.
@@ -1536,8 +1536,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INTJ, at work
 
-- What carries them: Understanding where things are heading, and giving a direction (Ni). Moving methodically towards a concrete result (Te). Having quiet time to let an idea mature.
-- What costs them, in the long run: Constant urgency, noise, one surprise after another (Se). Following a rule nobody can justify.
+- What carries them: Understanding where things are heading, and giving a direction (Ni). Moving methodically towards a concrete result (Te). Slipping something that truly moves you into your work (Fi).
+- What costs them, in the long run: Constant urgency, noise, one surprise after another (Se). Moving forward without knowing where it leads, with nothing deeper to understand (Ni).
 - Designing : architecture, strategy, service design. You see the whole before the details.
 - Planning : project management, urban planning, energy. You foresee the steps before others do.
 - Analysing : finance, research, expert work. You look for what will really count.
@@ -1547,8 +1547,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INTP, at work
 
-- What carries them: Understanding in depth how things work (Ti). Having room to imagine and try things (Ne). Having autonomy, and the freedom to do things differently.
-- What costs them, in the long run: Having to spare everyone’s feelings, or always working in a group (Fe). Following a rule nobody can justify.
+- What carries them: Understanding in depth how things work (Ti). Having room to imagine and try things (Ne). Coming back to your little rituals, and to what you know by heart (Si).
+- What costs them, in the long run: Having to spare everyone’s feelings, all the time (Fe). Applying things without understanding, and without being able to ask why (Ti).
 - Researching : research, science, history. You dig into a question down to its root.
 - Programming : development, data, cybersecurity. You build a system that holds together.
 - Explaining : teaching, popular science, technical writing. You make clear what was confused.
@@ -1558,8 +1558,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISFJ, at work
 
-- What carries them: Knowing exactly what is expected, and doing it well (Si). Helping people or a group move forward (Fe). Feeling that your help is useful, and that it is noticed.
-- What costs them, in the long run: Unexplained changes, and vagueness that lasts (Ne). The tensions nobody names, and that you end up carrying.
+- What carries them: Knowing exactly what is expected, and doing it well (Si). Helping people or a group move forward (Fe). Solving a puzzle, just for the pleasure of understanding (Ti).
+- What costs them, in the long run: Unexplained changes, and vagueness that lasts (Ne). Always starting from scratch, without being able to draw on your experience (Si).
 - Nursing people : nursing, pharmacy, home care. You notice the small details that bring relief.
 - Watching over : early childhood, school, care of older people. You remember what each person needs.
 - Assisting : secretarial work, administration, event organisation. With you, little gets forgotten.
@@ -1569,8 +1569,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISFP, at work
 
-- What carries them: Doing something that has meaning for you (Fi). Working with your hands, your eyes, real materials (Se). Working at your own pace, with sincere people.
-- What costs them, in the long run: Numerical targets and imposed organisation (Te). Defending something you do not believe in.
+- What carries them: Doing something that has meaning for you (Fi). Working with your hands, your eyes, real materials (Se). Following a hunch, just to see where it takes you (Ni).
+- What costs them, in the long run: Numerical targets and imposed organisation (Te). Defending something you do not believe in (Fi).
 - Making by hand : arts and crafts, floristry, restoring objects. What you make looks like you.
 - Caring for living things : animal care, market gardening, nature conservation. You serve what matters to you.
 - Creating : photography, music, cooking, decoration. You feel what rings true, and you show it.
@@ -1580,8 +1580,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISTJ, at work
 
-- What carries them: Knowing exactly what is expected, and doing it well (Si). Moving methodically towards a concrete result (Te). Having a clear framework, and rules that hold.
-- What costs them, in the long run: Unexplained changes, and vagueness that lasts (Ne). Sloppy work, and broken commitments.
+- What carries them: Knowing exactly what is expected, and doing it well (Si). Moving methodically towards a concrete result (Te). Slipping something that truly moves you into your work (Fi).
+- What costs them, in the long run: Unexplained changes, and vagueness that lasts (Ne). Always starting from scratch, without being able to draw on your experience (Si).
 - Managing : accounting, banking, property management. You like it when the accounts are clear.
 - Upholding rules : security, quality control, justice. You apply the rules the same way to everyone.
 - Keeping things running : maintenance, transport, laboratory work. Others can count on you.
@@ -1591,8 +1591,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISTP, at work
 
-- What carries them: Understanding in depth how things work (Ti). Working with your hands, your eyes, real materials (Se). Having autonomy, and the freedom to do things differently.
-- What costs them, in the long run: Having to spare everyone’s feelings, or always working in a group (Fe). Meetings that lead nowhere.
+- What carries them: Understanding in depth how things work (Ti). Working with your hands, your eyes, real materials (Se). Following a hunch, just to see where it takes you (Ni).
+- What costs them, in the long run: Having to spare everyone’s feelings, all the time (Fe). Applying things without understanding, and without being able to ask why (Ti).
 - Repairing : mechanics, electrical work, maintenance, computing. You understand the fault by getting your hands in.
 - Making : joinery, metalwork, prototyping. You like a precise gesture and a well-chosen tool.
 - Stepping in : rescue, piloting, security. You keep a cool head when things get moving.

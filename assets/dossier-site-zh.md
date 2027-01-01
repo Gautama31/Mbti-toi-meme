@@ -1426,8 +1426,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENFJ, at work
 
-- What carries them: 建立联结，感到群体状态良好（Fe）。 看得比当天的任务更远（Ni）。 看到身边的人成长。
-- What costs them, in the long run: 冷冰冰的批评和没完没了的争论（Ti）。 没人说破、最后由你背负的紧张关系。
+- What carries them: 建立联结，感到群体状态良好（Fe）。 看得比当天的任务更远（Ni）。 动起来，亲自动手，享受当下（Se）。
+- What costs them, in the long run: 冷冰冰的批评和没完没了的争论（Ti）。 长时间无法与人交流（Fe）。
 - 传授 : 教学、培训、带工作坊。你把想法联系起来，也顾及整个群体。
 - 陪伴 : 职业指导、教练辅导、社会工作。你看得到每个人的潜力。
 - 动员 : 社团、公民项目、人力资源。你让人想一起向前走。
@@ -1437,8 +1437,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENFP, at work
 
-- What carries them: 打开新的方向，把看似无关的事联系起来（Ne）。 忠于对你重要的东西（Fi）。 每天都有变化，也能遇见不同的人。
-- What costs them, in the long run: 日常重复、流程和要盯住的细节（Si）。 长时间见不到任何人。
+- What carries them: 打开新的方向，把看似无关的事联系起来（Ne）。 忠于对你重要的东西（Fi）。 给自己设些小挑战，马上看到结果（Te）。
+- What costs them, in the long run: 日常重复、流程和要盯住的细节（Si）。 一份什么都已定好、没有想象余地的工作（Ne）。
 - 传播 : 新闻、传播、内容创作。你讲述让自己兴奋的事。
 - 陪伴 : 职业指导、教练辅导、社会工作。你看得到每个人的潜力。
 - 发起 : 创业、社团、文化项目。你开路，也让人想跟上。
@@ -1448,8 +1448,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENTJ, at work
 
-- What carries them: 确定目标、组织安排，并看到成果（Te）。 看得比当天的任务更远（Ni）。 承担真正的责任，并有成长的空间。
-- What costs them, in the long run: 必须谈论自己感受的时刻（Fi）。 毫无结果的会议。
+- What carries them: 确定目标、组织安排，并看到成果（Te）。 看得比当天的任务更远（Ni）。 动起来，亲自动手，享受当下（Se）。
+- What costs them, in the long run: 必须谈论自己感受的时刻（Fi）。 看着事情拖拖拉拉，却不能做决定（Te）。
 - 领导 : 团队领导、企业管理、餐饮。你给出方向，也分配角色。
 - 拓展 : 创业、商业、咨询。你眼光大，也付诸行动。
 - 辩护 : 法律、谈判、采购。你直奔重点。
@@ -1459,8 +1459,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ENTP, at work
 
-- What carries them: 打开新的方向，把看似无关的事联系起来（Ne）。 拆解问题，找出卡在哪里（Ti）。 有自主权，也有换种做法的自由。
-- What costs them, in the long run: 日常重复、流程和要盯住的细节（Si）。 遵守没人说得清理由的规则。
+- What carries them: 打开新的方向，把看似无关的事联系起来（Ne）。 拆解问题，找出卡在哪里（Ti）。 活跃气氛，逗大家笑（Fe）。
+- What costs them, in the long run: 日常重复、流程和要盯住的细节（Si）。 一份什么都已定好、没有想象余地的工作（Ne）。
 - 发明 : 创新、创业、应用研究。你去试没人试过的东西。
 - 说服 : 咨询、法律、传播。你看得到一个论点的两面。
 - 解决 : 计算机、工程、危机处理。新问题会让你精神一振。
@@ -1470,8 +1470,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESFJ, at work
 
-- What carries them: 建立联结，感到群体状态良好（Fe）。 依靠经过验证的做法（Si）。 感到你的帮助有用，也被人看见。
-- What costs them, in the long run: 冷冰冰的批评和没完没了的争论（Ti）。 长时间见不到任何人。
+- What carries them: 建立联结，感到群体状态良好（Fe）。 依靠经过验证的做法（Si）。 抛出一些有点疯狂的点子，又不必真的去做（Ne）。
+- What costs them, in the long run: 冷冰冰的批评和没完没了的争论（Ti）。 长时间无法与人交流（Fe）。
 - 接待 : 餐饮、酒店、零售。你让人感到自在。
 - 守护 : 幼儿照护、学校、老年人照料。你记得每个人需要什么。
 - 协调 : 校园事务、人力资源、社团。你把人们联系起来。
@@ -1481,8 +1481,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESFP, at work
 
-- What carries them: 立刻在现实中行动（Se）。 忠于对你重要的东西（Fi）。 每天都有变化，也能遇见不同的人。
-- What costs them, in the long run: 对抽象未来的长篇设想（Ni）。 长时间见不到任何人。
+- What carries them: 立刻在现实中行动（Se）。 忠于对你重要的东西（Fi）。 给自己设些小挑战，马上看到结果（Te）。
+- What costs them, in the long run: 对抽象未来的长篇设想（Ni）。 长时间等待，却不能行动（Se）。
 - 训练 : 体育、舞蹈、户外活动。你让人想动起来。
 - 活跃气氛 : 演出、活动、旅游。你走到哪里，就把活力带到哪里。
 - 接待 : 餐饮、酒店、零售。你让人感到自在。
@@ -1492,8 +1492,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESTJ, at work
 
-- What carries them: 确定目标、组织安排，并看到成果（Te）。 依靠经过验证的做法（Si）。 有清晰的框架和稳定的规则。
-- What costs them, in the long run: 必须谈论自己感受的时刻（Fi）。 毫无结果的会议。
+- What carries them: 确定目标、组织安排，并看到成果（Te）。 依靠经过验证的做法（Si）。 抛出一些有点疯狂的点子，又不必真的去做（Ne）。
+- What costs them, in the long run: 必须谈论自己感受的时刻（Fi）。 看着事情拖拖拉拉，却不能做决定（Te）。
 - 组织 : 物流、行政、工程管理。有你在，事情能按时完成。
 - 带队 : 团队管理、商业、军队。每个人都知道自己要做什么。
 - 维护规则 : 安保、质量控制、司法。你对每个人一视同仁地执行规则。
@@ -1503,8 +1503,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ESTP, at work
 
-- What carries them: 立刻在现实中行动（Se）。 拆解问题，找出卡在哪里（Ti）。 每天都有变化，也能遇见不同的人。
-- What costs them, in the long run: 对抽象未来的长篇设想（Ni）。 毫无结果的会议。
+- What carries them: 立刻在现实中行动（Se）。 拆解问题，找出卡在哪里（Ti）。 活跃气氛，逗大家笑（Fe）。
+- What costs them, in the long run: 对抽象未来的长篇设想（Ni）。 长时间等待，却不能行动（Se）。
 - 现场应对 : 救援、驾驶、安保。情况变化时，你能保持冷静。
 - 谈判 : 销售、贸易、房地产。你感觉得到时机，并抓住它。
 - 带领现场 : 建筑、物流、舞台管理。问题一来，你就解决。
@@ -1514,8 +1514,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INFJ, at work
 
-- What carries them: 明白事情的走向，并给出方向（Ni）。 帮助一个人或一群人向前走（Fe）。 有安静的时间让想法成熟。
-- What costs them, in the long run: 持续的紧迫、噪音、接连不断的意外（Se）。 没人说破、最后由你背负的紧张关系。
+- What carries them: 明白事情的走向，并给出方向（Ni）。 帮助一个人或一群人向前走（Fe）。 解开一个谜题，只为享受弄懂的乐趣（Ti）。
+- What costs them, in the long run: 持续的紧迫、噪音、接连不断的意外（Se）。 往前走却不知道通向哪里，背后也没有什么可领悟的（Ni）。
 - 陪伴 : 心理学、职业指导、调解、护理。你能察觉话语背后的事。
 - 传授 : 教学、培训、带工作坊。你把想法联系起来，也顾及整个群体。
 - 设计 : 建筑、战略、服务设计。你先看到整体，再看到细节。
@@ -1525,8 +1525,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INFP, at work
 
-- What carries them: 做对你有意义的事（Fi）。 有空间去想象和尝试（Ne）。 按自己的节奏，和真诚的人一起工作。
-- What costs them, in the long run: 数字指标和强加的安排（Te）。 为自己不相信的东西辩护。
+- What carries them: 做对你有意义的事（Fi）。 有空间去想象和尝试（Ne）。 重温你的小习惯，和你熟记于心的东西（Si）。
+- What costs them, in the long run: 数字指标和强加的安排（Te）。 为自己不相信的东西辩护（Fi）。
 - 讲述 : 写作、插画、翻译、图书馆。你给自己的感受赋予形状。
 - 陪伴 : 特殊教育、居家照护、心理学。你接纳每个人本来的样子。
 - 动手制作 : 工艺美术、花艺、物品修复。你做的东西像你自己。
@@ -1536,8 +1536,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INTJ, at work
 
-- What carries them: 明白事情的走向，并给出方向（Ni）。 有条理地朝具体成果推进（Te）。 有安静的时间让想法成熟。
-- What costs them, in the long run: 持续的紧迫、噪音、接连不断的意外（Se）。 遵守没人说得清理由的规则。
+- What carries them: 明白事情的走向，并给出方向（Ni）。 有条理地朝具体成果推进（Te）。 在工作里悄悄放进一点真正打动你的东西（Fi）。
+- What costs them, in the long run: 持续的紧迫、噪音、接连不断的意外（Se）。 往前走却不知道通向哪里，背后也没有什么可领悟的（Ni）。
 - 设计 : 建筑、战略、服务设计。你先看到整体，再看到细节。
 - 规划 : 项目管理、城市规划、能源。你比别人更早预见各个步骤。
 - 分析 : 金融、研究、专业评估。你寻找真正起作用的因素。
@@ -1547,8 +1547,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### INTP, at work
 
-- What carries them: 深入理解事物如何运作（Ti）。 有空间去想象和尝试（Ne）。 有自主权，也有换种做法的自由。
-- What costs them, in the long run: 必须顾及所有人，或总是集体工作（Fe）。 遵守没人说得清理由的规则。
+- What carries them: 深入理解事物如何运作（Ti）。 有空间去想象和尝试（Ne）。 重温你的小习惯，和你熟记于心的东西（Si）。
+- What costs them, in the long run: 必须时时刻刻顾及所有人（Fe）。 照做却不明白，也不能问为什么（Ti）。
 - 研究 : 科研、科学、历史。你把一个问题挖到根上。
 - 编程 : 开发、数据、信息安全。你搭建一个站得住的系统。
 - 讲解 : 教学、科普、技术写作。你把混乱的东西讲清楚。
@@ -1558,8 +1558,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISFJ, at work
 
-- What carries them: 清楚知道要求是什么，并把它做好（Si）。 帮助一个人或一群人向前走（Fe）。 感到你的帮助有用，也被人看见。
-- What costs them, in the long run: 没有解释的变动，和持续的模糊（Ne）。 没人说破、最后由你背负的紧张关系。
+- What carries them: 清楚知道要求是什么，并把它做好（Si）。 帮助一个人或一群人向前走（Fe）。 解开一个谜题，只为享受弄懂的乐趣（Ti）。
+- What costs them, in the long run: 没有解释的变动，和持续的模糊（Ne）。 总是从零开始，无法依靠自己的经验（Si）。
 - 护理 : 护理、药房、居家照护。你注意到那些能让人舒缓的小细节。
 - 守护 : 幼儿照护、学校、老年人照料。你记得每个人需要什么。
 - 协助 : 秘书、行政管理、活动组织。有你在，很少有事被遗漏。
@@ -1569,8 +1569,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISFP, at work
 
-- What carries them: 做对你有意义的事（Fi）。 用双手、眼睛和材料工作（Se）。 按自己的节奏，和真诚的人一起工作。
-- What costs them, in the long run: 数字指标和强加的安排（Te）。 为自己不相信的东西辩护。
+- What carries them: 做对你有意义的事（Fi）。 用双手、眼睛和材料工作（Se）。 跟着直觉走，只为看看它会把你带到哪里（Ni）。
+- What costs them, in the long run: 数字指标和强加的安排（Te）。 为自己不相信的东西辩护（Fi）。
 - 动手制作 : 工艺美术、花艺、物品修复。你做的东西像你自己。
 - 照料生命 : 照顾动物、种植蔬菜、保护自然。你为对自己重要的事出力。
 - 创作 : 摄影、音乐、烹饪、装饰。你感受到什么是对味的，并把它呈现出来。
@@ -1580,8 +1580,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISTJ, at work
 
-- What carries them: 清楚知道要求是什么，并把它做好（Si）。 有条理地朝具体成果推进（Te）。 有清晰的框架和稳定的规则。
-- What costs them, in the long run: 没有解释的变动，和持续的模糊（Ne）。 草率的工作和不兑现的承诺。
+- What carries them: 清楚知道要求是什么，并把它做好（Si）。 有条理地朝具体成果推进（Te）。 在工作里悄悄放进一点真正打动你的东西（Fi）。
+- What costs them, in the long run: 没有解释的变动，和持续的模糊（Ne）。 总是从零开始，无法依靠自己的经验（Si）。
 - 管理 : 会计、银行、物业管理。你喜欢账目清楚。
 - 维护规则 : 安保、质量控制、司法。你对每个人一视同仁地执行规则。
 - 保障 : 维护、运输、实验室。别人可以依靠你。
@@ -1591,8 +1591,8 @@ _Part of the portrait. Never present a job as reserved for a type or closed to i
 
 #### ISTP, at work
 
-- What carries them: 深入理解事物如何运作（Ti）。 用双手、眼睛和材料工作（Se）。 有自主权，也有换种做法的自由。
-- What costs them, in the long run: 必须顾及所有人，或总是集体工作（Fe）。 毫无结果的会议。
+- What carries them: 深入理解事物如何运作（Ti）。 用双手、眼睛和材料工作（Se）。 跟着直觉走，只为看看它会把你带到哪里（Ni）。
+- What costs them, in the long run: 必须时时刻刻顾及所有人（Fe）。 照做却不明白，也不能问为什么（Ti）。
 - 修理 : 机械、电工、维护、电脑。你亲手去弄，就明白故障在哪里。
 - 制造 : 木工、金工、原型制作。你喜欢精准的动作和称手的工具。
 - 现场应对 : 救援、驾驶、安保。情况变化时，你能保持冷静。

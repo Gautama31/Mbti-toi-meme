@@ -5,10 +5,8 @@
  "porte": {
   "Fi1": "Faire quelque chose qui a du sens pour toi (Fi).",
   "Ne2": "Avoir de la place pour imaginer et essayer (Ne).",
-  "ryt": "Travailler à ton rythme, avec des gens sincères.",
   "Ni1": "Comprendre où les choses vont, et donner une direction (Ni).",
   "Fe2": "Aider des personnes ou un groupe à avancer (Fe).",
-  "cal": "Avoir du temps au calme pour laisser mûrir une idée.",
   "Te1": "Fixer un cap, organiser, et voir le résultat (Te).",
   "Te2": "Avancer avec méthode vers un résultat concret (Te).",
   "Si1": "Savoir précisément ce qui est attendu, et le faire bien (Si).",
@@ -21,28 +19,32 @@
   "Ti2": "Démonter un problème, et trouver où ça coince (Ti).",
   "Fi2": "Rester fidèle à ce qui compte pour toi (Fi).",
   "Ne1": "Ouvrir des pistes, et relier ce qui semblait sans rapport (Ne).",
-  "aut": "Avoir de l’autonomie, et la liberté de faire autrement.",
-  "var": "Avoir des journées variées, et des gens à rencontrer.",
-  "cad": "Avoir un cadre clair, et des règles qui tiennent.",
-  "rec": "Sentir que ton aide est utile, et qu’elle est remarquée.",
-  "res": "Avoir de vraies responsabilités, et de quoi progresser.",
-  "evo": "Voir des personnes grandir autour de toi."
+  "Ti3": "Résoudre une énigme, juste pour le plaisir de comprendre (Ti).",
+  "Fi3": "Glisser dans ton travail quelque chose qui te touche vraiment (Fi).",
+  "Si3": "Retrouver tes petits rituels, et ce que tu connais par cœur (Si).",
+  "Ni3": "Suivre une intuition, juste pour voir où elle te mène (Ni).",
+  "Se3": "Bouger, mettre la main à la pâte, profiter du moment (Se).",
+  "Ne3": "Lancer des idées un peu folles, sans devoir les réaliser (Ne).",
+  "Te3": "Relever de petits défis, et voir le résultat tout de suite (Te).",
+  "Fe3": "Mettre l’ambiance, et faire sourire les autres (Fe)."
  },
  "coute": {
   "Te": "Les objectifs chiffrés et l’organisation imposée (Te).",
-  "cro": "Défendre une chose à laquelle tu ne crois pas.",
   "Se": "L’urgence permanente, le bruit, les imprévus à la chaîne (Se).",
-  "ten": "Les tensions que personne ne nomme, et que tu finis par porter.",
   "Ne": "Les changements sans explication, et le flou qui dure (Ne).",
   "Ni": "Les longues projections dans un avenir abstrait (Ni).",
   "Si": "La routine, les procédures et les détails à tenir (Si).",
-  "Fe": "Devoir ménager tout le monde, ou travailler toujours en groupe (Fe).",
+  "Fe": "Devoir ménager tout le monde, en permanence (Fe).",
   "Fi": "Les moments où il faut parler de ce que tu ressens (Fi).",
   "Ti": "Les critiques froides, et les débats sans fin (Ti).",
-  "abs": "Suivre une règle que personne ne sait justifier.",
-  "reu": "Les réunions qui n’aboutissent à rien.",
-  "seu": "Passer de longues journées sans voir personne.",
-  "bac": "Le travail bâclé, et les engagements non tenus."
+  "Nip": "Avancer sans savoir où ça mène, sans rien à comprendre derrière (Ni).",
+  "Sip": "Repartir sans cesse de zéro, sans pouvoir t’appuyer sur ton expérience (Si).",
+  "Nep": "Un travail où tout est déjà décidé, sans rien à imaginer (Ne).",
+  "Sep": "Attendre longtemps, sans pouvoir agir (Se).",
+  "Fip": "Défendre une chose à laquelle tu ne crois pas (Fi).",
+  "Tip": "Appliquer sans comprendre, et sans pouvoir demander pourquoi (Ti).",
+  "Fep": "Passer de longues journées sans pouvoir échanger (Fe).",
+  "Tep": "Voir les choses traîner, sans pouvoir décider (Te)."
  },
  "questions": {
   "titres": [
@@ -306,11 +308,11 @@
    "porte": [
     "Si1",
     "Te2",
-    "cad"
+    "Fi3"
    ],
    "coute": [
     "Ne",
-    "bac"
+    "Sip"
    ],
    "metiers": [
     "L4",
@@ -323,11 +325,11 @@
    "porte": [
     "Si1",
     "Fe2",
-    "rec"
+    "Ti3"
    ],
    "coute": [
     "Ne",
-    "ten"
+    "Sip"
    ],
    "metiers": [
     "N1",
@@ -340,11 +342,11 @@
    "porte": [
     "Te1",
     "Si2",
-    "cad"
+    "Ne3"
    ],
    "coute": [
     "Fi",
-    "reu"
+    "Tep"
    ],
    "metiers": [
     "L1",
@@ -357,11 +359,11 @@
    "porte": [
     "Fe1",
     "Si2",
-    "rec"
+    "Ne3"
    ],
    "coute": [
     "Ti",
-    "seu"
+    "Fep"
    ],
    "metiers": [
     "F2",
@@ -374,11 +376,11 @@
    "porte": [
     "Ni1",
     "Fe2",
-    "cal"
+    "Ti3"
    ],
    "coute": [
     "Se",
-    "ten"
+    "Nip"
    ],
    "metiers": [
     "B1",
@@ -391,11 +393,11 @@
    "porte": [
     "Fi1",
     "Ne2",
-    "ryt"
+    "Si3"
    ],
    "coute": [
     "Te",
-    "cro"
+    "Fip"
    ],
    "metiers": [
     "A1",
@@ -408,11 +410,11 @@
    "porte": [
     "Fe1",
     "Ni2",
-    "evo"
+    "Se3"
    ],
    "coute": [
     "Ti",
-    "ten"
+    "Fep"
    ],
    "metiers": [
     "B2",
@@ -425,11 +427,11 @@
    "porte": [
     "Ne1",
     "Fi2",
-    "var"
+    "Te3"
    ],
    "coute": [
     "Si",
-    "seu"
+    "Nep"
    ],
    "metiers": [
     "G1",
@@ -442,11 +444,11 @@
    "porte": [
     "Ni1",
     "Te2",
-    "cal"
+    "Fi3"
    ],
    "coute": [
     "Se",
-    "abs"
+    "Nip"
    ],
    "metiers": [
     "B3",
@@ -459,11 +461,11 @@
    "porte": [
     "Ti1",
     "Ne2",
-    "aut"
+    "Si3"
    ],
    "coute": [
     "Fe",
-    "abs"
+    "Tip"
    ],
    "metiers": [
     "I1",
@@ -476,11 +478,11 @@
    "porte": [
     "Te1",
     "Ni2",
-    "res"
+    "Se3"
    ],
    "coute": [
     "Fi",
-    "reu"
+    "Tep"
    ],
    "metiers": [
     "K1",
@@ -493,11 +495,11 @@
    "porte": [
     "Ne1",
     "Ti2",
-    "aut"
+    "Fe3"
    ],
    "coute": [
     "Si",
-    "abs"
+    "Nep"
    ],
    "metiers": [
     "H1",
@@ -510,11 +512,11 @@
    "porte": [
     "Ti1",
     "Se2",
-    "aut"
+    "Ni3"
    ],
    "coute": [
     "Fe",
-    "reu"
+    "Tip"
    ],
    "metiers": [
     "D1",
@@ -527,11 +529,11 @@
    "porte": [
     "Fi1",
     "Se2",
-    "ryt"
+    "Ni3"
    ],
    "coute": [
     "Te",
-    "cro"
+    "Fip"
    ],
    "metiers": [
     "A3",
@@ -544,11 +546,11 @@
    "porte": [
     "Se1",
     "Ti2",
-    "var"
+    "Fe3"
    ],
    "coute": [
     "Ni",
-    "reu"
+    "Sep"
    ],
    "metiers": [
     "D3",
@@ -561,11 +563,11 @@
    "porte": [
     "Se1",
     "Fi2",
-    "var"
+    "Te3"
    ],
    "coute": [
     "Ni",
-    "seu"
+    "Sep"
    ],
    "metiers": [
     "E3",
