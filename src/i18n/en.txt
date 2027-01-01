@@ -1239,3 +1239,4 @@ P654|Yes.
 1389|Continue the investigation
 1390|Reread his confession
 1391|So what’s his type? Unmask him
+1392|Reset the game

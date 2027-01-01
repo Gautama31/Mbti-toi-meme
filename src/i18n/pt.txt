@@ -1247,3 +1247,4 @@ P654|Sim.
 1389|Continuar a investigação
 1390|Rever a confissão dele
 1391|E o tipo dele, afinal? Agora é com você
+1392|Reiniciar o jogo

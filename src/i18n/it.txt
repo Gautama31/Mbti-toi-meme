@@ -1248,3 +1248,4 @@ P654|Sì.
 1389|Continua l’indagine
 1390|Rileggi la sua confessione
 1391|E il suo tipo, allora? Smascheralo tu
+1392|Azzera il gioco

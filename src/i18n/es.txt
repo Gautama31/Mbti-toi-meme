@@ -1247,3 +1247,4 @@ P654|Sí.
 1389|Seguir la investigación
 1390|Releer su confesión
 1391|¿Y su tipo, entonces? Te toca desenmascararlo
+1392|Reiniciar el juego

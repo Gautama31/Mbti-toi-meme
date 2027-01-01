@@ -1,6 +1,6 @@
 // État du voyage. Les clés « mtm-v2-… » ne changent pas de nom : les gens y perdraient leur progression. Celle de l'ancienne version est seulement lue.
-import {compterEtape} from './compteur.js?v=2482048cec';
-import {estType} from './regles.js?v=2482048cec';
+import {compterEtape} from './compteur.js?v=7d3169f38b';
+import {estType} from './regles.js?v=7d3169f38b';
 const CLE='mtm-v2-voyage';
 const vide=()=>({v:1,type:null,origine:null,test:null,vus:[],labo:null,histoire:[]});
 /** Date du jour, AAAA-MM-JJ, à l’heure de la personne. */
@@ -32,7 +32,7 @@ function a20(j){
 export const lireJeu=n=>{const j=jeux()[n];return j&&typeof j==='object'?n==='debutant'?a20(j):j:null};
 export function ecrireJeu(n,v){try{localStorage.setItem(JEUX,JSON.stringify(Object.assign(jeux(),{[n]:v})))}catch(e){}}
 /** Le jeu « Et l'auteur ? » : les types essayés, dans l'ordre, et s'il est démasqué. */
-export const lireAuteur=()=>{const o=lireJeu('auteur')||{};return {essais:(Array.isArray(o.essais)?o.essais:[]).filter((t,i,l)=>estType(t)&&l.indexOf(t)===i),trouve:!!o.trouve}};
+export const lireAuteur=()=>{const o=lireJeu('auteur')||{};return {essais:(Array.isArray(o.essais)?o.essais:[]).filter((t,i,l)=>estType(t)&&l.indexOf(t)===i),trouve:!!o.trouve,compte:[1,2].includes(o.compte)?o.compte:o.trouve?2:(o.essais||[]).length?1:0}};
 export const bilanAuteur=A=>{const n=A.essais.length;return A.trouve?n<2?'Démasqué du premier coup. Il demande une revanche.':'Démasqué en '+n+' essais. '+(n<6?'Il pensait mieux se cacher.':'Il a presque cru s’en sortir.'):!n?'Pas encore cherché. Il fait semblant de ne pas être vexé.':n<2?'Une piste, et il court toujours.':n+' pistes, et il court toujours.'};
 /** Où en est chaque jeu : questions faites, total, partie finie. Les réponses du conte comptent dans le jeu débutant. */
 export function avancement(){
