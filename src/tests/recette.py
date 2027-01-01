@@ -187,7 +187,7 @@ with sync_playwright() as p:
     ok('seize types pour l’auteur',g.locator('#auteur-jeu button').count()==16 and set(AU['phrases'])==set(x.inner_text().split()[0] for x in g.locator('#auteur-jeu button').all()))
     for z in [t for t in AU['phrases'] if t!=AU['reponse']]:
         g.click(f'#auteur-jeu [data-v={z}]'); ok('auteur, '+z,AU['phrases'][z] in esp9(g.inner_text('#auteur-mot')) and g.is_disabled(f'#auteur-jeu [data-v={z}]'))
-    g.reload(); g.click('#auteur-jeu [data-v=INFJ]'); ok('auteur démasqué','Démasqué !' in esp9(g.inner_text('#auteur-mot')) and '16 essais' in g.inner_text('#auteur-mot')); g.goto(U+'/mon-voyage/'); ok('auteur au voyage','Démasqué en 16 essais' in g.inner_text('#mv-auteur') and g.get_attribute('#mv-auteur a','href')=='/jeu/#auteur')
+    g.reload(); g.click('#auteur-jeu [data-v=INFJ]'); ok('auteur démasqué','Démasqué !' in esp9(g.inner_text('#auteur-mot')) and '16 essais' in g.inner_text('#auteur-mot')); g.goto(U+'/mon-voyage/'); ok('auteur au voyage','16 essais pour 16 types' in g.inner_text('#mv-auteur') and g.get_attribute('#mv-auteur a','href')=='/jeu/#auteur')
     g.goto(U+'/jeu/'); g.click('#auteur-jeu [data-a=zero]'); ok('auteur remis à zéro',g.locator('#auteur-jeu .rate, #auteur-jeu .bon, #auteur-jeu [data-v]:disabled, #auteur-jeu [data-a=zero]').count()==0 and not g.inner_text('#auteur-mot').strip()); g.goto(U+'/mon-voyage/'); ok('voyage remis à zéro','Pas encore cherché' in g.inner_text('#mv-auteur'))
     g.evaluate("v=>v?localStorage.setItem('mtm-v2-jeux',v):localStorage.removeItem('mtm-v2-jeux')",gard)
     g.goto(U+'/jeu/'); ok('invitation au niveau 1',g.is_visible('[data-invite]'))

@@ -1234,9 +1234,13 @@ P654|Yes.
 1384|{0} leads, and he’s still on the run.
 1385|Unmasked on the first try. He demands a rematch.
 1386|Unmasked in {0} tries. He thought he was hiding better than that.
-1387|Unmasked in {0} tries. He almost thought he’d get away with it.
+1387|Unmasked in {0} tries. He was starting to feel safe.
 1388|Start the investigation
 1389|Continue the investigation
 1390|Reread his confession
 1391|So what’s his type? Unmask him
 1392|Reset the game
+1393|Unmasked in {0} tries. He had already taken off his fake mustache.
+1394|Unmasked in {0} tries. Say, did you actually look around the site before playing?
+1395|Unmasked in {0} tries. He nearly turned himself in, out of pity.
+1396|Oh wow, okay! {0} tries for {1} types. At least you’ve read every line.

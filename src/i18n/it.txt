@@ -1243,9 +1243,13 @@ P654|Sì.
 1384|{0} piste, ed è ancora in fuga.
 1385|Smascherato al primo colpo. Chiede la rivincita.
 1386|Smascherato in {0} tentativi. Pensava di nascondersi meglio.
-1387|Smascherato in {0} tentativi. Ha quasi creduto di farcela.
+1387|Smascherato in {0} tentativi. Cominciava a sentirsi tranquillo.
 1388|Comincia l’indagine
 1389|Continua l’indagine
 1390|Rileggi la sua confessione
 1391|E il suo tipo, allora? Smascheralo tu
 1392|Azzera il gioco
+1393|Smascherato in {0} tentativi. Si era già tolto i baffi finti.
+1394|Smascherato in {0} tentativi. Di’ un po’, hai davvero girato il sito prima di giocare?
+1395|Smascherato in {0} tentativi. Stava per costituirsi da solo, per pietà.
+1396|Ah, però! {0} tentativi per {1} tipi. Almeno hai letto tutte le frasi.

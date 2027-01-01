@@ -1242,9 +1242,13 @@ P654|Sí.
 1384|{0} pistas, y sigue suelto.
 1385|Desenmascarado a la primera. Pide la revancha.
 1386|Desenmascarado en {0} intentos. Creía esconderse mejor.
-1387|Desenmascarado en {0} intentos. Casi creyó que se salvaba.
+1387|Desenmascarado en {0} intentos. Empezaba a sentirse tranquilo.
 1388|Empezar la investigación
 1389|Seguir la investigación
 1390|Releer su confesión
 1391|¿Y su tipo, entonces? Te toca desenmascararlo
 1392|Reiniciar el juego
+1393|Desenmascarado en {0} intentos. Ya se había quitado el bigote falso.
+1394|Desenmascarado en {0} intentos. Oye, ¿seguro que recorriste el sitio antes de jugar?
+1395|Desenmascarado en {0} intentos. Estuvo a punto de entregarse él mismo, por compasión.
+1396|¡Vaya, tela! {0} intentos para {1} tipos. Al menos has leído todas las frases.

@@ -1242,9 +1242,13 @@ P654|Sim.
 1384|{0} pistas, e ele continua à solta.
 1385|Desmascarado de primeira. Ele pede revanche.
 1386|Desmascarado em {0} tentativas. Ele achava que se escondia melhor.
-1387|Desmascarado em {0} tentativas. Ele quase achou que ia escapar.
+1387|Desmascarado em {0} tentativas. Ele começava a se sentir tranquilo.
 1388|Começar a investigação
 1389|Continuar a investigação
 1390|Rever a confissão dele
 1391|E o tipo dele, afinal? Agora é com você
 1392|Reiniciar o jogo
+1393|Desmascarado em {0} tentativas. Ele já tinha tirado o bigode falso.
+1394|Desmascarado em {0} tentativas. Me diz uma coisa: você deu mesmo uma olhada no site antes de jogar?
+1395|Desmascarado em {0} tentativas. Ele quase se entregou sozinho, por pena.
+1396|Caramba, hein! {0} tentativas para {1} tipos. Pelo menos você leu todas as frases.
