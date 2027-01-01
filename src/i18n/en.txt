@@ -1211,7 +1211,7 @@ P654|Yes.
 1361|Watching things drag on, without being able to decide ({0}).
 1362|So what’s the author’s type?
 1363|You’ve seen his site. Now unmask him.
-1364|The gentleness, yes. But I talk more often about what moves you than about what moves me.
+1364|People often mix us up. But an {0} might have told you about his own journey. I chose to light up yours.
 1365|Ideas, there are plenty. But look at the tale: one traveler, one lantern, from beginning to end.
 1366|You’re very close! Those are the right tools, but not in the right order. Before coming to you, I spent a long time looking at where all this was going.
 1367|The vision, you spotted it. But an {0} would have handed you the conclusion. I keep asking whether it speaks to you.

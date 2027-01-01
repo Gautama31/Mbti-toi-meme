@@ -1,8 +1,8 @@
 // Niveau intermédiaire : les 32 scènes de la V1, par séries de 8, avec des indices gradués.
-import {FONCTIONS,famille} from './regles.js?v=2d27e7278f';
-import {F,sig,signer,titreF,motA} from './signes-ui.js?v=2d27e7278f';
-import {enchainer} from './auto.js?v=2d27e7278f';
-import {lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=2d27e7278f';
+import {FONCTIONS,famille} from './regles.js?v=2482048cec';
+import {F,sig,signer,titreF,motA} from './signes-ui.js?v=2482048cec';
+import {enchainer} from './auto.js?v=2482048cec';
+import {lireJeu,ecrireJeu,moment,consigner} from './voyage.js?v=2482048cec';
 const D=JSON.parse(document.getElementById('jeu').textContent),el=document.getElementById('partie'),S=D.scenes,N=S.length,PAS=8;
 const ins=x=>x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0');
 /** Ordre mélangé, sans deux fonctions de même mode à la suite. */
