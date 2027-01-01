@@ -1232,7 +1232,7 @@ P654|Sim.
 1374|Eficiente? Obrigado! Mas, para achar o seu tipo, faço você atravessar um labirinto. Um {0} teria dado um formulário.
 1375|As cores são escolhidas com cuidado, é verdade. Mas aqui quase tudo é um símbolo.
 1376|Desmontar para entender, adoro. Só que são as pessoas que eu desmonto. Quer dizer, que eu tento entender.
-1377|Bem que eu gostaria! Mas não há música nem confete. Só um viajante, e muita calma.
+1377|Admiro quem aprende pelo gesto. Eu escrevi um site inteiro para explicar o que essas pessoas já sabem fazer.
 1378|Procure algo que se mexa ou que pisque. Sem pressa. Um {0} já teria apertado todos os botões.
 1379|Uma só imagem para ligar tudo: é o meu {0}. A vontade de que você se sinta bem aqui: é o meu {1}. Tudo precisa se encaixar, e isso me diverte: é o meu {2}. E se nada pisca, é que o meu {3} prefere a calma.
 1380|Desmascarado!

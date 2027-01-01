@@ -1224,7 +1224,7 @@ P654|Yes.
 1374|Efficient? Thank you! But to find your type, I send you through a maze. An {0} would have given you a form.
 1375|The colors are chosen with care, true. But here, almost everything is a symbol.
 1376|Taking things apart to understand them, I love it. Except it’s people I take apart. Well, that I try to understand.
-1377|I would have loved that! But there’s no music and no confetti. Just a traveler, and a lot of calm.
+1377|I admire people who learn by doing. I wrote a whole site to explain what they already know how to do.
 1378|Look for anything that moves or flashes. Take your time. An {0} would already have pressed every button.
 1379|One image to connect everything: that’s my {0}. Wanting you to feel good here: that’s my {1}. Everything has to fit together, and I enjoy it: that’s my {2}. And if nothing flashes, it’s because my {3} prefers calm.
 1380|Unmasked!

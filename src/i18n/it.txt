@@ -1233,7 +1233,7 @@ P654|Sì.
 1374|Efficiente? Grazie! Ma per trovare il tuo tipo ti faccio attraversare un labirinto. Un {0} ti avrebbe dato un modulo.
 1375|I colori sono scelti con cura, è vero. Ma qui quasi tutto è un simbolo.
 1376|Smontare per capire, lo adoro. Solo che sono le persone che smonto. Cioè, che cerco di capire.
-1377|Mi sarebbe piaciuto! Ma non ci sono né musica né coriandoli. Solo un viaggiatore, e tanta calma.
+1377|Ammiro chi impara con il gesto. Io ho scritto un intero sito per spiegare ciò che loro sanno già fare.
 1378|Cerca qualcosa che si muove o che lampeggia. Prenditi il tuo tempo. Un {0} avrebbe già premuto tutti i pulsanti.
 1379|Una sola immagine per collegare tutto: è il mio {0}. La voglia che tu stia bene qui: è il mio {1}. Tutto deve incastrarsi, e mi diverte: è il mio {2}. E se niente lampeggia, è perché il mio {3} preferisce la calma.
 1380|Smascherato!
