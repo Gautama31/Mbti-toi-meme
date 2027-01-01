@@ -1057,7 +1057,7 @@ P654|Sì.
 1198|Immaginati nei panni di un {0}.
 1199|Lo stesso mestiere, a modo suo
 1200|La tua opinione mi interessa
-1201|Che cosa ti ha colpito, che cosa suona falso, che cosa manca? Scrivimi, anche solo due righe. È così che il sito migliora: la parte sul lavoro è nata da un commento.
+1201|Che cosa ti ha colpito, che cosa suona falso, che cosa manca? Scrivimi, anche solo due righe. È così che il sito migliora: la sezione «E al lavoro?» è nata da un commento.
 1202|Leggo tutto. Scrivi nella tua lingua.
 1203|Dare la mia opinione
 1204|Questo ritratto ti somiglia, o per niente?

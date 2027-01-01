@@ -1048,7 +1048,7 @@ P654|Yes.
 1198|Imagine yourself in the shoes of an {0}.
 1199|The same job, their way
 1200|I’d love your feedback
-1201|What spoke to you, what rings false, what is missing? Write to me, even just two lines. That is how the site gets better: the part about work came from a comment.
+1201|What spoke to you, what rings false, what is missing? Write to me, even just two lines. That is how the site gets better: the “And at work?” section came from a comment.
 1202|I read everything. Write in your own language.
 1203|Give my feedback
 1204|Does this portrait sound like you, or not at all?

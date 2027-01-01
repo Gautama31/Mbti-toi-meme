@@ -1056,7 +1056,7 @@ P654|Sí.
 1198|Imagínate en la piel de un {0}.
 1199|El mismo oficio, a su manera
 1200|Tu opinión me interesa
-1201|¿Qué te ha llegado, qué suena falso, qué falta? Escríbeme, aunque sean dos líneas. Así es como mejora el sitio: la parte sobre el trabajo nació de un comentario.
+1201|¿Qué te ha llegado, qué suena falso, qué falta? Escríbeme, aunque sean dos líneas. Así es como mejora el sitio: la sección «¿Y en el trabajo?» nació de un comentario.
 1202|Lo leo todo. Escribe en tu idioma.
 1203|Dar mi opinión
 1204|¿Este retrato se parece a ti, o nada en absoluto?
