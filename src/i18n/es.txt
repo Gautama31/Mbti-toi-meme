@@ -1219,7 +1219,7 @@ P654|Sí.
 1361|Ver que las cosas se alargan, sin poder decidir ({0}).
 1362|¿Y el autor, qué tipo es?
 1363|Ya has visto su sitio. Te toca desenmascararlo.
-1364|La dulzura, sí. Pero parto más a menudo de lo que te conmueve a ti que de lo que me conmueve a mí.
+1364|La dulzura, sí. Pero hablo más a menudo de lo que te conmueve a ti que de lo que me conmueve a mí.
 1365|Ideas hay. Pero mira el cuento: un solo viajero, una sola linterna, de principio a fin.
 1366|¡Caliente, caliente! Son las herramientas correctas, pero no en el orden correcto. Antes de ir hacia ti, miré durante mucho tiempo adónde llevaba todo esto.
 1367|La visión, la has visto bien. Pero un {0} te habría dado la conclusión. Yo te pregunto sin parar si te dice algo.
@@ -1246,3 +1246,4 @@ P654|Sí.
 1388|Empezar la investigación
 1389|Seguir la investigación
 1390|Releer su confesión
+1391|¿Y su tipo, entonces? Te toca desenmascararlo

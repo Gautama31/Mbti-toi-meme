@@ -1,6 +1,6 @@
 // Les sites où aller voir ailleurs : Personality Database, 16Personalities et Sakinorva. Les mêmes liens dans « Mon portrait » et « Mon voyage ».
-import {PDB} from './noms.js?v=980ee1c8db';
-import {compter} from './compteur.js?v=980ee1c8db';
+import {PDB} from './noms.js?v=2d27e7278f';
+import {compter} from './compteur.js?v=2d27e7278f';
 const FR=document.documentElement.lang==='fr',a=(u,g,t)=>'<a class="sec" target="_blank" rel="noopener" data-ailleurs="'+g+'" href="'+u+'">'+t+'</a>';
 /** Les gens et les personnages qui partagent un type. */
 export const partagent=t=>'<p>Des célébrités et des personnages typés par les internautes, à prendre avec curiosité et recul. Ces sites n’utilisent pas toujours le même modèle qu’ici.</p>'+

@@ -1219,7 +1219,7 @@ P654|Sim.
 1361|Ver as coisas se arrastarem, sem poder decidir ({0}).
 1362|E o autor, qual é o tipo dele?
 1363|Você viu o site dele. Agora é com você desmascará-lo.
-1364|A doçura, sim. Mas parto mais vezes do que toca você do que do que toca a mim.
+1364|A doçura, sim. Mas falo mais vezes do que toca você do que do que toca a mim.
 1365|Ideias não faltam. Mas olhe o conto: um só viajante, uma só lanterna, do começo ao fim.
 1366|Está quente! São as ferramentas certas, mas não na ordem certa. Antes de ir até você, passei muito tempo olhando aonde tudo isso levava.
 1367|A visão, você viu bem. Mas um {0} teria dado a conclusão. Eu pergunto o tempo todo se isso faz sentido para você.
@@ -1246,3 +1246,4 @@ P654|Sim.
 1388|Começar a investigação
 1389|Continuar a investigação
 1390|Rever a confissão dele
+1391|E o tipo dele, afinal? Agora é com você

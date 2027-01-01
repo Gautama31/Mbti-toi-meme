@@ -1220,7 +1220,7 @@ P654|Sì.
 1361|Vedere le cose trascinarsi, senza poter decidere ({0}).
 1362|E l’autore, che tipo è?
 1363|Hai visto il suo sito. Ora tocca a te smascherarlo.
-1364|La dolcezza, sì. Ma parto più spesso da ciò che tocca te che da ciò che tocca me.
+1364|La dolcezza, sì. Ma parlo più spesso di ciò che tocca te che di ciò che tocca me.
 1365|Di idee ce ne sono. Ma guarda il racconto: un solo viaggiatore, una sola lanterna, dall’inizio alla fine.
 1366|Fuochino! Gli strumenti sono quelli giusti, ma non nell’ordine giusto. Prima di venire verso di te, ho guardato a lungo dove portava tutto questo.
 1367|La visione, l’hai vista bene. Ma un {0} ti avrebbe dato la conclusione. Io ti chiedo di continuo se ti dice qualcosa.
@@ -1247,3 +1247,4 @@ P654|Sì.
 1388|Comincia l’indagine
 1389|Continua l’indagine
 1390|Rileggi la sua confessione
+1391|E il suo tipo, allora? Smascheralo tu
