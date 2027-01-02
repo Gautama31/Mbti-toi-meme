@@ -1,9 +1,9 @@
 // Page Jouer : « Et l'auteur, c'est quoi son type ? » Les essais restent sur l'appareil, avec les autres jeux.
-import {TYPES} from './regles.js?v=a416915d8d';
-import {etiquette} from './types-ui.js?v=a416915d8d';
-import {signer} from './signes-ui.js?v=a416915d8d';
-import {compter} from './compteur.js?v=a416915d8d';
-import {lireAuteur,ecrireJeu,bilanAuteur} from './voyage.js?v=a416915d8d';
+import {TYPES} from './regles.js?v=71f7d5d684';
+import {etiquette} from './types-ui.js?v=71f7d5d684';
+import {signer} from './signes-ui.js?v=71f7d5d684';
+import {compter} from './compteur.js?v=71f7d5d684';
+import {lireAuteur,ecrireJeu,bilanAuteur} from './voyage.js?v=71f7d5d684';
 const D=JSON.parse(document.getElementById('auteur-donnees').textContent),el=document.getElementById('auteur-jeu');
 const ins=x=>signer(x.replace(/ ([?!:;])/g,'\u00a0$1'));
 let dernier=null;

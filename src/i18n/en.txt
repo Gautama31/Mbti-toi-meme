@@ -1246,3 +1246,8 @@ P654|Yes.
 1396|Oh wow, okay! {0} tries for {1} types. At least you’ve read every line.
 1397|Lazy pick
 1398|Choose another type
+1399|Oh wow, really? Even when you pick the type yourself, you’re struggling.
+1400|Just a reminder: you’re the one who picked it.
+1401|{0}, we told you.
+1402|{0}!
+1403|At last! <x1/> is {0}, <x2/>

@@ -1255,3 +1255,8 @@ P654|Sì.
 1396|Ah, però! {0} tentativi per {1} tipi. Almeno hai letto tutte le frasi.
 1397|Pigrizia
 1398|Scegliere un altro tipo
+1399|Ah, però! Anche quando scegli tu il tipo, fai fatica.
+1400|No, ma ti ricordiamo che l’hai scelto tu.
+1401|{0}, te l’abbiamo detto.
+1402|{0}!
+1403|Era ora! <x1/> è {0}, <x2/>

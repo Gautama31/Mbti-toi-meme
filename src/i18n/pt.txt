@@ -1254,3 +1254,8 @@ P654|Sim.
 1396|Caramba, hein! {0} tentativas para {1} tipos. Pelo menos você leu todas as frases.
 1397|Preguiça
 1398|Escolher outro tipo
+1399|Caramba, hein! Mesmo quando você escolhe o tipo, está difícil.
+1400|Olha, só lembrando que foi você quem escolheu.
+1401|{0}, a gente já disse.
+1402|{0}!
+1403|Até que enfim! <x1/> é {0}, <x2/>

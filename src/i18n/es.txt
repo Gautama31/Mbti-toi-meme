@@ -1254,3 +1254,8 @@ P654|Sí.
 1396|¡Vaya, tela! {0} intentos para {1} tipos. Al menos has leído todas las frases.
 1397|Pereza
 1398|Elegir otro tipo
+1399|¡Vaya, tela! Hasta cuando eliges tú el tipo, te cuesta.
+1400|A ver, te recordamos que lo has elegido tú.
+1401|{0}, te lo hemos dicho.
+1402|¡{0}!
+1403|¡Ya era hora! <x1/> es {0}, <x2/>

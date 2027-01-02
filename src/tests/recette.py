@@ -401,7 +401,10 @@ with sync_playwright() as p:
         if CAP and k==0: g.wait_for_timeout(500); g.screenshot(path=str(CAP/'s3.png'),full_page=True)
         g.click('[data-a=encore]')
     ok('16 conversations sans répétition',len(vus)==16); g.click('[data-a=portes]'); ok('score sms','13 trouvés du premier coup sur 16' in g.inner_text('#partie'))
-    g.click('summary'); g.click('[data-a=lire][data-v=ISTP]'); ok('flemme, rien de résolu',g.locator('.note').count()==0 and g.locator('#resultat').count()==0 and g.inner_text('.barrec .k')=='Flemme' and 'ISTP' not in g.inner_text('#partie')); g.click('[data-a=tout]'); g.click('#deviner [data-v=ISTP]'); ok('lecture',g.locator('.note').count()>=7); g.click('[data-a=portes]'); ok('hors score','sur 16 ·' in g.inner_text('#partie'))
+    g.click('summary'); g.click('[data-a=lire][data-v=ISTP]'); ok('flemme, rien de résolu',g.locator('.note').count()==0 and g.locator('#resultat').count()==0 and g.inner_text('.barrec .k')=='Flemme' and 'ISTP' not in g.inner_text('#partie')); g.click('[data-a=tout]'); fx=[]
+    for z in ('INFP','ENFP','ISFP','ESFP','INTJ'): g.click(f'#deviner [data-v={z}]'); fx.append(' '.join(g.inner_text('#deviner .retour').split()))
+    ok('flemme, rappels',fx==['Ah oui, quand même ! Même quand tu choisis le type, tu as du mal.','Non, mais on te rappelle que c’est toi qui as choisi.','ISTP, on t’a dit.','ISTP !','ISTP !'] and g.locator('[data-a=voir]').count()==0)
+    g.click('#deviner [data-v=ISTP]'); ok('lecture',g.locator('.note').count()>=7 and ' '.join(g.inner_text('#resultat h2').split()).startswith('Ah, quand même !')); g.click('[data-a=portes]'); ok('hors score','sur 16 ·' in g.inner_text('#partie'))
     g.goto(U+'/mon-voyage/'); ok('jeux au voyage','intermédiaire 29 / 32' in g.inner_text('#mon-voyage') and '16 / 16' in g.inner_text('#mon-voyage'))
     g.evaluate('localStorage.clear()')
     # Dossier IA : parcours complet, puis chaque réponse enregistrée doit se retrouver dans le fichier téléchargé

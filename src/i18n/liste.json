@@ -1397,5 +1397,10 @@
 "Démasqué en {0} essais. Il a failli se dénoncer tout seul, par pitié.",
 "Ah ouais, quand même ! {0} essais pour {1} types. Au moins, tu as lu toutes les phrases.",
 "Flemme",
-"Choisir un autre type"
+"Choisir un autre type",
+"Ah oui, quand même ! Même quand tu choisis le type, tu as du mal.",
+"Non, mais on te rappelle que c’est toi qui as choisi.",
+"{0}, on t’a dit.",
+"{0} !",
+"Ah, quand même ! <x1/> est {0}, <x2/>"
 ]
