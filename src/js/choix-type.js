@@ -10,8 +10,8 @@ export function monterChoix(el,change){
   const grille=t=>'<div class="grille types">'+TYPES.map(x=>'<button data-c="prendre" data-v="'+x+'" aria-pressed="'+(x===t)+'">'+etiquette(x)+'</button>').join('')+'</div><a class="lien" href="'+ORIGINES_NOMS+'">D’où viennent ces noms ?</a>';
   const vue=()=>{
     const s=lire(),t=s.type,v1=typeV1();
-    el.innerHTML='<div class="card montype">'+(t?objet(t,'fond')+
-      '<div class="ligne haut-type"><div><p class="k">Mon type</p><p class="big">'+t+'</p><p class="nomt">'+nom(t)+'</p></div><p class="pilemini">'+pile(t).slice(0,4).map(f=>F(f,16)).join(' ')+'</p></div><p class="small">'+ORIGINE[s.origine||'choisi']+' Tu peux en changer quand tu veux.</p>'+
+    el.innerHTML='<div class="card montype">'+(t?
+      '<div class="ligne haut-type"><div><p class="k">Mon type</p><p class="big">'+t+'</p><p class="nomt">'+nom(t)+'</p></div><div class="objpile">'+objet(t)+'<p class="pilemini">'+pile(t).slice(0,4).map(f=>F(f,16)).join(' ')+'</p></div></div><p class="small">'+ORIGINE[s.origine||'choisi']+' Tu peux en changer quand tu veux.</p>'+
       (s.test&&s.test!==t?'<button class="sec" data-c="test" data-v="'+s.test+'">Reprendre le résultat du test : '+s.test+'</button>':'')+
       (ouvert?grille(t)+'<button class="link" data-c="oublier">Je ne sais plus, retirer mon type</button>':'<button class="sec" data-c="ouvrir">Changer de type</button>')
      :'<h2>As-tu déjà un type en tête ?</h2><p>Choisis-le, ou laisse le test te proposer une hypothèse. Tu pourras toujours changer.</p>'+

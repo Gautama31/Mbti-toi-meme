@@ -1,12 +1,12 @@
 // Présent sur toutes les pages : pastilles de langue, bouton de reprise, Mon voyage.
-import {lireAuteur,bilanAuteur,avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte,lireJournal} from './voyage.js?v=5c5b9439e2';
-import {compter} from './compteur.js?v=5c5b9439e2';
-import {partagent,sakinorva} from './ailleurs.js?v=5c5b9439e2';
-import {avis} from './ecrire.js?v=5c5b9439e2';
-import {quandPret} from './horsligne.js?v=5c5b9439e2';
-import {carteTransfert,ecouterTransfert,dejaRepondu} from './transfert.js?v=5c5b9439e2';
-import {monterChoix} from './choix-type.js?v=5c5b9439e2';
-import {objet} from './types-ui.js?v=5c5b9439e2';
+import {lireAuteur,bilanAuteur,avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte,lireJournal} from './voyage.js?v=3dbf62a2ac';
+import {compter} from './compteur.js?v=3dbf62a2ac';
+import {partagent,sakinorva} from './ailleurs.js?v=3dbf62a2ac';
+import {avis} from './ecrire.js?v=3dbf62a2ac';
+import {quandPret} from './horsligne.js?v=3dbf62a2ac';
+import {carteTransfert,ecouterTransfert,dejaRepondu} from './transfert.js?v=3dbf62a2ac';
+import {monterChoix} from './choix-type.js?v=3dbf62a2ac';
+import {objet} from './types-ui.js?v=3dbf62a2ac';
 const $=s=>document.querySelector(s);
 // Changer de langue garde la page, ce qu'elle montre (?type=…) et tout le voyage.
 document.querySelectorAll('.lch').forEach(b=>b.addEventListener('click',()=>{compter('langue-'+b.dataset.l);b.href=b.href.split(/[?#]/)[0]+location.search+location.hash}));

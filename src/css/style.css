@@ -207,6 +207,6 @@ button.cta{border:none}.cta:disabled{opacity:.4;cursor:default}.cta.auto{positio
 .apart{display:block;margin-top:6px}#reprendre textarea{word-break:break-all;font-size:16px}#reprendre{scroll-margin-top:12px}.libre[hidden]{display:none}
 #auteur-mot{margin-top:12px;scroll-margin-bottom:96px;outline:0}#auteur-mot:empty{display:none}.grille .bon small{color:#fff}#auteur{margin-top:10px;scroll-margin-top:12px}
 .objet{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;color:var(--ac);vertical-align:-8px;margin-inline-end:8px}
-.montype{position:relative;overflow:hidden}.montype>:not(.fond){position:relative}.objet.fond{position:absolute;inset-inline-end:2px;top:-6px;width:150px;height:150px;opacity:.13;margin:0;pointer-events:none}
+.objpile{display:grid;justify-items:center;gap:6px}.objpile .objet{width:48px;height:48px;margin:0}
 /* Mon portrait : comme les autres cartes, avec l'objet du type et un liseré doux */
 .liste li>.vedette{border:2px solid #CDC1E3}.vedette .objet{width:48px;height:48px;flex:none;margin:0}
