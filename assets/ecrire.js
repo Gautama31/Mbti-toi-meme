@@ -1,6 +1,6 @@
 // « Ton avis m'intéresse » : le lien pour écrire à l'auteur, dans Mon voyage et au bas du portrait.
 // L'adresse est assemblée ici, pour ne pas être lue telle quelle par les robots. L'objet du message est en anglais pour tout le monde et porte le type, rien d'autre ; chacun écrit ensuite dans sa langue.
-import {compter} from './compteur.js?v=3dbf62a2ac';
+import {compter} from './compteur.js?v=d985d7f27c';
 const A=['mbtitoimeme','gmail.com'].join('@');
 const lien=o=>'mailto:'+A+'?subject='+encodeURIComponent(o);
 const bas=o=>'<a class="sec" data-ecrire href="'+lien(o)+'">Donner mon avis</a><p class="small adresse" data-tel dir="ltr">'+A+'</p>';
