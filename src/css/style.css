@@ -210,3 +210,5 @@ button.cta{border:none}.cta:disabled{opacity:.4;cursor:default}.cta.auto{positio
 .objpile{display:grid;justify-items:center;gap:6px}.objpile .objet{width:48px;height:48px;margin:0}
 /* Mon portrait : comme les autres cartes, avec l'objet du type et un liseré doux */
 .liste li>.vedette{border:2px solid #CDC1E3}.vedette .objet{width:48px;height:48px;flex:none;margin:0}
+.haut-type{flex-wrap:nowrap;gap:10px}.haut-type>div:first-child{min-width:0;flex:0 1 auto}.haut-type .nomt{line-height:1.2}.haut-type .objpile,.haut-type .pilemini{flex:none;white-space:nowrap}
+.haut-type .nomt{word-break:keep-all}@media (max-width:400px){.haut-type .nomt{font-size:16px}.haut-type .pilemini{font-size:17px}}

@@ -1,6 +1,6 @@
 // Bouton « Télécharger l'application », présent sur toutes les pages. Il disparaît quand on est déjà dans l'application.
-import {compter} from './compteur.js?v=d985d7f27c';
-import {dejaRepondu} from './transfert.js?v=d985d7f27c';
+import {compter} from './compteur.js?v=d6a7e6d849';
+import {dejaRepondu} from './transfert.js?v=d6a7e6d849';
 const b=document.getElementById('installer'),aide=document.getElementById('aide-installer');
 const dedans=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 if(dedans())b.hidden=true;
