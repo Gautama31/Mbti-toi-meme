@@ -1,11 +1,12 @@
 // Présent sur toutes les pages : pastilles de langue, bouton de reprise, Mon voyage.
-import {lireAuteur,bilanAuteur,avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte,lireJournal} from './voyage.js?v=31d6077480';
-import {compter} from './compteur.js?v=31d6077480';
-import {partagent,sakinorva} from './ailleurs.js?v=31d6077480';
-import {avis} from './ecrire.js?v=31d6077480';
-import {quandPret} from './horsligne.js?v=31d6077480';
-import {carteTransfert,ecouterTransfert,dejaRepondu} from './transfert.js?v=31d6077480';
-import {monterChoix} from './choix-type.js?v=31d6077480';
+import {lireAuteur,bilanAuteur,avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte,lireJournal} from './voyage.js?v=8905818f93';
+import {compter} from './compteur.js?v=8905818f93';
+import {partagent,sakinorva} from './ailleurs.js?v=8905818f93';
+import {avis} from './ecrire.js?v=8905818f93';
+import {quandPret} from './horsligne.js?v=8905818f93';
+import {carteTransfert,ecouterTransfert,dejaRepondu} from './transfert.js?v=8905818f93';
+import {monterChoix} from './choix-type.js?v=8905818f93';
+import {objet} from './types-ui.js?v=8905818f93';
 const $=s=>document.querySelector(s);
 // Changer de langue garde la page, ce qu'elle montre (?type=…) et tout le voyage.
 document.querySelectorAll('.lch').forEach(b=>b.addEventListener('click',()=>{compter('langue-'+b.dataset.l);b.href=b.href.split(/[?#]/)[0]+location.search+location.hash}));
@@ -25,7 +26,9 @@ const mt=$('#mon-type');
 // Page « Se découvrir » : chaque carte dit où on en est et sur quel type elle porte.
 const etats=()=>{const s=lire(),t=lireTest(),n=t?t.order.length:0,cv=t&&t.cv&&t.cv.i>=6&&t.cv.t===s.type;
   const E={test:s.test?'Dernier résultat : '+s.test:n?'En cours, '+n+(n>1?' scènes jouées':' scène jouée'):'',portrait:s.type?'Rempli avec '+s.type:'Choisis un type ou fais le test',contre:s.type?(cv?'Faite pour ':'À faire pour ')+s.type:'Choisis un type ou fais le test'};
-  document.querySelectorAll('[data-etat]').forEach(e=>{e.textContent=E[e.dataset.etat]||''})};
+  document.querySelectorAll('[data-etat]').forEach(e=>{e.textContent=E[e.dataset.etat]||''});
+  // Mon portrait ressort dès qu'un type est choisi, avec l'objet du type.
+  const pc=$('[data-etat=portrait]').closest('a');pc.classList.toggle('vedette',!!s.type);pc.querySelector('.objet')?.remove();if(s.type)pc.insertAdjacentHTML('afterbegin',objet(s.type))};
 if(mt){monterChoix(mt,etats);etats()}
 const mv=$('#mon-voyage');
 if(mv){

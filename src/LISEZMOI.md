@@ -16,4 +16,4 @@
 
 ## Copie pour l’artefact Claude
 
-`python3 src/artefact.py /dossier/de/sortie` fabrique la même chose que le site, avec des adresses relatives, pour l’artefact public partagé avant l’ouverture du site (même lien, plusieurs fichiers). À publier sur ce même artefact, `index.html` en dernier. Sans installation, hors connexion, compteur ni téléchargement : l’artefact ne les permet pas.
+`python3 src/artefact.py /dossier/de/sortie` fabrique la même chose que le site, avec des adresses relatives, pour l’artefact public partagé avant l’ouverture du site (même lien, plusieurs fichiers). À publier sur ce même artefact, `index.html` en dernier. À refaire après chaque mise à jour du site : c’est le premier lien distribué. Sans installation, hors connexion, compteur ni téléchargement : l’artefact ne les permet pas.

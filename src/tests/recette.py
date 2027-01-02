@@ -173,7 +173,7 @@ with sync_playwright() as p:
         g.wait_for_function(f"(JSON.parse(localStorage.getItem('mtm-v2-conte')||'{{}}').lus||[]).length==={k+1}",timeout=5000) # la page a fini de se charger
         if k<5: g.click('text=Tourner la page')
     ok('16 questions du conte',q==16); g.wait_for_function("JSON.parse(localStorage.getItem('mtm-v2-conte')).lus.length===6",timeout=5000); g.goto(U+'/mon-voyage/'); ok('conte au voyage','6 / 6' in g.inner_text('#mon-voyage'))
-    g.goto(U+'/se-decouvrir/'); x=g.inner_text('#mon-type'); ok('noms des types',all(v in x for v in ty.values())); g.click('.lien'); ok('inspirations','David Keirsey' in g.inner_text('main') and 'John Beebe' in g.inner_text('main'))
+    g.goto(U+'/se-decouvrir/'); ok('portrait en vedette si un type',g.locator('.vedette').count()==(1 if g.evaluate("JSON.parse(localStorage.getItem('mtm-v2')||'{}').type||document.querySelector('#mon-type .big')?1:0") else 0)); x=g.inner_text('#mon-type'); ok('noms des types',all(v in x for v in ty.values())); g.click('.lien'); ok('inspirations','David Keirsey' in g.inner_text('main') and 'John Beebe' in g.inner_text('main'))
     g.evaluate('localStorage.clear()')
     # Icônes : chaque code de fonction visible dans le portrait et le conte porte la sienne
     g.goto(U+CT+'huit-fonctions/'); m=g.locator('.mini').first; ok('nom caché avant',not m.locator('.revf').first.is_visible()); m.locator('[data-v=Se]').click(); ok('révélation Se et Si',m.locator('.revf').count()==2 and all(z.is_visible() for z in m.locator('.revf').all()) and 'Sensation extravertie' in m.locator('.juste').inner_text() and 'correspond à la Sensation extravertie (Se)' in m.inner_text())

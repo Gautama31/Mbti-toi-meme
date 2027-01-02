@@ -208,3 +208,4 @@ button.cta{border:none}.cta:disabled{opacity:.4;cursor:default}.cta.auto{positio
 #auteur-mot{margin-top:12px;scroll-margin-bottom:96px;outline:0}#auteur-mot:empty{display:none}.grille .bon small{color:#fff}#auteur{margin-top:10px;scroll-margin-top:12px}
 .objet{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;color:var(--ac);vertical-align:-8px;margin-inline-end:8px}
 .montype{position:relative;overflow:hidden}.montype>:not(.fond){position:relative}.objet.fond{position:absolute;inset-inline-end:2px;top:-6px;width:150px;height:150px;opacity:.13;margin:0;pointer-events:none}
+.liste li>.vedette{background:var(--ac);border-color:var(--ac);color:#fff;padding:20px 16px}.liste .vedette .tx span,.liste .vedette .tx strong{color:#fff}.liste .vedette .tx b{font-size:20px}.vedette .objet{width:64px;height:64px;flex:none;color:#fff;margin:0}.liste .vedette .fl{color:#fff}

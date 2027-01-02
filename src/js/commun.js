@@ -6,6 +6,7 @@ import {avis} from './ecrire.js';
 import {quandPret} from './horsligne.js';
 import {carteTransfert,ecouterTransfert,dejaRepondu} from './transfert.js';
 import {monterChoix} from './choix-type.js';
+import {objet} from './types-ui.js';
 const $=s=>document.querySelector(s);
 // Changer de langue garde la page, ce qu'elle montre (?type=…) et tout le voyage.
 document.querySelectorAll('.lch').forEach(b=>b.addEventListener('click',()=>{compter('langue-'+b.dataset.l);b.href=b.href.split(/[?#]/)[0]+location.search+location.hash}));
@@ -25,7 +26,9 @@ const mt=$('#mon-type');
 // Page « Se découvrir » : chaque carte dit où on en est et sur quel type elle porte.
 const etats=()=>{const s=lire(),t=lireTest(),n=t?t.order.length:0,cv=t&&t.cv&&t.cv.i>=6&&t.cv.t===s.type;
   const E={test:s.test?'Dernier résultat : '+s.test:n?'En cours, '+n+(n>1?' scènes jouées':' scène jouée'):'',portrait:s.type?'Rempli avec '+s.type:'Choisis un type ou fais le test',contre:s.type?(cv?'Faite pour ':'À faire pour ')+s.type:'Choisis un type ou fais le test'};
-  document.querySelectorAll('[data-etat]').forEach(e=>{e.textContent=E[e.dataset.etat]||''})};
+  document.querySelectorAll('[data-etat]').forEach(e=>{e.textContent=E[e.dataset.etat]||''});
+  // Mon portrait ressort dès qu'un type est choisi, avec l'objet du type.
+  const pc=$('[data-etat=portrait]').closest('a');pc.classList.toggle('vedette',!!s.type);pc.querySelector('.objet')?.remove();if(s.type)pc.insertAdjacentHTML('afterbegin',objet(s.type))};
 if(mt){monterChoix(mt,etats);etats()}
 const mv=$('#mon-voyage');
 if(mv){
