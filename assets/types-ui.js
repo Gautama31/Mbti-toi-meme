@@ -1,6 +1,6 @@
 // Un bouton de type : le code, et dessous son nom d’après Keirsey.
-import {NOMS} from './noms.js?v=d6a7e6d849';
-import {OBJETS} from './objets.js?v=d6a7e6d849';
+import {NOMS} from './noms.js?v=a416915d8d';
+import {OBJETS} from './objets.js?v=a416915d8d';
 export const nom=t=>NOMS[t];
 /** L'objet du type, en décor : il n'apporte pas d'information, les lecteurs d'écran le passent. */
 export const objet=(t,c='')=>'<svg class="objet '+c+'" viewBox="0 0 48 48" aria-hidden="true">'+OBJETS[t]+'</svg>';

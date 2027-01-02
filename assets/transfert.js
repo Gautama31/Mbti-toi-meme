@@ -1,7 +1,7 @@
 // Emporter ses réponses : l'iPhone sépare l'application du navigateur, et un autre appareil part de zéro.
 // Les réponses sont copiées en texte par la personne, puis reprises là-bas. Rien n'est envoyé.
-import {consigner} from './voyage.js?v=d6a7e6d849';
-import {compter} from './compteur.js?v=d6a7e6d849';
+import {consigner} from './voyage.js?v=a416915d8d';
+import {compter} from './compteur.js?v=a416915d8d';
 const CLES=['voyage','jeux','test','conte','journal'],cle=k=>'mtm-v2-'+k,MARQUE='MTM1.';
 const brut=()=>{const o={};for(const k of CLES){try{const v=localStorage.getItem(cle(k));if(v)o[k]=JSON.parse(v)}catch(e){}}return o};
 /** Y a-t-il déjà quelque chose ici ? Ouvrir une page ne compte pas, répondre ou choisir un type oui. */

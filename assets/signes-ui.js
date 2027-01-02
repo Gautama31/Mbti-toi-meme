@@ -1,6 +1,6 @@
 // Une fonction nommée porte toujours son icône et sa couleur.
-import {SIGNES} from './signes.js?v=d6a7e6d849';
-import {famille} from './regles.js?v=d6a7e6d849';
+import {SIGNES} from './signes.js?v=a416915d8d';
+import {famille} from './regles.js?v=a416915d8d';
 export const sig=(f,z=18)=>'<svg class="sg" viewBox="0 0 48 48" width="'+z+'" height="'+z+'" aria-hidden="true">'+SIGNES[f]+'</svg>';
 export const F=(f,z=17)=>'<b class="fn '+famille(f)+'">'+sig(f,z)+f+'</b>';
 /** Dans un texte : « (Ni) » et « on l’appelle Si ». Jamais « Si » ou « Se » seuls, qui sont aussi des mots français. */

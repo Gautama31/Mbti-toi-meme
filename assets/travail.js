@@ -1,7 +1,7 @@
 // « Et au travail ? » : la même partie dans Mon portrait (on parle à la personne) et au laboratoire (on se met dans la peau d'un type).
-import {pile} from './regles.js?v=d6a7e6d849';
-import {F,signer,mot} from './signes-ui.js?v=d6a7e6d849';
-import {etiquette} from './types-ui.js?v=d6a7e6d849';
+import {pile} from './regles.js?v=a416915d8d';
+import {F,signer,mot} from './signes-ui.js?v=a416915d8d';
+import {etiquette} from './types-ui.js?v=a416915d8d';
 const ins=x=>signer(x.replace(/ ([?!:;»])/g,'\u00a0$1').replace(/« /g,'«\u00a0')),liste=l=>'<ul>'+l.map(z=>'<li>'+ins(z)+'</li>').join('')+'</ul>';
 const prof=(W,t)=>'<p>'+W.exemple.replace('{t}',t)+'</p><p class="exprof">'+W.types[t].prof+'</p>';
 /** Ce qui porte, ce qui coûte, des métiers, le même métier vu par chaque type et, dans le portrait, quatre questions. */

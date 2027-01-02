@@ -1219,7 +1219,7 @@ P654|Sim.
 1361|Ver as coisas se arrastarem, sem poder decidir ({0}).
 1362|E o autor, qual é o tipo dele?
 1363|Você viu o site dele. Agora é com você desmascará-lo.
-1364|Muitas vezes nos confundem. Mas um {0} talvez tivesse contado a viagem dele. Eu preferi iluminar a sua.
+1364|Muitas vezes nos confundem. Mas um {0} teria deixado você inventar o seu caminho. Eu não resisti e coloquei lanternas nele.
 1365|Ideias não faltam. Mas olhe o conto: um só viajante, uma só lanterna, do começo ao fim.
 1366|Está quente! São as ferramentas certas, mas não na ordem certa. Antes de ir até você, passei muito tempo olhando aonde tudo isso levava.
 1367|A visão, você viu bem. Mas um {0} teria dado a conclusão. Eu pergunto o tempo todo se isso faz sentido para você.

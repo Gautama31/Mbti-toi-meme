@@ -1219,7 +1219,7 @@ P654|Sí.
 1361|Ver que las cosas se alargan, sin poder decidir ({0}).
 1362|¿Y el autor, qué tipo es?
 1363|Ya has visto su sitio. Te toca desenmascararlo.
-1364|A menudo nos confunden. Pero un {0} quizás te habría contado su viaje. Yo he preferido iluminar el tuyo.
+1364|A menudo nos confunden. Pero un {0} te habría dejado inventar tu camino. Yo no he podido evitar poner linternas en él.
 1365|Ideas hay. Pero mira el cuento: un solo viajero, una sola linterna, de principio a fin.
 1366|¡Caliente, caliente! Son las herramientas correctas, pero no en el orden correcto. Antes de ir hacia ti, miré durante mucho tiempo adónde llevaba todo esto.
 1367|La visión, la has visto bien. Pero un {0} te habría dado la conclusión. Yo te pregunto sin parar si te dice algo.

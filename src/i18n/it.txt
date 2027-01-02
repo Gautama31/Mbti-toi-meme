@@ -1220,7 +1220,7 @@ P654|Sì.
 1361|Vedere le cose trascinarsi, senza poter decidere ({0}).
 1362|E l’autore, che tipo è?
 1363|Hai visto il suo sito. Ora tocca a te smascherarlo.
-1364|Ci confondono spesso. Ma un {0} forse ti avrebbe raccontato il suo viaggio. Io ho preferito illuminare il tuo.
+1364|Ci confondono spesso. Ma un {0} ti avrebbe lasciato inventare la tua strada. Io non ho potuto fare a meno di metterci delle lanterne.
 1365|Di idee ce ne sono. Ma guarda il racconto: un solo viaggiatore, una sola lanterna, dall’inizio alla fine.
 1366|Fuochino! Gli strumenti sono quelli giusti, ma non nell’ordine giusto. Prima di venire verso di te, ho guardato a lungo dove portava tutto questo.
 1367|La visione, l’hai vista bene. Ma un {0} ti avrebbe dato la conclusione. Io ti chiedo di continuo se ti dice qualcosa.
