@@ -377,6 +377,11 @@ with sync_playwright() as p:
         if k in(7,15,23): ok('pause','terminée' in g.inner_text('#partie')); g.click('[data-a=reprendre]')
     ok('score inter','29 sur 32' in g.inner_text('#partie'))
     # Confirmé : toutes les conversations, indices, élisions, score, vitesse
+    # Les 16 objets du voyage : un par type, tous différents, montrés au laboratoire
+    ob=set()
+    for t8 in PIL:
+        g.goto(U+'/comprendre/laboratoire/?type='+t8); ob.add(g.evaluate("document.querySelector('.droite .objet').innerHTML"))
+    ok('un objet par type',len(ob)==16)
     g.goto(U+'/jeu/confirme/'); CO={norm(c['title']):c for c in Z['confirme']['conversations']}; vus=set()
     if CAP: g.screenshot(path=str(CAP/'s0.png'),full_page=True)
     g.click('[data-a=porte][data-v="0"]')

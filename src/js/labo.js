@@ -1,6 +1,6 @@
 // Le laboratoire : construire un type par ses fonctions, ou partir d'un type, puis observer comment il réagit.
 import {FONCTIONS,TYPES,pile,typeDe,secondaires,famille,estType,jumeau,inverse,ombre,typesAvec,memes} from './regles.js';
-import {etiquette,nom} from './types-ui.js';
+import {etiquette,nom,objet} from './types-ui.js';
 import {travail,ecouterTravail,encarts} from './travail.js';
 import {F,sig,signer,titreF,mot,motA} from './signes-ui.js';
 import {consigner,lire,ecrire,retenir,typeV1} from './voyage.js';
@@ -68,7 +68,7 @@ function monType(){
 function rendre(foc){
   const pl=pile(T),[a,b]=pl;
   el.innerHTML='<div class="banc"><div class="card paillasse">'+
-   '<div class="eq" aria-live="polite" aria-label="'+a+' plus '+b+' égale '+T+'"><span class="tube '+famille(a)+'">'+sig(a,22)+'<b>'+a+'</b><small>Héros</small></span><i>+</i><span class="tube '+famille(b)+'">'+sig(b,22)+'<b>'+b+'</b><small>Parent</small></span><i>=</i><strong>'+T+'</strong></div><p class="nomt droite">'+nom(T)+'</p>'+
+   '<div class="eq" aria-live="polite" aria-label="'+a+' plus '+b+' égale '+T+'"><span class="tube '+famille(a)+'">'+sig(a,22)+'<b>'+a+'</b><small>Héros</small></span><i>+</i><span class="tube '+famille(b)+'">'+sig(b,22)+'<b>'+b+'</b><small>Parent</small></span><i>=</i><strong>'+T+'</strong></div><p class="nomt droite">'+objet(T)+nom(T)+'</p>'+
    '<div class="seg" role="group" aria-label="Façon de construire">'+[['type','Explorer un type'],['fonctions','Construire un type']].map(([k,n])=>'<button data-a="mode" data-v="'+k+'" aria-pressed="'+(mode===k)+'">'+n+'</button>').join('')+'</div>'+
    (mode==='type'?'<div class="grille types">'+TYPES.map(t=>'<button data-a="type" data-v="'+t+'" aria-pressed="'+(t===T)+'">'+etiquette(t)+'</button>').join('')+'</div>'
    :'<p class="k">Choisis un héros</p><div class="grille">'+FONCTIONS.map(f=>'<button class="'+famille(f)+'" data-a="f1" data-v="'+f+'" aria-pressed="'+(f===a)+'">'+sig(f,17)+' '+f+'</button>').join('')+'</div><p class="k">puis son parent : deux possibles, pas plus</p><div class="grille g2">'+secondaires(a).map(f=>'<button class="'+famille(f)+'" data-a="f2" data-v="'+f+'" aria-pressed="'+(f===b)+'">'+sig(f,17)+' '+f+' <small>'+typeDe(a,f)+'</small></button>').join('')+'</div>')+

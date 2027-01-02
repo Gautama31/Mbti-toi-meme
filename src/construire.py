@@ -236,6 +236,8 @@ import dossier_site
 import tempfile; (Path(tempfile.gettempdir())/'mtm-annexe.json').write_text(json.dumps([R,CHAP,{c[0]:url(c[0]) for c in CHAP},NT,NE],ensure_ascii=False),'utf-8') # repris par traduire.py
 (A/'dossier-donnees.json').write_text(json.dumps({'conditions':[v[0] for v in CP.VIE],'fonctions':R['fonctions'],'debutant':[{'id':m['id'],'nom':m['nom'],'question':m.get('question'),'items':m['items']} for m in dj['debutant']['manches']],'choix':dj['debutant']['choix'],'conte_choix':CO['choix'],'conte_q':CO['questions_huit'],
  'conte':[{'id':c[0],'titre':c[2]} for c in CHAP],'scenes':dj['intermediaire'],'conversations':[{'id':c['id'],'type':c['type'],'name':c['name'],'title':c['title']} for c in dj['confirme']['conversations']]},ensure_ascii=False),'utf-8')
+# Les 16 objets du voyage, un par type, dessinés au trait
+(A/'objets.js').write_text('export const OBJETS='+json.dumps(json.loads((SRC/'images/objets.json').read_text('utf-8')))+';\n','utf-8')
 (A/'signes.js').write_text('export const SIGNES='+json.dumps(SIG)+';\n','utf-8')
 (A/'noms.js').write_text('export const NOMS='+json.dumps(R['noms_types'],ensure_ascii=False)+';\nexport const PDB='+json.dumps(R['portrait']['liens']['pdb'])+';\n','utf-8')
 if not SE_DEVELOPPER and (V2/'se-developper').is_dir():
