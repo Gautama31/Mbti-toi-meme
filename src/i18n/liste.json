@@ -106,8 +106,8 @@
 "Au hasard",
 "SJ",
 "SP",
-"Lire un type sans jouer",
-"Choisis un type : sa conversation s’affiche avec les fonctions sous chaque message. Ça ne compte pas dans le score.",
+"Flemme de laisser au hasard",
+"Choisis un type : sa conversation défile comme les autres. Ça ne compte pas dans le score, puisque tu connais déjà la réponse.",
 "Les bases des fonctions cognitives en {0} questions.",
 "Niveau {0} · Débutant",
 "Deux gestes, tout le temps",
@@ -1395,5 +1395,7 @@
 "Démasqué en {0} essais. Il avait déjà enlevé sa fausse moustache.",
 "Démasqué en {0} essais. Dis, tu as bien parcouru le site avant de jouer ?",
 "Démasqué en {0} essais. Il a failli se dénoncer tout seul, par pitié.",
-"Ah ouais, quand même ! {0} essais pour {1} types. Au moins, tu as lu toutes les phrases."
+"Ah ouais, quand même ! {0} essais pour {1} types. Au moins, tu as lu toutes les phrases.",
+"Flemme",
+"Choisir un autre type"
 ]

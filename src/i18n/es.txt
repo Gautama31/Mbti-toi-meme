@@ -102,8 +102,8 @@
 104|Al azar
 105|SJ
 106|SP
-107|Leer un tipo sin jugar
-108|Elige un tipo: su conversación aparece con las funciones debajo de cada mensaje. No cuenta para la puntuación.
+107|Qué pereza dejarlo al azar
+108|Elige un tipo: su conversación se va mostrando como las demás. No cuenta para la puntuación, porque ya sabes la respuesta.
 109|Las bases de las funciones cognitivas en {0} preguntas.
 110|Nivel {0} · Principiante
 111|Dos gestos, todo el tiempo
@@ -1252,3 +1252,5 @@ P654|Sí.
 1394|Desenmascarado en {0} intentos. Oye, ¿seguro que recorriste el sitio antes de jugar?
 1395|Desenmascarado en {0} intentos. Estuvo a punto de entregarse él mismo, por compasión.
 1396|¡Vaya, tela! {0} intentos para {1} tipos. Al menos has leído todas las frases.
+1397|Pereza
+1398|Elegir otro tipo

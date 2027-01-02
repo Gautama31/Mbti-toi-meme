@@ -22,7 +22,7 @@ function tirer(p){
 function vAccueil(){
   return '<div class="card"><p>Une conversation défile. Un seul personnage est typé, et il force volontairement le trait. Lis, puis trouve son type.</p><p class="small">'+(J.n?J.ok+(J.ok>1?' trouvés':' trouvé')+' du premier coup sur '+J.n+' · '+J.trouves.length+' types reconnus sur 16':'Aucune partie jouée pour l’instant.')+'</p></div>'+
   '<h2>Par quelle porte entrer ?</h2><div class="portes">'+PORTES.map((p,i)=>'<button class="'+(i?'':'grande')+'" data-a="porte" data-v="'+i+'"><b>'+p[1]+'</b><span>'+p[2]+'</span></button>').join('')+'</div>'+
-  '<details class="pli"><summary>Lire un type sans jouer</summary><div><p>Choisis un type : sa conversation s’affiche avec les fonctions sous chaque message. Ça ne compte pas dans le score.</p><div class="grille types">'+TYPES.map(t=>'<button data-a="lire" data-v="'+t+'">'+etiquette(t)+'</button>').join('')+'</div></div></details>';
+  '<details class="pli"><summary>Flemme de laisser au hasard</summary><div><p>Choisis un type : sa conversation défile comme les autres. Ça ne compte pas dans le score, puisque tu connais déjà la réponse.</p><div class="grille types">'+TYPES.map(t=>'<button data-a="lire" data-v="'+t+'">'+etiquette(t)+'</button>').join('')+'</div></div></details>';
 }
 function bulle(m,c,etat){
   if(m[0]==='—')return '<p class="sep2">'+ins(m[1])+'</p>';const moi=m[0]===c.name;let h='<div class="bulle '+(moi?'moi':'')+'"><span class="qui">'+esc(m[0])+'</span><span class="dit">'+ins(m[1])+'</span>';
@@ -40,13 +40,13 @@ function indice(g){
 }
 function vChat(){
   const c=S.c,M=c.msgs,n=S.su?M.length:S.i,fini=n>=M.length,etat={},autres=[...new Set(M.map(m=>m[0]).filter(x=>x!==c.name&&x!=='—'))];
-  let h='<div class="ligne barrec"><button class="link" data-a="portes">← '+(S.lecture?'Retour':'Changer de porte')+'</button><span class="k">'+(S.lecture?'Lecture':S.p[1])+'</span></div>'+
-  '<div class="contexte"><p>'+(S.lecture||S.su?'Le personnage typé est <b data-m>'+esc(c.name)+'</b> : '+c.type+'.':'Le personnage à deviner : <b data-m>'+esc(c.name)+'</b>.')+'</p></div>'+
+  let h='<div class="ligne barrec"><button class="link" data-a="portes">← Changer de porte</button><span class="k">'+(S.lecture?'Flemme':S.p[1])+'</span></div>'+
+  '<div class="contexte"><p>'+(S.su?'Le personnage typé est <b data-m>'+esc(c.name)+'</b> : '+c.type+'.':'Le personnage à deviner : <b data-m>'+esc(c.name)+'</b>.')+'</p></div>'+
   '<div class="tel"><div class="telh"><span aria-hidden="true" data-init>'+esc(c.name[0])+'</span><div><b>'+ins(c.title)+'</b><small>'+[c.name,...autres].map(x=>mot(esc(x))).join(', ')+'</small></div></div><div class="msgs" id="msgs">'+M.slice(0,n).map(m=>bulle(m,c,etat)).join('')+
   (fini?'':S.pause?'<p class="sep2">En pause</p>':'<div class="ecrit'+(M[n][0]===c.name?' moi':'')+'" aria-label="écrit"><i></i><i></i><i></i></div>')+'</div></div>';
   if(!fini)h+='<div class="cmd"><button class="sec" data-a="pause">'+(S.pause?'Reprendre':'Pause')+'</button><button class="sec" data-a="tout">Tout afficher</button><button class="sec" data-a="vitesse" aria-label="Vitesse : '+motA(VIT[J.vitesse][0])+'">'+VIT[J.vitesse][0]+'</button></div>';
   if(fini&&!S.su){const cand=TYPES.filter(S.p[3]);h+='<section id="deviner" class="pilev"><h2>Quel est le type '+de(esc(c.name))+' ?</h2>'+(S.essais.length?'<div class="retour" role="status">'+indice(S.essais[S.essais.length-1])+'</div>':'')+'<div class="grille types">'+cand.map(t=>'<button data-a="type" data-v="'+t+'"'+(S.essais.includes(t)?' disabled class="rate"':'')+'>'+etiquette(t)+'</button>').join('')+'</div>'+(S.essais.length?'<button class="link" data-a="voir">Voir la réponse</button>':'')+'</section>'}
-  if(S.su){const pl=pile(c.type),won=S.essais.includes(c.type);h+='<section class="card" id="resultat"><h2>'+(won?'Bravo ! ':'')+mot(esc(c.name))+' est '+c.type+', '+mot(nom(c.type).toLowerCase())+'</h2><div class="pilet">'+pl.slice(0,4).map((f,i)=>'<p class="'+famille(f)+'"><b>'+(i+1)+' · '+sig(f,18)+' '+f+'</b> '+mot(D.positions[i])+' : '+mot(ins(D.etiquettes[f][i]))+'</p>').join('')+'</div><p class="small">Dans la conversation, chaque message '+de(esc(c.name))+' porte sa fonction et sa place. Ces étiquettes sont le corrigé d’une fiction : on ne type pas quelqu’un sur une phrase.</p><button class="sec" data-a="relire">Relire la conversation annotée</button><a class="sec" href="'+B.labo+'?type='+c.type+'">Ouvrir '+c.type+' au laboratoire</a>'+(S.lecture?'':'<button class="cta" data-a="encore">Une autre conversation'+(S.p[0]==='tous'?'':' ('+mot(S.p[1])+')')+'</button>')+'</section>'}
+  if(S.su){const pl=pile(c.type),won=S.essais.includes(c.type);h+='<section class="card" id="resultat"><h2>'+(won?'Bravo ! ':'')+mot(esc(c.name))+' est '+c.type+', '+mot(nom(c.type).toLowerCase())+'</h2><div class="pilet">'+pl.slice(0,4).map((f,i)=>'<p class="'+famille(f)+'"><b>'+(i+1)+' · '+sig(f,18)+' '+f+'</b> '+mot(D.positions[i])+' : '+mot(ins(D.etiquettes[f][i]))+'</p>').join('')+'</div><p class="small">Dans la conversation, chaque message '+de(esc(c.name))+' porte sa fonction et sa place. Ces étiquettes sont le corrigé d’une fiction : on ne type pas quelqu’un sur une phrase.</p><button class="sec" data-a="relire">Relire la conversation annotée</button><a class="sec" href="'+B.labo+'?type='+c.type+'">Ouvrir '+c.type+' au laboratoire</a>'+(S.lecture?'<button class="cta" data-a="portes">Choisir un autre type</button>':'<button class="cta" data-a="encore">Une autre conversation'+(S.p[0]==='tous'?'':' ('+mot(S.p[1])+')')+'</button>')+'</section>'}
   return h;
 }
 function rendre(){
@@ -63,7 +63,7 @@ const aller=id=>{const z=document.getElementById(id);if(z)z.scrollIntoView({beha
 function noter(juste){if(S.lecture||S.note)return;S.note=1;compter((juste?'jeu-trouve-':'jeu-rate-')+S.c.type);consigner('Jeu confirmé : conversation « '+S.c.title+' », réponse donnée');J.n++;if(juste)J.ok++;if(!J.vus.includes(S.c.id))J.vus.push(S.c.id)}
 el.addEventListener('click',e=>{const b=e.target.closest('button[data-a]');if(!b)return;const a=b.dataset.a,v=b.dataset.v;
   if(a==='porte'){tirer(PORTES[+v]);rendre();scrollTo(0,0)}
-  else if(a==='lire'){compter('jeu-flemme');S={p:PORTES[0],c:CV.find(c=>c.type===v),i:0,essais:[],su:true,lecture:true};consigner('Jeu confirmé : conversation « '+S.c.title+' » lue sans jouer');rendre();scrollTo(0,0)}
+  else if(a==='lire'){compter('jeu-flemme');S={p:PORTES[0],c:CV.find(c=>c.type===v),i:0,essais:[],su:false,pause:false,lecture:true};consigner('Jeu confirmé : conversation « '+S.c.title+' » choisie sans hasard');rendre();scrollTo(0,0)}
   else if(a==='portes'){S=null;rendre();scrollTo(0,0)}
   else if(a==='pause'){S.pause=!S.pause;rendre()}
   else if(a==='vitesse'){J.vitesse=(J.vitesse+1)%3;save();rendre()}

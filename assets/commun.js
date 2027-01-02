@@ -1,11 +1,11 @@
 // Présent sur toutes les pages : pastilles de langue, bouton de reprise, Mon voyage.
-import {lireAuteur,bilanAuteur,avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte,lireJournal} from './voyage.js?v=7e1723c248';
-import {compter} from './compteur.js?v=7e1723c248';
-import {partagent,sakinorva} from './ailleurs.js?v=7e1723c248';
-import {avis} from './ecrire.js?v=7e1723c248';
-import {quandPret} from './horsligne.js?v=7e1723c248';
-import {carteTransfert,ecouterTransfert,dejaRepondu} from './transfert.js?v=7e1723c248';
-import {monterChoix} from './choix-type.js?v=7e1723c248';
+import {lireAuteur,bilanAuteur,avancement,consigner,lire,effacer,lireJeu,lireTest,lireConte,lireJournal} from './voyage.js?v=40face7b1e';
+import {compter} from './compteur.js?v=40face7b1e';
+import {partagent,sakinorva} from './ailleurs.js?v=40face7b1e';
+import {avis} from './ecrire.js?v=40face7b1e';
+import {quandPret} from './horsligne.js?v=40face7b1e';
+import {carteTransfert,ecouterTransfert,dejaRepondu} from './transfert.js?v=40face7b1e';
+import {monterChoix} from './choix-type.js?v=40face7b1e';
 const $=s=>document.querySelector(s);
 // Changer de langue garde la page, ce qu'elle montre (?type=…) et tout le voyage.
 document.querySelectorAll('.lch').forEach(b=>b.addEventListener('click',()=>{compter('langue-'+b.dataset.l);b.href=b.href.split(/[?#]/)[0]+location.search+location.hash}));

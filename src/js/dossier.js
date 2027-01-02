@@ -236,7 +236,7 @@ export function dossier(st,voy,jeux,conte,R,chrono={n:0,l:[]}){
    ['Scènes de typage',st.order.length?'oui':'non',st.order.length+' scène(s)',sure?'oui, ordre tranché':'non, ou ordre encore ouvert'],
    ['Contre-validation',cvT?'oui':'non',ncv+' sur '+CVS.length,cvT&&cvT.i>=CVS.length?'oui':'non']].map(l=>'| '+l.join(' | ')+' |'));
   ln('');ln('Ouvrir une page ne prouve pas qu’elle a été lue ou retenue. Dans les jeux, l’explication s’affiche après chaque réponse : une question répondue est donc une question dont la correction a été montrée.');ln('');}
- const nce=chrono.l.filter(e=>/^Jeu confirmé/.test(e.q)&&!/lue sans jouer/.test(e.q)).length;
+ const nce=chrono.l.filter(e=>/^Jeu confirmé/.test(e.q)&&!/lue sans jouer|choisie sans hasard/.test(e.q)).length;
  if(D3&&(D3.histo||[]).length>nce&&chrono.l.length){ln('Remarque : '+D3.histo.length+' conversations du jeu confirmé figurent en 8.5, pour '+nce+' événement(s) ci-dessous. Une version précédente du site ne notait qu’une fois deux conversations jouées de suite.');ln('')}
  if(!chrono.l.length)ln('_Aucun événement enregistré. L’ordre des activités est inconnu._');
  else{ln('Événements numérotés dans l’ordre où ils ont eu lieu sur cet appareil. Une activité faite ailleurs, ou avant la mise en place de ce suivi, n’y figure pas : l’absence d’un événement ne prouve rien.');ln('');

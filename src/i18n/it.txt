@@ -102,8 +102,8 @@
 104|A caso
 105|SJ
 106|SP
-107|Leggere un tipo senza giocare
-108|Scegli un tipo: la sua conversazione appare con le funzioni sotto ogni messaggio. Non conta nel punteggio.
+107|Che pigrizia affidarsi al caso
+108|Scegli un tipo: la sua conversazione scorre come le altre. Non conta nel punteggio, visto che conosci già la risposta.
 109|Le basi delle funzioni cognitive in {0} domande.
 110|Livello {0} · Principiante
 111|Due gesti, tutto il tempo
@@ -1253,3 +1253,5 @@ P654|Sì.
 1394|Smascherato in {0} tentativi. Di’ un po’, hai davvero girato il sito prima di giocare?
 1395|Smascherato in {0} tentativi. Stava per costituirsi da solo, per pietà.
 1396|Ah, però! {0} tentativi per {1} tipi. Almeno hai letto tutte le frasi.
+1397|Pigrizia
+1398|Scegliere un altro tipo

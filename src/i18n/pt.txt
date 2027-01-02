@@ -102,8 +102,8 @@
 104|Ao acaso
 105|SJ
 106|SP
-107|Ler um tipo sem jogar
-108|Escolha um tipo: a conversa dele aparece com as funções embaixo de cada mensagem. Não conta para a pontuação.
+107|Preguiça de deixar ao acaso
+108|Escolha um tipo: a conversa dele vai aparecendo como as outras. Não conta na pontuação, já que você sabe a resposta.
 109|As bases das funções cognitivas em {0} perguntas.
 110|Nível {0} · Iniciante
 111|Dois gestos, o tempo todo
@@ -1252,3 +1252,5 @@ P654|Sim.
 1394|Desmascarado em {0} tentativas. Me diz uma coisa: você deu mesmo uma olhada no site antes de jogar?
 1395|Desmascarado em {0} tentativas. Ele quase se entregou sozinho, por pena.
 1396|Caramba, hein! {0} tentativas para {1} tipos. Pelo menos você leu todas as frases.
+1397|Preguiça
+1398|Escolher outro tipo

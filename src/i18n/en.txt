@@ -102,8 +102,8 @@
 104|Random
 105|SJ
 106|SP
-107|Read a type without playing
-108|Pick a type: its conversation appears with the functions under each message. It doesn’t count towards your score.
+107|Can’t be bothered with chance
+108|Pick a type: its conversation scrolls by like the others. It doesn’t count toward your score, since you already know the answer.
 109|The basics of the cognitive functions in {0} questions.
 110|Level {0} · Beginner
 111|Two gestures, all the time
@@ -1244,3 +1244,5 @@ P654|Yes.
 1394|Unmasked in {0} tries. Say, did you actually look around the site before playing?
 1395|Unmasked in {0} tries. He nearly turned himself in, out of pity.
 1396|Oh wow, okay! {0} tries for {1} types. At least you’ve read every line.
+1397|Lazy pick
+1398|Choose another type

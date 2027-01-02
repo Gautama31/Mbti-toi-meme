@@ -118,7 +118,7 @@ with sync_playwright() as p:
             if g.locator('[data-a=reprendre]').count(): bilan('pause'); g.click('[data-a=reprendre]')
         bilan('inter fin'); va('jeu/confirme/'); bilan('sms')
         for t in TY:
-            va('jeu/confirme/'); g.click('summary'); g.click(f'[data-a=lire][data-v={t}]'); bilan('sms '+t); ok(f'{l} sms largeur {t}',g.evaluate('document.documentElement.scrollWidth<=innerWidth'))
+            va('jeu/confirme/'); g.click('summary'); g.click(f'[data-a=lire][data-v={t}]'); g.click('[data-a=tout]'); g.click(f'#deviner [data-v={t}]'); bilan('sms '+t); ok(f'{l} sms largeur {t}',g.evaluate('document.documentElement.scrollWidth<=innerWidth'))
             if t=='INFJ': cap('sms')
         for k in range(14):
             va('jeu/confirme/'); g.click(f'[data-a=porte][data-v="{k%7}"]'); bilan('sms joué')
